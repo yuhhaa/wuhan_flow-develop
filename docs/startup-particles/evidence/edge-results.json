@@ -1,0 +1,492 @@
+{
+  "browser": "158.0.4370.61",
+  "device": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "logicalCores": 16,
+  "localResourcesOnly": true,
+  "warmup": [
+    {
+      "kind": "before",
+      "round": 0,
+      "readyMs": 2591.10000000149,
+      "uncoveredMs": 2592.5,
+      "clockAdvancedObservedMs": 3072,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 0,
+      "readyMs": 1200.6000000014901,
+      "uncoveredMs": 1212,
+      "clockAdvancedObservedMs": 1596.7999999970198,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          134.10000000149012
+        ],
+        [
+          "wf-intro-app-ready",
+          1202
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1470.5
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    }
+  ],
+  "checks": [
+    {
+      "name": "首播四幕、工作台和屏幕录制",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            104.70000000298023
+          ],
+          [
+            "wf-intro-app-ready",
+            1211.8999999985099
+          ],
+          [
+            "wf-intro-film-end",
+            2730
+          ],
+          [
+            "wf-intro-exit-ready",
+            2880.5
+          ]
+        ],
+        "filename": "startup.mp4",
+        "frames": 79,
+        "capturedMs": 6292.18798828125,
+        "width": 1440,
+        "height": 900,
+        "duration": 6.327533
+      }
+    },
+    {
+      "name": "粒子画布、字标采样画布和 RAF 已释放",
+      "details": {
+        "pending": 0,
+        "contexts": [
+          {
+            "type": "2d",
+            "w": 0,
+            "h": 0,
+            "connected": false
+          },
+          {
+            "type": "2d",
+            "w": 0,
+            "h": 0,
+            "connected": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "视口 1280，button",
+      "details": {
+        "count": 360,
+        "marks": [
+          [
+            "wf-intro-open",
+            104.79999999701977
+          ],
+          [
+            "wf-intro-app-ready",
+            1282.5999999940395
+          ],
+          [
+            "wf-intro-exit-skip",
+            1564
+          ]
+        ]
+      }
+    },
+    {
+      "name": "视口 768，Enter",
+      "details": {
+        "count": 600,
+        "marks": [
+          [
+            "wf-intro-open",
+            106.89999999850988
+          ],
+          [
+            "wf-intro-app-ready",
+            1264.1999999955297
+          ],
+          [
+            "wf-intro-exit-skip",
+            1557.1000000014901
+          ]
+        ]
+      }
+    },
+    {
+      "name": "视口 390，Space",
+      "details": {
+        "count": 360,
+        "marks": [
+          [
+            "wf-intro-open",
+            99.60000000149012
+          ],
+          [
+            "wf-intro-app-ready",
+            1222.8999999985099
+          ],
+          [
+            "wf-intro-exit-skip",
+            1463.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "内部切页、返回、同标签刷新均未重播",
+      "details": true
+    },
+    {
+      "name": "视口 1440，none",
+      "details": {
+        "count": 940,
+        "marks": [
+          [
+            "wf-intro-open",
+            101.70000000298023
+          ],
+          [
+            "wf-intro-app-ready",
+            1196.7000000029802
+          ],
+          [
+            "wf-intro-film-end",
+            2758.89999999851
+          ],
+          [
+            "wf-intro-exit-ready",
+            2909.10000000149
+          ]
+        ]
+      }
+    },
+    {
+      "name": "减少动态效果直接显示静态品牌",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            102.80000000447035
+          ],
+          [
+            "wf-intro-app-ready",
+            1505.6000000014901
+          ],
+          [
+            "wf-intro-exit-ready",
+            1506.4000000059605
+          ]
+        ]
+      }
+    },
+    {
+      "name": "初始化失败后可直接操作原有重试按钮",
+      "details": true
+    },
+    {
+      "name": "Edge 标签页隐藏与恢复",
+      "details": {
+        "span": 4420.10000000149,
+        "marks": [
+          [
+            "wf-intro-open",
+            179.89999999850988
+          ],
+          [
+            "wf-intro-app-ready",
+            1556
+          ],
+          [
+            "wf-intro-film-end",
+            4600
+          ],
+          [
+            "wf-intro-exit-ready",
+            4748.60000000149
+          ]
+        ],
+        "foregroundFocusEmulated": true
+      }
+    },
+    {
+      "name": "回放延迟 slow",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            132.70000000298023
+          ],
+          [
+            "wf-intro-film-end",
+            2761.2000000029802
+          ],
+          [
+            "wf-intro-app-ready",
+            3779.39999999851
+          ],
+          [
+            "wf-intro-exit-ready",
+            3949.2000000029802
+          ]
+        ]
+      }
+    },
+    {
+      "name": "回放延迟 early-skip",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            106.79999999701977
+          ],
+          [
+            "wf-intro-app-ready",
+            1373.7999999970198
+          ],
+          [
+            "wf-intro-exit-skip",
+            1382.6999999955297
+          ]
+        ]
+      }
+    },
+    {
+      "name": "回放延迟 timeout",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            101.89999999850988
+          ],
+          [
+            "wf-intro-film-end",
+            2729.2999999970198
+          ],
+          [
+            "wf-intro-exit-timeout",
+            9105.10000000149
+          ]
+        ]
+      }
+    }
+  ],
+  "timings": [
+    {
+      "kind": "before",
+      "round": 1,
+      "readyMs": 1195.6999999955297,
+      "uncoveredMs": 1197,
+      "clockAdvancedObservedMs": 1543.8999999985099,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 1,
+      "readyMs": 1165.7000000029802,
+      "uncoveredMs": 1180.7000000029802,
+      "clockAdvancedObservedMs": 1549.8000000044703,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          109.20000000298023
+        ],
+        [
+          "wf-intro-app-ready",
+          1167.8000000044703
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1432.7000000029802
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 2,
+      "readyMs": 1190.1000000014901,
+      "uncoveredMs": 1199.3999999985099,
+      "clockAdvancedObservedMs": 1548.8999999985099,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          104.20000000298023
+        ],
+        [
+          "wf-intro-app-ready",
+          1191.7000000029802
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1430.2999999970198
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 2,
+      "readyMs": 1179.7000000029802,
+      "uncoveredMs": 1181.5,
+      "clockAdvancedObservedMs": 1529.7000000029802,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 3,
+      "readyMs": 1172,
+      "uncoveredMs": 1173.2999999970198,
+      "clockAdvancedObservedMs": 1533.2999999970198,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 3,
+      "readyMs": 1214.8999999985099,
+      "uncoveredMs": 1224.2000000029802,
+      "clockAdvancedObservedMs": 1558.7999999970198,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          98.89999999850988
+        ],
+        [
+          "wf-intro-app-ready",
+          1216.2999999970198
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1436.7000000029802
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 4,
+      "readyMs": 1196.2000000029802,
+      "uncoveredMs": 1204.6000000014901,
+      "clockAdvancedObservedMs": 1549.5,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          98.30000000447035
+        ],
+        [
+          "wf-intro-app-ready",
+          1197.5
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1417.8000000044703
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 4,
+      "readyMs": 1202.7999999970198,
+      "uncoveredMs": 1204.2000000029802,
+      "clockAdvancedObservedMs": 1556.2999999970198,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 5,
+      "readyMs": 1251.1000000014901,
+      "uncoveredMs": 1252.6000000014901,
+      "clockAdvancedObservedMs": 1632.3000000044703,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [],
+      "startupRequests": 0,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 5,
+      "readyMs": 1098.5,
+      "uncoveredMs": 1108.3999999985099,
+      "clockAdvancedObservedMs": 1576.1999999955297,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [
+        [
+          "wf-intro-open",
+          102.09999999403954
+        ],
+        [
+          "wf-intro-app-ready",
+          1100.5999999940395
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1460.8999999985099
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    }
+  ]
+}

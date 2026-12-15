@@ -1,0 +1,26 @@
+{
+  "checks": [
+    "actual right/Ctrl rotation, pitch, wheel and playback camera preservation",
+    "energy/class/time/region filters, reset, data explanation and a single demo entry",
+    "latest production build and all old demo links converge to one continuous dataset",
+    "native 125% production layout and controls"
+  ],
+  "errors": [],
+  "aliases": [
+    "/workspace",
+    "/workspace?dataset=demo_wuhan_v1",
+    "/workspace?dataset=demo_wuhan_od_cycles_v1"
+  ],
+  "performance": {
+    "samples": 361,
+    "meanMs": 8.317451523537448,
+    "p95Ms": 8.5
+  },
+  "latestDistMatches": true,
+  "zoom": {
+    "dpr": 1.25,
+    "width": 1066,
+    "height": 537,
+    "overflow": false
+  }
+}

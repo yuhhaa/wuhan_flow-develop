@@ -1,0 +1,35 @@
+{
+  "browser": "158.0.4370.61",
+  "device": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "logicalCores": 16,
+  "localResourcesOnly": true,
+  "warmup": [],
+  "checks": [
+    {
+      "name": "Edge 标签页隐藏与恢复",
+      "details": {
+        "span": 4463.60000000149,
+        "marks": [
+          [
+            "wf-intro-open",
+            265.3999999985099
+          ],
+          [
+            "wf-intro-app-ready",
+            1851.3000000044703
+          ],
+          [
+            "wf-intro-film-end",
+            4729
+          ],
+          [
+            "wf-intro-exit-ready",
+            5126.80000000447
+          ]
+        ],
+        "foregroundFocusEmulated": true
+      }
+    }
+  ],
+  "timings": []
+}

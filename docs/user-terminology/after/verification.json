@@ -1,0 +1,36 @@
+{
+  "browser": "158.0.4370.33",
+  "sizes": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      680,
+      800
+    ]
+  ],
+  "mapMatchesBefore": true,
+  "totalsMatchBefore": true,
+  "comparisonDownload": true,
+  "carbonMatchedDailyPair": true,
+  "presentationLabels": true,
+  "registeredSampleImported": true,
+  "draftCancelled": true,
+  "narrowExplanation": true,
+  "narrowPolicyActionBounds": {
+    "x": 514.7166137695312,
+    "y": 750,
+    "width": 159,
+    "height": 37
+  },
+  "errors": []
+}

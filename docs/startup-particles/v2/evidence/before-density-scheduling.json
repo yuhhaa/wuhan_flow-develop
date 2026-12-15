@@ -1,0 +1,660 @@
+{
+  "browser": "158.0.4370.61",
+  "device": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "logicalCores": 16,
+  "localResourcesOnly": true,
+  "warmup": [
+    {
+      "kind": "before",
+      "round": 0,
+      "readyMs": 2684.5,
+      "uncoveredMs": 2701.39999999851,
+      "clockAdvancedObservedMs": 3659.5,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          168.39999999850988
+        ],
+        [
+          "wf-intro-app-ready",
+          2686.2000000029802
+        ],
+        [
+          "wf-intro-film-end",
+          2981.60000000149
+        ],
+        [
+          "wf-intro-exit-interaction",
+          3055.10000000149
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 0,
+      "readyMs": 1307.7000000029802,
+      "uncoveredMs": 4150.70000000298,
+      "clockAdvancedObservedMs": 4752.89999999851,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [
+        [
+          "wf-intro-open",
+          164.60000000149012
+        ],
+        [
+          "wf-intro-app-ready",
+          1309.5
+        ],
+        [
+          "wf-intro-film-end",
+          3987
+        ],
+        [
+          "wf-intro-exit-ready",
+          4149.80000000447
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    }
+  ],
+  "checks": [
+    {
+      "name": "首播四幕、工作台和屏幕录制",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            95.79999999701977
+          ],
+          [
+            "wf-intro-app-ready",
+            1306.3999999985099
+          ],
+          [
+            "wf-intro-film-end",
+            3852.2000000029802
+          ],
+          [
+            "wf-intro-exit-ready",
+            4018.5
+          ]
+        ],
+        "filename": "startup.mp4",
+        "frames": 124,
+        "capturedMs": 6300.4248046875,
+        "width": 1440,
+        "height": 900,
+        "duration": 6.3442
+      }
+    },
+    {
+      "name": "全屏遮挡及业务隔离 390",
+      "details": {
+        "samples": [
+          {
+            "stage": "controller download pending",
+            "pixels": 0
+          },
+          {
+            "stage": "after app ready and input attempts",
+            "pixels": 0
+          },
+          {
+            "stage": "cover removed",
+            "pixels": 329160
+          }
+        ],
+        "camera": {
+          "center": [
+            114.32103354685319,
+            30.566070806922355
+          ],
+          "zoom": 10,
+          "pitch": 0,
+          "bearing": 0,
+          "moving": false
+        },
+        "replayCursor": "0",
+        "retainedWorkers": 2
+      }
+    },
+    {
+      "name": "全屏遮挡及业务隔离 768",
+      "details": {
+        "samples": [
+          {
+            "stage": "controller download pending",
+            "pixels": 0
+          },
+          {
+            "stage": "after app ready and input attempts",
+            "pixels": 0
+          },
+          {
+            "stage": "cover removed",
+            "pixels": 786432
+          }
+        ],
+        "camera": {
+          "center": [
+            114.30726663493965,
+            30.566070806922383
+          ],
+          "zoom": 10.398803486803045,
+          "pitch": 0,
+          "bearing": 0,
+          "moving": false
+        },
+        "replayCursor": "0",
+        "retainedWorkers": 2
+      }
+    },
+    {
+      "name": "粒子画布、字标采样画布和 RAF 已释放",
+      "details": {
+        "pending": 0,
+        "contexts": [
+          {
+            "type": "2d",
+            "w": 0,
+            "h": 0,
+            "connected": false
+          },
+          {
+            "type": "2d",
+            "w": 0,
+            "h": 0,
+            "connected": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "视口 1280，button",
+      "details": {
+        "count": 4200,
+        "marks": [
+          [
+            "wf-intro-open",
+            97.40000000596046
+          ],
+          [
+            "wf-intro-app-ready",
+            1164.8000000044703
+          ],
+          [
+            "wf-intro-exit-skip",
+            2679.7000000029802
+          ]
+        ]
+      }
+    },
+    {
+      "name": "视口 768，Enter",
+      "details": {
+        "count": 7400,
+        "marks": [
+          [
+            "wf-intro-open",
+            97.60000000149012
+          ],
+          [
+            "wf-intro-app-ready",
+            1190.3999999985099
+          ],
+          [
+            "wf-intro-exit-skip",
+            2559.89999999851
+          ]
+        ]
+      }
+    },
+    {
+      "name": "视口 390，Space",
+      "details": {
+        "count": 4200,
+        "marks": [
+          [
+            "wf-intro-open",
+            92.60000000149012
+          ],
+          [
+            "wf-intro-app-ready",
+            1220.4000000059605
+          ],
+          [
+            "wf-intro-exit-skip",
+            2495
+          ]
+        ]
+      }
+    },
+    {
+      "name": "内部切页、返回、同标签刷新均未重播",
+      "details": true
+    },
+    {
+      "name": "视口 1440，none",
+      "details": {
+        "count": 12500,
+        "marks": [
+          [
+            "wf-intro-open",
+            90.5
+          ],
+          [
+            "wf-intro-app-ready",
+            1306.5
+          ],
+          [
+            "wf-intro-film-end",
+            3884.60000000149
+          ],
+          [
+            "wf-intro-exit-ready",
+            4051.10000000149
+          ]
+        ]
+      }
+    },
+    {
+      "name": "减少动态效果直接显示静态品牌",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            90
+          ],
+          [
+            "wf-intro-app-ready",
+            1375.1999999955297
+          ],
+          [
+            "wf-intro-exit-ready",
+            1388
+          ]
+        ]
+      }
+    },
+    {
+      "name": "初始化失败后可直接操作原有重试按钮",
+      "details": true
+    },
+    {
+      "name": "Edge 标签页隐藏与恢复",
+      "details": {
+        "span": 5316.5,
+        "marks": [
+          [
+            "wf-intro-open",
+            146.20000000298023
+          ],
+          [
+            "wf-intro-app-ready",
+            1381.5
+          ],
+          [
+            "wf-intro-film-end",
+            5462.70000000298
+          ],
+          [
+            "wf-intro-exit-ready",
+            5632.60000000149
+          ]
+        ],
+        "foregroundFocusEmulated": true
+      }
+    },
+    {
+      "name": "回放延迟 slow",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            132.39999999850988
+          ],
+          [
+            "wf-intro-film-end",
+            3923.60000000149
+          ],
+          [
+            "wf-intro-app-ready",
+            4757.39999999851
+          ],
+          [
+            "wf-intro-exit-ready",
+            4936.89999999851
+          ]
+        ]
+      }
+    },
+    {
+      "name": "回放延迟 early-skip",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            92.70000000298023
+          ],
+          [
+            "wf-intro-app-ready",
+            1242.6000000014901
+          ],
+          [
+            "wf-intro-exit-skip",
+            1251.3999999985099
+          ]
+        ]
+      }
+    },
+    {
+      "name": "回放延迟 timeout",
+      "details": {
+        "marks": [
+          [
+            "wf-intro-open",
+            87.10000000149012
+          ],
+          [
+            "wf-intro-film-end",
+            3877.3000000044703
+          ],
+          [
+            "wf-intro-exit-timeout",
+            9095.90000000596
+          ]
+        ]
+      }
+    }
+  ],
+  "timings": [
+    {
+      "kind": "before",
+      "round": 1,
+      "readyMs": 1183.8999999985099,
+      "uncoveredMs": 1193.3999999985099,
+      "clockAdvancedObservedMs": 1504,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [
+        [
+          "wf-intro-open",
+          103.5
+        ],
+        [
+          "wf-intro-app-ready",
+          1185.3999999985099
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1348.2999999970198
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 1,
+      "readyMs": 1317.1000000014901,
+      "uncoveredMs": 4052.89999999851,
+      "clockAdvancedObservedMs": 4752.70000000298,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          91.80000000447035
+        ],
+        [
+          "wf-intro-app-ready",
+          1318.6000000014901
+        ],
+        [
+          "wf-intro-film-end",
+          3883
+        ],
+        [
+          "wf-intro-exit-ready",
+          4051.60000000149
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 2,
+      "readyMs": 1388.2000000029802,
+      "uncoveredMs": 4049.2000000029802,
+      "clockAdvancedObservedMs": 4251.39999999851,
+      "workers": 2,
+      "canvases": 2,
+      "marks": [
+        [
+          "wf-intro-open",
+          94.79999999701977
+        ],
+        [
+          "wf-intro-app-ready",
+          1389.7000000029802
+        ],
+        [
+          "wf-intro-film-end",
+          3882.10000000149
+        ],
+        [
+          "wf-intro-exit-ready",
+          4047.89999999851
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 2,
+      "readyMs": 1164.2000000029802,
+      "uncoveredMs": 1187.6000000014901,
+      "clockAdvancedObservedMs": 1665.4000000059605,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          97.90000000596046
+        ],
+        [
+          "wf-intro-app-ready",
+          1166.2000000029802
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1503.8000000044703
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 3,
+      "readyMs": 1191.6000000014901,
+      "uncoveredMs": 1210.6999999955297,
+      "clockAdvancedObservedMs": 1568.6999999955297,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          103.10000000149012
+        ],
+        [
+          "wf-intro-app-ready",
+          1193.5
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1411.3999999985099
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 3,
+      "readyMs": 1297.6999999955297,
+      "uncoveredMs": 4057.1999999955297,
+      "clockAdvancedObservedMs": 4754.39999999851,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          95.89999999850988
+        ],
+        [
+          "wf-intro-app-ready",
+          1299
+        ],
+        [
+          "wf-intro-film-end",
+          3887.39999999851
+        ],
+        [
+          "wf-intro-exit-ready",
+          4055.89999999851
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 4,
+      "readyMs": 1332.7999999970198,
+      "uncoveredMs": 4051.5999999940395,
+      "clockAdvancedObservedMs": 4216.19999999553,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          89.89999999850988
+        ],
+        [
+          "wf-intro-app-ready",
+          1334
+        ],
+        [
+          "wf-intro-film-end",
+          3886.39999999851
+        ],
+        [
+          "wf-intro-exit-ready",
+          4050.7999999970198
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 4,
+      "readyMs": 1158.3999999985099,
+      "uncoveredMs": 1185.2999999970198,
+      "clockAdvancedObservedMs": 1528.3999999985099,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          101.39999999850988
+        ],
+        [
+          "wf-intro-app-ready",
+          1160.1000000014901
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1377
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "before",
+      "round": 5,
+      "readyMs": 1219.3000000044703,
+      "uncoveredMs": 1230.1000000014901,
+      "clockAdvancedObservedMs": 1531.8000000044703,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          98.70000000298023
+        ],
+        [
+          "wf-intro-app-ready",
+          1223.5
+        ],
+        [
+          "wf-intro-exit-interaction",
+          1376.1000000014901
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    },
+    {
+      "kind": "after",
+      "round": 5,
+      "readyMs": 1336.5,
+      "uncoveredMs": 4069.5,
+      "clockAdvancedObservedMs": 4236.80000000447,
+      "workers": 2,
+      "canvases": 1,
+      "marks": [
+        [
+          "wf-intro-open",
+          112.5
+        ],
+        [
+          "wf-intro-app-ready",
+          1337.8000000044703
+        ],
+        [
+          "wf-intro-film-end",
+          3904.60000000149
+        ],
+        [
+          "wf-intro-exit-ready",
+          4068.3000000044703
+        ]
+      ],
+      "startupRequests": 1,
+      "regionRequests": 2,
+      "workspaceModuleRequests": 1
+    }
+  ]
+}

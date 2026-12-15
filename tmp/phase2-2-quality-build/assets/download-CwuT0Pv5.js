@@ -1,0 +1,1 @@
+function a(e,n){l(e,JSON.stringify(n,null,2),"application/json")}function r(e){const n=e==null?"":String(e);return/[",\r\n]/.test(n)?'"'+n.replaceAll('"','""')+'"':n}function l(e,n,c){const o=URL.createObjectURL(new Blob([n],{type:c})),t=document.createElement("a");t.href=o,t.download=e,t.click(),setTimeout(()=>URL.revokeObjectURL(o),1e3)}export{l as a,r as c,a as d};
