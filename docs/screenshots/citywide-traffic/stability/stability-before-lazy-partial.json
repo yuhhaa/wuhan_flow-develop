@@ -1,0 +1,590 @@
+{
+  "base": "http://127.0.0.1:5196",
+  "durationMs": 600000,
+  "fleet": 384,
+  "window": [
+    1440,
+    900
+  ],
+  "engine": "Edge headless / D3D11",
+  "startedAt": "2026-10-19T10:15:47.485Z",
+  "mode": "Single actual application clock, 300x then 900x; independent browser context; no cache/storage clearing",
+  "samples": [
+    {
+      "elapsedMs": 0,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 28985.01,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 2,
+      "animationRafActive": true,
+      "styleLayers": 23,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": null,
+      "cache": {
+        "immutableResources": 1,
+        "estimatedResourceBytes": 1597000,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 1,
+        "decodedWindowLimit": 3
+      },
+      "fps": 6.116441760003793,
+      "heap": {
+        "usedSize": 360735908,
+        "totalSize": 420835328,
+        "embedderHeapUsedSize": 2986600,
+        "backingStorageSize": 119274451
+      }
+    },
+    {
+      "elapsedMs": 16141,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 33590.28000000074,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 6,
+        "estimatedResourceBytes": 32123614,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 101.87547725034987,
+      "heap": {
+        "usedSize": 534758972,
+        "totalSize": 590176256,
+        "embedderHeapUsedSize": 13874840,
+        "backingStorageSize": 172644056
+      }
+    },
+    {
+      "elapsedMs": 31170,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 38098.07999999826,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 7,
+        "estimatedResourceBytes": 37765978,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 118.66572603719652,
+      "heap": {
+        "usedSize": 638883692,
+        "totalSize": 704520192,
+        "embedderHeapUsedSize": 19947256,
+        "backingStorageSize": 178297479
+      }
+    },
+    {
+      "elapsedMs": 46195,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 42605.909999996424,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 8,
+        "estimatedResourceBytes": 42504212,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 118.52315227667646,
+      "heap": {
+        "usedSize": 743549840,
+        "totalSize": 807284736,
+        "embedderHeapUsedSize": 25998416,
+        "backingStorageSize": 183058518
+      }
+    },
+    {
+      "elapsedMs": 61222,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 47113.88999999443,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 53316238,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 116.25353518549326,
+      "heap": {
+        "usedSize": 869789784,
+        "totalSize": 921333760,
+        "embedderHeapUsedSize": 32000440,
+        "backingStorageSize": 193904426
+      }
+    },
+    {
+      "elapsedMs": 87420,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 51894.05999999285,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 53316238,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 64.40627493497998,
+      "heap": {
+        "usedSize": 366794872,
+        "totalSize": 463269888,
+        "embedderHeapUsedSize": 8461200,
+        "backingStorageSize": 76675930
+      }
+    },
+    {
+      "elapsedMs": 102433,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 56399.33999999098,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 53316238,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.61451624726568,
+      "heap": {
+        "usedSize": 424242504,
+        "totalSize": 513601536,
+        "embedderHeapUsedSize": 14683880,
+        "backingStorageSize": 76681009
+      }
+    },
+    {
+      "elapsedMs": 117451,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 60904.64999998898,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 61418378,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.11499357477712,
+      "heap": {
+        "usedSize": 525078244,
+        "totalSize": 595415040,
+        "embedderHeapUsedSize": 21029776,
+        "backingStorageSize": 89645722
+      }
+    },
+    {
+      "elapsedMs": 132470,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 65410.01999998821,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 60337678,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 117.49668812460645,
+      "heap": {
+        "usedSize": 659958108,
+        "totalSize": 733949952,
+        "embedderHeapUsedSize": 27518384,
+        "backingStorageSize": 103658295
+      }
+    },
+    {
+      "elapsedMs": 154836,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 70212.83999998817,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 76.81645428124301,
+      "heap": {
+        "usedSize": 896943188,
+        "totalSize": 966361088,
+        "embedderHeapUsedSize": 39129064,
+        "backingStorageSize": 156528458
+      }
+    },
+    {
+      "elapsedMs": 169854,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 74718.14999998763,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.13482412789412,
+      "heap": {
+        "usedSize": 996349352,
+        "totalSize": 1072144384,
+        "embedderHeapUsedSize": 45342736,
+        "backingStorageSize": 159222236
+      }
+    },
+    {
+      "elapsedMs": 184888,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 79228.46999998741,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.12680253292882,
+      "heap": {
+        "usedSize": 1044224780,
+        "totalSize": 1112780800,
+        "embedderHeapUsedSize": 53489632,
+        "backingStorageSize": 163933891
+      }
+    },
+    {
+      "elapsedMs": 206789,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 86399.999,
+      "playing": false,
+      "speed": 900,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 77.63797867239056,
+      "heap": {
+        "usedSize": 383549384,
+        "totalSize": 807985152,
+        "embedderHeapUsedSize": 20077232,
+        "backingStorageSize": 110442795
+      }
+    },
+    {
+      "elapsedMs": 221808,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 13508.370000000019,
+      "playing": true,
+      "speed": 900,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.96059008354153,
+      "heap": {
+        "usedSize": 457721124,
+        "totalSize": 807985152,
+        "embedderHeapUsedSize": 26792152,
+        "backingStorageSize": 115840515
+      }
+    },
+    {
+      "elapsedMs": 236818,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 27016.830000000034,
+      "playing": true,
+      "speed": 900,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 119.99626885562854,
+      "heap": {
+        "usedSize": 528933988,
+        "totalSize": 807985152,
+        "embedderHeapUsedSize": 33627208,
+        "backingStorageSize": 125954435
+      }
+    },
+    {
+      "elapsedMs": 251826,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "time": 40525.199999999786,
+      "playing": true,
+      "speed": 900,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 19,
+      "styleSources": 6,
+      "dataset": "daily-v2.0.1-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "count": 12
+      },
+      "cache": {
+        "immutableResources": 10,
+        "estimatedResourceBytes": 59714870,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 2,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 118.58444811592584,
+      "heap": {
+        "usedSize": 613858928,
+        "totalSize": 808558592,
+        "embedderHeapUsedSize": 40201040,
+        "backingStorageSize": 137148331
+      }
+    }
+  ],
+  "errors": [],
+  "browserVersion": "155.0.4283.62"
+}

@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>武汉道路接入与路径质量</title><link rel="stylesheet" href="/phase2/map.css"><link rel="stylesheet" href="/phase2/view.css"></head>
+<body><main><aside>
+<header><span class="kicker">WUHAN FLOW / 路网研究</span><h1>道路接入与路径质量</h1><p>湖北 OSM · 2026.12.01　/　阶段 2 候选</p></header>
+<section><h2>起终点检查</h2><div class="row"><select id="preset" aria-label="实路样区"></select><button id="load">查看样区</button></div>
+<div id="endpoints"></div></section>
+<section><h2>查询条件</h2><div class="fields">
+<label>上海日期<input id="date" type="date" value="2026-10-25"></label><label>发车时刻<input id="depart" type="time" step="1" value="18:58:30"></label>
+<label>车型<select id="vehicle"><option value="light">轻型厢式</option><option value="medium" selected>中型厢式</option><option value="heavy">重型厢式</option></select></label>
+<label>动力<select id="energy"><option value="fuel">燃油</option><option value="electric">纯电</option></select></label>
+<label>S0 / S1 目标<select id="objective"><option value="distance">最短里程</option><option value="time">最短驾驶时间</option></select></label>
+<label>S2 起点等待上限（分）<input id="window" type="number" min="0" max="120" value="30"></label>
+<label>截止时限（分）<input id="deadline" type="number" min="1" max="240" value="90"></label><label>绕行上限（%）<input id="detour" type="number" min="0" max="500" value="60"></label></div></section>
+<section><h2>假设政策</h2><label>区域<select id="zone"></select></label><div class="fields"><label>规则<select id="mode"><option value="occupancy">禁止占用</option><option value="entry">禁止进入</option></select></label>
+<label>放行余量（秒）<input id="margin" type="number" min="0" max="120" value="0"></label><label>禁行开始<input id="start" type="time" step="1" value="07:00:00"></label><label>禁行结束<input id="end" type="time" step="1" value="19:00:00"></label></div>
+<details><summary>日期、车型与多区域规则</summary><p>JSON 使用 WGS84；周一为 0、周日为 6。多条规则同时生效。编辑后以此处内容为准。</p><textarea id="rulejson" rows="7" aria-label="政策规则 JSON"></textarea></details>
+<button id="plan" class="primary" disabled>计算并独立复核</button><p id="notice" role="status">正在读取路网…</p></section>
+</aside><article><div class="mapbar"><strong id="mapTitle">路线核验</strong><select id="district" aria-label="行政区"></select>
+<select id="layer" aria-label="道路覆盖范围"><option value="raw">原始道路覆盖</option><option value="mapped">已接入机动车拓扑</option><option value="strict">严格准入道路</option><option value="unknown">权限未知道路</option><option value="gaps">原始道路空白格</option></select>
+<label><input type="checkbox" id="zones" checked>限行区</label><label><input type="checkbox" id="blocked" checked>搜索排除段</label></div>
+<div id="map"><div class="legend"><span><i class="green"></i>确认可接入</span><span><i class="amber"></i>权限待核</span><span><i class="red"></i>明确禁止</span><span><i class="gray"></i>未接入</span><small id="scale"></small></div></div>
+<section id="report"><div class="reporthead"><h2>方案与逐边证据</h2><div id="tabs"></div></div><div id="result">确认起终点后可计算三方案。</div></section></article></main>
+<script type="module" src="/phase2/view.js"></script></body></html>

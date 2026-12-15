@@ -1,0 +1,2046 @@
+{
+  "checks": [
+    "closed LT-01/LT-02 faces; independent roads with particles off",
+    "24 color/lighting/play combinations stable",
+    "42 groups represent 168; multi-point actual playback and full seekable lifecycle",
+    "world projected radii increase; actual right drag changes bearing/pitch",
+    "class filters, carbon hide/restore, data config and both scenario tabs"
+  ],
+  "lighting": [
+    {
+      "colorBy": "volume",
+      "mode": "off",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "volume",
+      "mode": "off",
+      "play": true,
+      "lit": "false"
+    },
+    {
+      "colorBy": "volume",
+      "mode": "manual",
+      "play": false,
+      "lit": "true"
+    },
+    {
+      "colorBy": "volume",
+      "mode": "manual",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "volume",
+      "mode": "playing",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "volume",
+      "mode": "playing",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "off",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "off",
+      "play": true,
+      "lit": "false"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "manual",
+      "play": false,
+      "lit": "true"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "manual",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "playing",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "energy",
+      "mode": "playing",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "off",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "off",
+      "play": true,
+      "lit": "false"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "manual",
+      "play": false,
+      "lit": "true"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "manual",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "playing",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "speed",
+      "mode": "playing",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "off",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "off",
+      "play": true,
+      "lit": "false"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "manual",
+      "play": false,
+      "lit": "true"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "manual",
+      "play": true,
+      "lit": "true"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "playing",
+      "play": false,
+      "lit": "false"
+    },
+    {
+      "colorBy": "operation",
+      "mode": "playing",
+      "play": true,
+      "lit": "true"
+    }
+  ],
+  "errors": [],
+  "areas": [
+    {
+      "code": "LT-01",
+      "zoom": 13.254640668029667,
+      "oldOverviewZoom": 9.538936483797439,
+      "heads": 12,
+      "represented": 48,
+      "roads": 97,
+      "vertices": 288
+    },
+    {
+      "code": "LT-02",
+      "zoom": 12.837527978219757,
+      "oldOverviewZoom": 9.53893648379746,
+      "heads": 3,
+      "represented": 12,
+      "roads": 159,
+      "vertices": 92
+    }
+  ],
+  "all": {
+    "query": "q-2",
+    "stats": {
+      "vehicles": {
+        "value": 168,
+        "unit": "辆",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "segments": {
+        "value": 16608,
+        "unit": "段",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "passages": {
+        "value": 5720,
+        "unit": "模拟车次",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "meanSpeed": {
+        "value": 23.33173061850616,
+        "unit": "km/h",
+        "status": "ready",
+        "method_version": "od-v1-moving-distance-over-time"
+      },
+      "energy": {
+        "electric": 56,
+        "fuel": 56,
+        "unknown": 56
+      },
+      "operation": {
+        "Idle": 1228,
+        "Cruise": 5640,
+        "Accel": 5408,
+        "Decel": 4332,
+        "unknown": 0
+      },
+      "trend": [
+        908,
+        948,
+        1012,
+        908,
+        972,
+        972
+      ],
+      "trips": {
+        "value": 1200,
+        "unit": "有向行程",
+        "status": "ready",
+        "method_version": "od-v1-overlapping-distinct-trip-id"
+      }
+    },
+    "version": "continuous-v5-groups4-regions-11-fleet168-seed-20261010-window-1800",
+    "time": 160,
+    "particleRadiusUnits": "meters",
+    "particleMinPixels": 1,
+    "heads": [
+      {
+        "id": "SYN-GROUP-01/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 37.05952710159123,
+        "operation": "Cruise",
+        "position": [
+          114.2958498140321,
+          30.585934954838972
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-02/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.353424048990007,
+        "operation": "Cruise",
+        "position": [
+          114.2928901635597,
+          30.582143431529435
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-03/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 25.025701833486554,
+        "operation": "Cruise",
+        "position": [
+          114.29683235997902,
+          30.594701320527378
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-04/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 26.36174345335364,
+        "operation": "Cruise",
+        "position": [
+          114.2908079667709,
+          30.596005646999345
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-05/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 15.104276636213065,
+        "operation": "Cruise",
+        "position": [
+          114.28707234270118,
+          30.581413058210565
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-06/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 25.263664586149154,
+        "operation": "Cruise",
+        "position": [
+          114.28949706974208,
+          30.590466288646816
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-07/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 39.58153056152165,
+        "operation": "Cruise",
+        "position": [
+          114.29581446660958,
+          30.585869621721738
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-08/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 20.6942638361156,
+        "operation": "Cruise",
+        "position": [
+          114.28881431068983,
+          30.5840853701036
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-09/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.805098170667886,
+        "operation": "Cruise",
+        "position": [
+          114.2958005213722,
+          30.59446668321275
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-10/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 26.824334475771554,
+        "operation": "Decel",
+        "position": [
+          114.29749073692572,
+          30.595441328497355
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-11/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 15.804855912879109,
+        "operation": "Cruise",
+        "position": [
+          114.28822596617478,
+          30.579571840374943
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-12/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 29.1081623840332,
+        "operation": "Cruise",
+        "position": [
+          114.29054268333343,
+          30.589718920115974
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-13/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 13.50873053029809,
+        "operation": "Decel",
+        "position": [
+          114.31014631289989,
+          30.611858094725914
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-14/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 38.6555788835359,
+        "operation": "Decel",
+        "position": [
+          114.30856132834337,
+          30.60863896470413
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-15/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 33.83725417803973,
+        "operation": "Cruise",
+        "position": [
+          114.30974531021174,
+          30.61032181937092
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-16/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.417251,
+          30.604433
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-17/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 32.91561590004712,
+        "operation": "Cruise",
+        "position": [
+          114.41632936488251,
+          30.612699670115568
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-18/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.417251,
+          30.604433
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-19/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 33.8392453379631,
+        "operation": "Cruise",
+        "position": [
+          114.3981459609173,
+          30.64146860326461
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-20/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 12.281041436612606,
+        "operation": "Cruise",
+        "position": [
+          114.3884407254399,
+          30.6403513572422
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-21/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 33.592559368818996,
+        "operation": "Cruise",
+        "position": [
+          114.3977121308416,
+          30.639693976463512
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-22/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 32.360411213189366,
+        "operation": "Cruise",
+        "position": [
+          114.13415481882218,
+          30.63624605001806
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-23/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 26.541611527830362,
+        "operation": "Cruise",
+        "position": [
+          114.13114630930349,
+          30.629306121162774
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-24/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 33.16669336733222,
+        "operation": "Cruise",
+        "position": [
+          114.13415919190894,
+          30.63624552848879
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-25/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.420443674581676,
+        "operation": "Decel",
+        "position": [
+          114.48266620428771,
+          30.503664114559466
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-26/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 9.96356489142403,
+        "operation": "Cruise",
+        "position": [
+          114.48395274671513,
+          30.492563830354072
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-27/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 8.5377572909326,
+        "operation": "Decel",
+        "position": [
+          114.48253173226203,
+          30.50380401196946
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-28/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 13.522024651139974,
+        "operation": "Cruise",
+        "position": [
+          114.31718006822311,
+          30.348395078492064
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-29/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.3092546,
+          30.3595516
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-30/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 21.173640855140984,
+        "operation": "Cruise",
+        "position": [
+          114.31497884690957,
+          30.349240156292677
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-31/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 29.546748053401707,
+        "operation": "Cruise",
+        "position": [
+          114.36890289944279,
+          30.87765381673739
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-32/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.937086263448,
+        "operation": "Cruise",
+        "position": [
+          114.3794624629643,
+          30.87448920024702
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-33/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.2421847025156,
+        "operation": "Cruise",
+        "position": [
+          114.36764203983167,
+          30.878296550491193
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-34/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 28.325905844897033,
+        "operation": "Cruise",
+        "position": [
+          114.41521382107877,
+          30.647464164187213
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-35/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 32.53788446179032,
+        "operation": "Cruise",
+        "position": [
+          114.4136299352384,
+          30.651257197652438
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-36/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.4143846,
+          30.647585
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-37/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.505733201801775,
+        "operation": "Cruise",
+        "position": [
+          114.34402667142606,
+          30.55803624843149
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-38/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 27.058939468950033,
+        "operation": "Cruise",
+        "position": [
+          114.3488186966657,
+          30.552647505933713
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-39/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 31.45176202225685,
+        "operation": "Cruise",
+        "position": [
+          114.34538985317849,
+          30.558440112736807
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-40/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 32.33289667323231,
+        "operation": "Cruise",
+        "position": [
+          114.37877782813503,
+          30.50741484678024
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-41/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 33.57489114727825,
+        "operation": "Cruise",
+        "position": [
+          114.39287278610747,
+          30.50225103572561
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-42/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.3775517,
+          30.507395
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      }
+    ],
+    "roads": {
+      "features": 3998
+    },
+    "regions": {
+      "features": [
+        {
+          "code": "LT-01",
+          "type": "Polygon"
+        },
+        {
+          "code": "LT-02",
+          "type": "Polygon"
+        },
+        {
+          "code": "LT-03",
+          "type": "Point"
+        },
+        {
+          "code": "LS-01",
+          "type": "Point"
+        },
+        {
+          "code": "LS-02",
+          "type": "Point"
+        },
+        {
+          "code": "LS-03",
+          "type": "Point"
+        },
+        {
+          "code": "LS-04",
+          "type": "Point"
+        },
+        {
+          "code": "LS-05",
+          "type": "Point"
+        },
+        {
+          "code": "LS-06",
+          "type": "Point"
+        },
+        {
+          "code": "LS-07",
+          "type": "Point"
+        },
+        {
+          "code": "LS-08",
+          "type": "Point"
+        },
+        {
+          "code": "LS-09",
+          "type": "Point"
+        },
+        {
+          "code": "SD-01",
+          "type": "Point"
+        },
+        {
+          "code": "SD-02",
+          "type": "Point"
+        }
+      ]
+    },
+    "lit": "true",
+    "zoom": 10,
+    "bearing": 0,
+    "pitch": 0,
+    "camera": {
+      "reason": "__overview",
+      "bounds": [
+        114.1300379,
+        30.3455514,
+        114.4876281,
+        30.8824324
+      ],
+      "padding": {
+        "top": 32,
+        "bottom": 144,
+        "left": 304,
+        "right": 344
+      },
+      "before": {
+        "zoom": 15.8,
+        "padding": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        }
+      },
+      "target": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 9.538936483797439,
+        "bearing": 0
+      },
+      "container": [
+        1440,
+        836
+      ],
+      "limits": [
+        10,
+        19
+      ],
+      "sources": [
+        "basemap",
+        "water",
+        "green",
+        "roads",
+        "buildings",
+        "regions"
+      ],
+      "layers": [
+        {
+          "id": "ground",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-landuse",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-landcover",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-park",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-water",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-waterway",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-buildings",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-road-casing",
+          "visibility": "visible"
+        },
+        {
+          "id": "base-roads",
+          "visibility": "visible"
+        },
+        {
+          "id": "green",
+          "visibility": "visible"
+        },
+        {
+          "id": "water",
+          "visibility": "visible"
+        },
+        {
+          "id": "water-edge",
+          "visibility": "visible"
+        },
+        {
+          "id": "region-fill",
+          "visibility": "none"
+        },
+        {
+          "id": "road-casing",
+          "visibility": "visible"
+        },
+        {
+          "id": "roads",
+          "visibility": "visible"
+        },
+        {
+          "id": "road-center",
+          "visibility": "visible"
+        },
+        {
+          "id": "region-boundary",
+          "visibility": "none"
+        },
+        {
+          "id": "region-points",
+          "visibility": "none"
+        },
+        {
+          "id": "selected-fill",
+          "visibility": "visible"
+        },
+        {
+          "id": "selected-line",
+          "visibility": "visible"
+        },
+        {
+          "id": "selected-point",
+          "visibility": "visible"
+        },
+        {
+          "id": "buildings",
+          "visibility": "visible"
+        }
+      ]
+    },
+    "carbon": "碳减排效益演示估算所选时段合计 · CO₂减排量201.4kg CO₂减少 52.3%当前数据覆盖范围2026/09/22 08:00–08:30演示估算 · 非实际政策成效口径"
+  },
+  "motion": {
+    "first": [
+      {
+        "id": "SYN-GROUP-01/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2946154,
+          30.5826895
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-02/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 12.176712024495004,
+        "operation": "Cruise",
+        "position": [
+          114.2881994965566,
+          30.583661064445998
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-03/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 25.025701833486554,
+        "operation": "Cruise",
+        "position": [
+          114.29135011197901,
+          30.59075255430627
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-04/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 26.36174345335364,
+        "operation": "Cruise",
+        "position": [
+          114.29636720777852,
+          30.59595864111182
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-05/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 15.104276636213065,
+        "operation": "Cruise",
+        "position": [
+          114.28768290789449,
+          30.57860174853341
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-06/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2892556,
+          30.5932107
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-07/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2946154,
+          30.5826895
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-08/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2871201,
+          30.5846678
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-09/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.805098170667886,
+        "operation": "Cruise",
+        "position": [
+          114.29080337344628,
+          30.590031341674763
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-10/0",
+        "weight": 4,
+        "state": "returning",
+        "speed": 31.96663750080273,
+        "operation": "Cruise",
+        "position": [
+          114.29569783440131,
+          30.594441100320395
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-11/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2890069,
+          30.5765321
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-12/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2892556,
+          30.5932107
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      }
+    ],
+    "second": [
+      {
+        "id": "SYN-GROUP-01/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2946154,
+          30.5826895
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-02/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 12.176712024495004,
+        "operation": "Cruise",
+        "position": [
+          114.28796105770962,
+          30.583769669739574
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-03/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 25.025701833486554,
+        "operation": "Cruise",
+        "position": [
+          114.29105361546323,
+          30.590349324160776
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-04/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 26.36174345335364,
+        "operation": "Cruise",
+        "position": [
+          114.29688223201762,
+          30.59572150571012
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-05/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 15.104276636213065,
+        "operation": "Cruise",
+        "position": [
+          114.28753764100796,
+          30.578342251115565
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-06/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2892556,
+          30.5932107
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-07/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2946154,
+          30.5826895
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-08/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2871201,
+          30.5846678
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-09/0",
+        "weight": 4,
+        "state": "moving",
+        "speed": 24.805098170667886,
+        "operation": "Cruise",
+        "position": [
+          114.29048183991142,
+          30.589647774443623
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-10/0",
+        "weight": 4,
+        "state": "returning",
+        "speed": 31.96663750080273,
+        "operation": "Cruise",
+        "position": [
+          114.29505448558801,
+          30.594186658918325
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          209,
+          102,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-11/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2890069,
+          30.5765321
+        ],
+        "radius": 18.56,
+        "color": [
+          255,
+          138,
+          114,
+          255
+        ]
+      },
+      {
+        "id": "SYN-GROUP-12/0",
+        "weight": 4,
+        "state": "arrived",
+        "speed": 0,
+        "operation": "Idle",
+        "position": [
+          114.2892556,
+          30.5932107
+        ],
+        "radius": 18.56,
+        "color": [
+          222,
+          227,
+          239,
+          255
+        ]
+      }
+    ],
+    "times": [
+      264.0664000000002,
+      271.70080000000064
+    ]
+  },
+  "lifecycle": [
+    [
+      {
+        "phase": "origin_dwell",
+        "time": 20.427263123448938,
+        "head": {
+          "id": "SYN-GROUP-01/0",
+          "weight": 4,
+          "state": "pending",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2911782,
+            30.5903825
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            209,
+            102,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "outbound",
+        "time": 122.18201538918257,
+        "head": {
+          "id": "SYN-GROUP-01/0",
+          "weight": 4,
+          "state": "moving",
+          "speed": 22.23571626095474,
+          "operation": "Cruise",
+          "position": [
+            114.29502982378068,
+            30.587653493661485
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            209,
+            102,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "destination_dwell",
+        "time": 251.56624325733065,
+        "head": {
+          "id": "SYN-GROUP-01/0",
+          "weight": 4,
+          "state": "arrived",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2946154,
+            30.5826895
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            209,
+            102,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "inbound",
+        "time": 438.3431257527293,
+        "head": {
+          "id": "SYN-GROUP-01/0",
+          "weight": 4,
+          "state": "returning",
+          "speed": 13.736246296992508,
+          "operation": "Decel",
+          "position": [
+            114.29704635139792,
+            30.591718112816864
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            209,
+            102,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "origin_dwell",
+        "time": 597.4905326457135,
+        "head": {
+          "id": "SYN-GROUP-01/0",
+          "weight": 4,
+          "state": "idle-recycle",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2911782,
+            30.5903825
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            209,
+            102,
+            255
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "phase": "origin_dwell",
+        "time": 56.545324731618166,
+        "head": {
+          "id": "SYN-GROUP-02/0",
+          "weight": 4,
+          "state": "pending",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2926296,
+            30.5799346
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            138,
+            114,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "outbound",
+        "time": 214.4357938716508,
+        "head": {
+          "id": "SYN-GROUP-02/0",
+          "weight": 4,
+          "state": "moving",
+          "speed": 24.353424048990007,
+          "operation": "Cruise",
+          "position": [
+            114.2899843166799,
+            30.584285736237067
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            138,
+            114,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "destination_dwell",
+        "time": 361.7664762663363,
+        "head": {
+          "id": "SYN-GROUP-02/0",
+          "weight": 4,
+          "state": "arrived",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2871201,
+            30.5846678
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            138,
+            114,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "inbound",
+        "time": 546.1590622833006,
+        "head": {
+          "id": "SYN-GROUP-02/0",
+          "weight": 4,
+          "state": "returning",
+          "speed": 11.722595255787814,
+          "operation": "Cruise",
+          "position": [
+            114.29009500721504,
+            30.58365102643459
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            138,
+            114,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "origin_dwell",
+        "time": 741.111435045612,
+        "head": {
+          "id": "SYN-GROUP-02/0",
+          "weight": 4,
+          "state": "idle-recycle",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2926296,
+            30.5799346
+          ],
+          "radius": 18.56,
+          "color": [
+            255,
+            138,
+            114,
+            255
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "phase": "origin_dwell",
+        "time": 58.874390844255686,
+        "head": {
+          "id": "SYN-GROUP-03/0",
+          "weight": 4,
+          "state": "pending",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2969633,
+            30.5946948
+          ],
+          "radius": 18.56,
+          "color": [
+            222,
+            227,
+            239,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "outbound",
+        "time": 244.6311815133326,
+        "head": {
+          "id": "SYN-GROUP-03/0",
+          "weight": 4,
+          "state": "moving",
+          "speed": 25.025701833486554,
+          "operation": "Cruise",
+          "position": [
+            114.29201097253863,
+            30.591824308165513
+          ],
+          "radius": 18.56,
+          "color": [
+            222,
+            227,
+            239,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "destination_dwell",
+        "time": 407.31902215797606,
+        "head": {
+          "id": "SYN-GROUP-03/0",
+          "weight": 4,
+          "state": "arrived",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2893733,
+            30.5921117
+          ],
+          "radius": 18.56,
+          "color": [
+            222,
+            227,
+            239,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "inbound",
+        "time": 581.0792032768851,
+        "head": {
+          "id": "SYN-GROUP-03/0",
+          "weight": 4,
+          "state": "returning",
+          "speed": 25.733602076272337,
+          "operation": "Cruise",
+          "position": [
+            114.29419301333574,
+            30.59755345932695
+          ],
+          "radius": 18.56,
+          "color": [
+            222,
+            227,
+            239,
+            255
+          ]
+        }
+      },
+      {
+        "phase": "origin_dwell",
+        "time": 777.9083344202276,
+        "head": {
+          "id": "SYN-GROUP-03/0",
+          "weight": 4,
+          "state": "idle-recycle",
+          "speed": 0,
+          "operation": "Idle",
+          "position": [
+            114.2969633,
+            30.5946948
+          ],
+          "radius": 18.56,
+          "color": [
+            222,
+            227,
+            239,
+            255
+          ]
+        }
+      }
+    ]
+  ],
+  "scale": [
+    {
+      "zoom": 14,
+      "radius": 18.56,
+      "projected": 4.519115420619869,
+      "maxPixels": 32,
+      "screen": [
+        699.999999998479,
+        362.0000000007605
+      ],
+      "position": [
+        114.29456382992576,
+        30.582722668934114
+      ],
+      "query": "q-5"
+    },
+    {
+      "zoom": 15.3,
+      "radius": 18.56,
+      "projected": 11.127367402948266,
+      "maxPixels": 32,
+      "screen": [
+        700,
+        362
+      ],
+      "position": [
+        114.29456382992576,
+        30.582722668934114
+      ],
+      "query": "q-5"
+    },
+    {
+      "zoom": 16.5,
+      "radius": 18.56,
+      "projected": 25.563977267373275,
+      "maxPixels": 32,
+      "screen": [
+        700,
+        362
+      ],
+      "position": [
+        114.29456382992576,
+        30.582722668934114
+      ],
+      "query": "q-5"
+    }
+  ],
+  "performance": {
+    "actualPlaying": true,
+    "activeUnits": 12,
+    "represented": 48,
+    "durationMs": 3005.0999999046326,
+    "frames": 340,
+    "meanMs": 8.838529411484213,
+    "p95Ms": 16.30000000000291,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0"
+  },
+  "gesture": {
+    "before": [
+      0,
+      40
+    ],
+    "after": [
+      -161.97201870222239,
+      0
+    ]
+  }
+}

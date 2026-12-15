@@ -1,0 +1,133 @@
+{
+  "label": "before-384",
+  "url": "http://127.0.0.1:4200",
+  "browser": "155.0.4283.62",
+  "viewport": [
+    1440,
+    900
+  ],
+  "fleet": 384,
+  "runs": [
+    {
+      "cache": "cold",
+      "run": 1,
+      "shellMs": 286,
+      "mapMs": 45419,
+      "firstSliceMs": 45422,
+      "statsMs": 45425,
+      "playback": {
+        "fps": 120.07752092865282,
+        "p95": 8.5,
+        "frames": 601
+      },
+      "vehicles": "384",
+      "basemap": "底图加载中 道路 / 建筑来源：OSM",
+      "heap": 1761024423,
+      "date": "2026-10-18"
+    },
+    {
+      "cache": "warm",
+      "run": 1,
+      "shellMs": 134,
+      "mapMs": 45182,
+      "firstSliceMs": 45205,
+      "statsMs": 45208,
+      "playback": {
+        "fps": 118.70740822151653,
+        "p95": 8.400000000001455,
+        "frames": 594
+      },
+      "vehicles": "384",
+      "basemap": "简化降级 · 在线底图不可用 道路 / 建筑来源：OSM",
+      "heap": 1807831232,
+      "date": "2026-10-18"
+    },
+    {
+      "cache": "cold",
+      "run": 2,
+      "shellMs": 222,
+      "mapMs": 44033,
+      "firstSliceMs": 44036,
+      "statsMs": 44037,
+      "playback": {
+        "fps": 120.20046722455061,
+        "p95": 8.700000000004366,
+        "frames": 602
+      },
+      "vehicles": "384",
+      "basemap": "底图加载中 道路 / 建筑来源：OSM",
+      "heap": 1766063898,
+      "date": "2026-10-18"
+    },
+    {
+      "cache": "warm",
+      "run": 2,
+      "shellMs": 140,
+      "mapMs": 43928,
+      "firstSliceMs": 43982,
+      "statsMs": 43998,
+      "playback": {
+        "fps": 118.14801487373722,
+        "p95": 8.400000000001455,
+        "frames": 591
+      },
+      "vehicles": "384",
+      "basemap": "简化降级 · 在线底图不可用 道路 / 建筑来源：OSM",
+      "heap": 1834535182,
+      "date": "2026-10-18"
+    },
+    {
+      "cache": "cold",
+      "run": 3,
+      "shellMs": 227,
+      "mapMs": 44525,
+      "firstSliceMs": 44570,
+      "statsMs": 44587,
+      "playback": {
+        "fps": 118.10315541256175,
+        "p95": 8.5,
+        "frames": 591
+      },
+      "vehicles": "384",
+      "basemap": "简化降级 · 在线底图不可用 道路 / 建筑来源：OSM",
+      "heap": 1842899069,
+      "date": "2026-10-18"
+    },
+    {
+      "cache": "warm",
+      "run": 3,
+      "shellMs": 152,
+      "mapMs": 44904,
+      "firstSliceMs": 44955,
+      "statsMs": 44972,
+      "playback": {
+        "fps": 117.68466902442624,
+        "p95": 8.5,
+        "frames": 589
+      },
+      "vehicles": "384",
+      "basemap": "简化降级 · 在线底图不可用 道路 / 建筑来源：OSM",
+      "heap": 1788249359,
+      "date": "2026-10-18"
+    }
+  ],
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ],
+  "errors": []
+}

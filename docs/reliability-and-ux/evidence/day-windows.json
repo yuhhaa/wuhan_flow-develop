@@ -1,0 +1,170 @@
+[
+  {
+    "hour": 0,
+    "vehicles": 2000,
+    "common": 0,
+    "maxStepMeters": 0,
+    "ending": 2000
+  },
+  {
+    "hour": 1,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.25999999209930924,
+    "ending": 2000
+  },
+  {
+    "hour": 2,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.2479999887659593,
+    "ending": 2000
+  },
+  {
+    "hour": 3,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.2719998424028298,
+    "ending": 2000
+  },
+  {
+    "hour": 4,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.26399997039860346,
+    "ending": 2000
+  },
+  {
+    "hour": 5,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.26000013289744045,
+    "ending": 2000
+  },
+  {
+    "hour": 6,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.23600036589961554,
+    "ending": 2000
+  },
+  {
+    "hour": 7,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.24000029202488066,
+    "ending": 2000
+  },
+  {
+    "hour": 8,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.1920012116953111,
+    "ending": 2000
+  },
+  {
+    "hour": 9,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.19199827021699242,
+    "ending": 2000
+  },
+  {
+    "hour": 10,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.23599373292778228,
+    "ending": 2000
+  },
+  {
+    "hour": 11,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.24800030641164986,
+    "ending": 2000
+  },
+  {
+    "hour": 12,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.2440000499097654,
+    "ending": 2000
+  },
+  {
+    "hour": 13,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.22399998699290452,
+    "ending": 2000
+  },
+  {
+    "hour": 14,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.23200419553723375,
+    "ending": 2000
+  },
+  {
+    "hour": 15,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.22400010302199022,
+    "ending": 2000
+  },
+  {
+    "hour": 16,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.24400004172313608,
+    "ending": 2000
+  },
+  {
+    "hour": 17,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.22799129086857675,
+    "ending": 2000
+  },
+  {
+    "hour": 18,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.18799999362121322,
+    "ending": 2000
+  },
+  {
+    "hour": 19,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.22845919493292138,
+    "ending": 2000
+  },
+  {
+    "hour": 20,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.24799998285232236,
+    "ending": 2000
+  },
+  {
+    "hour": 21,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.26400207925693087,
+    "ending": 2000
+  },
+  {
+    "hour": 22,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.25600021378107557,
+    "ending": 2000
+  },
+  {
+    "hour": 23,
+    "vehicles": 2000,
+    "common": 2000,
+    "maxStepMeters": 0.26799998808287223,
+    "ending": 2000
+  }
+]

@@ -1,0 +1,260 @@
+{
+  "base": "http://127.0.0.1:5196",
+  "durationMs": 180000,
+  "fleet": 384,
+  "window": [
+    1440,
+    900
+  ],
+  "engine": "Edge headless / D3D11",
+  "startedAt": "2026-10-19T11:48:00.308Z",
+  "mode": "Explicit GC retained-heap diagnostic, not an application FPS or normal-use memory score",
+  "retainedWorkspace": true,
+  "navigationEnabled": true,
+  "navigation": [],
+  "samples": [
+    {
+      "elapsedMs": 0,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "sameMapReference": true,
+      "time": 29022.54,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 3,
+      "animationRafActive": true,
+      "styleLayers": 27,
+      "styleSources": 7,
+      "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "diagnosticSampleCount": 0,
+        "renderedHeads": 0
+      },
+      "cache": {
+        "immutableResources": 1,
+        "estimatedResourceBytes": 2927014,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 1,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 2,
+        "decodedWindowLimit": 3
+      },
+      "fps": 4.932374548945419,
+      "replayWindow": {
+        "start": 28800,
+        "end": 32400,
+        "status": "loading"
+      },
+      "heap": {
+        "usedSize": 384607884,
+        "totalSize": 435871744,
+        "embedderHeapUsedSize": 4954944,
+        "backingStorageSize": 140309825
+      },
+      "afterExplicitGc": {
+        "usedSize": 184191300,
+        "totalSize": 208084992,
+        "embedderHeapUsedSize": 4302528,
+        "backingStorageSize": 56392930
+      }
+    },
+    {
+      "elapsedMs": 15778,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "sameMapReference": true,
+      "time": 33740.31000000066,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 27,
+      "styleSources": 7,
+      "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "diagnosticSampleCount": 12,
+        "renderedHeads": 127
+      },
+      "cache": {
+        "immutableResources": 5,
+        "estimatedResourceBytes": 31394082,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 1,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 114.37076993539392,
+      "replayWindow": {
+        "start": 32400,
+        "end": 36000,
+        "status": "ready",
+        "vehicles": 384,
+        "segments": 13446
+      },
+      "heap": {
+        "usedSize": 389629744,
+        "totalSize": 453361664,
+        "embedderHeapUsedSize": 10002472,
+        "backingStorageSize": 62668408
+      }
+    },
+    {
+      "elapsedMs": 30796,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "sameMapReference": true,
+      "time": 38245.61999999841,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 27,
+      "styleSources": 7,
+      "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "diagnosticSampleCount": 12,
+        "renderedHeads": 107
+      },
+      "cache": {
+        "immutableResources": 6,
+        "estimatedResourceBytes": 36939118,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 1,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 118.52128056246295,
+      "replayWindow": {
+        "start": 36000,
+        "end": 39600,
+        "status": "ready",
+        "vehicles": 384,
+        "segments": 11485
+      },
+      "heap": {
+        "usedSize": 539437752,
+        "totalSize": 592670720,
+        "embedderHeapUsedSize": 16263712,
+        "backingStorageSize": 68245749
+      }
+    },
+    {
+      "elapsedMs": 45814,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "sameMapReference": true,
+      "time": 42750.959999996216,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 27,
+      "styleSources": 7,
+      "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "diagnosticSampleCount": 12,
+        "renderedHeads": 114
+      },
+      "cache": {
+        "immutableResources": 7,
+        "estimatedResourceBytes": 41777558,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 1,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 118.4704722837071,
+      "replayWindow": {
+        "start": 39600,
+        "end": 43200,
+        "status": "ready",
+        "vehicles": 384,
+        "segments": 10893
+      },
+      "heap": {
+        "usedSize": 670688284,
+        "totalSize": 726347776,
+        "embedderHeapUsedSize": 22482040,
+        "backingStorageSize": 73102808
+      }
+    },
+    {
+      "elapsedMs": 60823,
+      "mapPresent": true,
+      "mapCanvasCount": 1,
+      "sameMapReference": true,
+      "time": 47253.77999999441,
+      "playing": true,
+      "speed": 300,
+      "clockListeners": 4,
+      "animationRafActive": true,
+      "styleLayers": 27,
+      "styleSources": 7,
+      "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "activeDate": "2026-10-18",
+      "fleet": 384,
+      "query": "q-3-world",
+      "particleSummary": {
+        "diagnosticSampleCount": 12,
+        "renderedHeads": 100
+      },
+      "cache": {
+        "immutableResources": 9,
+        "estimatedResourceBytes": 50768412,
+        "immutableResourceLimit": 10,
+        "immutableResourceByteLimit": 67108864,
+        "decodedIndices": 1,
+        "decodedIndexLimit": 2,
+        "decodedWindows": 3,
+        "decodedWindowLimit": 3
+      },
+      "fps": 116.91737838587096,
+      "replayWindow": {
+        "start": 46800,
+        "end": 50400,
+        "status": "ready",
+        "vehicles": 384,
+        "segments": 7735
+      },
+      "heap": {
+        "usedSize": 329156280,
+        "totalSize": 551481344,
+        "embedderHeapUsedSize": 8957400,
+        "backingStorageSize": 61589928
+      },
+      "afterExplicitGc": {
+        "usedSize": 196549024,
+        "totalSize": 215687168,
+        "embedderHeapUsedSize": 4003440,
+        "backingStorageSize": 56430091
+      }
+    }
+  ],
+  "errors": [
+    {
+      "type": "runner",
+      "message": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'width')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:302)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at D:\\school\\前端2\\web\\scripts\\citywide-stability-check.mjs:93:33"
+    }
+  ],
+  "browserVersion": "155.0.4283.62",
+  "completed": false
+}

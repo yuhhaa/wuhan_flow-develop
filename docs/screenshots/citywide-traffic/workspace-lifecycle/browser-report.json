@@ -1,0 +1,33 @@
+{
+  "checks": [
+    "直接/scenarios不初始化隐藏地图，不被工作台自动导航抢回",
+    "/datasets保留同一隐藏Map且暂停时钟",
+    "/compare保留同一隐藏Map且暂停时钟",
+    "/scenarios保留同一隐藏Map且暂停时钟",
+    "工作台尾斜杠直达、三个页面往返、隐藏改尺寸后相机及1366px backing恢复"
+  ],
+  "errors": [],
+  "pose": {
+    "before": {
+      "center": [
+        114.3,
+        30.6
+      ],
+      "zoom": 14.5,
+      "pitch": 35,
+      "bearing": 25
+    },
+    "after": {
+      "sameMap": true,
+      "center": [
+        114.3,
+        30.6
+      ],
+      "zoom": 14.5,
+      "pitch": 35,
+      "bearing": 25,
+      "width": 1366
+    }
+  },
+  "completed": true
+}

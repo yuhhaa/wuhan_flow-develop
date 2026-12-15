@@ -1,0 +1,792 @@
+{
+  "version": "od-v1-seed-20260927-envelope-5m-window-1800",
+  "diagnostics": {
+    "arcs": 3995,
+    "candidateRejections": 4,
+    "excluded": [],
+    "generationMs": 72.7652
+  },
+  "convergence": [
+    {
+      "vehicle": "SYN-OD-01",
+      "coarseSeconds": 162.65497828456938,
+      "fineSeconds": 163.12295735481698,
+      "relativeError": 0.002868873136168499
+    },
+    {
+      "vehicle": "SYN-OD-01",
+      "coarseSeconds": 264.8929842251679,
+      "fineSeconds": 264.9433305706089,
+      "relativeError": 0.00019002684586397022
+    },
+    {
+      "vehicle": "SYN-OD-02",
+      "coarseSeconds": 202.6902888168289,
+      "fineSeconds": 202.85617155614116,
+      "relativeError": 0.0008177357289144321
+    },
+    {
+      "vehicle": "SYN-OD-02",
+      "coarseSeconds": 268.0886256065737,
+      "fineSeconds": 269.00203826858393,
+      "relativeError": 0.003395560375264605
+    },
+    {
+      "vehicle": "SYN-OD-03",
+      "coarseSeconds": 253.76479964964244,
+      "fineSeconds": 254.1322380693012,
+      "relativeError": 0.0014458552069200855
+    },
+    {
+      "vehicle": "SYN-OD-03",
+      "coarseSeconds": 282.95328279174356,
+      "fineSeconds": 283.0779079818297,
+      "relativeError": 0.0004402504984392309
+    }
+  ],
+  "segments": 602,
+  "vertices": 109249,
+  "stats": {
+    "vehicles": {
+      "value": 12,
+      "unit": "辆",
+      "status": "ready",
+      "method_version": "synthetic-query-v1"
+    },
+    "segments": {
+      "value": 602,
+      "unit": "段",
+      "status": "ready",
+      "method_version": "synthetic-query-v1"
+    },
+    "passages": {
+      "value": 525,
+      "unit": "模拟车次",
+      "status": "ready",
+      "method_version": "synthetic-query-v1"
+    },
+    "meanSpeed": {
+      "value": 23.31113400883405,
+      "unit": "km/h",
+      "status": "ready",
+      "method_version": "od-v1-moving-distance-over-time"
+    },
+    "energy": {
+      "electric": 4,
+      "fuel": 4,
+      "unknown": 4
+    },
+    "operation": {
+      "Idle": 77,
+      "Cruise": 525,
+      "Accel": 0,
+      "Decel": 0,
+      "unknown": 0
+    },
+    "trend": [
+      73,
+      97,
+      85,
+      89,
+      87,
+      94
+    ],
+    "trips": {
+      "value": 76,
+      "unit": "有向行程",
+      "status": "ready",
+      "method_version": "od-v1-overlapping-distinct-trip-id"
+    }
+  },
+  "emissions": {
+    "status": "partial",
+    "source_kind": "demo_estimate",
+    "result_id": "demo-emission:demo_wuhan_od_cycles_v1:all",
+    "dataset_id": "demo_wuhan_od_cycles_v1",
+    "query_id": "all",
+    "region_version": "geometry-intersection-corridor-v1:",
+    "regions": [],
+    "time_range": {
+      "start_ms": 1790035200000,
+      "end_ms": 1790037000000,
+      "timezone": "Asia/Shanghai"
+    },
+    "applicable_filter": {
+      "regions": [],
+      "start": 0,
+      "end": 1800,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "scope_mode": "query_total",
+    "baseline_id": "demo-same-activity-all-combustion",
+    "scenario_id": "demo-synthetic-energy-mix",
+    "metric": "CO2",
+    "unit": "kg",
+    "baseline_value": 42.89642385424368,
+    "scenario_value": 17.601990902818645,
+    "method_version": "demo-distance-pair-v1",
+    "factor_version": "illustrative-co2-20260926-v1",
+    "boundary": "仅演示移动活动的尾气 CO₂；不含怠速、电力上游、制造与生命周期",
+    "coverage": {
+      "total_km": 108.17667234488867,
+      "included_km": 71.49403975707278,
+      "excluded_segments": 172,
+      "included_segments": 430
+    },
+    "warnings": [
+      "演示估算，不代表实际政策成效",
+      "合成 electric 类别专指假设纯电车辆；与相同活动集合的全燃油假设基准比较。系数为交互演示设定，非官方因子，不用于真实核算。",
+      "车流演示；停留点不代表停车场或仓库",
+      "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+      "停留不增加怠速排放；运行距离按演示参数配对估算",
+      "车流演示（合成数据）",
+      "区域按真实路径相交筛选；线状通道按30米默认半宽的分析容差匹配，非官方缓冲区。",
+      "合成活动与研究参考边界，不代表实测交通或正式政策GIS。",
+      "按实际轨迹与区域相交统计；线状通道采用明确的距离容差",
+      "172 个片段缺能源/车型，排除配对估算"
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "SYN-OD-01",
+      "factor": 1.0294313083775342,
+      "origin": "1880504371",
+      "destination": "13903348076",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 19.531342994887382
+        },
+        {
+          "phase": "outbound",
+          "start": 19.531342994887382,
+          "end": 182.18632127945676
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 182.18632127945676,
+          "end": 278.29979873118356
+        },
+        {
+          "phase": "inbound",
+          "start": 278.29979873118356,
+          "end": 555.7400862702541
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 555.7400862702541,
+          "end": 575.2714292651415
+        }
+      ],
+      "outbound": [
+        "osm-177634328",
+        "osm-1525361212",
+        "osm-178329464",
+        "osm-177634331"
+      ],
+      "inbound": [
+        "osm-128479428",
+        "osm-1525361213",
+        "osm-177782758",
+        "osm-177782760",
+        "osm-177782717",
+        "osm-177782714",
+        "osm-177612002",
+        "osm-177634328"
+      ]
+    },
+    {
+      "id": "SYN-OD-02",
+      "factor": 1.1274733356013893,
+      "origin": "13903348250",
+      "destination": "1880477799",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 38.213098999112844
+        },
+        {
+          "phase": "outbound",
+          "start": 38.213098999112844,
+          "end": 240.90338781594176
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 240.90338781594176,
+          "end": 332.8744637884839
+        },
+        {
+          "phase": "inbound",
+          "start": 332.8744637884839,
+          "end": 609.6885598498703
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 609.6885598498703,
+          "end": 647.9016588489832
+        }
+      ],
+      "outbound": [
+        "osm-128479428",
+        "osm-177632994",
+        "osm-177632992",
+        "osm-1313911137",
+        "osm-1313911131",
+        "osm-177633269",
+        "osm-177633266"
+      ],
+      "inbound": [
+        "osm-177629404",
+        "osm-177629408",
+        "osm-177627389",
+        "osm-177629550",
+        "osm-177632994",
+        "osm-789936237",
+        "osm-789936238",
+        "osm-177633141",
+        "osm-177633267",
+        "osm-1525361210",
+        "osm-178329464",
+        "osm-621914963",
+        "osm-128479428"
+      ]
+    },
+    {
+      "id": "SYN-OD-03",
+      "factor": 0.8689479803293942,
+      "origin": "1881962543",
+      "destination": "317115672",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 39.41778836771846
+        },
+        {
+          "phase": "outbound",
+          "start": 39.41778836771846,
+          "end": 293.1825880173609
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 293.1825880173609,
+          "end": 364.7934696570054
+        },
+        {
+          "phase": "inbound",
+          "start": 364.7934696570054,
+          "end": 640.702950255179
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 640.702950255179,
+          "end": 680.1207386228974
+        }
+      ],
+      "outbound": [
+        "osm-178329417",
+        "osm-1314582147",
+        "osm-177782886",
+        "osm-177612002",
+        "osm-28842841",
+        "osm-177788429"
+      ],
+      "inbound": [
+        "osm-177788429",
+        "osm-690674909",
+        "osm-177816922",
+        "osm-177789479",
+        "osm-177790763",
+        "osm-177782715",
+        "osm-178329417"
+      ]
+    },
+    {
+      "id": "SYN-OD-04",
+      "factor": 0.915338314352557,
+      "origin": "1880504371",
+      "destination": "13903348076",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 32.562085113022476
+        },
+        {
+          "phase": "outbound",
+          "start": 32.562085113022476,
+          "end": 213.20598047158094
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 213.20598047158094,
+          "end": 297.009240658268
+        },
+        {
+          "phase": "inbound",
+          "start": 297.009240658268,
+          "end": 606.7602679570712
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 606.7602679570712,
+          "end": 639.3223530700936
+        }
+      ],
+      "outbound": [
+        "osm-177634328",
+        "osm-1525361212",
+        "osm-178329464",
+        "osm-177634331"
+      ],
+      "inbound": [
+        "osm-128479428",
+        "osm-1525361213",
+        "osm-177782758",
+        "osm-177782760",
+        "osm-177782717",
+        "osm-177782714",
+        "osm-177612002",
+        "osm-177634328"
+      ]
+    },
+    {
+      "id": "SYN-OD-05",
+      "factor": 1.0489080997370184,
+      "origin": "13903348250",
+      "destination": "1880477799",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 38.93036406021565
+        },
+        {
+          "phase": "outbound",
+          "start": 38.93036406021565,
+          "end": 254.70222103452826
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 254.70222103452826,
+          "end": 349.4618411925301
+        },
+        {
+          "phase": "inbound",
+          "start": 349.4618411925301,
+          "end": 631.4624283225148
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 631.4624283225148,
+          "end": 670.3927923827305
+        }
+      ],
+      "outbound": [
+        "osm-128479428",
+        "osm-177632994",
+        "osm-177632992",
+        "osm-1313911137",
+        "osm-1313911131",
+        "osm-177633269",
+        "osm-177633266"
+      ],
+      "inbound": [
+        "osm-177629404",
+        "osm-177629408",
+        "osm-177627389",
+        "osm-177629550",
+        "osm-177632994",
+        "osm-789936237",
+        "osm-789936238",
+        "osm-177633141",
+        "osm-177633267",
+        "osm-1525361210",
+        "osm-178329464",
+        "osm-621914963",
+        "osm-128479428"
+      ]
+    },
+    {
+      "id": "SYN-OD-06",
+      "factor": 1.169614101210609,
+      "origin": "1881962543",
+      "destination": "317115672",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 18.162234220653772
+        },
+        {
+          "phase": "outbound",
+          "start": 18.162234220653772,
+          "end": 214.3715146732121
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 214.3715146732121,
+          "end": 388.3688383259415
+        },
+        {
+          "phase": "inbound",
+          "start": 388.3688383259415,
+          "end": 602.927353666401
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 602.927353666401,
+          "end": 621.0895878870548
+        }
+      ],
+      "outbound": [
+        "osm-178329417",
+        "osm-1314582147",
+        "osm-177782886",
+        "osm-177612002",
+        "osm-28842841",
+        "osm-177788429"
+      ],
+      "inbound": [
+        "osm-177788429",
+        "osm-690674909",
+        "osm-177816922",
+        "osm-177789479",
+        "osm-177790763",
+        "osm-177782715",
+        "osm-178329417"
+      ]
+    },
+    {
+      "id": "SYN-OD-07",
+      "factor": 1.099486960042268,
+      "origin": "1880504371",
+      "destination": "13903348076",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 21.09745951835066
+        },
+        {
+          "phase": "outbound",
+          "start": 21.09745951835066,
+          "end": 174.72571697063324
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 174.72571697063324,
+          "end": 284.4088976921099
+        },
+        {
+          "phase": "inbound",
+          "start": 284.4088976921099,
+          "end": 538.9501557276274
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 538.9501557276274,
+          "end": 560.047615245978
+        }
+      ],
+      "outbound": [
+        "osm-177634328",
+        "osm-1525361212",
+        "osm-178329464",
+        "osm-177634331"
+      ],
+      "inbound": [
+        "osm-128479428",
+        "osm-1525361213",
+        "osm-177782758",
+        "osm-177782760",
+        "osm-177782717",
+        "osm-177782714",
+        "osm-177612002",
+        "osm-177634328"
+      ]
+    },
+    {
+      "id": "SYN-OD-08",
+      "factor": 0.9580677701905369,
+      "origin": "13903348250",
+      "destination": "1880477799",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 12.25156239932403
+        },
+        {
+          "phase": "outbound",
+          "start": 12.25156239932403,
+          "end": 246.29693012152762
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 246.29693012152762,
+          "end": 379.73516600605996
+        },
+        {
+          "phase": "inbound",
+          "start": 379.73516600605996,
+          "end": 681.6472837997375
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 681.6472837997375,
+          "end": 693.8988461990615
+        }
+      ],
+      "outbound": [
+        "osm-128479428",
+        "osm-177632994",
+        "osm-177632992",
+        "osm-1313911137",
+        "osm-1313911131",
+        "osm-177633269",
+        "osm-177633266"
+      ],
+      "inbound": [
+        "osm-177629404",
+        "osm-177629408",
+        "osm-177627389",
+        "osm-177629550",
+        "osm-177632994",
+        "osm-789936237",
+        "osm-789936238",
+        "osm-177633141",
+        "osm-177633267",
+        "osm-1525361210",
+        "osm-178329464",
+        "osm-621914963",
+        "osm-128479428"
+      ]
+    },
+    {
+      "id": "SYN-OD-09",
+      "factor": 0.8612881309259682,
+      "origin": "1881962543",
+      "destination": "317115672",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 35.51313140662387
+        },
+        {
+          "phase": "outbound",
+          "start": 35.51313140662387,
+          "end": 291.3327443779191
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 291.3327443779191,
+          "end": 466.7201279376378
+        },
+        {
+          "phase": "inbound",
+          "start": 466.7201279376378,
+          "end": 761.7607811865422
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 761.7607811865422,
+          "end": 797.2739125931661
+        }
+      ],
+      "outbound": [
+        "osm-178329417",
+        "osm-1314582147",
+        "osm-177782886",
+        "osm-177612002",
+        "osm-28842841",
+        "osm-177788429"
+      ],
+      "inbound": [
+        "osm-177788429",
+        "osm-690674909",
+        "osm-177816922",
+        "osm-177789479",
+        "osm-177790763",
+        "osm-177782715",
+        "osm-178329417"
+      ]
+    },
+    {
+      "id": "SYN-OD-10",
+      "factor": 1.1565364575665442,
+      "origin": "1880504371",
+      "destination": "13903348076",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 10.635957638733089
+        },
+        {
+          "phase": "outbound",
+          "start": 10.635957638733089,
+          "end": 157.75730745026567
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 157.75730745026567,
+          "end": 219.30781606675782
+        },
+        {
+          "phase": "inbound",
+          "start": 219.30781606675782,
+          "end": 467.42947836883354
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 467.42947836883354,
+          "end": 478.06543600756663
+        }
+      ],
+      "outbound": [
+        "osm-177634328",
+        "osm-1525361212",
+        "osm-178329464",
+        "osm-177634331"
+      ],
+      "inbound": [
+        "osm-128479428",
+        "osm-1525361213",
+        "osm-177782758",
+        "osm-177782760",
+        "osm-177782717",
+        "osm-177782714",
+        "osm-177612002",
+        "osm-177634328"
+      ]
+    },
+    {
+      "id": "SYN-OD-11",
+      "factor": 1.0975594383943825,
+      "origin": "13903348250",
+      "destination": "1880477799",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 20.705488303210586
+        },
+        {
+          "phase": "outbound",
+          "start": 20.705488303210586,
+          "end": 228.13907566534454
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 228.13907566534454,
+          "end": 371.10636984052235
+        },
+        {
+          "phase": "inbound",
+          "start": 371.10636984052235,
+          "end": 632.8328743581087
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 632.8328743581087,
+          "end": 653.5383626613193
+        }
+      ],
+      "outbound": [
+        "osm-128479428",
+        "osm-177632994",
+        "osm-177632992",
+        "osm-1313911137",
+        "osm-1313911131",
+        "osm-177633269",
+        "osm-177633266"
+      ],
+      "inbound": [
+        "osm-177629404",
+        "osm-177629408",
+        "osm-177627389",
+        "osm-177629550",
+        "osm-177632994",
+        "osm-789936237",
+        "osm-789936238",
+        "osm-177633141",
+        "osm-177633267",
+        "osm-1525361210",
+        "osm-178329464",
+        "osm-621914963",
+        "osm-128479428"
+      ]
+    },
+    {
+      "id": "SYN-OD-12",
+      "factor": 1.0107000827789305,
+      "origin": "1881962543",
+      "destination": "317115672",
+      "firstCycle": [
+        {
+          "phase": "origin_dwell",
+          "start": 0,
+          "end": 26.445975156966597
+        },
+        {
+          "phase": "outbound",
+          "start": 26.445975156966597,
+          "end": 248.3809572711259
+        },
+        {
+          "phase": "destination_dwell",
+          "start": 248.3809572711259,
+          "end": 340.19658411588966
+        },
+        {
+          "phase": "inbound",
+          "start": 340.19658411588966,
+          "end": 581.2032233480821
+        },
+        {
+          "phase": "origin_dwell",
+          "start": 581.2032233480821,
+          "end": 607.6491985050487
+        }
+      ],
+      "outbound": [
+        "osm-178329417",
+        "osm-1314582147",
+        "osm-177782886",
+        "osm-177612002",
+        "osm-28842841",
+        "osm-177788429"
+      ],
+      "inbound": [
+        "osm-177788429",
+        "osm-690674909",
+        "osm-177816922",
+        "osm-177789479",
+        "osm-177790763",
+        "osm-177782715",
+        "osm-178329417"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/basemap-recovery.test.ts (6 tests | 1 failed) 23ms
+   ❯ independent basemap recovery (6)
+     × keeps local citywide roads independent of the online source 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/basemap-recovery.test.ts > independent basemap recovery > keeps local citywide roads independent of the online source
+AssertionError: expected 0 to be greater than 5
+ ❯ tests/basemap-recovery.test.ts:82:91
+     80|   it('keeps local citywide roads independent of the online source', ()…
+     81|     expect(localStyle.sources.roads).toMatchObject({ type: 'geojson', …
+     82|     expect(localStyle.layers.filter(l => 'source' in l && l.source ===…
+       |                                                                                           ^
+     83|   });
+     84| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 42 passed (43)
+      Tests  1 failed | 220 passed (221)
+   Start at  16:46:22
+   Duration  20.68s (tests 72%, transform 14%, import 13%, worker 1%)
+

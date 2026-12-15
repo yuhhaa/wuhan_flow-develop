@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "hardware",
+    "renderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "rafFps": 120.18557773066335,
+    "frames": 601,
+    "elapsedMs": 5000.600000000373
+  },
+  {
+    "mode": "software",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "rafFps": 6.097081268194691,
+    "frames": 31,
+    "elapsedMs": 5084.39999999851
+  }
+]

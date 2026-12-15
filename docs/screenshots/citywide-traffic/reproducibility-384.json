@@ -1,0 +1,16 @@
+{
+  "fleet": 384,
+  "elapsedMs": 11051.512999999999,
+  "checks": {
+    "baseline": {
+      "trips": true,
+      "demands": true,
+      "segments": true
+    },
+    "policy": {
+      "trips": true,
+      "demands": true,
+      "segments": true
+    }
+  }
+}

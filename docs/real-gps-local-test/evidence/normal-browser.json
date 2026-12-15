@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "ordinary S0/S1/S2 routing and route playback",
+    "ordinary server does not provide local GPS authorization",
+    "archived energy assessment"
+  ],
+  "errors": [],
+  "browser": "158.0.4370.33"
+}

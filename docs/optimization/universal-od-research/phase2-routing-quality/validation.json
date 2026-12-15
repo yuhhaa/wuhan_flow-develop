@@ -1,0 +1,65 @@
+{
+  "od": {
+    "requests": 1188,
+    "distinctClicks": 1182,
+    "bothRaw": 1188,
+    "strictEnds": 18,
+    "gates": {
+      "permission_unknown": 1188
+    }
+  },
+  "policyCases": 19,
+  "exact": [
+    {
+      "case": "parallel-3",
+      "directedEdges": 6,
+      "scenario": "S0",
+      "pathsEnumerated": 8,
+      "exact": 9.0,
+      "actual": 9.0
+    },
+    {
+      "case": "parallel-3",
+      "directedEdges": 6,
+      "scenario": "S1",
+      "pathsEnumerated": 8,
+      "exact": 11.0,
+      "actual": 11.0
+    },
+    {
+      "case": "parallel-3",
+      "directedEdges": 6,
+      "scenario": "S2",
+      "pathsEnumerated": 8,
+      "exact": 0.009401574599999999,
+      "actual": 0.0094015746
+    },
+    {
+      "case": "parallel-12",
+      "directedEdges": 224,
+      "scenario": "S0",
+      "pathsEnumerated": 4096,
+      "exact": 290.0,
+      "actual": 290.0
+    },
+    {
+      "case": "parallel-12",
+      "directedEdges": 224,
+      "scenario": "S1",
+      "pathsEnumerated": 4096,
+      "exact": 292.0,
+      "actual": 292.0
+    },
+    {
+      "case": "parallel-12",
+      "directedEdges": 224,
+      "scenario": "S2",
+      "pathsEnumerated": 4096,
+      "exact": 0.24956907119999996,
+      "actual": 0.24956907119999927
+    }
+  ],
+  "realWitnesses": 5,
+  "strictDirected": 2517,
+  "quarantined": 55
+}

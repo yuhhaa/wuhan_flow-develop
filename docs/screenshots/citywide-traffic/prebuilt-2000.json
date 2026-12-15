@@ -1,0 +1,155 @@
+{
+  "input": {
+    "date": "2026-10-18",
+    "fleet": 2000,
+    "seed": 20261018,
+    "policyStart": 7,
+    "policyEnd": 19,
+    "restriction": "occupancy"
+  },
+  "elapsedMs": 374642.8959,
+  "networkVersion": "osm-acquired-city-network-20261019-v1",
+  "arcs": 256236,
+  "diagnostics": {
+    "arcs": 256236,
+    "candidateRejections": 0,
+    "excluded": [
+      "restriction-15087620: unsupported relation; involved ways excluded",
+      "restriction-15087621: unsupported relation; involved ways excluded",
+      "restriction-15087622: unsupported relation; involved ways excluded",
+      "restriction-4872541: unsupported relation; involved ways excluded",
+      "restriction-16786995: unsupported relation; involved ways excluded",
+      "restriction-16786996: unsupported relation; involved ways excluded",
+      "restriction-16786997: unsupported relation; involved ways excluded",
+      "restriction-17721230: unsupported relation; involved ways excluded",
+      "OD catalog:100; weak components:138726,5900,3471,232,131,99,93,93,88,86,86,83,80,57,47,45,42,37,37,34,33,33,29,27,26,24,24,23,22,21,21,21,19,18,17,17,17,16,15,14,13,13,12,12,12,11,11,11,10,10,9,8,8,8,7,7,7,7,7,6,6,6,6,6,5,5,5,5,5,4,4,4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2; node-ID topology only"
+    ],
+    "generationMs": 330020.0293
+  },
+  "demands": 9746,
+  "trips": 19492,
+  "completed": 18154,
+  "segments": 780522,
+  "samples": [
+    {
+      "time": 0,
+      "vehicles": 2000,
+      "moving": 0,
+      "outsideRegions": 0
+    },
+    {
+      "time": 19800,
+      "vehicles": 2000,
+      "moving": 229,
+      "outsideRegions": 160
+    },
+    {
+      "time": 28860,
+      "vehicles": 2000,
+      "moving": 482,
+      "outsideRegions": 354
+    },
+    {
+      "time": 28890,
+      "vehicles": 2000,
+      "moving": 483,
+      "outsideRegions": 355
+    },
+    {
+      "time": 28920,
+      "vehicles": 2000,
+      "moving": 481,
+      "outsideRegions": 350
+    },
+    {
+      "time": 43200,
+      "vehicles": 2000,
+      "moving": 260,
+      "outsideRegions": 191
+    },
+    {
+      "time": 57600,
+      "vehicles": 2000,
+      "moving": 369,
+      "outsideRegions": 273
+    },
+    {
+      "time": 72000,
+      "vehicles": 2000,
+      "moving": 315,
+      "outsideRegions": 230
+    },
+    {
+      "time": 86100,
+      "vehicles": 2000,
+      "moving": 145,
+      "outsideRegions": 99
+    },
+    {
+      "time": 86399,
+      "vehicles": 2000,
+      "moving": 146,
+      "outsideRegions": 110
+    }
+  ],
+  "assets": {
+    "baseline": {
+      "indexBytes": 49477368,
+      "windowBytes": [
+        1406715,
+        2220413,
+        2271782,
+        2248176,
+        2022831,
+        3370528,
+        4042909,
+        4896487,
+        5266097,
+        5521529,
+        4801515,
+        4219676,
+        3311951,
+        3102084,
+        4109326,
+        5123731,
+        4918383,
+        4818641,
+        4942533,
+        5040411,
+        4241540,
+        4047514,
+        3220565,
+        2592698
+      ]
+    },
+    "policy": {
+      "indexBytes": 50196053,
+      "windowBytes": [
+        1406701,
+        2220383,
+        2271771,
+        2248142,
+        2022797,
+        3370476,
+        4027693,
+        4805629,
+        5245265,
+        5501852,
+        4730440,
+        4157017,
+        3290292,
+        3082332,
+        4046706,
+        5056189,
+        4884791,
+        4761441,
+        5105742,
+        5303690,
+        4229423,
+        4047493,
+        3220548,
+        2592666
+      ]
+    }
+  }
+}

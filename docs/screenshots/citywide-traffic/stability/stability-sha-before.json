@@ -1,0 +1,21 @@
+{
+  "base": "http://127.0.0.1:5196",
+  "durationMs": 600000,
+  "fleet": 384,
+  "window": [
+    1440,
+    900
+  ],
+  "engine": "Edge headless / D3D11",
+  "startedAt": "2026-10-19T10:11:59.517Z",
+  "mode": "Single actual application clock, 300x then 900x; independent browser context; no cache/storage clearing",
+  "samples": [],
+  "errors": [
+    {
+      "type": "runner",
+      "message": "page.waitForFunction: Timeout 120000ms exceeded.\n    at D:\\school\\前端2\\web\\scripts\\citywide-stability-check.mjs:27:14"
+    }
+  ],
+  "browserVersion": "155.0.4283.62",
+  "completed": false
+}

@@ -1,0 +1,48 @@
+{
+ "rows": 7128,
+ "oldCsvSha256": "e0041024ac67e31d597468148f25f664bd664383e499cb01b9aa5635df533d08",
+ "newCsvSha256": "584181bb47d46e3f83ccaeda7ac107c2c34836c3cd9d1549b9a3bc8f66a54310",
+ "identicalSealedSnaps": true,
+ "snapsSha256": "6b22f688f725bc555f9dc6f535c400868d9dae4928afbb61e7a5b8d483a3fd06",
+ "flags": 0,
+ "S1shortened": 33,
+ "S1totalMetersSaved": 45721.49060595871,
+ "Bfixed": [
+  "OD0290",
+  "OD0445",
+  "OD0446",
+  "OD0877"
+ ],
+ "Conly": 145,
+ "classifications": {
+  "模型转向限制": 126,
+  "证据不足": 43,
+  "图中物理连接缺失": 12,
+  "已登记准入禁止": 21,
+  "已登记单向限制": 3,
+  "构图修复后可达": 4
+ },
+ "Cstatus": {
+  "verified_feasible": 145,
+  "no_verified_reselection": 46,
+  "untested_remainder": 14,
+  "fixed_feasible": 4
+ },
+ "oldS1retained": 863,
+ "oldS2retained": 863,
+ "reverseAvailable": 105,
+ "reverseRetained": 105,
+ "newS1": [
+  "OD0290",
+  "OD0314",
+  "OD0445",
+  "OD0446",
+  "OD0639",
+  "OD0677",
+  "OD0877",
+  "OD0880",
+  "OD0936",
+  "OD1144"
+ ],
+ "S1unproved": []
+}

@@ -1,0 +1,20 @@
+{
+  "version": "wuhan-highway-20261212-phase2-3-v2",
+  "schema": 2,
+  "pbf": "hubei-261211.osm.pbf",
+  "pbf_sha256": "c08e9ed7d42e62527a553c08945a8066031c86cbc166fd15e8377002014cf54d",
+  "sequence": 872,
+  "snapshot_utc": "2026-12-11T21:21:20Z",
+  "districts": "tmp/terrain-water-audit/districts.json",
+  "district_sha256": "93e982b45145864c18dcc663bfac7d221544ee476d9b22d95b390079cf31c8fe",
+  "old_pbf": "tmp/citywide-lod1-audit/ranges/hubei-261201.osm.pbf",
+  "old_pbf_sha256": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "old_db": "docs/optimization/universal-od-research/phase1-road-network/wuhan-highway-20261201-phase1-v1.sqlite",
+  "old_db_sha256": "b7016aefc22a3bd950df9d8810a41e1f8c9c977df975e0b013eb69c2fee14d42",
+  "od": "docs/optimization/universal-od-research/od-inputs.csv",
+  "od_sha256": "254e5fbd795d68e599fbe7d34b47c2ebe74e4cdc2fcdda178632f61454f02bc2",
+  "water": "tmp/terrain-water-audit/osm.geojson.gz",
+  "source": "https://download.geofabrik.de/asia/china/hubei/hubei-261211.osm.pbf",
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+  "crs": "EPSG:4326 / EPSG:32650"
+}

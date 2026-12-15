@@ -1,0 +1,25 @@
+{
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/14/13392/6728.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/14/13392/6728.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    }
+  ],
+  "errors": [],
+  "loadedAssets": [
+    "http://127.0.0.1:4173/assets/index-Ci0D9TYQ.css",
+    "http://127.0.0.1:4173/assets/index-DH4LJvuv.js",
+    "http://127.0.0.1:4173/assets/schedule.worker-CQcisUoL.js",
+    "http://127.0.0.1:4173/assets/maplibre-gl-worker-Bn3N37MR.js"
+  ],
+  "delayedTileRequests": 2,
+  "status": "在线地理底图 · OpenFreeMap / OSM\n道路 / 建筑来源：OSM"
+}

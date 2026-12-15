@@ -1,0 +1,578 @@
+{
+  "seed": 20261211,
+  "files": {
+    "network": "f5c2496a7fdcb7735299d5a735e1928eb2bc0cbc741f130e90b34242b5f093f6",
+    "roads": "1e9396a185415d925c80363e08f4805b4d410fc5a150f423fec7ddaa1831b493",
+    "districts": "93e982b45145864c18dcc663bfac7d221544ee476d9b22d95b390079cf31c8fe",
+    "zones": "56565108ccd09ecf105894bcf2ccdc61d636c6daca824a6a98499aefc2ada024",
+    "historical": "41776e53a9ac0efda7705c117adf31220c9ace24f2c92594ae0f37e1127d7bc8"
+  },
+  "network": "osm-acquired-city-network-20261019-v1",
+  "upstream": "cb6958318bcc3ce17334f0ff8dee9cf4bbbdd1c7cb9ffcc3d81a3f5b4c8739a8",
+  "xinzhouSnaps": [
+    {
+      "input": "OD0042",
+      "originRef": "8774650741",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0066",
+      "originRef": "8774618090",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0081",
+      "originRef": "8774727110",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0082",
+      "originRef": "8774727679",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0083",
+      "originRef": "8619753607",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0084",
+      "originRef": "8774733634",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0085",
+      "originRef": "8642161745",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0086",
+      "originRef": "8642161205",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0087",
+      "originRef": "8774709919",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0088",
+      "originRef": "8774682721",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0089",
+      "originRef": "8774742624",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0090",
+      "originRef": "8774717543",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0091",
+      "originRef": "8774253490",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0092",
+      "originRef": "8774404690",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0093",
+      "originRef": "8774737343",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0094",
+      "originRef": "8774674283",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0095",
+      "originRef": "8774557076",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0096",
+      "originRef": "8774705402",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0097",
+      "originRef": "8774518676",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0098",
+      "originRef": "8774518243",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0099",
+      "originRef": "8627714699",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0100",
+      "originRef": "8642161190",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0101",
+      "originRef": "8621106761",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0102",
+      "originRef": "8774786535",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0103",
+      "originRef": "8774410891",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0104",
+      "originRef": "8774783960",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0105",
+      "originRef": "8774317317",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0106",
+      "originRef": "8774733144",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0107",
+      "originRef": "8774477924",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0108",
+      "originRef": "8774683264",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0109",
+      "originRef": "8774404625",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0110",
+      "originRef": "8774373338",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0111",
+      "originRef": "8774641056",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0112",
+      "originRef": "8774160175",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0113",
+      "originRef": "8774705362",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0114",
+      "originRef": "8774243521",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0115",
+      "originRef": "8774810021",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0116",
+      "originRef": "8774407874",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0117",
+      "originRef": "8619955100",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0118",
+      "originRef": "8774521557",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0119",
+      "originRef": "8774729530",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0120",
+      "originRef": "8774364822",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0121",
+      "originRef": "8774654435",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0123",
+      "originRef": "8774207779",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0125",
+      "originRef": "8774161924",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0127",
+      "originRef": "8774705083",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0129",
+      "originRef": "8774678097",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0131",
+      "originRef": "8774349547",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0133",
+      "originRef": "8774387788",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0135",
+      "originRef": "8774703722",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0137",
+      "originRef": "8774478468",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0139",
+      "originRef": "8774644647",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0141",
+      "originRef": "8774341655",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0143",
+      "originRef": "8774388696",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0145",
+      "originRef": "8774695427",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0147",
+      "originRef": "8774461986",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0149",
+      "originRef": "8774599814",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0151",
+      "originRef": "8774306385",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0153",
+      "originRef": "8774457949",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0155",
+      "originRef": "8774382521",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0157",
+      "originRef": "8774406932",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0159",
+      "originRef": "8774317336",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0224",
+      "originRef": "8774814620",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0302",
+      "originRef": "8774438511",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0380",
+      "originRef": "8774209328",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0458",
+      "originRef": "8774791737",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0536",
+      "originRef": "8774523134",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0560",
+      "originRef": "8774671976",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0614",
+      "originRef": "8642160438",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0638",
+      "originRef": "8774458550",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0692",
+      "originRef": "8619783820",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0716",
+      "originRef": "8774228905",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0770",
+      "originRef": "8774479147",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0794",
+      "originRef": "8774456979",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0848",
+      "originRef": "8774159902",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0872",
+      "originRef": "8774439202",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0926",
+      "originRef": "8619954343",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD0950",
+      "originRef": "8774684924",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD1004",
+      "originRef": "8774390473",
+      "choiceCount": 0,
+      "nearestMeters": null
+    },
+    {
+      "input": "OD1028",
+      "originRef": "8774815219",
+      "choiceCount": 0,
+      "nearestMeters": null
+    }
+  ],
+  "inputWays": 24263,
+  "allowedWays": 24051,
+  "arcs": 256236,
+  "nodes": 150225,
+  "turnRelations": 80,
+  "rejectionLogCount": 8,
+  "weakComponents": 98,
+  "largestWeakNodes": 138726,
+  "districts": {
+    "东西湖区": {
+      "segmentMidpoints": 11524,
+      "referenceOrigins": 3224
+    },
+    "新洲区": {
+      "segmentMidpoints": 0,
+      "referenceOrigins": 16847
+    },
+    "武昌区": {
+      "segmentMidpoints": 32711,
+      "referenceOrigins": 6635
+    },
+    "汉南区": {
+      "segmentMidpoints": 2009,
+      "referenceOrigins": 3036
+    },
+    "汉阳区": {
+      "segmentMidpoints": 14050,
+      "referenceOrigins": 2831
+    },
+    "江夏区": {
+      "segmentMidpoints": 18079,
+      "referenceOrigins": 10096
+    },
+    "江岸区": {
+      "segmentMidpoints": 10402,
+      "referenceOrigins": 2281
+    },
+    "江汉区": {
+      "segmentMidpoints": 7077,
+      "referenceOrigins": 1688
+    },
+    "洪山区": {
+      "segmentMidpoints": 53474,
+      "referenceOrigins": 13666
+    },
+    "硚口区": {
+      "segmentMidpoints": 7898,
+      "referenceOrigins": 1382
+    },
+    "蔡甸区": {
+      "segmentMidpoints": 1179,
+      "referenceOrigins": 5569
+    },
+    "青山区": {
+      "segmentMidpoints": 3552,
+      "referenceOrigins": 1439
+    },
+    "黄陂区": {
+      "segmentMidpoints": 4495,
+      "referenceOrigins": 6993
+    }
+  },
+  "rows": 1188,
+  "distinctDirectedClicks": 1188,
+  "strata": {
+    "local-nearest-5km-if-available": 260,
+    "intradistrict": 260,
+    "interdistrict": 520,
+    "oneway": 8,
+    "bridge": 8,
+    "tunnel": 8,
+    "residential": 8,
+    "service": 8,
+    "primary": 8,
+    "motorway": 8,
+    "interchangeRamp": 8,
+    "yangtzeStructure": 8,
+    "elevated": 8,
+    "zoneInterior": 8,
+    "disconnected": 16,
+    "boundary-click": 8,
+    "three-towns-cross-bank": 36
+  },
+  "csvSHA256": "254e5fbd795d68e599fbe7d34b47c2ebe74e4cdc2fcdda178632f61454f02bc2"
+}

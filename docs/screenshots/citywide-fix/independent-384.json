@@ -1,0 +1,288 @@
+{
+  "label": "independent-384",
+  "url": "http://127.0.0.1:5196",
+  "browser": "155.0.4283.62",
+  "viewport": [
+    1440,
+    900
+  ],
+  "fleet": 384,
+  "runs": [
+    {
+      "cache": "cold",
+      "run": 1,
+      "shellMs": 1321,
+      "mapMs": 1438,
+      "firstSliceMs": 2134,
+      "statsMs": 3703,
+      "playback": {
+        "fps": 118.72876274235459,
+        "p95": 8.5,
+        "frames": 594
+      },
+      "rendering": {
+        "mapRenderEvents": 573,
+        "seconds": 5.002,
+        "submittedFramesPerSecond": 114.55417832866854
+      },
+      "vehicles": "384",
+      "basemap": "在线底图重试中（1/2） 道路 / 建筑来源：OSM",
+      "heap": 351097470,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 432.90000000596046,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 9129.699999988079,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 1,
+      "shellMs": 451,
+      "mapMs": 595,
+      "firstSliceMs": 1425,
+      "statsMs": 3550,
+      "playback": {
+        "fps": 119.70662882944167,
+        "p95": 8.5,
+        "frames": 599
+      },
+      "rendering": {
+        "mapRenderEvents": 593,
+        "seconds": 5.00229999999702,
+        "submittedFramesPerSecond": 118.54546908429188
+      },
+      "vehicles": "384",
+      "basemap": "在线底图重试中（2/2） 道路 / 建筑来源：OSM",
+      "heap": 662897830,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 307.40000000596046,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.9000000059604645,
+          "bytes": 0
+        },
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.7000000029802322,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "cold",
+      "run": 2,
+      "shellMs": 1189,
+      "mapMs": 1532,
+      "firstSliceMs": 1579,
+      "statsMs": 3415,
+      "playback": {
+        "fps": 113.70221609415903,
+        "p95": 9,
+        "frames": 569
+      },
+      "rendering": {
+        "mapRenderEvents": 600,
+        "seconds": 5.0082999999970195,
+        "submittedFramesPerSecond": 119.80113012406547
+      },
+      "vehicles": "384",
+      "basemap": "在线底图重试中（1/2） 道路 / 建筑来源：OSM",
+      "heap": 362416522,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 505.59999999403954,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 9147.70000000298,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 2,
+      "shellMs": 423,
+      "mapMs": 584,
+      "firstSliceMs": 1190,
+      "statsMs": 2942,
+      "playback": {
+        "fps": 120.18798120159327,
+        "p95": 8.5,
+        "frames": 601
+      },
+      "rendering": {
+        "mapRenderEvents": 600,
+        "seconds": 5.0077000000029805,
+        "submittedFramesPerSecond": 119.8154841543309
+      },
+      "vehicles": "384",
+      "basemap": "在线底图未就绪 · 本地道路参考降级（非完整离线底图） 道路 / 建筑来源：OSM恢复在线底图",
+      "heap": 684360300,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 267.59999999403954,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.800000011920929,
+          "bytes": 0
+        },
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.8999999910593033,
+          "bytes": 0
+        },
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 3.2999999970197678,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "cold",
+      "run": 3,
+      "shellMs": 646,
+      "mapMs": 836,
+      "firstSliceMs": 1454,
+      "statsMs": 3092,
+      "playback": {
+        "fps": 118.19527218904199,
+        "p95": 8.5,
+        "frames": 591
+      },
+      "rendering": {
+        "mapRenderEvents": 593,
+        "seconds": 5.004800000011921,
+        "submittedFramesPerSecond": 118.48625319664873
+      },
+      "vehicles": "384",
+      "basemap": "在线底图重试中（1/2） 道路 / 建筑来源：OSM",
+      "heap": 360481984,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 480.09999999403954,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 9142.70000000298,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 3,
+      "shellMs": 486,
+      "mapMs": 634,
+      "firstSliceMs": 1204,
+      "statsMs": 3120,
+      "playback": {
+        "fps": 120.1183195427825,
+        "p95": 8.5,
+        "frames": 601
+      },
+      "rendering": {
+        "mapRenderEvents": 600,
+        "seconds": 5.0084000000059605,
+        "submittedFramesPerSecond": 119.7987381198159
+      },
+      "vehicles": "384",
+      "basemap": "在线底图未就绪 · 本地道路参考降级（非完整离线底图） 道路 / 建筑来源：OSM恢复在线底图",
+      "heap": 669528673,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 290.6000000089407,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.7000000029802322,
+          "bytes": 0
+        },
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 2.4000000059604645,
+          "bytes": 0
+        },
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 3.4000000059604645,
+          "bytes": 0
+        }
+      ]
+    }
+  ],
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "error": "net::ERR_NETWORK_ACCESS_DENIED"
+    }
+  ],
+  "errors": []
+}

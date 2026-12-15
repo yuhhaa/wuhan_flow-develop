@@ -1,0 +1,11 @@
+{
+  "browser": "158.0.4370.33",
+  "checks": [
+    "same schedule, citywide count and clock after region change and zoom",
+    "2000 simulated vehicles, 1x/10x/60x",
+    "next-day synthetic clock",
+    "seek to last and first seconds"
+  ],
+  "errors": [],
+  "url": "http://127.0.0.1:5378/workspace?dataset=demo_wuhan_daily_v1"
+}

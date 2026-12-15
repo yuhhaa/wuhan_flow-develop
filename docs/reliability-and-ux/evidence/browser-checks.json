@@ -1,0 +1,17 @@
+{
+  "browser": "158.0.4370.33",
+  "checks": [
+    "route 1920",
+    "route 1440",
+    "route 1366",
+    "reported OD coverage diagnosis",
+    "confirmed road snap and solved",
+    "disabled hypothetical restriction and recomputed",
+    "legacy assessment redirect and batch",
+    "batch export/import fingerprint reproduced",
+    "paired full-day traffic and emissions",
+    "GPS advanced processing"
+  ],
+  "errors": [],
+  "url": "http://127.0.0.1:5378/datasets#advanced-data"
+}

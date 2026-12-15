@@ -1,0 +1,1629 @@
+{
+  "modelSha256": "4bdfd4ef302a2e460ac7500f407c72f77479775ac38358f7ebc0cace34a6c2ea",
+  "nativeSha256": "575c9fd57898fd2ca6a6102aa83c928d352d1f0a0e442c185fa68e3b7b109e34",
+  "version": "phase2.2-quality-20261211-v1",
+  "graphSha256": "b7016aefc22a3bd950df9d8810a41e1f8c9c977df975e0b013eb69c2fee14d42",
+  "ruleSha256": "8883b16d2a398c0841ba63ccf694a9e9fac94c977a620ed3f37e109ea80f2e26",
+  "request": {
+    "mode": "simulation",
+    "massT": null,
+    "avoid": false,
+    "origin": {
+      "point": [
+        114.3055803,
+        30.5498828
+      ],
+      "sid": 228913,
+      "direction": 1
+    },
+    "destination": {
+      "point": [
+        114.3059739,
+        30.5506708
+      ],
+      "sid": 228932,
+      "direction": 1
+    },
+    "date": "2026-10-25",
+    "depart": 68310,
+    "window": 1800,
+    "deadline": 5400,
+    "maxDetour": 60,
+    "vehicle": "medium",
+    "energy": "fuel",
+    "objective": "distance",
+    "rules": [
+      {
+        "id": "武昌实路 · 局部试验窗",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                114.30517735000001,
+                30.5501708
+              ],
+              [
+                114.30531735,
+                30.5501708
+              ],
+              [
+                114.30531735,
+                30.550310800000002
+              ],
+              [
+                114.30517735000001,
+                30.550310800000002
+              ],
+              [
+                114.30517735000001,
+                30.5501708
+              ]
+            ]
+          ]
+        },
+        "from": "2026-01-01",
+        "to": "2026-12-31",
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": 25200,
+        "end": 68400,
+        "margin": 0,
+        "vehicles": [
+          "medium",
+          "heavy"
+        ],
+        "exempt": [
+          "electric"
+        ],
+        "mode": "occupancy"
+      }
+    ]
+  },
+  "mode": "simulation",
+  "timezone": "Asia/Shanghai",
+  "endpointStatus": [
+    null,
+    null
+  ],
+  "snaps": [
+    {
+      "sid": 228913,
+      "way": 913180210,
+      "seq": 1,
+      "direction": 1,
+      "fraction": 0.5000000040830778,
+      "originalFraction": 0.5000000040830778,
+      "meters": 5.971502577990916e-7,
+      "u": 14391488244,
+      "v": 8482875997,
+      "status": "allowed",
+      "district": "武昌区",
+      "highway": "service",
+      "layer": "",
+      "level": null,
+      "bridge": "",
+      "tunnel": "",
+      "name": "",
+      "bearingDeg": 10.8377552026368,
+      "snapped": [
+        114.3055803000001,
+        30.549882800000514
+      ],
+      "coordinates": [
+        [
+          114.30556820000001,
+          30.549819999999997
+        ],
+        [
+          114.3055924,
+          30.549945600000008
+        ]
+      ],
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "horse": "yes",
+        "motor_vehicle": "yes"
+      },
+      "reason": "explicit_general_motor_access",
+      "commonStrict": true,
+      "roadAccessEvidence": "common_positive",
+      "selectable": true
+    },
+    {
+      "sid": 228932,
+      "way": 913180215,
+      "seq": 2,
+      "direction": 1,
+      "fraction": 0.49999987284338815,
+      "originalFraction": 0.49999987284338815,
+      "meters": 0.00016794625014337342,
+      "u": 8482876009,
+      "v": 8482876010,
+      "status": "allowed",
+      "district": "武昌区",
+      "highway": "service",
+      "layer": "",
+      "level": null,
+      "bridge": "",
+      "tunnel": "",
+      "name": "",
+      "bearingDeg": 100.85427788367019,
+      "snapped": [
+        114.30597389984452,
+        30.550670800022484
+      ],
+      "coordinates": [
+        [
+          114.3053625,
+          30.55075920000001
+        ],
+        [
+          114.30658530000001,
+          30.5505824
+        ]
+      ],
+      "tags": {
+        "bicycle": "yes",
+        "foot": "yes",
+        "highway": "service",
+        "horse": "yes",
+        "motor_vehicle": "yes"
+      },
+      "reason": "explicit_general_motor_access",
+      "commonStrict": true,
+      "roadAccessEvidence": "common_positive",
+      "selectable": true
+    }
+  ],
+  "scenarios": {
+    "S0": {
+      "routes": [
+        {
+          "edges": [
+            {
+              "sid": 228913,
+              "direction": 1,
+              "way": 913180210,
+              "seq": 1,
+              "from": 14391488244,
+              "to": 8482875997,
+              "fraction": [
+                0.5000000040830778,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055803000001,
+                  30.549882800000514
+                ],
+                [
+                  114.3055924,
+                  30.549945600000008
+                ]
+              ],
+              "enter": 68310,
+              "leave": 68312.11837562894,
+              "meters": 7.061252096471692,
+              "kg": 0.0060351716685804555,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228925,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 9,
+              "from": 8482875997,
+              "to": 8482876005,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055924,
+                  30.549945600000008
+                ],
+                [
+                  114.30521500000002,
+                  30.550029199999997
+                ]
+              ],
+              "enter": 68312.11837562894,
+              "leave": 68323.33673970682,
+              "meters": 37.39454692627334,
+              "kg": 0.031960692960050864,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228924,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 8,
+              "from": 8482876005,
+              "to": 8482876004,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.30521500000002,
+                  30.550029199999997
+                ],
+                [
+                  114.3052797,
+                  30.550452399999994
+                ]
+              ],
+              "enter": 68323.33673970682,
+              "leave": 68337.54045463375,
+              "meters": 47.345716423107824,
+              "kg": 0.04046584408566303,
+              "highway": "service",
+              "zones": [
+                {
+                  "rule": "武昌实路 · 局部试验窗",
+                  "fraction": [
+                    0.6654064272120312,
+                    0.334593572762784
+                  ],
+                  "enter": 68328.08921143108,
+                  "leave": 68332.78798290985,
+                  "active": true,
+                  "decision": "基准冲突"
+                }
+              ]
+            },
+            {
+              "sid": 228923,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 7,
+              "from": 8482876004,
+              "to": 8482876003,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3052797,
+                  30.550452399999994
+                ],
+                [
+                  114.3053066,
+                  30.550476900000007
+                ]
+              ],
+              "enter": 68337.54045463375,
+              "leave": 68338.66499227038,
+              "meters": 3.748458788754312,
+              "kg": 0.003203764994318118,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228922,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 6,
+              "from": 8482876003,
+              "to": 8482876002,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053066,
+                  30.550476900000007
+                ],
+                [
+                  114.3053521,
+                  30.550496199999998
+                ]
+              ],
+              "enter": 68338.66499227038,
+              "leave": 68340.1241576648,
+              "meters": 4.863884648055532,
+              "kg": 0.004157106760408075,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228930,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 0,
+              "from": 8482876002,
+              "to": 8482876008,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053521,
+                  30.550496199999998
+                ],
+                [
+                  114.3053236,
+                  30.550536699999995
+                ]
+              ],
+              "enter": 68340.1241576648,
+              "leave": 68341.70195428327,
+              "meters": 5.259322061562038,
+              "kg": 0.004495082609745573,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228931,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 1,
+              "from": 8482876008,
+              "to": 8482876009,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053236,
+                  30.550536699999995
+                ],
+                [
+                  114.3053625,
+                  30.55075920000001
+                ]
+              ],
+              "enter": 68341.70195428327,
+              "leave": 68349.18938953847,
+              "meters": 24.95811751730967,
+              "kg": 0.021331418519504874,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228932,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 2,
+              "from": 8482876009,
+              "to": 8482876010,
+              "fraction": [
+                0,
+                0.49999987284338815
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053625,
+                  30.55075920000001
+                ],
+                [
+                  114.30597389984452,
+                  30.550670800022484
+                ]
+              ],
+              "enter": 68349.18938953846,
+              "leave": 68367.03982958598,
+              "meters": 59.50146682506771,
+              "kg": 0.050855225378663556,
+              "highway": "service",
+              "zones": []
+            }
+          ],
+          "policyConflicts": [
+            {
+              "sid": 228924,
+              "rule": "武昌实路 · 局部试验窗",
+              "enter": 68328.08921143108,
+              "leave": 68332.78798290985
+            }
+          ],
+          "pendingSegments": 0,
+          "pendingMeters": 0,
+          "pendingFraction": 0,
+          "repeatedDirected": 0,
+          "reverseRetraces": 0,
+          "serviceMeters": 190.13276528660208,
+          "meters": 190.13276528660208,
+          "drive": 57.03982958598063,
+          "wait": 0,
+          "kg": 0.16250430697693455,
+          "wayChanges": 2,
+          "turns": 6,
+          "hairpins": 0,
+          "repeatedSegments": 0,
+          "roadClasses": [
+            "service"
+          ],
+          "loopChecks": [],
+          "witnessSha256": "de32002f82c4a4767c3381edfe3e2fcfe81dae73d7a1084fd18368dbad52dc3e",
+          "structures": [],
+          "revisitedNodes": 0,
+          "sources": [
+            "relaxed_distance"
+          ],
+          "deltaMeters": 0,
+          "deltaSeconds": 0,
+          "detourPct": 0,
+          "shorterVerifiedAlternative": false
+        }
+      ],
+      "quality": {
+        "offlineBound": null,
+        "eventProof": [],
+        "resourceSearch": null,
+        "elapsedMs": 1.0786999991978519,
+        "gap": 0,
+        "termination": "static_bound_attained",
+        "complete": true,
+        "lower": 190.13276528660208,
+        "relaxedLower": 190.13276528660208,
+        "upper": 190.13276528660208,
+        "objective": "distance",
+        "provedInScope": true,
+        "frontier": null,
+        "blocked": [],
+        "labels": 0
+      },
+      "comparison": {
+        "exteriorObjective": null,
+        "nonExteriorObjective": 190.13276528660208,
+        "exteriorImprovement": null,
+        "recommendedExcess": null
+      },
+      "status": "verified_feasible",
+      "searchTermination": "static_bound_attained",
+      "objectiveUsed": "distance",
+      "requestedObjective": "distance",
+      "unit": "m",
+      "optimalityScope": "confirmed_directed_model",
+      "policyCheck": "counterfactual_replay",
+      "reason": null
+    },
+    "S1": {
+      "routes": [
+        {
+          "edges": [
+            {
+              "sid": 228913,
+              "direction": 1,
+              "way": 913180210,
+              "seq": 1,
+              "from": 14391488244,
+              "to": 8482875997,
+              "fraction": [
+                0.5000000040830778,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055803000001,
+                  30.549882800000514
+                ],
+                [
+                  114.3055924,
+                  30.549945600000008
+                ]
+              ],
+              "enter": 68310,
+              "leave": 68312.11837562894,
+              "meters": 7.061252096471692,
+              "kg": 0.0060351716685804555,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228916,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 0,
+              "from": 8482875997,
+              "to": 8482875999,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055924,
+                  30.549945600000008
+                ],
+                [
+                  114.3057742,
+                  30.5499178
+                ]
+              ],
+              "enter": 68312.11837562894,
+              "leave": 68317.43478550992,
+              "meters": 17.721366269954224,
+              "kg": 0.015146249727354396,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228917,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 1,
+              "from": 8482875999,
+              "to": 8482876000,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3057742,
+                  30.5499178
+                ],
+                [
+                  114.3061069,
+                  30.5498793
+                ]
+              ],
+              "enter": 68317.43478550993,
+              "leave": 68327.10086268438,
+              "meters": 32.2202572481468,
+              "kg": 0.02753828655905844,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228918,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 2,
+              "from": 8482876000,
+              "to": 8482905778,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061069,
+                  30.5498793
+                ],
+                [
+                  114.3061276,
+                  30.549966800000004
+                ]
+              ],
+              "enter": 68327.10086268437,
+              "leave": 68330.0726170516,
+              "meters": 9.90584789078598,
+              "kg": 0.008466415265588821,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228919,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 3,
+              "from": 8482905778,
+              "to": 8482905762,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061276,
+                  30.549966800000004
+                ],
+                [
+                  114.3061759,
+                  30.5501713
+                ]
+              ],
+              "enter": 68330.07261705161,
+              "leave": 68337.01757595864,
+              "meters": 23.149863023446386,
+              "kg": 0.019785924017701156,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228920,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 4,
+              "from": 8482905762,
+              "to": 8482876001,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061759,
+                  30.5501713
+                ],
+                [
+                  114.3062194,
+                  30.550355599999993
+                ]
+              ],
+              "enter": 68337.01757595864,
+              "leave": 68343.27636116113,
+              "meters": 20.86261734160433,
+              "kg": 0.017831041208031525,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228921,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 5,
+              "from": 8482876001,
+              "to": 8482876002,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3062194,
+                  30.550355599999993
+                ],
+                [
+                  114.3053521,
+                  30.550496199999998
+                ]
+              ],
+              "enter": 68343.27636116113,
+              "leave": 68368.68636407163,
+              "meters": 84.70000970168901,
+              "kg": 0.07239213271192299,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228930,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 0,
+              "from": 8482876002,
+              "to": 8482876008,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053521,
+                  30.550496199999998
+                ],
+                [
+                  114.3053236,
+                  30.550536699999995
+                ]
+              ],
+              "enter": 68368.68636407163,
+              "leave": 68370.2641606901,
+              "meters": 5.259322061562038,
+              "kg": 0.004495082609745573,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228931,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 1,
+              "from": 8482876008,
+              "to": 8482876009,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053236,
+                  30.550536699999995
+                ],
+                [
+                  114.3053625,
+                  30.55075920000001
+                ]
+              ],
+              "enter": 68370.2641606901,
+              "leave": 68377.7515959453,
+              "meters": 24.95811751730967,
+              "kg": 0.021331418519504874,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228932,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 2,
+              "from": 8482876009,
+              "to": 8482876010,
+              "fraction": [
+                0,
+                0.49999987284338815
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053625,
+                  30.55075920000001
+                ],
+                [
+                  114.30597389984452,
+                  30.550670800022484
+                ]
+              ],
+              "enter": 68377.75159594529,
+              "leave": 68395.60203599281,
+              "meters": 59.50146682506771,
+              "kg": 0.050855225378663556,
+              "highway": "service",
+              "zones": []
+            }
+          ],
+          "policyConflicts": [],
+          "pendingSegments": 0,
+          "pendingMeters": 0,
+          "pendingFraction": 0,
+          "repeatedDirected": 0,
+          "reverseRetraces": 0,
+          "serviceMeters": 285.34011997603784,
+          "meters": 285.34011997603784,
+          "drive": 85.60203599281135,
+          "wait": 0,
+          "kg": 0.24387694766615178,
+          "wayChanges": 2,
+          "turns": 6,
+          "hairpins": 0,
+          "repeatedSegments": 0,
+          "roadClasses": [
+            "service"
+          ],
+          "loopChecks": [],
+          "witnessSha256": "7b8822bd690f270ceb2039c8a9432a2b3f474d0feb17fad8376c473cc60bf50c",
+          "structures": [],
+          "revisitedNodes": 0,
+          "sources": [
+            "exterior_distance",
+            "release_time_buckets",
+            "release_time_buckets",
+            "resource_labels"
+          ],
+          "deltaMeters": 95.20735468943576,
+          "deltaSeconds": 28.562206406830725,
+          "detourPct": 50.07414400454453,
+          "shorterVerifiedAlternative": false
+        }
+      ],
+      "quality": {
+        "offlineBound": null,
+        "eventProof": [],
+        "resourceSearch": {
+          "lower": 285.34011997603784,
+          "closed": true,
+          "labels": 16,
+          "transitions": 30,
+          "expansions": 15,
+          "termination": "minimum_label",
+          "multiplier": 0,
+          "budget": 65000
+        },
+        "elapsedMs": 1097.4124999993364,
+        "gap": 0,
+        "termination": "resource_bound_attained",
+        "complete": true,
+        "lower": 285.34011997603784,
+        "relaxedLower": 190.13276528660208,
+        "upper": 285.34011997603784,
+        "objective": "distance",
+        "provedInScope": true,
+        "frontier": null,
+        "blocked": [],
+        "labels": 0
+      },
+      "comparison": {
+        "exteriorObjective": 285.34011997603784,
+        "nonExteriorObjective": 285.34011997603784,
+        "exteriorImprovement": 0,
+        "recommendedExcess": 0
+      },
+      "status": "verified_feasible",
+      "searchTermination": "resource_bound_attained",
+      "objectiveUsed": "distance",
+      "requestedObjective": "distance",
+      "unit": "m",
+      "optimalityScope": "confirmed_directed_model",
+      "policyCheck": "independently_verified",
+      "reason": null
+    },
+    "S2": {
+      "routes": [
+        {
+          "edges": [
+            {
+              "sid": 228913,
+              "direction": 1,
+              "way": 913180210,
+              "seq": 1,
+              "from": 14391488244,
+              "to": 8482875997,
+              "fraction": [
+                0.5000000040830778,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055803000001,
+                  30.549882800000514
+                ],
+                [
+                  114.3055924,
+                  30.549945600000008
+                ]
+              ],
+              "enter": 68382,
+              "leave": 68384.11837562894,
+              "meters": 7.061252096471692,
+              "kg": 0.0060351716685804555,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228925,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 9,
+              "from": 8482875997,
+              "to": 8482876005,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055924,
+                  30.549945600000008
+                ],
+                [
+                  114.30521500000002,
+                  30.550029199999997
+                ]
+              ],
+              "enter": 68384.11837562894,
+              "leave": 68395.33673970682,
+              "meters": 37.39454692627334,
+              "kg": 0.031960692960050864,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228924,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 8,
+              "from": 8482876005,
+              "to": 8482876004,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.30521500000002,
+                  30.550029199999997
+                ],
+                [
+                  114.3052797,
+                  30.550452399999994
+                ]
+              ],
+              "enter": 68395.33673970682,
+              "leave": 68409.54045463375,
+              "meters": 47.345716423107824,
+              "kg": 0.04046584408566303,
+              "highway": "service",
+              "zones": [
+                {
+                  "rule": "武昌实路 · 局部试验窗",
+                  "fraction": [
+                    0.6654064272120312,
+                    0.334593572762784
+                  ],
+                  "enter": 68400.08921143108,
+                  "leave": 68404.78798290985,
+                  "active": true,
+                  "decision": "放行"
+                }
+              ]
+            },
+            {
+              "sid": 228923,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 7,
+              "from": 8482876004,
+              "to": 8482876003,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3052797,
+                  30.550452399999994
+                ],
+                [
+                  114.3053066,
+                  30.550476900000007
+                ]
+              ],
+              "enter": 68409.54045463375,
+              "leave": 68410.66499227038,
+              "meters": 3.748458788754312,
+              "kg": 0.003203764994318118,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228922,
+              "direction": -1,
+              "way": 913180212,
+              "seq": 6,
+              "from": 8482876003,
+              "to": 8482876002,
+              "fraction": [
+                1,
+                0
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053066,
+                  30.550476900000007
+                ],
+                [
+                  114.3053521,
+                  30.550496199999998
+                ]
+              ],
+              "enter": 68410.66499227038,
+              "leave": 68412.1241576648,
+              "meters": 4.863884648055532,
+              "kg": 0.004157106760408075,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228930,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 0,
+              "from": 8482876002,
+              "to": 8482876008,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053521,
+                  30.550496199999998
+                ],
+                [
+                  114.3053236,
+                  30.550536699999995
+                ]
+              ],
+              "enter": 68412.1241576648,
+              "leave": 68413.70195428327,
+              "meters": 5.259322061562038,
+              "kg": 0.004495082609745573,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228931,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 1,
+              "from": 8482876008,
+              "to": 8482876009,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053236,
+                  30.550536699999995
+                ],
+                [
+                  114.3053625,
+                  30.55075920000001
+                ]
+              ],
+              "enter": 68413.70195428327,
+              "leave": 68421.18938953847,
+              "meters": 24.95811751730967,
+              "kg": 0.021331418519504874,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228932,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 2,
+              "from": 8482876009,
+              "to": 8482876010,
+              "fraction": [
+                0,
+                0.49999987284338815
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053625,
+                  30.55075920000001
+                ],
+                [
+                  114.30597389984452,
+                  30.550670800022484
+                ]
+              ],
+              "enter": 68421.18938953846,
+              "leave": 68439.03982958598,
+              "meters": 59.50146682506771,
+              "kg": 0.050855225378663556,
+              "highway": "service",
+              "zones": []
+            }
+          ],
+          "policyConflicts": [],
+          "pendingSegments": 0,
+          "pendingMeters": 0,
+          "pendingFraction": 0,
+          "repeatedDirected": 0,
+          "reverseRetraces": 0,
+          "serviceMeters": 190.13276528660208,
+          "meters": 190.13276528660208,
+          "drive": 57.03982958598063,
+          "wait": 72,
+          "kg": 0.16250430697693455,
+          "wayChanges": 2,
+          "turns": 6,
+          "hairpins": 0,
+          "repeatedSegments": 0,
+          "roadClasses": [
+            "service"
+          ],
+          "loopChecks": [],
+          "witnessSha256": "ad19466668b97911e6bd9380b44dd1f46fe4f830dfd888c6b90742785cf46a9d",
+          "structures": [],
+          "revisitedNodes": 0,
+          "sources": [
+            "S0_replay",
+            "relaxed_kg",
+            "distance_control"
+          ],
+          "deltaMeters": 0,
+          "deltaSeconds": 71.99999999999999,
+          "detourPct": 0,
+          "shorterVerifiedAlternative": false
+        },
+        {
+          "edges": [
+            {
+              "sid": 228913,
+              "direction": 1,
+              "way": 913180210,
+              "seq": 1,
+              "from": 14391488244,
+              "to": 8482875997,
+              "fraction": [
+                0.5000000040830778,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055803000001,
+                  30.549882800000514
+                ],
+                [
+                  114.3055924,
+                  30.549945600000008
+                ]
+              ],
+              "enter": 68310,
+              "leave": 68312.11837562894,
+              "meters": 7.061252096471692,
+              "kg": 0.0060351716685804555,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228916,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 0,
+              "from": 8482875997,
+              "to": 8482875999,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3055924,
+                  30.549945600000008
+                ],
+                [
+                  114.3057742,
+                  30.5499178
+                ]
+              ],
+              "enter": 68312.11837562894,
+              "leave": 68317.43478550992,
+              "meters": 17.721366269954224,
+              "kg": 0.015146249727354396,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228917,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 1,
+              "from": 8482875999,
+              "to": 8482876000,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3057742,
+                  30.5499178
+                ],
+                [
+                  114.3061069,
+                  30.5498793
+                ]
+              ],
+              "enter": 68317.43478550993,
+              "leave": 68327.10086268438,
+              "meters": 32.2202572481468,
+              "kg": 0.02753828655905844,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228918,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 2,
+              "from": 8482876000,
+              "to": 8482905778,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061069,
+                  30.5498793
+                ],
+                [
+                  114.3061276,
+                  30.549966800000004
+                ]
+              ],
+              "enter": 68327.10086268437,
+              "leave": 68330.0726170516,
+              "meters": 9.90584789078598,
+              "kg": 0.008466415265588821,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228919,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 3,
+              "from": 8482905778,
+              "to": 8482905762,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061276,
+                  30.549966800000004
+                ],
+                [
+                  114.3061759,
+                  30.5501713
+                ]
+              ],
+              "enter": 68330.07261705161,
+              "leave": 68337.01757595864,
+              "meters": 23.149863023446386,
+              "kg": 0.019785924017701156,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228920,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 4,
+              "from": 8482905762,
+              "to": 8482876001,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3061759,
+                  30.5501713
+                ],
+                [
+                  114.3062194,
+                  30.550355599999993
+                ]
+              ],
+              "enter": 68337.01757595864,
+              "leave": 68343.27636116113,
+              "meters": 20.86261734160433,
+              "kg": 0.017831041208031525,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228921,
+              "direction": 1,
+              "way": 913180212,
+              "seq": 5,
+              "from": 8482876001,
+              "to": 8482876002,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3062194,
+                  30.550355599999993
+                ],
+                [
+                  114.3053521,
+                  30.550496199999998
+                ]
+              ],
+              "enter": 68343.27636116113,
+              "leave": 68368.68636407163,
+              "meters": 84.70000970168901,
+              "kg": 0.07239213271192299,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228930,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 0,
+              "from": 8482876002,
+              "to": 8482876008,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053521,
+                  30.550496199999998
+                ],
+                [
+                  114.3053236,
+                  30.550536699999995
+                ]
+              ],
+              "enter": 68368.68636407163,
+              "leave": 68370.2641606901,
+              "meters": 5.259322061562038,
+              "kg": 0.004495082609745573,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228931,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 1,
+              "from": 8482876008,
+              "to": 8482876009,
+              "fraction": [
+                0,
+                1
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053236,
+                  30.550536699999995
+                ],
+                [
+                  114.3053625,
+                  30.55075920000001
+                ]
+              ],
+              "enter": 68370.2641606901,
+              "leave": 68377.7515959453,
+              "meters": 24.95811751730967,
+              "kg": 0.021331418519504874,
+              "highway": "service",
+              "zones": []
+            },
+            {
+              "sid": 228932,
+              "direction": 1,
+              "way": 913180215,
+              "seq": 2,
+              "from": 8482876009,
+              "to": 8482876010,
+              "fraction": [
+                0,
+                0.49999987284338815
+              ],
+              "roadAccessEvidence": "common_positive",
+              "name": "",
+              "bridge": "",
+              "tunnel": "",
+              "coordinates": [
+                [
+                  114.3053625,
+                  30.55075920000001
+                ],
+                [
+                  114.30597389984452,
+                  30.550670800022484
+                ]
+              ],
+              "enter": 68377.75159594529,
+              "leave": 68395.60203599281,
+              "meters": 59.50146682506771,
+              "kg": 0.050855225378663556,
+              "highway": "service",
+              "zones": []
+            }
+          ],
+          "policyConflicts": [],
+          "pendingSegments": 0,
+          "pendingMeters": 0,
+          "pendingFraction": 0,
+          "repeatedDirected": 0,
+          "reverseRetraces": 0,
+          "serviceMeters": 285.34011997603784,
+          "meters": 285.34011997603784,
+          "drive": 85.60203599281135,
+          "wait": 0,
+          "kg": 0.24387694766615178,
+          "wayChanges": 2,
+          "turns": 6,
+          "hairpins": 0,
+          "repeatedSegments": 0,
+          "roadClasses": [
+            "service"
+          ],
+          "loopChecks": [],
+          "witnessSha256": "7b8822bd690f270ceb2039c8a9432a2b3f474d0feb17fad8376c473cc60bf50c",
+          "structures": [],
+          "revisitedNodes": 0,
+          "sources": [
+            "exterior_kg"
+          ],
+          "deltaMeters": 95.20735468943576,
+          "deltaSeconds": 28.562206406830725,
+          "detourPct": 50.07414400454453,
+          "shorterVerifiedAlternative": true
+        }
+      ],
+      "quality": {
+        "offlineBound": null,
+        "eventProof": [],
+        "resourceSearch": null,
+        "elapsedMs": 8.481700002448633,
+        "gap": 0,
+        "termination": "static_bound_attained",
+        "complete": true,
+        "lower": 0.16250430697693455,
+        "relaxedLower": 0.16250430697693455,
+        "upper": 0.16250430697693455,
+        "objective": "kg",
+        "provedInScope": true,
+        "frontier": null,
+        "blocked": [],
+        "labels": 0
+      },
+      "comparison": {
+        "exteriorObjective": 0.24387694766615178,
+        "nonExteriorObjective": 0.16250430697693455,
+        "exteriorImprovement": -0.08137264068921723,
+        "recommendedExcess": -0.08137264068921723
+      },
+      "status": "verified_feasible",
+      "searchTermination": "static_bound_attained",
+      "objectiveUsed": "kg",
+      "requestedObjective": "distance",
+      "unit": "kg CO2",
+      "optimalityScope": "confirmed_directed_model",
+      "policyCheck": "independently_verified",
+      "reason": null
+    }
+  },
+  "searchStarted": true,
+  "status": "evaluated",
+  "workerMs": 1117.7734000011696,
+  "workerPeakWorkingSet": 507723776,
+  "requestSha256": "01db383f4b96f51d897dd801b4f1121ec2037cf0c8b36e4f65c2db173a31a7f2"
+}

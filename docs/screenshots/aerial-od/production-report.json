@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:4173",
+  "browser": "154.0.4258.37",
+  "latestDistHtmlMatches": true,
+  "loadedAssets": [
+    "http://127.0.0.1:4173/assets/index-Ci0D9TYQ.css",
+    "http://127.0.0.1:4173/assets/index-DH4LJvuv.js",
+    "http://127.0.0.1:4173/assets/schedule.worker-CQcisUoL.js",
+    "http://127.0.0.1:4173/assets/maplibre-gl-worker-Bn3N37MR.js"
+  ],
+  "onlineBasemap": true,
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/14/13392/6728.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/14/13392/6728.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    }
+  ],
+  "delayedTileRequests": 2,
+  "vehicles": 12,
+  "passages": 525,
+  "carbonKg": 25.3,
+  "paused": "08:01:50",
+  "errors": [],
+  "checks": [
+    "latest production entry and bundled schedule worker",
+    "explicit OD switch starts paused with 12 heads",
+    "actual play and pause",
+    "unchanged statistics under lighting and camera",
+    "1440x900 and 1366x768 actual production screenshots",
+    "development inspection references absent",
+    "4 second delayed zoom tiles across initial 12 second deadline do not remove a loaded basemap"
+  ]
+}

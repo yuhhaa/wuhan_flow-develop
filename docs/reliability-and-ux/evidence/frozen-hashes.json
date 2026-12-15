@@ -1,0 +1,20 @@
+[
+  {
+    "file": "docs/competition-upgrade/custom-policy/batch.json",
+    "expected": "d1c273e6a4af17555ee1115f951749d4e80f1bb004896f340b8803e9ad925dcd",
+    "actual": "d1c273e6a4af17555ee1115f951749d4e80f1bb004896f340b8803e9ad925dcd",
+    "matches": true
+  },
+  {
+    "file": "docs/competition-upgrade/round2/cohort.json",
+    "expected": "0aefae8e9b07e686774556840305633e96daaa6d206627923f94ffe2efb11690",
+    "actual": "0aefae8e9b07e686774556840305633e96daaa6d206627923f94ffe2efb11690",
+    "matches": true
+  },
+  {
+    "file": "docs/user-terminology/after/comparison.json",
+    "expected": "2a7f0339354b6241ddf84096364c34069505ae37947de585454a23193db13a8a",
+    "actual": "2a7f0339354b6241ddf84096364c34069505ae37947de585454a23193db13a8a",
+    "matches": true
+  }
+]

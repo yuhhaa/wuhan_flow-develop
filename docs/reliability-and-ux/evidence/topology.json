@@ -1,0 +1,94 @@
+{
+  "version": "osm-acquired-city-network-20261019-v1",
+  "source": "cb6958318bcc3ce17334f0ff8dee9cf4bbbdd1c7cb9ffcc3d81a3f5b4c8739a8",
+  "ways": 24263,
+  "uniqueNodes": 152783,
+  "turnRelations": 80,
+  "rawWeakComponents": 80,
+  "largest": [
+    141317,
+    5976,
+    3500,
+    232,
+    131,
+    99,
+    93,
+    93,
+    88,
+    86
+  ],
+  "origin": {
+    "id": "4739304773",
+    "point": [
+      114.2390213,
+      30.6361927
+    ],
+    "incidentWays": [
+      {
+        "id": "osm-104136185",
+        "tags": {
+          "highway": "trunk",
+          "lanes": "3",
+          "motorroad": "yes",
+          "name": "三环线",
+          "oneway": "yes",
+          "ref": "G318"
+        }
+      },
+      {
+        "id": "osm-1285515889",
+        "tags": {
+          "highway": "trunk",
+          "lanes": "3",
+          "motorroad": "yes",
+          "name": "三环线",
+          "oneway": "yes",
+          "ref": "G318"
+        }
+      },
+      {
+        "id": "osm-1517166410",
+        "tags": {
+          "highway": "trunk_link",
+          "oneway": "yes"
+        }
+      }
+    ],
+    "weakSize": 141317
+  },
+  "destination": {
+    "id": "4513931652",
+    "point": [
+      114.3269134,
+      30.3628368
+    ],
+    "incidentWays": [
+      {
+        "id": "osm-233731385",
+        "tags": {
+          "highway": "tertiary",
+          "lanes": "2",
+          "lit": "yes",
+          "name": "兴苑街",
+          "oneway": "no"
+        }
+      },
+      {
+        "id": "osm-454908128",
+        "tags": {
+          "highway": "primary",
+          "lanes": "2",
+          "name": "阳光大道",
+          "oneway": "yes",
+          "ref": "X001",
+          "source": "satellite; GPS",
+          "surface": "asphalt"
+        }
+      }
+    ],
+    "weakSize": 5976
+  },
+  "rawWeaklyConnected": false,
+  "rawDirectedReachable": false,
+  "defaultWeaklyConnected": true
+}

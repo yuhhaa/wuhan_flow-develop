@@ -1,0 +1,15 @@
+页面,功能,当前使用算法,函数入口,输入数据,输出,默认版本,测试或证据,局限
+地图工作台,合成车流播放与区域计数,按时间窗口读取活动并按权重显示,TrafficMap 与 daily.generateDailyPair,已发布全天合成活动与过滤条件,去重车辆及路段事件与符号,全天独立需求 v2.0.2,screenshots/site/verification.json,地图粒子和车辆数量不同
+地图工作台,碳卡对比,同批筛选的有效公里乘分类因子,CarbonBenefitOverlay 与 dailyCarbonFactor,基准及政策活动,有口径的活动总量差,全天演示因子,screenshots/site/carbon.png,完成量变化影响总量
+路径规划,静态基准,有向边与前序转向的 Dijkstra 或 A*,planner.shortest 与 DemoOdSchedule.searchGraph,登记节点和有向路网,路线及时耗,默认 A* 距离目标,evidence/certificates.json,方向和转向依赖已登记资料
+路径规划,实施政策与联合发车,事件候选与受预算约束的多到达标签,planner.planScenarios 与 visitNoWaitPaths,任务与政策及场站等待边界,可行路线或带范围的搜索状态,event-label-v2,evidence/oracle.json,武汉大图无一般不可行证明
+政策设置,面与道路的通行限制,弧内交段与上海周历,compilePolicy 与 policyViolation,面或指定道路与车类能源时段,弧覆盖及违规原因,假设规则,screenshots/1440-policy.png,桥隧或缺登记道路不推导法定资格
+对比分析,共同任务与服务损失,任务 ID 两侧交集并过滤缺失因子,tripComparison.compareTrips,同一版本基准与政策,完成数与共同可比差异,全天合成样本,screenshots/algorithm-browser.json,有效因子比例56.4%不能外推
+数据配置,文件导入与校验,字段映射及发布目录摘要校验,数据配置页与 trusted-assets.json,浏览器本机文件及登记模板,质量报告及可启用数据,sample-T 等登记样例,screenshots/site/verification.json,未知文件不能仅靠自报身份发布
+GPS 高级处理,清洗与低速起终点提取,时间冲突隔离与相邻候选间移动检验,gps.run_experiment 与 research.extract_pairs,规范化本地观测,候选停留和 OD,本机合同 joint-encoding-1,evidence/gps.json,低速事件无货运作业真值
+GPS 高级处理,压缩恢复与查询,差分异或或分块量化及共享索引,受控 codec.encode/decode 与 gps.query_existing,规范点和索引合同,恢复点或候选命中,B0/B2/B3/B4 对照,evidence/gps.json,低速候选保留无法保证逐边关联保真
+GPS 高级处理,道路关联与拒判,地面投影方向连接与歧义检验,tools/competition/match.ts run,相邻观测和本机公开路网,可支持间隔及拒判原因,受控离线关联及 OD 地面接入 v2,evidence/gps.json,原始与恢复均为合成观测
+环境与情景,固定节能评估,双侧完成且可核算的任务配对,归档 cohort 与 cohort-summary,固定192项合成任务,分段对比与任务明细,归档五分钟网格,evidence/experiment.json,不代表实际政策效果
+环境与情景,自定义实验,按所选组合运行三种情景并配对,customBatch.tasks/paired/summarize,OD 车型 能源 时刻 政策与参数,完成率及同组变化与复现指纹,新建event-label-v2或导入原版本,screenshots/after.json,参数方案和发车版本影响结果
+核算对照,固定路线分速度档重新核算,分时段边内距离积分,profileAccounting.integrateEdge/profileEstimate,路径和速度档及车型因子,燃油或电量与可核算CO₂,class-road-speed-audit-v1,evidence/experiment.json,未接入在线时变最短路
+顶部 AI 智能助手,通用多轮问答,服务端兼容接口与流式转发,chatMiddleware 与 chat-provider.reply,本次会话的用户文字,流式回答或可读状态,本机服务端配置,../ai-assistant/evidence/checks-browser.json,未验证真模型且无业务数据访问

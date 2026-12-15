@@ -1,0 +1,355 @@
+{
+  "label": "after-384",
+  "url": "http://127.0.0.1:5196",
+  "browser": "155.0.4283.62",
+  "viewport": [
+    1440,
+    900
+  ],
+  "fleet": 384,
+  "runs": [
+    {
+      "cache": "cold",
+      "run": 1,
+      "shellMs": 1553,
+      "mapMs": 1798,
+      "firstSliceMs": 2476,
+      "statsMs": 3935,
+      "playback": {
+        "fps": 117.38591369035714,
+        "p95": 8.600000000000364,
+        "frames": 587
+      },
+      "rendering": {
+        "mapRenderEvents": 588,
+        "seconds": 5.005899999991059,
+        "submittedFramesPerSecond": 117.46139555345697
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 675242262,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 658.7999999970198,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 265.59999999403954,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 1,
+      "shellMs": 356,
+      "mapMs": 434,
+      "firstSliceMs": 2660,
+      "statsMs": 2663,
+      "playback": {
+        "fps": 120.15674357231399,
+        "p95": 8.400000000001455,
+        "frames": 601
+      },
+      "rendering": {
+        "mapRenderEvents": 591,
+        "seconds": 5.007100000008941,
+        "submittedFramesPerSecond": 118.0323940003085
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 752430919,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 249,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 0.9000000059604645,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "cold",
+      "run": 2,
+      "shellMs": 632,
+      "mapMs": 797,
+      "firstSliceMs": 1455,
+      "statsMs": 3044,
+      "playback": {
+        "fps": 120.20046722440749,
+        "p95": 8.5,
+        "frames": 602
+      },
+      "rendering": {
+        "mapRenderEvents": 590,
+        "seconds": 5.00020000000298,
+        "submittedFramesPerSecond": 117.99528018872212
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 689493763,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 469.30000001192093,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 933.3999999910593,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 2,
+      "shellMs": 445,
+      "mapMs": 645,
+      "firstSliceMs": 1178,
+      "statsMs": 2818,
+      "playback": {
+        "fps": 118.7952481900016,
+        "p95": 8.5,
+        "frames": 594
+      },
+      "rendering": {
+        "mapRenderEvents": 596,
+        "seconds": 5.0155,
+        "submittedFramesPerSecond": 118.83162197188715
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 672279583,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 256.29999999701977,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 1,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "cold",
+      "run": 3,
+      "shellMs": 573,
+      "mapMs": 699,
+      "firstSliceMs": 1253,
+      "statsMs": 2706,
+      "playback": {
+        "fps": 120.15674357231399,
+        "p95": 8.400000000001455,
+        "frames": 601
+      },
+      "rendering": {
+        "mapRenderEvents": 573,
+        "seconds": 5.014,
+        "submittedFramesPerSecond": 114.28001595532508
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 747953805,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 396.8999999910593,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 410,
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "cache": "warm",
+      "run": 3,
+      "shellMs": 427,
+      "mapMs": 572,
+      "firstSliceMs": 1140,
+      "statsMs": 2725,
+      "playback": {
+        "fps": 120.33742453895285,
+        "p95": 8.5,
+        "frames": 602
+      },
+      "rendering": {
+        "mapRenderEvents": 601,
+        "seconds": 5.01340000000596,
+        "submittedFramesPerSecond": 119.87872501681204
+      },
+      "vehicles": "384",
+      "basemap": "在线地理底图 · OpenFreeMap / OSM 道路 / 建筑来源：OSM",
+      "heap": 675060933,
+      "date": "2026-10-18",
+      "mapStyleReadyMs": 247.59999999403954,
+      "external": [
+        {
+          "url": "https://tiles.openfreemap.org/planet",
+          "durationMs": 1,
+          "bytes": 0
+        }
+      ]
+    }
+  ],
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/14/13393/6728.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/14/13393/6728.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/14/13393/6728.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1683.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/14/13393/6728.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3348/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1682.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3347/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20261011_080001_pt/12/3349/1681.pbf",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "errors": []
+}

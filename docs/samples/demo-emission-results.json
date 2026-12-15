@@ -1,0 +1,118 @@
+[
+  {
+    "sample": "A",
+    "status": "partial",
+    "source_kind": "demo_estimate",
+    "result_id": "demo-emission:demo_wuhan_v1:q-test",
+    "dataset_id": "demo_wuhan_v1",
+    "query_id": "q-test",
+    "region_version": "r1",
+    "regions": [],
+    "time_range": {
+      "start_ms": 1790035200000,
+      "end_ms": 1790038800000,
+      "timezone": "Asia/Shanghai"
+    },
+    "applicable_filter": {
+      "regions": [],
+      "start": 0,
+      "end": 3600,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "scope_mode": "query_total",
+    "baseline_id": "demo-same-activity-all-combustion",
+    "scenario_id": "demo-synthetic-energy-mix",
+    "metric": "CO2",
+    "unit": "kg",
+    "baseline_value": 1950.0943324909524,
+    "scenario_value": 766.6808882172522,
+    "method_version": "demo-distance-pair-v1",
+    "factor_version": "illustrative-co2-20260926-v1",
+    "boundary": "仅演示移动活动的尾气 CO₂；不含怠速、电力上游、制造与生命周期",
+    "coverage": {
+      "total_km": 5169.533056476114,
+      "included_km": 4916.47501069393,
+      "excluded_segments": 930,
+      "included_segments": 17070
+    },
+    "warnings": [
+      "演示估算，不代表实际政策成效",
+      "合成 electric 类别专指假设纯电车辆；与相同活动集合的全燃油假设基准比较。系数为交互演示设定，非官方因子，不用于真实核算。",
+      "930 个片段缺能源/车型，排除配对估算"
+    ]
+  },
+  {
+    "sample": "B",
+    "status": "partial",
+    "source_kind": "demo_estimate",
+    "result_id": "demo-emission:demo_wuhan_b_v1:q-test",
+    "dataset_id": "demo_wuhan_b_v1",
+    "query_id": "q-test",
+    "region_version": "r1",
+    "regions": [],
+    "time_range": {
+      "start_ms": 1790143200000,
+      "end_ms": 1790145000000,
+      "timezone": "Asia/Shanghai"
+    },
+    "applicable_filter": {
+      "regions": [],
+      "start": 0,
+      "end": 1800,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "scope_mode": "query_total",
+    "baseline_id": "demo-same-activity-all-combustion",
+    "scenario_id": "demo-synthetic-energy-mix",
+    "metric": "CO2",
+    "unit": "kg",
+    "baseline_value": 1056.7584638444134,
+    "scenario_value": 0,
+    "method_version": "demo-distance-pair-v1",
+    "factor_version": "illustrative-co2-20260926-v1",
+    "boundary": "仅演示移动活动的尾气 CO₂；不含怠速、电力上游、制造与生命周期",
+    "coverage": {
+      "total_km": 2035.482762627338,
+      "included_km": 1330.3674707515722,
+      "excluded_segments": 2403,
+      "included_segments": 4797
+    },
+    "warnings": [
+      "演示估算，不代表实际政策成效",
+      "合成 electric 类别专指假设纯电车辆；与相同活动集合的全燃油假设基准比较。系数为交互演示设定，非官方因子，不用于真实核算。",
+      "2403 个片段缺能源/车型，排除配对估算"
+    ]
+  }
+]

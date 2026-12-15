@@ -1,0 +1,36 @@
+{
+  "browser": "155.0.4283.62",
+  "checks": [
+    "首次加载仅policy index及回放窗，碳卡明确需加载配对",
+    "显式加载真实baseline后，配对估算完成且仅请求一次baseline",
+    "对比及环境计算使用同一已加载配对结果",
+    "切日保持按需基准偏好，China时间原点与日期一致，不沿用旧日碳结果"
+  ],
+  "requests": [
+    "http://127.0.0.1:5196/src/demo/DemoOdDataProvider.ts?t=1792405375427",
+    "http://127.0.0.1:5196/src/demo/generateContinuousDemo.ts?t=1792405375427",
+    "http://127.0.0.1:5196/src/demo/DemoDatasetSwitch.tsx?t=1792405375427",
+    "http://127.0.0.1:5196/src/demo/DemoOdSchedule.ts?t=1792404893905",
+    "http://127.0.0.1:5196/src/demo/DemoTripStatsAdapter.ts",
+    "http://127.0.0.1:5196/src/demo/MotionOperations.ts",
+    "http://127.0.0.1:5196/src/demo/VehicleInstancePool.ts?t=1792404893905",
+    "http://127.0.0.1:5196/src/demo/SyntheticGroups.ts",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/manifest.json",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/policy-index.json.gz",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/policy-00.json.gz",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/policy-01.json.gz",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/baseline-index.json.gz",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/manifest.json",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/policy-00.json.gz",
+    "http://127.0.0.1:5196/demo/daily-v2.0.2-citywide-independent-demand-384/policy-01.json.gz"
+  ],
+  "errors": [],
+  "currentDate": {
+    "input": "2026-10-24",
+    "manifestOrigin": 1792771200000,
+    "snapshotOrigin": 1792771200000,
+    "paired": false,
+    "version": "daily-v2.0.2-citywide-independent-demand-2026-10-24-20261018-384-policy-demo-policy-v1-2026-10-24-7-19-occupancy"
+  },
+  "completed": true
+}
