@@ -1,0 +1,200 @@
+[
+  {
+    "zoom": 14.2,
+    "time": 200,
+    "query": "q-2",
+    "stats": {
+      "vehicles": {
+        "value": 168,
+        "unit": "辆",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "segments": {
+        "value": 16944,
+        "unit": "段",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "passages": {
+        "value": 5777,
+        "unit": "模拟车次",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "meanSpeed": {
+        "value": 23.326997840616183,
+        "unit": "km/h",
+        "status": "ready",
+        "method_version": "od-v1-moving-distance-over-time"
+      },
+      "energy": {
+        "electric": 56,
+        "fuel": 56,
+        "unknown": 56
+      },
+      "operation": {
+        "Idle": 1213,
+        "Cruise": 5911,
+        "Accel": 5441,
+        "Decel": 4379,
+        "unknown": 0
+      },
+      "trend": [
+        908,
+        978,
+        1013,
+        931,
+        998,
+        949
+      ],
+      "trips": {
+        "value": 1168,
+        "unit": "有向行程",
+        "status": "ready",
+        "method_version": "od-v1-overlapping-distinct-trip-id"
+      }
+    },
+    "radius": 10,
+    "units": "meters",
+    "min": 0,
+    "billboard": false,
+    "projectedRadius": 2.7969291206371736,
+    "position": [
+      114.29456382992576,
+      30.582722668934114
+    ]
+  },
+  {
+    "zoom": 15.4,
+    "time": 200,
+    "query": "q-2",
+    "stats": {
+      "vehicles": {
+        "value": 168,
+        "unit": "辆",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "segments": {
+        "value": 16944,
+        "unit": "段",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "passages": {
+        "value": 5777,
+        "unit": "模拟车次",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "meanSpeed": {
+        "value": 23.326997840616183,
+        "unit": "km/h",
+        "status": "ready",
+        "method_version": "od-v1-moving-distance-over-time"
+      },
+      "energy": {
+        "electric": 56,
+        "fuel": 56,
+        "unknown": 56
+      },
+      "operation": {
+        "Idle": 1213,
+        "Cruise": 5911,
+        "Accel": 5441,
+        "Decel": 4379,
+        "unknown": 0
+      },
+      "trend": [
+        908,
+        978,
+        1013,
+        931,
+        998,
+        949
+      ],
+      "trips": {
+        "value": 1168,
+        "unit": "有向行程",
+        "status": "ready",
+        "method_version": "od-v1-overlapping-distinct-trip-id"
+      }
+    },
+    "radius": 10,
+    "units": "meters",
+    "min": 0,
+    "billboard": false,
+    "projectedRadius": 6.42565576045331,
+    "position": [
+      114.29456382992576,
+      30.582722668934114
+    ]
+  },
+  {
+    "zoom": 16.6,
+    "time": 200,
+    "query": "q-2",
+    "stats": {
+      "vehicles": {
+        "value": 168,
+        "unit": "辆",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "segments": {
+        "value": 16944,
+        "unit": "段",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "passages": {
+        "value": 5777,
+        "unit": "模拟车次",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "meanSpeed": {
+        "value": 23.326997840616183,
+        "unit": "km/h",
+        "status": "ready",
+        "method_version": "od-v1-moving-distance-over-time"
+      },
+      "energy": {
+        "electric": 56,
+        "fuel": 56,
+        "unknown": 56
+      },
+      "operation": {
+        "Idle": 1213,
+        "Cruise": 5911,
+        "Accel": 5441,
+        "Decel": 4379,
+        "unknown": 0
+      },
+      "trend": [
+        908,
+        978,
+        1013,
+        931,
+        998,
+        949
+      ],
+      "trips": {
+        "value": 1168,
+        "unit": "有向行程",
+        "status": "ready",
+        "method_version": "od-v1-overlapping-distinct-trip-id"
+      }
+    },
+    "radius": 10,
+    "units": "meters",
+    "min": 0,
+    "billboard": false,
+    "projectedRadius": 14.762280404852959,
+    "position": [
+      114.29456382992576,
+      30.582722668934114
+    ]
+  }
+]

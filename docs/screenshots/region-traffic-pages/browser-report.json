@@ -1,0 +1,31 @@
+{
+  "browser": "155.0.4283.62",
+  "checks": [
+    "compare computes reproducible filtered paired results",
+    "environment runs CO2 calculation and blocks unsupported pollutant",
+    "returning to an earlier filter requires a result tied to the newly committed query",
+    "scenario validates invalid input, executes local routing, retains reproducible history",
+    "three desktop viewports keep four non-map flows accessible",
+    "actual CSV validation and activation switches all analysis pages without fabricated imported policy results"
+  ],
+  "errors": [],
+  "shots": [
+    "../docs/screenshots/region-traffic-pages/compare-1920.png",
+    "../docs/screenshots/region-traffic-pages/scenario-1920.png",
+    "../docs/screenshots/region-traffic-pages/environment-1920.png",
+    "../docs/screenshots/region-traffic-pages/datasets-1920.png",
+    "../docs/screenshots/region-traffic-pages/compare-1440.png",
+    "../docs/screenshots/region-traffic-pages/scenario-1440.png",
+    "../docs/screenshots/region-traffic-pages/environment-1440.png",
+    "../docs/screenshots/region-traffic-pages/datasets-1440.png",
+    "../docs/screenshots/region-traffic-pages/compare-1366.png",
+    "../docs/screenshots/region-traffic-pages/scenario-1366.png",
+    "../docs/screenshots/region-traffic-pages/environment-1366.png",
+    "../docs/screenshots/region-traffic-pages/datasets-1366.png",
+    "../docs/screenshots/region-traffic-pages/scenario-result-and-history.png",
+    "../docs/screenshots/region-traffic-pages/datasets-actual-import.png"
+  ],
+  "startedAt": "2026-10-19T03:32:59.974Z",
+  "emissions": "基准 13178.171 kg CO₂\n\n政策 12367.402 kg CO₂\n\n减排（基准 − 政策） 810.769 kg；变化率 6.15%",
+  "finishedAt": "2026-10-19T03:35:41.420Z"
+}

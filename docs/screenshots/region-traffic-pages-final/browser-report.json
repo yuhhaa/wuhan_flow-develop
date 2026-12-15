@@ -1,0 +1,135 @@
+{
+  "browser": "155.0.4283.62",
+  "checks": [
+    "compare computes reproducible filtered paired results",
+    "environment runs CO2 calculation and blocks unsupported pollutant",
+    "returning to an earlier filter requires a result tied to the newly committed query",
+    "scenario validates invalid input, executes local routing, retains reproducible history",
+    "three desktop viewports keep four non-map flows accessible",
+    "actual CSV validation and activation switches all analysis pages without fabricated imported policy results"
+  ],
+  "errors": [],
+  "shots": [
+    "../docs/screenshots/region-traffic-pages-final/compare-initial-current.png",
+    "../docs/screenshots/region-traffic-pages-final/environment-initial-current.png",
+    "../docs/screenshots/region-traffic-pages-final/compare-1920.png",
+    "../docs/screenshots/region-traffic-pages-final/scenario-1920.png",
+    "../docs/screenshots/region-traffic-pages-final/environment-1920.png",
+    "../docs/screenshots/region-traffic-pages-final/datasets-1920.png",
+    "../docs/screenshots/region-traffic-pages-final/compare-1440.png",
+    "../docs/screenshots/region-traffic-pages-final/scenario-1440.png",
+    "../docs/screenshots/region-traffic-pages-final/environment-1440.png",
+    "../docs/screenshots/region-traffic-pages-final/datasets-1440.png",
+    "../docs/screenshots/region-traffic-pages-final/compare-1366.png",
+    "../docs/screenshots/region-traffic-pages-final/scenario-1366.png",
+    "../docs/screenshots/region-traffic-pages-final/environment-1366.png",
+    "../docs/screenshots/region-traffic-pages-final/datasets-1366.png",
+    "../docs/screenshots/region-traffic-pages-final/scenario-result-and-history.png",
+    "../docs/screenshots/region-traffic-pages-final/datasets-actual-import.png",
+    "../docs/screenshots/region-traffic-pages-final/datasets-actual-preview.png"
+  ],
+  "startedAt": "2026-10-19T03:50:30.825Z",
+  "initial": {
+    "dataset": "demo_wuhan_daily_v1",
+    "version": "daily-v1.1.0-asynchronous-delivery-2026-10-18-20261018-384-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+    "regionVersion": "geometry-intersection-corridor-v1:policy-reference-geometries-20261019-v2+policy-source-corridors-20261019-v2",
+    "vehicles": 384,
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "regions": [
+      {
+        "code": "LT-01",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LT-02",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LT-03",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-01",
+        "type": "Point",
+        "semantic": "area_missing"
+      },
+      {
+        "code": "LS-02",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-03",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-04",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-05",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-06",
+        "type": "Point",
+        "semantic": "area_missing"
+      },
+      {
+        "code": "LS-07",
+        "type": "Polygon",
+        "semantic": "area"
+      },
+      {
+        "code": "LS-08",
+        "type": "MultiLineString",
+        "semantic": "corridor"
+      },
+      {
+        "code": "LS-09",
+        "type": "MultiLineString",
+        "semantic": "corridor"
+      },
+      {
+        "code": "SD-01",
+        "type": "MultiLineString",
+        "semantic": "corridor"
+      },
+      {
+        "code": "SD-02",
+        "type": "MultiLineString",
+        "semantic": "corridor"
+      }
+    ]
+  },
+  "emissions": "基准 13711.719 kg CO₂\n\n政策 13048.861 kg CO₂\n\n减排（基准 − 政策） 662.859 kg；变化率 4.83%",
+  "finishedAt": "2026-10-19T03:54:11.282Z"
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "label": "initial",
+    "input": "2026-10-18",
+    "disabled": false,
+    "status": "draft",
+    "error": "",
+    "activeDate": "2026-10-18",
+    "manifestDate": "2026-10-18",
+    "origin": 1792252800000,
+    "query": "q-2",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "focusVersion": 1
+  },
+  {
+    "label": "change-2026-10-19",
+    "input": "2026-10-18",
+    "disabled": true,
+    "status": "running",
+    "error": "",
+    "activeDate": "2026-10-18",
+    "manifestDate": "2026-10-18",
+    "origin": 1792252800000,
+    "query": "q-2",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "focusVersion": 1
+  },
+  {
+    "label": "during-2026-10-19",
+    "input": "2026-10-18",
+    "disabled": true,
+    "status": "running",
+    "error": "",
+    "activeDate": "2026-10-18",
+    "manifestDate": "2026-10-18",
+    "origin": 1792252800000,
+    "query": "q-2",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "focusVersion": 1
+  },
+  {
+    "label": "after-2026-10-19",
+    "input": "2026-10-18",
+    "disabled": true,
+    "status": "running",
+    "error": "",
+    "activeDate": "2026-10-18",
+    "manifestDate": "2026-10-18",
+    "origin": 1792252800000,
+    "query": "q-2",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "focusVersion": 1
+  },
+  {
+    "label": "blocked-2026-10-24",
+    "input": "2026-10-18",
+    "disabled": true,
+    "status": "running",
+    "error": "",
+    "activeDate": "2026-10-18",
+    "manifestDate": "2026-10-18",
+    "origin": 1792252800000,
+    "query": "q-2",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "focusVersion": 1
+  }
+]

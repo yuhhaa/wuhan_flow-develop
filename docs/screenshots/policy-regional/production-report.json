@@ -1,0 +1,15 @@
+{
+  "url": "http://127.0.0.1:4173/workspace?dataset=demo_wuhan_continuous_v2",
+  "errors": [],
+  "carbon": "66.6564051513833",
+  "assets": [
+    "index-BCij3DQf.js",
+    "index-BXHszdSq.js",
+    "index-CpOW9xk3.js"
+  ],
+  "checks": [
+    "latest production UI 1440 and 1366",
+    "manual roads through real control; particles disabled through UI",
+    "same carbon after display-only controls"
+  ]
+}

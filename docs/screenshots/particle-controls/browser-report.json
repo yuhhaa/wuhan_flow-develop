@@ -1,0 +1,1365 @@
+{
+  "date": "2026-09-26T09:52:23.223Z",
+  "browser": "154.0.4258.37",
+  "checks": [
+    "聚合/轨迹两模式暂停调4/8/16px；三个预设保留尺寸，计数/坐标/查询/减排不变",
+    "道路三方式×播放/暂停/暂停拖动；换主题预设不改选择；快捷入口同一状态",
+    "关灯时两个实际播放时刻的粒子位置变化；暂停地图像素冻结",
+    "卡片×隐藏/工具恢复/设置同步；演示布局不强制弹回；标题拖动/复位/口径",
+    "0/90/180/270/359/360与俯仰0/30/60；右拖手势同步、回北、2D/3D；播放和显示设置不抢相机",
+    "1920/1440/1366和演示布局：浮层不压时间轴/工具/侧栏",
+    "范围/能源/车型/模式筛选；覆盖外清空粒子/结果；倍速和循环不累加",
+    "数据配置导入启用B；四导航/环境两个原Tab/刷新；切页后单地图和播放监听数量不增加",
+    "旧默认常亮迁移关灯一次，保留其他设置，随后手动选择可持久化；旧远相机不覆盖定位"
+  ],
+  "errors": [],
+  "sizes": [
+    {
+      "diameter": 4,
+      "active": 433,
+      "total": 5078,
+      "time": 1350,
+      "firstPosition": [
+        114.28706282209943,
+        30.598883486261798
+      ],
+      "billboard": true,
+      "mode": "aggregate"
+    },
+    {
+      "diameter": 8,
+      "active": 433,
+      "total": 5078,
+      "time": 1350,
+      "firstPosition": [
+        114.28706282209943,
+        30.598883486261798
+      ],
+      "billboard": true,
+      "mode": "aggregate"
+    },
+    {
+      "diameter": 16,
+      "active": 433,
+      "total": 5078,
+      "time": 1350,
+      "firstPosition": [
+        114.28706282209943,
+        30.598883486261798
+      ],
+      "billboard": true,
+      "mode": "aggregate"
+    },
+    {
+      "diameter": 4,
+      "active": 241,
+      "total": 18000,
+      "time": 1350,
+      "firstPosition": [
+        114.2801320393371,
+        30.606624785564616
+      ],
+      "billboard": true,
+      "mode": "trips"
+    },
+    {
+      "diameter": 8,
+      "active": 241,
+      "total": 18000,
+      "time": 1350,
+      "firstPosition": [
+        114.2801320393371,
+        30.606624785564616
+      ],
+      "billboard": true,
+      "mode": "trips"
+    },
+    {
+      "diameter": 16,
+      "active": 241,
+      "total": 18000,
+      "time": 1350,
+      "firstPosition": [
+        114.2801320393371,
+        30.606624785564616
+      ],
+      "billboard": true,
+      "mode": "trips"
+    }
+  ],
+  "angles": [
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318415
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": 0,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": 90,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": 180,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": -90,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": -1,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": 0,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 0,
+      "bearing": 0,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 30,
+      "bearing": 0,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    {
+      "center": [
+        114.29677584228602,
+        30.585070396318358
+      ],
+      "zoom": 13.300756932578976,
+      "pitch": 60,
+      "bearing": 0,
+      "padding": {
+        "top": 0,
+        "bottom": 0,
+        "left": 0,
+        "right": 0
+      },
+      "container": [
+        1440,
+        836
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 858,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1108,
+        "bottom": 747,
+        "left": 858
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 858,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1108,
+        "bottom": 747,
+        "left": 858
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 668,
+        "y": 493,
+        "width": 250,
+        "height": 174,
+        "top": 493,
+        "right": 918,
+        "bottom": 667,
+        "left": 668
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 858,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1108,
+        "bottom": 747,
+        "left": 858
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "card": {
+        "x": 1314,
+        "y": 741,
+        "width": 250,
+        "height": 174,
+        "top": 741,
+        "right": 1564,
+        "bottom": 915,
+        "left": 1314
+      },
+      "tools": {
+        "x": 1520,
+        "y": 100,
+        "width": 40,
+        "height": 344,
+        "top": 100,
+        "right": 1560,
+        "bottom": 444,
+        "left": 1520
+      },
+      "timeline": {
+        "x": 24,
+        "y": 948,
+        "width": 1872,
+        "height": 112,
+        "top": 948,
+        "right": 1896,
+        "bottom": 1060,
+        "left": 24
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1576,
+        "y": 88,
+        "width": 320,
+        "height": 840,
+        "top": 88,
+        "right": 1896,
+        "bottom": 928,
+        "left": 1576
+      },
+      "legend": {
+        "x": 336,
+        "y": 803,
+        "width": 266.75,
+        "height": 91,
+        "top": 803,
+        "right": 602.75,
+        "bottom": 894,
+        "left": 336
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1920,
+        "height": 1016,
+        "top": 64,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "card": {
+        "x": 1298,
+        "y": 741,
+        "width": 250,
+        "height": 174,
+        "top": 741,
+        "right": 1548,
+        "bottom": 915,
+        "left": 1298
+      },
+      "tools": {
+        "x": 1520,
+        "y": 100,
+        "width": 40,
+        "height": 344,
+        "top": 100,
+        "right": 1560,
+        "bottom": 444,
+        "left": 1520
+      },
+      "timeline": {
+        "x": 24,
+        "y": 948,
+        "width": 1872,
+        "height": 112,
+        "top": 948,
+        "right": 1896,
+        "bottom": 1060,
+        "left": 24
+      },
+      "drawer": {
+        "x": 1560,
+        "y": 88,
+        "width": 336,
+        "height": 840,
+        "top": 88,
+        "right": 1896,
+        "bottom": 928,
+        "left": 1560
+      },
+      "analysis": null,
+      "legend": {
+        "x": 336,
+        "y": 803,
+        "width": 266.75,
+        "height": 91,
+        "top": 803,
+        "right": 602.75,
+        "bottom": 894,
+        "left": 336
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1920,
+        "height": 1016,
+        "top": 64,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "card": {
+        "x": 1314,
+        "y": 741,
+        "width": 250,
+        "height": 174,
+        "top": 741,
+        "right": 1564,
+        "bottom": 915,
+        "left": 1314
+      },
+      "tools": {
+        "x": 1520,
+        "y": 100,
+        "width": 40,
+        "height": 344,
+        "top": 100,
+        "right": 1560,
+        "bottom": 444,
+        "left": 1520
+      },
+      "timeline": {
+        "x": 24,
+        "y": 948,
+        "width": 1872,
+        "height": 112,
+        "top": 948,
+        "right": 1896,
+        "bottom": 1060,
+        "left": 24
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1576,
+        "y": 88,
+        "width": 320,
+        "height": 840,
+        "top": 88,
+        "right": 1896,
+        "bottom": 928,
+        "left": 1576
+      },
+      "legend": {
+        "x": 336,
+        "y": 803,
+        "width": 266.75,
+        "height": 91,
+        "top": 803,
+        "right": 602.75,
+        "bottom": 894,
+        "left": 336
+      },
+      "control": {
+        "x": 1252,
+        "y": 88,
+        "width": 258,
+        "height": 266,
+        "top": 88,
+        "right": 1510,
+        "bottom": 354,
+        "left": 1252
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1920,
+        "height": 1016,
+        "top": 64,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 858,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1108,
+        "bottom": 747,
+        "left": 858
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 842,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1092,
+        "bottom": 747,
+        "left": 842
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": {
+        "x": 1104,
+        "y": 80,
+        "width": 320,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1104
+      },
+      "analysis": null,
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 858,
+        "y": 573,
+        "width": 250,
+        "height": 174,
+        "top": 573,
+        "right": 1108,
+        "bottom": 747,
+        "left": 858
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 344,
+        "top": 90,
+        "right": 1104,
+        "bottom": 434,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 1120,
+        "y": 80,
+        "width": 304,
+        "height": 680,
+        "top": 80,
+        "right": 1424,
+        "bottom": 760,
+        "left": 1120
+      },
+      "legend": {
+        "x": 304,
+        "y": 641,
+        "width": 266.75,
+        "height": 91,
+        "top": 641,
+        "right": 570.75,
+        "bottom": 732,
+        "left": 304
+      },
+      "control": {
+        "x": 796,
+        "y": 88,
+        "width": 258,
+        "height": 266,
+        "top": 88,
+        "right": 1054,
+        "bottom": 354,
+        "left": 796
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "card": {
+        "x": 1046,
+        "y": 441,
+        "width": 250,
+        "height": 174,
+        "top": 441,
+        "right": 1296,
+        "bottom": 615,
+        "left": 1046
+      },
+      "tools": {
+        "x": 1306,
+        "y": 146,
+        "width": 40,
+        "height": 344,
+        "top": 146,
+        "right": 1346,
+        "bottom": 490,
+        "left": 1306
+      },
+      "timeline": {
+        "x": 16,
+        "y": 648,
+        "width": 1334,
+        "height": 106,
+        "top": 648,
+        "right": 1350,
+        "bottom": 754,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "legend": {
+        "x": 292,
+        "y": 519,
+        "width": 266.75,
+        "height": 91,
+        "top": 519,
+        "right": 558.75,
+        "bottom": 610,
+        "left": 292
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1366,
+        "height": 704,
+        "top": 64,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "card": {
+        "x": 730,
+        "y": 441,
+        "width": 250,
+        "height": 174,
+        "top": 441,
+        "right": 980,
+        "bottom": 615,
+        "left": 730
+      },
+      "tools": {
+        "x": 990,
+        "y": 146,
+        "width": 40,
+        "height": 344,
+        "top": 146,
+        "right": 1030,
+        "bottom": 490,
+        "left": 990
+      },
+      "timeline": {
+        "x": 16,
+        "y": 648,
+        "width": 1334,
+        "height": 106,
+        "top": 648,
+        "right": 1350,
+        "bottom": 754,
+        "left": 16
+      },
+      "drawer": {
+        "x": 1046,
+        "y": 80,
+        "width": 304,
+        "height": 552,
+        "top": 80,
+        "right": 1350,
+        "bottom": 632,
+        "left": 1046
+      },
+      "analysis": null,
+      "legend": {
+        "x": 292,
+        "y": 519,
+        "width": 266.75,
+        "height": 91,
+        "top": 519,
+        "right": 558.75,
+        "bottom": 610,
+        "left": 292
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1366,
+        "height": 704,
+        "top": 64,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "card": {
+        "x": 1046,
+        "y": 441,
+        "width": 250,
+        "height": 174,
+        "top": 441,
+        "right": 1296,
+        "bottom": 615,
+        "left": 1046
+      },
+      "tools": {
+        "x": 1306,
+        "y": 146,
+        "width": 40,
+        "height": 344,
+        "top": 146,
+        "right": 1346,
+        "bottom": 490,
+        "left": 1306
+      },
+      "timeline": {
+        "x": 16,
+        "y": 648,
+        "width": 1334,
+        "height": 106,
+        "top": 648,
+        "right": 1350,
+        "bottom": 754,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "legend": {
+        "x": 292,
+        "y": 519,
+        "width": 266.75,
+        "height": 91,
+        "top": 519,
+        "right": 558.75,
+        "bottom": 610,
+        "left": 292
+      },
+      "control": {
+        "x": 1038,
+        "y": 128,
+        "width": 258,
+        "height": 266,
+        "top": 128,
+        "right": 1296,
+        "bottom": 394,
+        "left": 1038
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1366,
+        "height": 704,
+        "top": 64,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "card": {
+        "x": 1042,
+        "y": 441,
+        "width": 250,
+        "height": 174,
+        "top": 441,
+        "right": 1292,
+        "bottom": 615,
+        "left": 1042
+      },
+      "tools": {
+        "x": 1302,
+        "y": 146,
+        "width": 40,
+        "height": 344,
+        "top": 146,
+        "right": 1342,
+        "bottom": 490,
+        "left": 1302
+      },
+      "timeline": {
+        "x": 16,
+        "y": 648,
+        "width": 1334,
+        "height": 106,
+        "top": 648,
+        "right": 1350,
+        "bottom": 754,
+        "left": 16
+      },
+      "drawer": null,
+      "analysis": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "legend": {
+        "x": 32,
+        "y": 519,
+        "width": 266.75,
+        "height": 91,
+        "top": 519,
+        "right": 298.75,
+        "bottom": 610,
+        "left": 32
+      },
+      "control": null,
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1366,
+        "height": 704,
+        "top": 64,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      }
+    }
+  ],
+  "runtime": {
+    "url": "http://127.0.0.1:5180/workspace?dataset=demo_wuhan_v1",
+    "serviceWorkers": 0,
+    "caches": [],
+    "vite": true
+  },
+  "initial": {
+    "counts": {
+      "vehicles": {
+        "value": 2400,
+        "unit": "辆",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "segments": {
+        "value": 18000,
+        "unit": "段",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "passages": {
+        "value": 16564,
+        "unit": "模拟车次",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "meanSpeed": {
+        "value": 29.37878067114173,
+        "unit": "km/h",
+        "status": "ready",
+        "method_version": "synthetic-query-v1"
+      },
+      "energy": {
+        "electric": 1369,
+        "fuel": 906,
+        "unknown": 125
+      },
+      "operation": {
+        "Idle": 1436,
+        "Cruise": 10169,
+        "Accel": 3075,
+        "Decel": 2766,
+        "unknown": 554
+      },
+      "trend": [
+        1361,
+        1402,
+        1375,
+        1348,
+        1455,
+        1409,
+        1386,
+        1388,
+        1388,
+        1376,
+        1377,
+        1299
+      ]
+    },
+    "result": "1183.4134442737002",
+    "road": {
+      "query": "q-2",
+      "bucket": 1200,
+      "features": 1888,
+      "active": 1888,
+      "directedEdges": 452,
+      "maximum": 14,
+      "events": 16564,
+      "bucketSum": 8016
+    }
+  },
+  "cameraInitial": {
+    "center": [
+      114.29677584228602,
+      30.585070396318415
+    ],
+    "zoom": 13.300756932578976,
+    "pitch": 0,
+    "bearing": 0,
+    "padding": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "container": [
+      1440,
+      836
+    ]
+  },
+  "moving1": {
+    "diameter": 8,
+    "active": 433,
+    "total": 5078,
+    "time": 1355.583000000004,
+    "firstPosition": [
+      114.2869010653903,
+      30.59902155523846
+    ],
+    "billboard": true,
+    "mode": "aggregate"
+  },
+  "moving2": {
+    "diameter": 8,
+    "active": 433,
+    "total": 5078,
+    "time": 1363.835000000011,
+    "firstPosition": [
+      114.28666197952897,
+      30.59922562924803
+    ],
+    "billboard": true,
+    "mode": "aggregate"
+  },
+  "resultB": "1056.7584638444134",
+  "migration": {
+    "visualVersion": 3,
+    "representation": "aggregate",
+    "colorBy": "energy",
+    "visualPreset": "glow",
+    "glowPalette": "aurora",
+    "roadLightingMode": "manual",
+    "glowIntensity": 1,
+    "roadWidth": 1,
+    "particles": true,
+    "particleDiameterPx": 8,
+    "carbonVisible": true,
+    "carbonOpacity": 0.65,
+    "carbonCardPosition": null,
+    "weight": 5,
+    "trail": 5,
+    "opacity": 0.85,
+    "brightness": 1,
+    "buildingOpacity": 0.65,
+    "buildings": true,
+    "regions": false,
+    "energyColors": {
+      "electric": "#4FE0BB",
+      "fuel": "#F0B76A",
+      "unknown": "#95A4B8"
+    },
+    "modeColors": {
+      "Idle": "#95A4B8",
+      "Cruise": "#40DCEB",
+      "Accel": "#F0B76A",
+      "Decel": "#D898BB",
+      "unknown": "#728399"
+    }
+  }
+}

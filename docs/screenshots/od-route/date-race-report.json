@@ -1,0 +1,571 @@
+{
+  "startedAt": "2026-10-20T17:35:20.206Z",
+  "url": "http://127.0.0.1:5220",
+  "browser": "155.0.4283.62",
+  "method": "仅对真实安全OD Worker已经返回的onmessage排队延迟；原始消息数据不改写。测试故意保留取消前已排队的回调，以覆盖旧响应晚到。所有候选仍为固定合成测试OD，不访问真实候选明细。",
+  "checks": [
+    {
+      "name": "实际16 Worker响应延迟晚到，快速16→15最终只有最新15生效，旧finally不清除新状态",
+      "status": "passed"
+    },
+    {
+      "name": "取消保留上一快照且忽略晚到实际Worker回调，之后仍能重新选择16",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "cases": [
+    {
+      "name": "delayed-old-16-after-latest-15",
+      "before": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-3-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 6314.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 7503.200000000186
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 7503.799999999814
+          }
+        ]
+      },
+      "pending": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-16",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-3-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": true,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 6314.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 7503.200000000186
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 7850.200000000186
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 8943.799999999814
+          }
+        ]
+      },
+      "latest": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-4-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 6314.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 7503.200000000186
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 7850.200000000186
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 8943.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 8958.200000000186
+          }
+        ]
+      },
+      "afterLate": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-4-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 6314.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 7503.200000000186
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 7503.799999999814
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 7850.200000000186
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 8943.799999999814
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 8958.200000000186
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "afterTerminate": true,
+            "at": 11544.700000000186
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 11544.700000000186
+          }
+        ]
+      }
+    },
+    {
+      "name": "cancel-then-reselect",
+      "before": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-3-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 2220.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 4921
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 4928.899999999441
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 4929
+          }
+        ]
+      },
+      "cancelled": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-3-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 2220.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 4921
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 4928.899999999441
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 4929
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 5203.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 6287.199999999255
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 6317
+          }
+        ]
+      },
+      "afterLate": {
+        "date": "2025-01-15",
+        "inputDate": "2025-01-15",
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "queryId": "activate-3-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 2220.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 4921
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 4928.899999999441
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 4929
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 5203.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 6287.199999999255
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 6317
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "afterTerminate": true,
+            "at": 8887.5
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 8887.599999999627
+          }
+        ]
+      },
+      "reselected": {
+        "date": "2025-01-16",
+        "inputDate": "2025-01-16",
+        "origin": 1736956800000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-16:fixed-validation-v1",
+        "queryId": "activate-4-world",
+        "time": 28800,
+        "playing": false,
+        "status": "ready",
+        "metrics": {
+          "scope": "dataset_total",
+          "inputCandidates": 24,
+          "qualityPassed": 24,
+          "routedTrips": 24,
+          "roadPassages": 322,
+          "aggregateGroups": 54,
+          "suppressedGroups": 2
+        },
+        "loadingVisible": false,
+        "events": [
+          {
+            "phase": "request",
+            "date": "2025-01-15",
+            "at": 2220.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 0,
+            "at": 4921
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-15",
+            "dataDate": "2025-01-15",
+            "afterTerminate": false,
+            "at": 4928.899999999441
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-15",
+            "queued": 1,
+            "at": 4929
+          },
+          {
+            "phase": "request",
+            "date": "2025-01-16",
+            "at": 5203.5
+          },
+          {
+            "phase": "native_message_queued",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "ok": true,
+            "groupCount": 54,
+            "delayMs": 2600,
+            "at": 6287.199999999255
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 6317
+          },
+          {
+            "phase": "delivered",
+            "date": "2025-01-16",
+            "dataDate": "2025-01-16",
+            "afterTerminate": true,
+            "at": 8887.5
+          },
+          {
+            "phase": "terminate",
+            "date": "2025-01-16",
+            "queued": 1,
+            "at": 8887.599999999627
+          }
+        ]
+      }
+    }
+  ],
+  "finishedAt": "2026-10-20T17:35:42.574Z"
+}

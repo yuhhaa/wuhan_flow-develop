@@ -1,0 +1,1085 @@
+{
+  "browser": "155.0.4283.62",
+  "records": [
+    {
+      "label": "initial",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 0,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-2",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.2945,
+          "lat": 30.5865
+        },
+        "zoom": 15.8,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "calendar-picked-2026-10-19",
+      "input": "2026-10-19",
+      "disabled": false,
+      "pendingDate": "2026-10-19",
+      "status": "loading",
+      "error": "",
+      "requestId": 1,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-2",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "active-2026-10-19",
+      "input": "2026-10-19",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 1,
+      "activeDate": "2026-10-19",
+      "manifestDate": "2026-10-19",
+      "origin": 1792339200000,
+      "query": "q-4",
+      "datasetVersion": "daily-v1.0.0-2026-10-19-20261018-240-policy-demo-policy-v1-2026-10-19-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-19 · UTC+8"
+    },
+    {
+      "label": "calendar-picked-2026-10-24",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": "2026-10-24",
+      "status": "loading",
+      "error": "",
+      "requestId": 6,
+      "activeDate": "2026-10-19",
+      "manifestDate": "2026-10-19",
+      "origin": 1792339200000,
+      "query": "q-4",
+      "datasetVersion": "daily-v1.0.0-2026-10-19-20261018-240-policy-demo-policy-v1-2026-10-19-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-19 · UTC+8"
+    },
+    {
+      "label": "active-2026-10-24",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 6,
+      "activeDate": "2026-10-24",
+      "manifestDate": "2026-10-24",
+      "origin": 1792771200000,
+      "query": "q-6",
+      "datasetVersion": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-24 · UTC+8"
+    },
+    {
+      "label": "calendar-picked-2026-10-18",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": "2026-10-18",
+      "status": "loading",
+      "error": "",
+      "requestId": 12,
+      "activeDate": "2026-10-24",
+      "manifestDate": "2026-10-24",
+      "origin": 1792771200000,
+      "query": "q-6",
+      "datasetVersion": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-24 · UTC+8"
+    },
+    {
+      "label": "active-2026-10-18",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 12,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-8",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "calendar-picked-2026-10-19",
+      "input": "2026-10-19",
+      "disabled": false,
+      "pendingDate": "2026-10-19",
+      "status": "loading",
+      "error": "",
+      "requestId": 13,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-8",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "active-2026-10-19",
+      "input": "2026-10-19",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 13,
+      "activeDate": "2026-10-19",
+      "manifestDate": "2026-10-19",
+      "origin": 1792339200000,
+      "query": "q-10",
+      "datasetVersion": "daily-v1.0.0-2026-10-19-20261018-240-policy-demo-policy-v1-2026-10-19-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-19 · UTC+8"
+    },
+    {
+      "label": "calendar-picked-2026-10-18",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": "2026-10-18",
+      "status": "loading",
+      "error": "",
+      "requestId": 14,
+      "activeDate": "2026-10-19",
+      "manifestDate": "2026-10-19",
+      "origin": 1792339200000,
+      "query": "q-10",
+      "datasetVersion": "daily-v1.0.0-2026-10-19-20261018-240-policy-demo-policy-v1-2026-10-19-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-19 · UTC+8"
+    },
+    {
+      "label": "active-2026-10-18",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 14,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-12",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "rapid-2026-10-19",
+      "input": "2026-10-19",
+      "disabled": false,
+      "pendingDate": "2026-10-19",
+      "status": "loading",
+      "error": "",
+      "requestId": 15,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-12",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "rapid-2026-10-24",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": "2026-10-24",
+      "status": "loading",
+      "error": "",
+      "requestId": 16,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-12",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "rapid-2026-10-18",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": "2026-10-18",
+      "status": "loading",
+      "error": "",
+      "requestId": 17,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-12",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 28860,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "rapid-final",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 17,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-14",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "cancelled",
+      "input": "2026-10-18",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "cancelled",
+      "error": "日期加载已取消，保留上一有效日期",
+      "requestId": 19,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-14",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "simulated-failure",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": "2026-10-24",
+      "status": "failed",
+      "error": "行程生成失败",
+      "requestId": 20,
+      "activeDate": "2026-10-18",
+      "manifestDate": "2026-10-18",
+      "origin": 1792252800000,
+      "query": "q-14",
+      "datasetVersion": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-18 · UTC+8"
+    },
+    {
+      "label": "retry-completed",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 21,
+      "activeDate": "2026-10-24",
+      "manifestDate": "2026-10-24",
+      "origin": 1792771200000,
+      "query": "q-16",
+      "datasetVersion": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-24 · UTC+8"
+    },
+    {
+      "label": "refresh-restored",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 0,
+      "activeDate": "2026-10-24",
+      "manifestDate": "2026-10-24",
+      "origin": 1792771200000,
+      "query": "q-2",
+      "datasetVersion": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.2945,
+          "lat": 30.5865
+        },
+        "zoom": 15.8,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-24 · UTC+8"
+    },
+    {
+      "label": "navigation-restored",
+      "input": "2026-10-24",
+      "disabled": false,
+      "pendingDate": null,
+      "status": "idle",
+      "error": "",
+      "requestId": 0,
+      "activeDate": "2026-10-24",
+      "manifestDate": "2026-10-24",
+      "origin": 1792771200000,
+      "query": "q-2",
+      "datasetVersion": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "filter": {
+        "regions": [],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "time": 0,
+        "playing": false,
+        "start": 0,
+        "end": 86400
+      },
+      "camera": {
+        "center": {
+          "lng": 114.32773712268317,
+          "lat": 30.568799648866076
+        },
+        "zoom": 10,
+        "pitch": 0,
+        "bearing": 0
+      },
+      "timeline": "2026-10-24 · UTC+8"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "browser": "155.0.4283.62",
+  "checks": [
+    "启动默认240辆全天模拟",
+    "八个全天关键时刻均有可恢复实际状态",
+    "缩放聚合/混合/代表轨迹与业务统计隔离",
+    "显示比例/着色/建筑开关/透明度驱动真实图层",
+    "道路独立、碳卡隐藏恢复",
+    "播放暂停倍速与冻结",
+    "对比筛选真重算、页面往返保留相机",
+    "无覆盖不沿用旧粒子、不作为零",
+    "1920/1440/1366窗口操作与截图",
+    "样式重载后自定义图层恢复",
+    "排放真实复算、缺NOx因子阻断",
+    "非法参数、48/384规模、重复复现、历史与取消",
+    "CSV导入映射校验预览启用到地图40辆",
+    "失败导入保留原数据",
+    "可从导入数据回退到全天合成数据",
+    "直接访问与刷新/scenarios基本操作"
+  ],
+  "errors": [],
+  "scales": [
+    {
+      "zoom": 12,
+      "heads": 68,
+      "represented": 192,
+      "mode": "高空聚合"
+    },
+    {
+      "zoom": 15.1,
+      "heads": 105,
+      "represented": 83,
+      "mode": "片区混合"
+    },
+    {
+      "zoom": 17,
+      "heads": 28,
+      "represented": 29,
+      "mode": "街区代表轨迹"
+    }
+  ],
+  "times": [
+    {
+      "time": 0,
+      "states": {
+        "pending": 240
+      }
+    },
+    {
+      "time": 19800,
+      "states": {
+        "idle-recycle": 161,
+        "pending": 33,
+        "moving": 7,
+        "arrived": 31,
+        "returning": 8
+      }
+    },
+    {
+      "time": 28800,
+      "states": {
+        "idle-recycle": 162,
+        "arrived": 52,
+        "pending": 10,
+        "returning": 10,
+        "moving": 6
+      }
+    },
+    {
+      "time": 32400,
+      "states": {
+        "idle-recycle": 165,
+        "returning": 16,
+        "arrived": 50,
+        "pending": 6,
+        "moving": 3
+      }
+    },
+    {
+      "time": 43200,
+      "states": {
+        "arrived": 37,
+        "idle-recycle": 192,
+        "returning": 3,
+        "pending": 6,
+        "moving": 2
+      }
+    },
+    {
+      "time": 57600,
+      "states": {
+        "idle-recycle": 184,
+        "arrived": 37,
+        "returning": 13,
+        "pending": 6
+      }
+    },
+    {
+      "time": 72000,
+      "states": {
+        "arrived": 47,
+        "idle-recycle": 185,
+        "returning": 4,
+        "moving": 4
+      }
+    },
+    {
+      "time": 84600,
+      "states": {
+        "arrived": 34,
+        "idle-recycle": 199,
+        "returning": 6,
+        "moving": 1
+      }
+    }
+  ],
+  "performance": [
+    {
+      "operation": "initial daily 240 load",
+      "ms": 24894
+    },
+    {
+      "operation": "fleet48",
+      "ms": 5028
+    },
+    {
+      "operation": "fleet384",
+      "ms": 28401
+    },
+    {
+      "operation": "384 fleet 90 RAF intervals",
+      "frames": 90,
+      "meanMs": 8.203333333333203,
+      "maxMs": 8.700000000011642
+    }
+  ],
+  "startedAt": "2026-10-18T14:04:37.950Z",
+  "compare": "指标 / 单位\t基准情景\t政策情景\t政策 − 基准\n行程总数 趟\t6,330\t6,330\t0\n可完成行程 趟\t5,766\t4,599\t-1,167\n不可行行程 趟\t564\t1,731\t1,167\n道路行驶距离 km\t7,164.63\t5,530.49\t-1,634.15\n行驶时间 车·h\t355.16\t266.61\t-88.55\n政策等待 车·h\t0\t189.5\t189.5\n道路边通过事件 次\t155,456\t116,440\t-39,016\n运营能源 CO₂ 演示估算 kg\t2,174.1\t1,684.88\t-489.22",
+  "environment": "基准 2174.104 kg CO₂\n\n政策 1684.882 kg CO₂\n\n减排（基准 − 政策） 489.223 kg；变化率 22.50%",
+  "finishedAt": "2026-10-18T14:07:37.424Z"
+}

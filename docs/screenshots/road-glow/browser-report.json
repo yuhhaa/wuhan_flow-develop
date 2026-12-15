@@ -1,0 +1,260 @@
+{
+  "browser": "153.0.4234.48",
+  "date": "2026-09-26T08:26:39.547Z",
+  "checks": [
+    "默认辉光、短尾与合成结果；地图/成果同 query_id",
+    "不同播放时刻像素变化；暂停像素冻结；结果合计与相机不变",
+    "拖动按桶刷新、回退可复现；缩放不改固定色阶/总数",
+    "关闭粒子仍有完整道路；同桶播放不每帧改变辉光",
+    "三配色/分析预设/比例/大小/透明参数不改总量；卡片收起恢复与口径有效",
+    "实际播放 12 秒并采样帧间隔/堆内存、查询几何耗时与绘制规模",
+    "三种分辨率、演示布局和设置抽屉；卡片与工具/时间轴不重叠",
+    "区域/能源/车型/模式筛选统一查询；覆盖外清空辉光、粒子和成果",
+    "60倍速与循环重取时间桶，合计不累加",
+    "下载导入启用 B，道路/时间/统计/演示成果随 Provider 一起切换",
+    "四项导航及 /scenarios 原两个 Tab/刷新保留；返回单地图、播放监听无增长",
+    "原在线底图失败时明确降级，本地道路辉光仍可用"
+  ],
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "card": {
+        "x": 1232,
+        "y": 90,
+        "width": 280,
+        "height": 271.890625,
+        "top": 90,
+        "right": 1512,
+        "bottom": 361.890625,
+        "left": 1232
+      },
+      "tools": {
+        "x": 1520,
+        "y": 100,
+        "width": 40,
+        "height": 230,
+        "top": 100,
+        "right": 1560,
+        "bottom": 330,
+        "left": 1520
+      },
+      "timeline": {
+        "x": 24,
+        "y": 948,
+        "width": 1872,
+        "height": 112,
+        "top": 948,
+        "right": 1896,
+        "bottom": 1060,
+        "left": 24
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1920,
+        "height": 1016,
+        "top": 64,
+        "right": 1920,
+        "bottom": 1080,
+        "left": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "card": {
+        "x": 768,
+        "y": 90,
+        "width": 280,
+        "height": 271.890625,
+        "top": 90,
+        "right": 1048,
+        "bottom": 361.890625,
+        "left": 768
+      },
+      "tools": {
+        "x": 1064,
+        "y": 90,
+        "width": 40,
+        "height": 230,
+        "top": 90,
+        "right": 1104,
+        "bottom": 320,
+        "left": 1064
+      },
+      "timeline": {
+        "x": 16,
+        "y": 780,
+        "width": 1408,
+        "height": 106,
+        "top": 780,
+        "right": 1424,
+        "bottom": 886,
+        "left": 16
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1440,
+        "height": 836,
+        "top": 64,
+        "right": 1440,
+        "bottom": 900,
+        "left": 0
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "card": {
+        "x": 1006,
+        "y": 90,
+        "width": 280,
+        "height": 271.890625,
+        "top": 90,
+        "right": 1286,
+        "bottom": 361.890625,
+        "left": 1006
+      },
+      "tools": {
+        "x": 1306,
+        "y": 146,
+        "width": 40,
+        "height": 230,
+        "top": 146,
+        "right": 1346,
+        "bottom": 376,
+        "left": 1306
+      },
+      "timeline": {
+        "x": 16,
+        "y": 648,
+        "width": 1334,
+        "height": 106,
+        "top": 648,
+        "right": 1350,
+        "bottom": 754,
+        "left": 16
+      },
+      "map": {
+        "x": 0,
+        "y": 64,
+        "width": 1366,
+        "height": 704,
+        "top": 64,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      }
+    }
+  ],
+  "video": {
+    "renderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "heapBefore": 146963254,
+    "heapAfter": 165906228,
+    "frames": 1439,
+    "meanMs": 8.336622654625407,
+    "p95Ms": 8.5,
+    "bytes": 2269822
+  },
+  "overviewCamera": {
+    "center": [
+      114.29677584228602,
+      30.585070396318415
+    ],
+    "zoom": 13.300756932578976,
+    "pitch": 0,
+    "bearing": 0,
+    "padding": {
+      "top": 0,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    },
+    "container": [
+      1440,
+      836
+    ]
+  },
+  "detailCamera": {
+    "center": [
+      114.29538224999999,
+      30.58842750000001
+    ],
+    "zoom": 15.9,
+    "pitch": 51.99999999999999,
+    "bearing": -25,
+    "padding": {
+      "top": 32,
+      "bottom": 144,
+      "left": 304,
+      "right": 344
+    },
+    "container": [
+      1440,
+      836
+    ]
+  },
+  "roadA": {
+    "query": "q-2",
+    "bucket": 1200,
+    "features": 1888,
+    "active": 1888,
+    "directedEdges": 452,
+    "maximum": 14,
+    "events": 16564,
+    "bucketSum": 8016
+  },
+  "resultAkg": "1183.4134442737002",
+  "time1": "08:22:37",
+  "time2": "08:22:48",
+  "performance": {
+    "buildMs": 158.19999998807907,
+    "geometryFeatures": 1888,
+    "networkWays": 270,
+    "vertices": 3776,
+    "allParticles": 5078,
+    "activeParticles": 433,
+    "activeParticleVertices": 3200,
+    "clockListeners": 3,
+    "camera": {
+      "center": [
+        114.2953822500001,
+        30.58842750000001
+      ],
+      "zoom": 15.9,
+      "pitch": 51.99999999999999,
+      "bearing": -25,
+      "padding": {
+        "top": 32,
+        "bottom": 144,
+        "left": 304,
+        "right": 344
+      },
+      "container": [
+        1440,
+        836
+      ]
+    },
+    "hardwareConcurrency": 16,
+    "deviceMemory": 32,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.0.0 Safari/537.36 Edg/153.0.0.0",
+    "firstPosition": [
+      114.28706282209943,
+      30.598883486261798
+    ]
+  },
+  "roadB": {
+    "query": "q-16",
+    "bucket": 600,
+    "features": 1888,
+    "active": 1888,
+    "directedEdges": 452,
+    "maximum": 12,
+    "events": 6646,
+    "bucketSum": 6781
+  },
+  "resultBkg": "1056.7584638444134"
+}

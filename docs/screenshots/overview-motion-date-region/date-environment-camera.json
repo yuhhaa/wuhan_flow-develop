@@ -1,0 +1,425 @@
+{
+  "browser": "155.0.4283.62",
+  "records": [
+    {
+      "label": "environment-calculated-18",
+      "date": "2026-10-18",
+      "manifest": {
+        "dataset_id": "demo_wuhan_daily_v1",
+        "name": "车流演示 · 240 辆",
+        "source_kind": "synthetic",
+        "data_version": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+        "release_profile": "public_demo",
+        "time_origin_ms": 1792252800000,
+        "timezone": "Asia/Shanghai",
+        "coverage": {
+          "start": 0,
+          "end": 86400
+        },
+        "geometry_method": "OSM node-ID directed routes; independent outbound and inbound",
+        "time_method": "seeded distance-time speed envelope, replay seconds",
+        "warnings": [
+          "车流演示；停留点不代表停车场或仓库",
+          "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+          "停留不增加怠速排放；运行距离按演示参数配对估算"
+        ],
+        "capabilities": {
+          "replay": {
+            "status": "ready"
+          },
+          "aggregation": {
+            "status": "ready"
+          },
+          "real_source": {
+            "status": "blocked",
+            "reason": "无受信发布服务及坐标/质量/属性/授权核验"
+          },
+          "environment": {
+            "status": "blocked",
+            "reason": "缺因子、模型、适用车辆核验"
+          }
+        },
+        "evidence": [
+          "合成数据",
+          "地理素材已取得；研究区域待核验"
+        ]
+      },
+      "dataset": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "query": "q-3",
+      "filter": {
+        "regions": [
+          "LT-01"
+        ],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "start": 0,
+        "end": 86400,
+        "time": 0
+      },
+      "camera": null,
+      "environment": "基准 1027.412 kg CO₂政策 538.190 kg CO₂减排（基准 − 政策） 489.223 kg；变化率 47.62%",
+      "body": "析\n数据配置\n环境与情景\n演示数据\n数据说明\nMODELS & SCENARIOS\n环境分析与交通情景\n\n本地可复现合成交通模拟与演示排放估算。外部扩散、健康模型尚未接入。\n\n合成模拟数据，不代表真实交通观测\n环境分析\n交通情景\n模拟日期\n改日期后需运行交通情景；当前数据：2026-10-18\n分析区域\n当前数据覆盖范围\n三阳路合围区域\n东湖合围区域\n澳门路合围区域\n二环线内区域\n珞狮路—东湖合围区域\n杨春湖路—团结大道区域\n临江大道—建设八路合围区域\n东西湖合围区域\n光谷三路—九峰一路合围区域\n江夏纸坊合围区域\n黄陂前川列名道路\n康居路—和居路—宜居路道路段\n桥梁隧道控制道路\n其他桥梁高架道路\n车辆类别\n全部车型\n轻型\n中型\n重型\n未知\n能源类别\n全部能源\n新能源\n燃油\n未知\n开始时刻（小时）\n结束时刻（小时，24 为次日00:00）\n\n当前数据集 demo_wuhan_daily_v1 · daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy · 查询 q-3 / ready。时段采用 Asia/Shanghai，结束不含。\n\n核算参数\n污染物\nCO₂ / kg\nNOx（缺因子）\nPM2.5（缺因子）\nCO₂e（缺 GWP 与气体清单）\n因子版本\ndemo-energy-co2-v2 · 演示参数\n经核验真实因子 · 未取得\n核算边界\n运营能源（燃油尾气 + 用电上游示意）\n仅尾气 · 缺对应版本\n生命周期 · 缺参数\n模型版本\n运行计算\nRESULT\n排放与环境结果\n\n基准 1027.412 kg CO₂\n\n政策 538.190 kg CO₂\n\n减排（基准 − 政策） 489.223 kg；变化率 47.62%\n\n可核算活动覆盖 1156.23 / 1688.77 km；未知能源/车型排除，未视作零排放。\n\nq-3 · daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy\ndemo-policy-v1-2026-10-18-7-19-occupancy · policy-2023-64-area-20261011-demo-groups\ndemo-energy-co2-v2 · daily-query-v1-clipped-activity\n2026-10-19T03:08:30.560Z\n方法与限制\n\n按查询内道路路径裁剪距离 × 示意 kg CO₂/km。燃油轻/中/重型：0.32 / 0.68 / 1.05；electric 类别按假设纯电用电上游：0.12 / 0.26 / 0.48。来源为工程演示参数，未校准，非官方因子。\n\n未读取数据库 EmissionFactors 表。结果为运营能源 CO₂，不含制造、停车怠速、非尾气、扩散和健康影响；不能称为空气污染浓度或实际政策成效。允许负减排；基准为零时变化率留空。"
+    },
+    {
+      "label": "before-date-change-camera",
+      "date": "2026-10-18",
+      "manifest": {
+        "dataset_id": "demo_wuhan_daily_v1",
+        "name": "车流演示 · 240 辆",
+        "source_kind": "synthetic",
+        "data_version": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+        "release_profile": "public_demo",
+        "time_origin_ms": 1792252800000,
+        "timezone": "Asia/Shanghai",
+        "coverage": {
+          "start": 0,
+          "end": 86400
+        },
+        "geometry_method": "OSM node-ID directed routes; independent outbound and inbound",
+        "time_method": "seeded distance-time speed envelope, replay seconds",
+        "warnings": [
+          "车流演示；停留点不代表停车场或仓库",
+          "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+          "停留不增加怠速排放；运行距离按演示参数配对估算"
+        ],
+        "capabilities": {
+          "replay": {
+            "status": "ready"
+          },
+          "aggregation": {
+            "status": "ready"
+          },
+          "real_source": {
+            "status": "blocked",
+            "reason": "无受信发布服务及坐标/质量/属性/授权核验"
+          },
+          "environment": {
+            "status": "blocked",
+            "reason": "缺因子、模型、适用车辆核验"
+          }
+        },
+        "evidence": [
+          "合成数据",
+          "地理素材已取得；研究区域待核验"
+        ]
+      },
+      "dataset": "daily-v1.0.0-2026-10-18-20261018-240-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+      "query": "q-3",
+      "filter": {
+        "regions": [
+          "LT-01"
+        ],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "start": 0,
+        "end": 86400,
+        "time": 0
+      },
+      "camera": {
+        "center": [
+          114.298,
+          30.6
+        ],
+        "zoom": 13.6,
+        "bearing": 24,
+        "pitch": 46
+      },
+      "card": "碳减排效益演示估算所选时段合计 · CO₂减排量489.2kg CO₂减少 47.6%三阳路合围区域2026/10/18 00:00–24:00演示估算 · 非实际政策成效口径"
+    },
+    {
+      "label": "changed-date-card-24",
+      "date": "2026-10-24",
+      "manifest": {
+        "dataset_id": "demo_wuhan_daily_v1",
+        "name": "车流演示 · 240 辆",
+        "source_kind": "synthetic",
+        "data_version": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+        "release_profile": "public_demo",
+        "time_origin_ms": 1792771200000,
+        "timezone": "Asia/Shanghai",
+        "coverage": {
+          "start": 0,
+          "end": 86400
+        },
+        "geometry_method": "OSM node-ID directed routes; independent outbound and inbound",
+        "time_method": "seeded distance-time speed envelope, replay seconds",
+        "warnings": [
+          "车流演示；停留点不代表停车场或仓库",
+          "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+          "停留不增加怠速排放；运行距离按演示参数配对估算"
+        ],
+        "capabilities": {
+          "replay": {
+            "status": "ready"
+          },
+          "aggregation": {
+            "status": "ready"
+          },
+          "real_source": {
+            "status": "blocked",
+            "reason": "无受信发布服务及坐标/质量/属性/授权核验"
+          },
+          "environment": {
+            "status": "blocked",
+            "reason": "缺因子、模型、适用车辆核验"
+          }
+        },
+        "evidence": [
+          "合成数据",
+          "地理素材已取得；研究区域待核验"
+        ]
+      },
+      "dataset": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "query": "q-5",
+      "filter": {
+        "regions": [
+          "LT-01"
+        ],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "start": 0,
+        "end": 86400,
+        "time": 0
+      },
+      "camera": {
+        "center": [
+          114.298,
+          30.6
+        ],
+        "zoom": 13.6,
+        "bearing": 24,
+        "pitch": 46
+      },
+      "card": "碳减排效益演示估算所选时段合计 · CO₂减排量489.2kg CO₂减少 47.6%三阳路合围区域2026/10/24 00:00–24:00演示估算 · 非实际政策成效口径"
+    },
+    {
+      "label": "old-environment-result-invalid-for-24",
+      "date": "2026-10-24",
+      "manifest": {
+        "dataset_id": "demo_wuhan_daily_v1",
+        "name": "车流演示 · 240 辆",
+        "source_kind": "synthetic",
+        "data_version": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+        "release_profile": "public_demo",
+        "time_origin_ms": 1792771200000,
+        "timezone": "Asia/Shanghai",
+        "coverage": {
+          "start": 0,
+          "end": 86400
+        },
+        "geometry_method": "OSM node-ID directed routes; independent outbound and inbound",
+        "time_method": "seeded distance-time speed envelope, replay seconds",
+        "warnings": [
+          "车流演示；停留点不代表停车场或仓库",
+          "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+          "停留不增加怠速排放；运行距离按演示参数配对估算"
+        ],
+        "capabilities": {
+          "replay": {
+            "status": "ready"
+          },
+          "aggregation": {
+            "status": "ready"
+          },
+          "real_source": {
+            "status": "blocked",
+            "reason": "无受信发布服务及坐标/质量/属性/授权核验"
+          },
+          "environment": {
+            "status": "blocked",
+            "reason": "缺因子、模型、适用车辆核验"
+          }
+        },
+        "evidence": [
+          "合成数据",
+          "地理素材已取得；研究区域待核验"
+        ]
+      },
+      "dataset": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "query": "q-5",
+      "filter": {
+        "regions": [
+          "LT-01"
+        ],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "start": 0,
+        "end": 86400,
+        "time": 0
+      },
+      "camera": null,
+      "body": "WUHAN FLOW\n武汉低排放区车流可视化平台\n地图工作台\n对比分析\n数据配置\n环境与情景\n演示数据\n数据说明\nMODELS & SCENARIOS\n环境分析与交通情景\n\n本地可复现合成交通模拟与演示排放估算。外部扩散、健康模型尚未接入。\n\n合成模拟数据，不代表真实交通观测\n环境分析\n交通情景\n模拟日期\n改日期后需运行交通情景；当前数据：2026-10-24\n分析区域\n当前数据覆盖范围\n三阳路合围区域\n东湖合围区域\n澳门路合围区域\n二环线内区域\n珞狮路—东湖合围区域\n杨春湖路—团结大道区域\n临江大道—建设八路合围区域\n东西湖合围区域\n光谷三路—九峰一路合围区域\n江夏纸坊合围区域\n黄陂前川列名道路\n康居路—和居路—宜居路道路段\n桥梁隧道控制道路\n其他桥梁高架道路\n车辆类别\n全部车型\n轻型\n中型\n重型\n未知\n能源类别\n全部能源\n新能源\n燃油\n未知\n开始时刻（小时）\n结束时刻（小时，24 为次日00:00）\n\n当前数据集 demo_wuhan_daily_v1 · daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy · 查询 q-5 / ready。时段采用 Asia/Shanghai，结束不含。\n\n核算参数\n污染物\nCO₂ / kg\nNOx（缺因子）\nPM2.5（缺因子）\nCO₂e（缺 GWP 与气体清单）\n因子版本\ndemo-energy-co2-v2 · 演示参数\n经核验真实因子 · 未取得\n核算边界\n运营能源（燃油尾气 + 用电上游示意）\n仅尾气 · 缺对应版本\n生命周期 · 缺参数\n模型版本\n运行计算\nRESULT\n排放与环境结果\n—\n输入已变化，请重新计算\n方法与限制\n\n按查询内道路路径裁剪距离 × 示意 kg CO₂/km。燃油轻/中/重型：0.32 / 0.68 / 1.05；electric 类别按假设纯电用电上游：0.12 / 0.26 / 0.48。来源为工程演示参数，未校准，非官方因子。\n\n未读取数据库 EmissionFactors 表。结果为运营能源 CO₂，不含制造、停车怠速、非尾气、扩散和健康影响；不能称为空气污染浓度或实际政策成效。允许负减排；基准为零时变化率留空。"
+    },
+    {
+      "label": "same-session-camera-return",
+      "date": "2026-10-24",
+      "manifest": {
+        "dataset_id": "demo_wuhan_daily_v1",
+        "name": "车流演示 · 240 辆",
+        "source_kind": "synthetic",
+        "data_version": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+        "release_profile": "public_demo",
+        "time_origin_ms": 1792771200000,
+        "timezone": "Asia/Shanghai",
+        "coverage": {
+          "start": 0,
+          "end": 86400
+        },
+        "geometry_method": "OSM node-ID directed routes; independent outbound and inbound",
+        "time_method": "seeded distance-time speed envelope, replay seconds",
+        "warnings": [
+          "车流演示；停留点不代表停车场或仓库",
+          "仅遵守已加载 OSM 方向及限制；原始片区未提供转向限制关系，非道路通行许可",
+          "停留不增加怠速排放；运行距离按演示参数配对估算"
+        ],
+        "capabilities": {
+          "replay": {
+            "status": "ready"
+          },
+          "aggregation": {
+            "status": "ready"
+          },
+          "real_source": {
+            "status": "blocked",
+            "reason": "无受信发布服务及坐标/质量/属性/授权核验"
+          },
+          "environment": {
+            "status": "blocked",
+            "reason": "缺因子、模型、适用车辆核验"
+          }
+        },
+        "evidence": [
+          "合成数据",
+          "地理素材已取得；研究区域待核验"
+        ]
+      },
+      "dataset": "daily-v1.0.0-2026-10-24-20261018-240-policy-demo-policy-v1-2026-10-24-7-19-occupancy",
+      "query": "q-5",
+      "filter": {
+        "regions": [
+          "LT-01"
+        ],
+        "start": 0,
+        "end": 86400,
+        "energies": [
+          "electric",
+          "fuel",
+          "unknown"
+        ],
+        "classes": [
+          "light",
+          "medium",
+          "heavy",
+          "unknown"
+        ],
+        "operations": [
+          "Idle",
+          "Cruise",
+          "Accel",
+          "Decel",
+          "unknown"
+        ]
+      },
+      "focusVersion": 1,
+      "clock": {
+        "start": 0,
+        "end": 86400,
+        "time": 0
+      },
+      "camera": {
+        "center": [
+          114.298,
+          30.6
+        ],
+        "zoom": 13.6,
+        "bearing": 24,
+        "pitch": 46
+      },
+      "card": "碳减排效益演示估算所选时段合计 · CO₂减排量489.2kg CO₂减少 47.6%三阳路合围区域2026/10/24 00:00–24:00演示估算 · 非实际政策成效口径"
+    }
+  ]
+}

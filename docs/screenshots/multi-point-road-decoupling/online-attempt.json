@@ -1,0 +1,53 @@
+{
+  "browser": "154.0.4258.37",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "checks": [],
+  "matrix": [],
+  "lifecycle": [],
+  "errors": [],
+  "network": [
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6696/3363.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6695/3364.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6698/3364.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6695/3363.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6695/3365.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6698/3363.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260913_164504_pt/13/6698/3365.pbf",
+      "failure": {
+        "errorText": "net::ERR_ABORTED"
+      }
+    }
+  ],
+  "failure": "Error: expect(locator).toContainText(expected) failed\n\nLocator: locator('.map-status')\nExpected substring: \"在线地理底图\"\nReceived string:    \"简化降级 · 在线底图不可用 道路 / 建筑来源：OSM\"\nTimeout: 30000ms\n\nCall log:\n  - Expect \"toContainText\" locator('.map-status') with timeout 30000ms\n  - waiting for locator('.map-status')\n    14 × locator resolved to <div class=\"map-status\">…</div>\n       - unexpected value \"底图加载中 道路 / 建筑来源：OSM\"\n    49 × locator resolved to <div class=\"map-status\">…</div>\n       - unexpected value \"简化降级 · 在线底图不可用 道路 / 建筑来源：OSM\"\n\n    at captureRawStack (D:\\school\\前端2\\web\\node_modules\\playwright-core\\lib\\coreBundle.js:8588:17)\n    at callMatcherAsStep (D:\\school\\前端2\\web\\node_modules\\playwright\\lib\\matchers\\expect.js:13310:57)\n    at Object.toContainText (D:\\school\\前端2\\web\\node_modules\\playwright\\lib\\matchers\\expect.js:13302:23)\n    at D:\\school\\前端2\\web\\scripts\\multi-point-road-decoupling-check.mjs:48:45"
+}

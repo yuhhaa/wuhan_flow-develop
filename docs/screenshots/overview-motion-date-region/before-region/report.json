@@ -1,0 +1,49 @@
+{
+  "errors": [],
+  "selections": [
+    {
+      "selected": [
+        "LT-01"
+      ],
+      "query": "q-3",
+      "fill": 0.07,
+      "line": {
+        "color": "#a7adc3",
+        "width": 1.5,
+        "opacity": 0.75,
+        "dash": [
+          3,
+          2
+        ]
+      },
+      "fillOrder": 18,
+      "lineOrder": 19,
+      "buildingOrder": 25,
+      "reference": "none",
+      "zoom": 13.254640668030083,
+      "pitch": 0
+    },
+    {
+      "selected": [
+        "LT-02"
+      ],
+      "query": "q-4",
+      "fill": 0.07,
+      "line": {
+        "color": "#a7adc3",
+        "width": 1.5,
+        "opacity": 0.75,
+        "dash": [
+          3,
+          2
+        ]
+      },
+      "fillOrder": 18,
+      "lineOrder": 19,
+      "buildingOrder": 25,
+      "reference": "none",
+      "zoom": 12.837527978219793,
+      "pitch": 0
+    }
+  ]
+}

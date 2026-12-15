@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "runtime": {
+    "url": "http://127.0.0.1:5181/workspace?dataset=demo_wuhan_v1",
+    "serviceWorkers": 0,
+    "caches": [],
+    "assets": [
+      "http://127.0.0.1:5181/assets/index-BJoCB5ms.js"
+    ],
+    "hardwareConcurrency": 16
+  },
+  "buildSha256": "abea3a308f13614a3fa9bcd28fef894720277fc4503026704ccc8f8357e70421"
+}

@@ -1,0 +1,52 @@
+{
+  "startedAt": "2026-10-20T17:28:33.242Z",
+  "method": "Delay delivery of actual synthetic-validation Worker messages; no data/DOM/state replacement",
+  "checks": [
+    {
+      "name": "旧16日真实Worker消息延迟1200ms，最新15日已激活后不被覆盖",
+      "status": "passed",
+      "latest": {
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "query": "activate-4-world",
+        "date": "2025-01-15",
+        "input": "2025-01-15",
+        "status": "ready"
+      },
+      "after": {
+        "origin": 1736870400000,
+        "version": "candidate-node-route-v1:osm-acquired-city-network-20261019-v1:2025-01-15:fixed-validation-v1",
+        "query": "activate-4-world",
+        "date": "2025-01-15",
+        "input": "2025-01-15",
+        "status": "ready"
+      },
+      "messages": [
+        {
+          "event": "arrived",
+          "date": "2025-01-15",
+          "delay": 0
+        },
+        {
+          "event": "delivered",
+          "date": "2025-01-15",
+          "delay": 0
+        },
+        {
+          "event": "arrived",
+          "date": "2025-01-16",
+          "delay": 1200
+        },
+        {
+          "event": "delivered",
+          "date": "2025-01-16",
+          "delay": 1200
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "browser": "155.0.4283.62",
+  "failure": "page.waitForFunction: Timeout 120000ms exceeded.\n    at prepare (D:\\school\\前端2\\web\\scripts\\od-route-date-stress.mjs:34:13)\n    at async file:///D:/school/%E5%89%8D%E7%AB%AF2/web/scripts/od-route-date-stress.mjs:49:18",
+  "finishedAt": "2026-10-20T17:30:44.950Z"
+}
