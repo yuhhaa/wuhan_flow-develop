@@ -1,0 +1,87 @@
+{
+  "before": {
+    "before": 317,
+    "loading": 0,
+    "ready": 317,
+    "missingWhileLoading": 317,
+    "extraWhileLoading": 0,
+    "differentAtSameTimestamp": 0
+  },
+  "after": {
+    "before": 317,
+    "loading": 317,
+    "ready": 317,
+    "missingWhileLoading": 0,
+    "extraWhileLoading": 0,
+    "differentAtSameTimestamp": 0
+  },
+  "endurance": {
+    "edge": "158.0.4370.61",
+    "wallSeconds": 621.963,
+    "clockAdvanceFrameP95Ms": 12.600000001490116,
+    "hours": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "sampledFrames": 66570,
+    "fixedPositionObservations": 4936,
+    "emptySchedules": 0
+  },
+  "overviewSamples": {
+    "fleet": 2000,
+    "fixedIds": [
+      "SYN-DAY-0001",
+      "SYN-DAY-0002",
+      "SYN-DAY-0003",
+      "SYN-DAY-0004"
+    ],
+    "counts": {
+      "samples": 8508,
+      "missingSource": 0,
+      "visible": 606,
+      "incorrectPosition": 0,
+      "appeared/depot": 36,
+      "disappeared/depot": 37,
+      "appeared/viewport-budget": 1
+    }
+  },
+  "street": {
+    "id": "SYN-DAY-0006",
+    "samples": 41,
+    "hidden": 0,
+    "differentPosition": 0
+  },
+  "hourSteps": {
+    "comparisons": 138000,
+    "maxMetersAt60Hz": 0.2719998424028298
+  },
+  "segmentJoins": {
+    "joins": 778522,
+    "unexpectedGaps": 0,
+    "overlaps": 0,
+    "positionJumps": 0,
+    "maxJoinMeters": 0
+  }
+}

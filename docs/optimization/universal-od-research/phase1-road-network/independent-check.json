@@ -1,0 +1,16 @@
+{
+  "trackRequests": [
+    192,
+    192
+  ],
+  "scenarioRecords": 1152,
+  "odCount": 1188,
+  "uniqueSearchPoints": 1182,
+  "missingOrExtraIndexCandidates": 0,
+  "maxProjectionDiscrepancyMeters": 7.815970093361102e-14,
+  "sqliteQuickCheck": "ok",
+  "legacyWayEndpointsMatched": 1660,
+  "legacyWayEndpointsUnmatched": 68,
+  "matchedLegacyDirectionDifferences": 0,
+  "matchedLegacyStructureDifferences": 0
+}

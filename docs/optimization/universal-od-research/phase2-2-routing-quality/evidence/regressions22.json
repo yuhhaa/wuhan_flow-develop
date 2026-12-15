@@ -1,0 +1,64 @@
+{
+ "heldSegment": 553074,
+ "heldNode": 12247988121,
+ "qualifiedGatesRejected": 4,
+ "sameWayRelations": [
+  {
+   "way": 806253292,
+   "via": 7539468145,
+   "rule": "only_u_turn",
+   "registeredTransitions": 3,
+   "retained": 1
+  },
+  {
+   "way": 1127413753,
+   "via": 10307996548,
+   "rule": "no_u_turn",
+   "registeredTransitions": 2,
+   "retained": 2
+  },
+  {
+   "way": 1271063156,
+   "via": 6011919074,
+   "rule": "no_u_turn",
+   "registeredTransitions": 2,
+   "retained": 1
+  },
+  {
+   "way": 1271063163,
+   "via": 6011919075,
+   "rule": "no_u_turn",
+   "registeredTransitions": 3,
+   "retained": 2
+  },
+  {
+   "way": 1271063163,
+   "via": 6011919076,
+   "rule": "no_u_turn",
+   "registeredTransitions": 3,
+   "retained": 1
+  },
+  {
+   "way": 1362459799,
+   "via": 10538770426,
+   "rule": "no_u_turn",
+   "registeredTransitions": 3,
+   "retained": 2
+  },
+  {
+   "way": 1362460631,
+   "via": 10538770442,
+   "rule": "no_u_turn",
+   "registeredTransitions": 3,
+   "retained": 2
+  }
+ ],
+ "laterArrival": {
+  "path": [
+   4,
+   6
+  ],
+  "bound": 4.0,
+  "wait": 0
+ }
+}

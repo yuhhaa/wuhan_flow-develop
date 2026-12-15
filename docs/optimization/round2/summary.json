@@ -1,0 +1,93 @@
+{
+  "verified": {
+    "v2": 561,
+    "v3": 561,
+    "margins": 12,
+    "budgetTrials": 120
+  },
+  "distinctRoutes": 17,
+  "distinctEdges": 1606,
+  "perScenarioQuality": [
+    {
+      "same": 192
+    },
+    {
+      "same": 180,
+      "better": 3,
+      "bothUnsolved": 9
+    },
+    {
+      "same": 186,
+      "bothUnsolved": 6
+    }
+  ],
+  "taskQuality": {
+    "unchanged": 189,
+    "better": 3
+  },
+  "performance": {
+    "v2": {
+      "msP50": 4.97465000000102,
+      "msP95": 277.8307999999997,
+      "totalMs": 13777.51780000001,
+      "statuses": [
+        {
+          "feasible": 192
+        },
+        {
+          "feasible": 183,
+          "candidate_exhausted_unproven": 9
+        },
+        {
+          "feasible": 186,
+          "candidate_exhausted_unproven": 6
+        }
+      ],
+      "terminations": [
+        {
+          "notRun": 192
+        },
+        {
+          "notRun": 183,
+          "budget": 9
+        },
+        {
+          "notRun": 186,
+          "budget": 6
+        }
+      ]
+    },
+    "v3": {
+      "msP50": 11.816800000000512,
+      "msP95": 296.09419999999955,
+      "totalMs": 14419.659400000004,
+      "statuses": [
+        {
+          "feasible": 192
+        },
+        {
+          "feasible": 183,
+          "candidate_exhausted_unproven": 9
+        },
+        {
+          "feasible": 186,
+          "candidate_exhausted_unproven": 6
+        }
+      ],
+      "terminations": [
+        {
+          "notRun": 192
+        },
+        {
+          "budget": 168,
+          "complete": 24
+        },
+        {
+          "budget": 168,
+          "complete": 24
+        }
+      ]
+    }
+  },
+  "differingBudgetSolutions": []
+}

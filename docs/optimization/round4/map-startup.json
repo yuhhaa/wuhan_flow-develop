@@ -1,0 +1,17 @@
+{
+  "browser": "158.0.4370.61",
+  "startup": [
+    {
+      "kind": "cold",
+      "playableMs": 3229.4325999999996,
+      "statsObservedMs": 9975.700299999999
+    },
+    {
+      "kind": "repeat",
+      "playableMs": 9316.5971,
+      "statsObservedMs": 9306.564100000001
+    }
+  ],
+  "samples": [],
+  "switches": []
+}

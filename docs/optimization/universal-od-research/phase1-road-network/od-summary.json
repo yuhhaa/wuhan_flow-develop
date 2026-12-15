@@ -1,0 +1,23 @@
+{
+  "dirErrors": 0,
+  "layerErrors": 0,
+  "nodeRefErrors": 0,
+  "sourceComparisonCount": 80380,
+  "bothMappedMotor": 1188,
+  "bothStrictAvailable": 0,
+  "bothReferenceMatched": 1112,
+  "structuralPairExists": 1178,
+  "strictPairExists": 0,
+  "strictReferencePairExists": 0,
+  "rows": 1188,
+  "endpoints": 2376,
+  "motorStates": 1003475,
+  "strictStates": 2626,
+  "motorStrongComponents": 179339,
+  "strictStrongComponents": 2402,
+  "xinzhouOrigins": 80,
+  "xinzhouMotor": 80,
+  "xinzhouReference": 80,
+  "crossChecked": 36,
+  "crossPassed": 34
+}

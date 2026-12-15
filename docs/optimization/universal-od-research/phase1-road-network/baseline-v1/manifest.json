@@ -1,0 +1,23 @@
+{
+  "schema": "wuhan-double-baseline-v1",
+  "network": "osm-acquired-city-network-20261019-v1",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "node": "v24.16.0",
+  "platform": "win32",
+  "snapshotUTC": "2026-12-11T12:15:55.456Z",
+  "policy": "dailyRules(regions.features, defaultDailyInput), as in reliability-frozen.test.ts",
+  "speed": "estimatedRoadSpeed by highway, encoded in solver.cjs",
+  "cost": "per-request factors in request; exact implementation in frozen bundle",
+  "objective": "S0/S1 requested time or distance; S2 estimated kg; ties within 1e-9 prefer earlier arrival",
+  "budget": "explicit v3 <=48 arcs: 100000 transitions/1800ms, else 5000/120ms; depot offsets, wall clock termination and traversal order from bundle",
+  "files": {
+    "citywide-network.json.gz": "c1f102766da7c348eb16152aba48ee7967604e40308c035e7f237e01c2147795",
+    "citywide-roads.geojson.gz": "f9540a5e49a66bb6c073e7f53456cb8f561d8f38f392a1ffbf661cad30738486",
+    "regions.geojson.gz": "387d56050484638ad1ecba7d07c4abaaa098f43f248f4bceebba1bf635efd5fc",
+    "experiment.json.gz": "ab17ddd1a84a7dedeee809e3e5dd630c6ecbc00c3942c344f5b3056c67fd04cb",
+    "solver.cjs": "b5137ce56abffef7f4a78990f58395b270f4313e083a3917ecf6b38ff153906a",
+    "policy.json.gz": "ed7fede60d2061b01b89727956da786ec50a02c452598f68c8b94f9392f5a5a9",
+    "archive.json.gz": "37e6b5392a4a83614494e165019a7d82ce76a37b7e78421035aa25f56d355410",
+    "explicit-v3.json.gz": "66f493014c03db806d0d8fc447e1916bc809fcb8dba79c53fa16e979684f8563"
+  }
+}

@@ -1,0 +1,31 @@
+﻿id,method,prewindowStates,lower,meters,status,entry
+OD0073,independent exterior Dijkstra,0,49123.742623586346,49123.742623586346,verified_feasible,
+OD0074,independent exterior Dijkstra,0,48928.91393482122,48928.91393482122,verified_feasible,
+OD0159,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0160,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0287,fixed_destination_policy_conflict,,,,infeasible_in_scope,27117.19191943408
+OD0288,fixed_origin_policy_conflict,,,,infeasible_in_scope,25199.0
+OD0311,independent exterior Dijkstra,0,17297.53647394319,17297.536473943186,verified_feasible,
+OD0315,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0316,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0376,independent exterior Dijkstra,1,41834.56323398883,41834.56323398883,verified_feasible,
+OD0447,independent exterior Dijkstra,0,46212.87985396745,46212.87985396745,verified_feasible,
+OD0448,independent exterior Dijkstra,0,44178.32060850663,44178.320608506634,verified_feasible,
+OD0529,fixed_origin_policy_conflict,,,,infeasible_in_scope,25199.0
+OD0530,fixed_destination_policy_conflict,,,,infeasible_in_scope,26735.490266367324
+OD0577,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0578,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0579,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0580,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD0601,independent exterior Dijkstra,0,30463.426254849503,30463.426254849506,verified_feasible,
+OD0602,independent exterior Dijkstra,0,32303.38135706694,32303.38135706694,verified_feasible,
+OD0759,fixed_origin_policy_conflict,,,,infeasible_in_scope,68399.0
+OD0796,independent exterior Dijkstra,0,26255.5658418803,26255.565841880296,verified_feasible,
+OD1107,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD1127,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD1128,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD1151,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD1152,independent exterior Dijkstra,0,inf,,infeasible_in_scope,
+OD1154,time-dependent exact search,,16727.309481051096,16727.309481051096,verified_feasible,68403.12659849713
+OD1167,independent exterior Dijkstra,2,16780.50404941004,16780.50404941004,verified_feasible,
+OD1168,independent exterior Dijkstra,2,14564.440431795721,14564.440431795723,verified_feasible,

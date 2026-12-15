@@ -1,0 +1,138 @@
+{
+  "browser": "158.0.4370.61",
+  "startup": [
+    {
+      "kind": "cold",
+      "playableMs": 2851.6875,
+      "statsObservedMs": 7932.933999999999
+    },
+    {
+      "kind": "repeat",
+      "playableMs": 7250.100299999998,
+      "statsObservedMs": 7259.6325
+    }
+  ],
+  "samples": [
+    {
+      "elapsedMs": 0.0037999999985913746,
+      "heapMiB": 977.9192390441895,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:00:01"
+    },
+    {
+      "elapsedMs": 60005.5778,
+      "heapMiB": 1259.9043350219727,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:10:03"
+    },
+    {
+      "elapsedMs": 120003.23620000001,
+      "heapMiB": 701.4445648193359,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:20:02"
+    },
+    {
+      "elapsedMs": 180014.2335,
+      "heapMiB": 1161.3088455200195,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:30:03"
+    },
+    {
+      "elapsedMs": 240001.7843,
+      "heapMiB": 717.5040588378906,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:40:03"
+    },
+    {
+      "elapsedMs": 300014.916,
+      "heapMiB": 685.799991607666,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "00:50:03"
+    },
+    {
+      "elapsedMs": 360014.5792,
+      "heapMiB": 697.2027816772461,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:00:07"
+    },
+    {
+      "elapsedMs": 420005.9202,
+      "heapMiB": 733.7229423522949,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:10:03"
+    },
+    {
+      "elapsedMs": 480011.9459,
+      "heapMiB": 742.1327056884766,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:20:02"
+    },
+    {
+      "elapsedMs": 540012.5741999999,
+      "heapMiB": 752.5678215026855,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:30:03"
+    },
+    {
+      "elapsedMs": 600006.0203,
+      "heapMiB": 607.1011238098145,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:40:02"
+    }
+  ],
+  "switches": [
+    {
+      "page": "datasets",
+      "heapMiB": 546.1687126159668,
+      "workers": 1,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "heapMiB": 546.5935134887695,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:40:04"
+    },
+    {
+      "page": "datasets",
+      "heapMiB": 546.2802314758301,
+      "workers": 1,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "heapMiB": 547.3011665344238,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:40:04"
+    },
+    {
+      "page": "datasets",
+      "heapMiB": 546.8840713500977,
+      "workers": 1,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "heapMiB": 547.1222610473633,
+      "workers": 1,
+      "canvases": 2,
+      "clock": "01:40:04"
+    }
+  ]
+}

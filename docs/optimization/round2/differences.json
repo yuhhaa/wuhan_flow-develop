@@ -1,0 +1,8330 @@
+[
+  {
+    "task": "0/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "better",
+        "difference": {
+          "km": -0.4103804439685632,
+          "depart": 0,
+          "arrive": 188.51790360732412,
+          "drive": 188.51790360732412,
+          "wait": 0,
+          "usage": -0.08175306446663777,
+          "kg": -0.2166456208365899
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "better",
+        "difference": {
+          "km": -0.4103804439685632,
+          "depart": 0,
+          "arrive": 188.51790360732412,
+          "drive": 188.51790360732412,
+          "wait": 0,
+          "usage": -0.1401481105142377,
+          "kg": -0.3713924928627286
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "better",
+        "difference": {
+          "km": -0.4103804439685632,
+          "depart": 0,
+          "arrive": 188.51790360732412,
+          "drive": 188.51790360732412,
+          "wait": 0,
+          "usage": -0.19854315656183008,
+          "kg": -0.5261393648888486
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "0/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "1/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "2/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "bothUnsolved",
+        "difference": null
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "bothUnsolved",
+        "difference": null
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "3/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "4/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "5/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "6/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/light/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/medium/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/fuel/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/fuel/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/fuel/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/fuel/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/electric/24600",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/electric/32400",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/electric/67500",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "task": "7/heavy/electric/85800",
+    "v3MinusV2": [
+      {
+        "scenario": 0,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 1,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      },
+      {
+        "scenario": 2,
+        "quality": "same",
+        "difference": {
+          "km": 0.0,
+          "depart": 0,
+          "arrive": 0.0,
+          "drive": 0.0,
+          "wait": 0,
+          "usage": 0.0,
+          "kg": 0.0
+        }
+      }
+    ]
+  }
+]

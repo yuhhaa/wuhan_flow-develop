@@ -1,0 +1,173 @@
+{
+  "fixedRoadBoundaryShifts": [
+    {
+      "depart": 25177,
+      "enter": 25195.089211431085,
+      "leave": 25199.787982909853,
+      "accepted": true
+    },
+    {
+      "depart": 25178,
+      "enter": 25196.089211431085,
+      "leave": 25200.787982909853,
+      "accepted": false
+    },
+    {
+      "depart": 25181,
+      "enter": 25199.089211431085,
+      "leave": 25203.787982909853,
+      "accepted": false
+    },
+    {
+      "depart": 25182,
+      "enter": 25200.089211431085,
+      "leave": 25204.787982909853,
+      "accepted": false
+    },
+    {
+      "depart": 68381,
+      "enter": 68399.08921143108,
+      "leave": 68403.78798290985,
+      "accepted": false
+    },
+    {
+      "depart": 68382,
+      "enter": 68400.08921143108,
+      "leave": 68404.78798290985,
+      "accepted": true
+    }
+  ],
+  "archivedWitnesses": 44,
+  "negativeControls": 6,
+  "tamperedRejected": 4,
+  "marginChecks": [
+    {
+      "margin": 0,
+      "wait": 71,
+      "entry": 68399.08921143108,
+      "accepted": false
+    },
+    {
+      "margin": 0,
+      "wait": 72,
+      "entry": 68400.08921143108,
+      "accepted": true
+    },
+    {
+      "margin": 30,
+      "wait": 101,
+      "entry": 68429.08921143108,
+      "accepted": false
+    },
+    {
+      "margin": 30,
+      "wait": 102,
+      "entry": 68430.08921143108,
+      "accepted": true
+    },
+    {
+      "margin": 60,
+      "wait": 131,
+      "entry": 68459.08921143108,
+      "accepted": false
+    },
+    {
+      "margin": 60,
+      "wait": 132,
+      "entry": 68460.08921143108,
+      "accepted": true
+    }
+  ],
+  "oldBoundaryCases": 19,
+  "nativeExact": [
+    {
+      "diamonds": 3,
+      "enumerated": 8,
+      "scenario": "S0",
+      "meters": 79.99999999970896,
+      "exact": 80.0
+    },
+    {
+      "diamonds": 3,
+      "enumerated": 8,
+      "scenario": "S1",
+      "meters": 88.28427124717086,
+      "exact": 88.2842712474619
+    },
+    {
+      "diamonds": 3,
+      "enumerated": 8,
+      "scenario": "S2",
+      "meters": 88.28427124717086,
+      "exact": 88.2842712474619
+    },
+    {
+      "case": "shorter_verified_exterior",
+      "shorter": 88.28427124717086,
+      "longer": 104.85281374209467
+    },
+    {
+      "diamonds": 12,
+      "enumerated": 4096,
+      "scenario": "S0",
+      "meters": 259.9999999993597,
+      "exact": 260.0
+    },
+    {
+      "diamonds": 12,
+      "enumerated": 4096,
+      "scenario": "S1",
+      "meters": 268.2842712468216,
+      "exact": 268.2842712474619
+    },
+    {
+      "diamonds": 12,
+      "enumerated": 4096,
+      "scenario": "S2",
+      "meters": 268.2842712468216,
+      "exact": 268.2842712474619
+    }
+  ],
+  "holdout": [
+    {
+      "district": "黄陂区",
+      "sid": 676406,
+      "status": "evaluated",
+      "outcomes": {
+        "S0": "verified_feasible",
+        "S1": "verified_feasible",
+        "S2": "verified_feasible"
+      }
+    },
+    {
+      "district": "东西湖区",
+      "sid": 675894,
+      "status": "evaluated",
+      "outcomes": {
+        "S0": "verified_feasible",
+        "S1": "verified_feasible",
+        "S2": "verified_feasible"
+      }
+    },
+    {
+      "district": "汉南区",
+      "sid": 674949,
+      "status": "evaluated",
+      "outcomes": {
+        "S0": "verified_feasible",
+        "S1": "verified_feasible",
+        "S2": "verified_feasible"
+      }
+    },
+    {
+      "district": "青山区",
+      "sid": 668410,
+      "status": "evaluated",
+      "outcomes": {
+        "S0": "verified_feasible",
+        "S1": "verified_feasible",
+        "S2": "verified_feasible"
+      }
+    }
+  ]
+}

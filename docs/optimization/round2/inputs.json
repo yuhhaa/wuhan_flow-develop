@@ -1,0 +1,5020 @@
+{
+  "metadata": {
+    "network": "osm-acquired-city-network-20261019-v1",
+    "sourceSha256": "cb6958318bcc3ce17334f0ff8dee9cf4bbbdd1c7cb9ffcc3d81a3f5b4c8739a8",
+    "archiveSha256": "cf1326d5c2df8978501838ef1264a621b10965296209ebf4e697620f58640aea",
+    "assets": {
+      "citywide-network.json": "f5c2496a7fdcb7735299d5a735e1928eb2bc0cbc741f130e90b34242b5f093f6",
+      "citywide-roads.geojson": "1e9396a185415d925c80363e08f4805b4d410fc5a150f423fec7ddaa1831b493",
+      "regions.geojson": "56565108ccd09ecf105894bcf2ccdc61d636c6daca824a6a98499aefc2ada024"
+    },
+    "node": "v24.16.0",
+    "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+    "os": "10.0.26200",
+    "seed": null,
+    "largeLimits": {
+      "transitions": 5000,
+      "milliseconds": 120
+    },
+    "order": "alternating versions, separate graph/rule caches, serial tasks"
+  },
+  "versions": [
+    "event-label-v2",
+    "event-label-v3"
+  ],
+  "releaseMarginSeconds": 0,
+  "tasks": [
+    {
+      "task": "0/light/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/light/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/medium/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "0/heavy/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1230843748"
+      },
+      "input": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/fuel/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/fuel/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/fuel/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/fuel/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/electric/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/electric/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/electric/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/light/electric/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/fuel/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/fuel/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/fuel/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/fuel/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/electric/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/electric/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/electric/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/medium/electric/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/fuel/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/fuel/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/fuel/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/fuel/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/electric/24600",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/electric/32400",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/electric/67500",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "1/heavy/electric/85800",
+      "od": {
+        "origin": "1230843748",
+        "destination": "4739304773"
+      },
+      "input": {
+        "pair": 1,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/fuel/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/fuel/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/fuel/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/fuel/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/electric/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/electric/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/electric/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/light/electric/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/fuel/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/fuel/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/fuel/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/fuel/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/electric/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/electric/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/electric/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/medium/electric/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/fuel/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/fuel/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/fuel/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/fuel/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/electric/24600",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/electric/32400",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/electric/67500",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "2/heavy/electric/85800",
+      "od": {
+        "origin": "1589270156",
+        "destination": "1589270150"
+      },
+      "input": {
+        "pair": 2,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/light/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/medium/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/fuel/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/fuel/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/fuel/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/fuel/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/electric/24600",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/electric/32400",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/electric/67500",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "3/heavy/electric/85800",
+      "od": {
+        "origin": "4739304773",
+        "destination": "1877156670"
+      },
+      "input": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/fuel/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/fuel/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/fuel/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/fuel/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/electric/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/electric/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/electric/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/light/electric/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/fuel/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/fuel/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/fuel/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/fuel/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/electric/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/electric/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/electric/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/medium/electric/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/fuel/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/fuel/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/fuel/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/fuel/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/electric/24600",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/electric/32400",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/electric/67500",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "4/heavy/electric/85800",
+      "od": {
+        "origin": "1370793070",
+        "destination": "2401101706"
+      },
+      "input": {
+        "pair": 4,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/fuel/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/fuel/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/fuel/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/fuel/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/electric/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/electric/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/electric/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/light/electric/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/fuel/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/fuel/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/fuel/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/fuel/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/electric/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/electric/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/electric/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/medium/electric/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/fuel/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/fuel/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/fuel/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/fuel/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/electric/24600",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/electric/32400",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/electric/67500",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "5/heavy/electric/85800",
+      "od": {
+        "origin": "13819742856",
+        "destination": "1192679546"
+      },
+      "input": {
+        "pair": 5,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/fuel/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/fuel/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/fuel/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/fuel/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/electric/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/electric/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/electric/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/light/electric/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/fuel/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/fuel/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/fuel/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/fuel/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/electric/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/electric/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/electric/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/medium/electric/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/fuel/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/fuel/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/fuel/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/fuel/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/electric/24600",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/electric/32400",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/electric/67500",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "6/heavy/electric/85800",
+      "od": {
+        "origin": "3589215666",
+        "destination": "3044755163"
+      },
+      "input": {
+        "pair": 6,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/fuel/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/fuel/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/fuel/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/fuel/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 14,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/electric/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/electric/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/electric/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/light/electric/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "light",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 52,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/fuel/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/fuel/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/fuel/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/fuel/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/electric/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/electric/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/electric/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/medium/electric/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 100,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/fuel/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/fuel/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/fuel/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/fuel/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 34,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/electric/24600",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 24600,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/electric/32400",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/electric/67500",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    },
+    {
+      "task": "7/heavy/electric/85800",
+      "od": {
+        "origin": "10000052101",
+        "destination": "4513931652"
+      },
+      "input": {
+        "pair": 7,
+        "date": "2026-10-18",
+        "departure": 85800,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "heavy",
+        "energy": "electric",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 148,
+        "carbonFactor": 0.55,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all"
+      }
+    }
+  ]
+}

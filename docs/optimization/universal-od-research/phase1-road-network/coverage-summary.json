@@ -1,0 +1,40 @@
+{
+  "wayStates": {
+    "unknown": 58025,
+    "excluded": 13655,
+    "allowed": 158,
+    "denied": 330,
+    "missing": 36,
+    "conditional": 251
+  },
+  "strictWays": 157,
+  "components": {
+    "mapped_motor": {
+      "weakComponents": 248,
+      "nodes": 540025,
+      "largestNodes": 534197,
+      "segments": 575430
+    },
+    "strict": {
+      "weakComponents": 54,
+      "nodes": 1687,
+      "largestNodes": 259,
+      "segments": 1647
+    }
+  },
+  "meta": {
+    "version": "wuhan-highway-20261201-phase1-v1",
+    "pbf_sha256": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+    "district_sha256": "93e982b45145864c18dcc663bfac7d221544ee476d9b22d95b390079cf31c8fe",
+    "snapshot": "2026-12-01T20:58:13Z",
+    "anomalies": {},
+    "boundary_nodes": 2064
+  },
+  "gridCells": 2364,
+  "blankRaw": 226,
+  "blankStrict": 2293,
+  "highDensityCells": 111,
+  "highDensityCutoff": 11.15561767890019,
+  "sharedLayerNodes": 11144,
+  "sameXYDistinctNode": 11
+}

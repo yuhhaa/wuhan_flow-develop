@@ -1,0 +1,82 @@
+{
+  "inputs": 1188,
+  "scenarioRows": 7128,
+  "strict": {
+    "truck_positive_missing": 1172,
+    "denied": 1,
+    "unresolved_clause": 4,
+    "node_constraint": 11
+  },
+  "simulation": {
+    "S0": {
+      "verified_feasible": 881,
+      "directed_disconnected": 209,
+      "infeasible_in_scope": 64,
+      "denied": 2,
+      "unresolved_clause": 8,
+      "node_constraint": 22,
+      "water_separates_click": 2
+    },
+    "S1": {
+      "verified_feasible": 863,
+      "directed_disconnected": 209,
+      "infeasible_in_scope": 82,
+      "denied": 2,
+      "unresolved_clause": 8,
+      "node_constraint": 22,
+      "water_separates_click": 2
+    },
+    "S2": {
+      "verified_feasible": 863,
+      "directed_disconnected": 209,
+      "infeasible_in_scope": 82,
+      "denied": 2,
+      "unresolved_clause": 8,
+      "node_constraint": 22,
+      "water_separates_click": 2
+    }
+  },
+  "strictCommonEndpointOptions": 18,
+  "sealedAmbiguousEndpoints": 2222,
+  "applicable": 396,
+  "applicablePolicies": {
+    "daily-all": 296,
+    "daily-heavy": 100
+  },
+  "applicableWithS0": 288,
+  "applicablePassedArea": 52,
+  "actualHits": 30,
+  "exempt": 792,
+  "exemptWithS0": 593,
+  "falseBlock": 0,
+  "s0HitOutcomes": {
+    "S1": {
+      "绕开": 12,
+      "infeasible_in_scope": 18
+    },
+    "S2": {
+      "绕开": 11,
+      "infeasible_in_scope": 18,
+      "放行后进入": 1,
+      "另含起点等待": 1
+    }
+  },
+  "quality": {
+    "anyShorter": 9,
+    "exteriorShorter": 0,
+    "aboveExterior": 0,
+    "exteriorAvailable": 252
+  },
+  "returned": {
+    "S0": 883,
+    "S1": 872,
+    "S2": 1376
+  },
+  "edgeTraversals": {
+    "S0": 210737,
+    "S1": 210548,
+    "S2": 353229
+  },
+  "postPolicyViolations": 0,
+  "unprovedS1": 26
+}

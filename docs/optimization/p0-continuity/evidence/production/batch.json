@@ -1,0 +1,372 @@
+{
+  "schema": "wuhan-custom-batch-v1",
+  "spec": {
+    "policy": {
+      "schema": "wuhan-hypothesis-v1",
+      "rules": [
+        {
+          "id": "R1",
+          "enabled": true,
+          "scope": "region",
+          "target": "LT-01",
+          "direction": "both",
+          "from": "2026-10-18",
+          "to": "2026-10-18",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "start": 420,
+          "end": 1140,
+          "classes": [
+            "light",
+            "medium",
+            "heavy"
+          ],
+          "energies": [
+            "fuel"
+          ],
+          "access": "occupancy"
+        }
+      ]
+    },
+    "pairs": [
+      -1
+    ],
+    "classes": [
+      "heavy"
+    ],
+    "times": [
+      33797
+    ],
+    "base": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 33797,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "heavy",
+      "energy": "fuel",
+      "window": 2,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all",
+      "searchVersion": "event-label-v3",
+      "origin": "pick:osm-28908192:4:438598",
+      "destination": "pick:osm-28908192:12:307165"
+    },
+    "inheritedDailyPolicy": true
+  },
+  "policyVersion": "demo-policy-v1-2026-10-18-7-19-occupancy",
+  "model": "competition-finite-plans-v2-event-label-v3",
+  "network": "osm-acquired-city-network-20261019-v1",
+  "networkSource": "cb6958318bcc3ce17334f0ff8dee9cf4bbbdd1c7cb9ffcc3d81a3f5b4c8739a8",
+  "regionSource": "9d9ec88bf654cb33c776113e88b89d0ea8d300bc74d1e3f26327b7ccb251a7b4",
+  "variants": [
+    {
+      "label": "参考参数",
+      "rows": [
+        {
+          "id": "0:pick:osm-28908192:4:438598:pick:osm-28908192:12:307165/heavy/fuel/33797",
+          "request": {
+            "pair": 0,
+            "date": "2026-10-18",
+            "departure": 33797,
+            "algorithm": "astar",
+            "objective": "distance",
+            "vehicleClass": "heavy",
+            "energy": "fuel",
+            "window": 2,
+            "deadline": 90,
+            "maxDetour": 60,
+            "baseRate": 24,
+            "carbonFactor": 2.65,
+            "idleRate": 0,
+            "speedPenalty": 0.00065,
+            "startHour": 7,
+            "endHour": 19,
+            "applicability": "all",
+            "searchVersion": "event-label-v3",
+            "origin": "pick:osm-28908192:4:438598",
+            "destination": "pick:osm-28908192:12:307165"
+          },
+          "outcomes": [
+            {
+              "plan": {
+                "kg": 0.32436132761115755,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.12240050098534247,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            },
+            {
+              "plan": {
+                "kg": 0.32436132761115755,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.12240050098534247,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            },
+            {
+              "plan": {
+                "kg": 0.32436132761115755,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.12240050098534247,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "tasks": 1,
+        "completed": [
+          1,
+          1,
+          1
+        ],
+        "policy": {
+          "n": 1,
+          "totals": {
+            "kg": 0,
+            "km": 0,
+            "elapsed": 0,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 0
+          }
+        },
+        "optimization": {
+          "n": 1,
+          "totals": {
+            "kg": 0,
+            "km": 0,
+            "elapsed": 0,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 0
+          }
+        },
+        "statusCounts": [
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          },
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          },
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          }
+        ],
+        "coverage": [
+          {
+            "common": 1,
+            "bothEstimated": 1,
+            "shareOfCommon": 1,
+            "shareOfAll": 1,
+            "differenceKg": 0
+          },
+          {
+            "common": 1,
+            "bothEstimated": 1,
+            "shareOfCommon": 1,
+            "shareOfAll": 1,
+            "differenceKg": 0
+          }
+        ]
+      }
+    },
+    {
+      "label": "行驶参考能耗 +20%",
+      "rows": [
+        {
+          "id": "0:pick:osm-28908192:4:438598:pick:osm-28908192:12:307165/heavy/fuel/33797",
+          "request": {
+            "pair": 0,
+            "date": "2026-10-18",
+            "departure": 33797,
+            "algorithm": "astar",
+            "objective": "distance",
+            "vehicleClass": "heavy",
+            "energy": "fuel",
+            "window": 2,
+            "deadline": 90,
+            "maxDetour": 60,
+            "baseRate": 28.799999999999997,
+            "carbonFactor": 2.65,
+            "idleRate": 0,
+            "speedPenalty": 0.00065,
+            "startHour": 7,
+            "endHour": 19,
+            "applicability": "all",
+            "searchVersion": "event-label-v3",
+            "origin": "pick:osm-28908192:4:438598",
+            "destination": "pick:osm-28908192:12:307165"
+          },
+          "outcomes": [
+            {
+              "plan": {
+                "kg": 0.38923359313338907,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.14688060118241097,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            },
+            {
+              "plan": {
+                "kg": 0.38923359313338907,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.14688060118241097,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            },
+            {
+              "plan": {
+                "kg": 0.38923359313338907,
+                "distanceKm": 0.47887519947317086,
+                "driveS": 38.310015957853466,
+                "waitS": 0,
+                "waitEnergy": 0,
+                "energy": 0.14688060118241097,
+                "depart": 33797,
+                "arrive": 33835.31001595785
+              },
+              "reasons": [],
+              "routeHash": "be53f5a79661c57bfa5cdec0966990b638e9f5b6e5633cc03c0597f7a2a89dc4"
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "tasks": 1,
+        "completed": [
+          1,
+          1,
+          1
+        ],
+        "policy": {
+          "n": 1,
+          "totals": {
+            "kg": 0,
+            "km": 0,
+            "elapsed": 0,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 0
+          }
+        },
+        "optimization": {
+          "n": 1,
+          "totals": {
+            "kg": 0,
+            "km": 0,
+            "elapsed": 0,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 0
+          }
+        },
+        "statusCounts": [
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          },
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          },
+          {
+            "feasible": 1,
+            "proved_infeasible": 0,
+            "unreachable_static": 0,
+            "timeout": 0,
+            "candidate_exhausted_unproven": 0,
+            "unknown": 0
+          }
+        ],
+        "coverage": [
+          {
+            "common": 1,
+            "bothEstimated": 1,
+            "shareOfCommon": 1,
+            "shareOfAll": 1,
+            "differenceKg": 0
+          },
+          {
+            "common": 1,
+            "bothEstimated": 1,
+            "shareOfCommon": 1,
+            "shareOfAll": 1,
+            "differenceKg": 0
+          }
+        ]
+      }
+    }
+  ],
+  "overlaps": [],
+  "fingerprint": "4acc6db0c917650d94f80694fec495bc144476c2a608ddb9ca1ee75ad07348f4"
+}

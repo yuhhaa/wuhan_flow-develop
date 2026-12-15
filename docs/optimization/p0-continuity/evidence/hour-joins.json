@@ -1,0 +1,209 @@
+[
+  {
+    "hour": 1,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.25999999209930924
+  },
+  {
+    "hour": 2,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.2479999887659593
+  },
+  {
+    "hour": 3,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.2719998424028298
+  },
+  {
+    "hour": 4,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.26399997039860346
+  },
+  {
+    "hour": 5,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.26000013289744045
+  },
+  {
+    "hour": 6,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.23600036589961554
+  },
+  {
+    "hour": 7,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.24000029202488066
+  },
+  {
+    "hour": 8,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.1920012116953111
+  },
+  {
+    "hour": 9,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.19199827021699242
+  },
+  {
+    "hour": 10,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.23599373292778228
+  },
+  {
+    "hour": 11,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.24800030641164986
+  },
+  {
+    "hour": 12,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.2440000499097654
+  },
+  {
+    "hour": 13,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.22399998699290452
+  },
+  {
+    "hour": 14,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.23200419553723375
+  },
+  {
+    "hour": 15,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.22400010302199022
+  },
+  {
+    "hour": 16,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.24400004172313608
+  },
+  {
+    "hour": 17,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.22799129086857675
+  },
+  {
+    "hour": 18,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.18799999362121322
+  },
+  {
+    "hour": 19,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.22845919493292138
+  },
+  {
+    "hour": 20,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.24799998285232236
+  },
+  {
+    "hour": 21,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.26400207925693087
+  },
+  {
+    "hour": 22,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.25600021378107557
+  },
+  {
+    "hour": 23,
+    "ids": 2000,
+    "lost": 0,
+    "appeared": 0,
+    "geometryMismatch": 0,
+    "duplicateRows": 0,
+    "maxMetersPerStep": 0.26799998808287223
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "beforeS0": {
+    "edges": 282,
+    "spans": 35,
+    "first": 68357.31485418748,
+    "wait": 0,
+    "overlaps": 4,
+    "edgeHash": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e"
+  },
+  "beforeS1": {
+    "edges": 364,
+    "spans": 81,
+    "first": 68612.70198441931,
+    "wait": 0,
+    "overlaps": 0,
+    "edgeHash": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4"
+  },
+  "beforeS2": {
+    "edges": 274,
+    "spans": 35,
+    "first": 68400.2560221102,
+    "wait": 65,
+    "overlaps": 0,
+    "edgeHash": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6"
+  },
+  "afterS0": {
+    "edges": 282,
+    "spans": 35,
+    "first": 68357.31485418748,
+    "wait": 0,
+    "overlaps": 4,
+    "edgeHash": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e"
+  },
+  "afterS1": {
+    "edges": 364,
+    "spans": 81,
+    "first": 68612.70198441931,
+    "wait": 0,
+    "overlaps": 0,
+    "edgeHash": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4"
+  },
+  "afterS2": {
+    "edges": 274,
+    "spans": 35,
+    "first": 68400.2560221102,
+    "wait": 65,
+    "overlaps": 0,
+    "edgeHash": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6"
+  },
+  "frozen": {
+    "tasks": 192,
+    "counts": {
+      "S0/verified": 192,
+      "S1/verified": 183,
+      "S2/verified": 186,
+      "S1/no_plan": 9,
+      "S2/no_plan": 6
+    }
+  }
+}

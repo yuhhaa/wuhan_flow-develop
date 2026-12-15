@@ -1,0 +1,60 @@
+
+> wuhan-flow@0.1.0 build
+> tsc --noEmit && vite build --outDir ../tmp/p0-continuity
+
+vite v7.3.6 building client environment for production...
+transforming...
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 4208 modules transformed.
+
+(!) outDir D:\school\前端2\tmp\p0-continuity is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+../tmp/p0-continuity/index.html                                 3.02 kB │ gzip:   1.36 kB
+../tmp/p0-continuity/assets/odPreview.worker-CQ0b0btd.js       15.25 kB
+../tmp/p0-continuity/assets/activity.worker-CODAlza8.js        20.79 kB
+../tmp/p0-continuity/assets/planner.worker-BjdnqmUF.js         43.19 kB
+../tmp/p0-continuity/assets/schedule.worker-DqAu-Fis.js        50.22 kB
+../tmp/p0-continuity/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+../tmp/p0-continuity/assets/Scenarios-ZfxbvCBc.css              1.59 kB │ gzip:   0.72 kB
+../tmp/p0-continuity/assets/Workspace-DdL5ISLt.css              6.02 kB │ gzip:   1.87 kB
+../tmp/p0-continuity/assets/lab-CdUcpaVW.css                    8.11 kB │ gzip:   2.42 kB
+../tmp/p0-continuity/assets/index-CowsZS0_.css                 51.44 kB │ gzip:  12.09 kB
+../tmp/p0-continuity/assets/maplibre-JR8eJ17e.css              83.02 kB │ gzip:  10.52 kB
+../tmp/p0-continuity/assets/maplibreWorker-l7iZwShV.js          0.10 kB │ gzip:   0.11 kB
+../tmp/p0-continuity/assets/chevron-down-Cy3R07GD.js            0.13 kB │ gzip:   0.14 kB
+../tmp/p0-continuity/assets/download-CwuT0Pv5.js                0.37 kB │ gzip:   0.29 kB
+../tmp/p0-continuity/assets/Chart-DuoOQcIJ.js                   0.56 kB │ gzip:   0.38 kB
+../tmp/p0-continuity/assets/summary-BpMDe7gs.js                 0.92 kB │ gzip:   0.57 kB
+../tmp/p0-continuity/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+../tmp/p0-continuity/assets/ui-DUHICXWc.js                      2.18 kB │ gzip:   1.04 kB
+../tmp/p0-continuity/assets/emissionSummary-lCo08a0c.js         2.52 kB │ gzip:   1.26 kB
+../tmp/p0-continuity/assets/Results-xOgEJOGL.js                 3.31 kB │ gzip:   1.38 kB
+../tmp/p0-continuity/assets/WorkspaceRoute-CfWEWtR0.js          4.21 kB │ gzip:   2.13 kB
+../tmp/p0-continuity/assets/style-YioXdJel.js                   7.87 kB │ gzip:   2.90 kB
+../tmp/p0-continuity/assets/Compare-CAo65khM.js                13.49 kB │ gzip:   5.87 kB
+../tmp/p0-continuity/assets/index-BpLxA2tK.js                  16.98 kB │ gzip:   5.10 kB
+../tmp/p0-continuity/assets/index-Cj_JWe81.js                  19.26 kB │ gzip:   6.78 kB
+../tmp/p0-continuity/assets/assessment-B4dI9a5p.js             23.80 kB │ gzip:   9.87 kB
+../tmp/p0-continuity/assets/PlannerPage-Bl5MahTs.js            30.78 kB │ gzip:  12.11 kB
+../tmp/p0-continuity/assets/Scenarios-TWmDJOwt.js              36.17 kB │ gzip:  13.39 kB
+../tmp/p0-continuity/assets/Datasets-CZ1WDn0h.js               48.35 kB │ gzip:  17.34 kB
+../tmp/p0-continuity/assets/index-lti9NDbA.js                 340.29 kB │ gzip: 115.33 kB
+../tmp/p0-continuity/assets/charts-Bx52NxXk.js                536.55 kB │ gzip: 183.76 kB
+../tmp/p0-continuity/assets/cityLayer-B7pic1-Z.js             601.04 kB │ gzip: 153.88 kB
+../tmp/p0-continuity/assets/Workspace-C0g2mKr5.js             966.18 kB │ gzip: 279.25 kB
+../tmp/p0-continuity/assets/maplibre-DCyyX-h2.js            1,038.33 kB │ gzip: 282.15 kB
+✓ built in 20.79s

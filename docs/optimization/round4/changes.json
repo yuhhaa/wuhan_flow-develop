@@ -1,0 +1,70 @@
+{
+  "files": {
+    "web/src/app/pages/Datasets.tsx": {
+      "before": "c26c086ac7718b78fab932faa4a78a642d41d46cbf553ec803b6fc7ffd0cf560",
+      "after": "010bc0e38f73a064d0b5f79de7c0799d39e8fac4e37ca7b7e146cca475c1751e"
+    },
+    "web/src/competition/customBatch.ts": {
+      "before": "1316881d3854b5e04f035898157cd62d365895e26149e9f5c3255aaf2afd9d54",
+      "after": "f9ad35fb7eedcaab14fd496ef04131819d557f3d3f448d8c085f733e90b8667c"
+    },
+    "web/src/competition/CustomExperiment.tsx": {
+      "before": "74f7e775e5b9c7189c6c4b90cab71c8480e643f8d63a47c2f0c8b243f21728c2",
+      "after": "dc60446f6b190c3bc53455a1224ef50d43dedb8bcb9090c050bcfbbb13352078"
+    },
+    "web/src/competition/mapAccess.ts": {
+      "before": "b1191f3ace405794f1af016844581a0bf32b3b39b920f22a9cf37f9de0040eb8",
+      "after": "e3e5559ebff19bf7823311fc3489a04ecb6bc3b72fb495250414c7812dc7035d"
+    },
+    "web/src/competition/planner.worker.ts": {
+      "before": "61ad7e6e599a0ade4cc99a1d88a762f24346871ce7860aae56c0646696dfb5ea",
+      "after": "5711e7de536c62158dbfc8df7e948c54fd1f9c27793ac0b54cb239266fc57160"
+    },
+    "web/src/competition/PlannerPage.tsx": {
+      "before": "e3f26dd88e72a8dbcc29a58e4aeeeea07c0e12d4b19e1cefa2f66a41b9d14897",
+      "after": "c7518e21788a2955d99444cba695a9276fb8e83b2e2679b151fa8793b536cbbe"
+    },
+    "web/src/competition/RouteMap.tsx": {
+      "before": "53feba704a4c510764d35e72ba2584560c7d83f4359da6386c2620f434a410b6",
+      "after": "436fceb118c8b5adb30384785edac02efeb9e408bdfa47f7cc6772acb41d55c1"
+    },
+    "web/src/datasets/LocalGpsResults.tsx": {
+      "before": "c7ecd2358947dff214c171ee252c1b761f0e01bf9d7df30ca2a901ab9db82bd5",
+      "after": "dd98966f22d017acd5cd01cd6cdb42f233ce02603a016cf05d5569f94f7162ae"
+    },
+    "web/src/datasets/LocalObservationPanel.tsx": {
+      "before": "d124357e9b0f1e16907e895bd33924bc5cfe4e08c0a003d403c997c2298b0730",
+      "after": "790dcad93a0b66180551c4d3387c1235e0ad6354f5892ca5108ccd0de62fb15f"
+    },
+    "web/src/datasets/TabularImport.tsx": {
+      "before": "b773973bb3fc98b24f26ac6050c20425ce5117854536fbee93e26f51794225b0",
+      "after": "d164a2e906751c71b59a2d9c25b7e8ca9ccb09f29e0acb6128fe449113267449"
+    },
+    "web/scripts/first-round-routing-check.mjs": {
+      "before": "36f10c3f189ec9003ed46ea07913b5b6c09a070fd18ee13f4cefcd322e49176a",
+      "after": "4d74bdfd8572c4edfa9b051482d2d639cf954321b19320beab3c927514db3f93"
+    },
+    "web/scripts/real-gps-local-browser.mjs": {
+      "before": "ffb9bdd3c2d6ce081c629f0b75542f3b555f7e8a26345776169a2b5e6a978c8f",
+      "after": "10427dd3202f848b493a3c4a931517217993c3b3ee47eabbd194ae92cfbb97df"
+    },
+    "web/tests/phase4-handoff.test.ts": {
+      "before": null,
+      "after": "3ef111e388e835d34d8626060f4547f55c047ab292014899f1bda1adbbe154fd"
+    },
+    "web/scripts/phase4-map-performance.mjs": {
+      "before": null,
+      "after": "74de162ca64a3b3cbe76045b2f2a9295a5b3ac2d2d554b39210930d30575d17a"
+    },
+    "web/scripts/phase4-routing-browser.mjs": {
+      "before": null,
+      "after": "48b1d3f54753e6308d395ee41764ce67db3a390977d3ec573dd0d582e4cfa807"
+    }
+  },
+  "archiveSha256": "cf1326d5c2df8978501838ef1264a621b10965296209ebf4e697620f58640aea",
+  "thirdRoundSources": {
+    "web/src/competition/planner.ts": true,
+    "web/src/competition/departureEvents.ts": true,
+    "web/src/simulation/policy.ts": true
+  }
+}

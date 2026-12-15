@@ -1,0 +1,6 @@
+﻿id,side,evidence
+OD0287,destination,"{""earliestArrival"": 26380.03286644478, ""latestArrival"": 30599, ""mandatoryLastSid"": 39910}"
+OD0288,origin,"{""firstAlternatives"": [39910], ""startInside"": true, ""integerDeparturesChecked"": 1801}"
+OD0529,origin,"{""firstAlternatives"": [62277, 64279], ""startInside"": true, ""integerDeparturesChecked"": 1801}"
+OD0530,destination,"{""earliestArrival"": 26048.86564024925, ""latestArrival"": 30599, ""mandatoryLastSid"": 62276}"
+OD0759,origin,"{""firstAlternatives"": [63219], ""startInside"": true, ""integerDeparturesChecked"": 1801}"

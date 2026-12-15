@@ -1,0 +1,63 @@
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+stdout | tests/regional-fleet.test.ts > regional fleets retain verified node connectivity, unique identity, original paths and independent phases
+{"vehicles":208,"segments":21376,"excluded":[],"generationMs":893.439}
+
+········stdout | tests/daily.test.ts > daily deterministic integration > generates real full-day schedules, legal returns, comparable demands and consistent providers
+{"scale":24,"segments":3428,"trips":208,"generationMs":643.2604,"metrics":{"trips":208,"completed":175,"infeasible":33,"distanceKm":441.7478128546887,"drivingHours":18.272240073550908,"waitingHours":12.25,"passages":1294,"emissionsKg":155.23547359443398,"includedKm":343.5457284963642,"hourly":[44,31,76,54,17,40,62,38,103,50,22,89,39,28,74,58,72,80,43,174,27,44,24,5],"vehicles":24}}
+
+······stdout | tests/reliability-playback.test.ts > follows fixed public synthetic IDs across a 5-minute bucket and two independent hour files
+{"syntheticIds":["SYN-DAY-0006","SYN-DAY-0011","SYN-DAY-0012","SYN-DAY-0013","SYN-DAY-0014","SYN-DAY-0025","SYN-DAY-0027","SYN-DAY-0029","SYN-DAY-0030","SYN-DAY-0034","SYN-DAY-0035","SYN-DAY-0039","SYN-DAY-0043","SYN-DAY-0045","SYN-DAY-0046","SYN-DAY-0057"],"steps":1920,"maxMeters":0.17200020042208758}
+
+····································stdout | tests/region-membership-regression.test.ts > compiles actual source controls once and checks a bounded road sample without inventing membership
+{"regionMatcherPerformance":{"regions":14,"sourcePaths":2000,"compileMs":7.073399999999992,"matchMs":38.01850000000002,"nature":"node source-geometry sample; not browser frame rate"}}
+
+·······························································································································································································································stdout | tests/camera.test.ts > clears retained padding before each bounds calculation and issues one transition
+[map-camera] {
+  reason: 'test-overview',
+  bounds: [ 114.27, 30.56, 114.32, 30.61 ],
+  padding: { top: 32, bottom: 144, left: 304, right: 344 },
+  before: {
+    zoom: 15.9,
+    padding: { top: 90, bottom: 190, left: 290, right: 340 }
+  },
+  target: { center: [ 114.29, 30.58 ], zoom: 13.3, bearing: 0 },
+  container: [ 1440, 836 ],
+  limits: [ 10, 19 ],
+  sources: [],
+  layers: []
+}
+[map-camera] {
+  reason: 'test-overview',
+  bounds: [ 114.27, 30.56, 114.32, 30.61 ],
+  padding: { top: 32, bottom: 144, left: 304, right: 344 },
+  before: { zoom: 15.9, padding: { top: 0, bottom: 0, left: 0, right: 0 } },
+  target: { center: [ 114.29, 30.58 ], zoom: 13.3, bearing: 0 },
+  container: [ 1440, 836 ],
+  limits: [ 10, 19 ],
+  sources: [],
+  layers: []
+}
+[map-camera] {
+  reason: 'test-overview',
+  bounds: [ 114.27, 30.56, 114.32, 30.61 ],
+  padding: { top: 32, bottom: 144, left: 304, right: 344 },
+  before: { zoom: 15.9, padding: { top: 0, bottom: 0, left: 0, right: 0 } },
+  target: { center: [ 114.29, 30.58 ], zoom: 13.3, bearing: 0 },
+  container: [ 1440, 836 ],
+  limits: [ 10, 19 ],
+  sources: [],
+  layers: []
+}
+
+··················
+
+ Test Files  62 passed (62)
+      Tests  291 passed (291)
+   Start at  19:08:01
+   Duration  22.16s (tests 87%, import 10%, transform 3%)
+
+    Isolate  62 workers spawned · ~123ms startup each (spawn + environment, per file)
+             at least ~2.42s faster with isolate: false — reuses workers across files instead of one per file
+

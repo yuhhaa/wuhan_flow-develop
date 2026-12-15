@@ -1,0 +1,24 @@
+{
+  "browser": "158.0.4370.61",
+  "site": "http://127.0.0.1:5324",
+  "startup": [
+    {
+      "kind": "cold",
+      "early3d": [],
+      "playableMs": 4370.5517,
+      "interactiveMs": 2245.7843999999996,
+      "clickToClockMs": 2124.9550000000004,
+      "statsObservedMs": 8452.2021
+    },
+    {
+      "kind": "repeat",
+      "early3d": [],
+      "playableMs": 1405.6712000000007,
+      "interactiveMs": 1164.6059999999998,
+      "clickToClockMs": 241.08820000000014,
+      "statsObservedMs": 7230.9364000000005
+    }
+  ],
+  "samples": [],
+  "switches": []
+}

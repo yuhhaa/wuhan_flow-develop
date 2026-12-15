@@ -1,0 +1,179 @@
+{
+  "certificates": {
+    "fixed": 561,
+    "extended": 39
+  },
+  "cases": [
+    {
+      "id": "local",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "long-cross-district",
+      "staticKm": 18.65616178636102,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "yangtze-bridge",
+      "staticKm": 2.2644693190282985,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "wrong-direction-neighbours",
+      "staticKm": 9.59396660641941,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "only-right-turn",
+      "staticKm": 0.03425870531100667,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "disconnected",
+      "staticKm": null,
+      "status": [
+        "unreachable_static",
+        "unreachable_static",
+        "unreachable_static"
+      ]
+    },
+    {
+      "id": "long-tight-deadline",
+      "staticKm": 18.65616178636102,
+      "status": [
+        "candidate_exhausted_unproven",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "before-start-occupancy",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "before-start-entry",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "at-start",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "after-start",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "before-release",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "at-release",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "after-release",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "last-day-midnight",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "next-day-release",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "heavy-diesel",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "light-exempt",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "heavy-electric",
+      "staticKm": 0.19128843402955026,
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    }
+  ]
+}

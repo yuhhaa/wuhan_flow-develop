@@ -1,0 +1,15 @@
+{
+ "disconnected": 209,
+ "pairs": 166,
+ "reverseStatuses": {
+  "verified_feasible": 105,
+  "infeasible_in_scope": 18,
+  "directed_disconnected": 86
+ },
+ "unproved": 26,
+ "hits": 30,
+ "timeProbes": 312,
+ "newTimes": 308,
+ "inputsSha256": "254e5fbd795d68e599fbe7d34b47c2ebe74e4cdc2fcdda178632f61454f02bc2",
+ "snapsSha256": "6b22f688f725bc555f9dc6f535c400868d9dae4928afbb61e7a5b8d483a3fd06"
+}

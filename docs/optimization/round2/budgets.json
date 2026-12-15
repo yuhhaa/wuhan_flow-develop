@@ -1,0 +1,5780 @@
+[
+  {
+    "task": "0/medium/fuel/67500",
+    "input": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1230843748"
+    },
+    "limits": {
+      "transitions": 1000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 154.37389999999868,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 148.84830000000147,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 147.821899999999,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 142.6724000000031,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        62,
+        63,
+        64,
+        65,
+        77,
+        78,
+        90,
+        91,
+        104,
+        105,
+        117,
+        118,
+        137,
+        138,
+        140,
+        141,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-690674905:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 68335.25602211028,
+        "shiftedEntry": 68400.25602211028,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+            "km": 13.170975225240284,
+            "depart": 67500,
+            "arrive": 68953.41390604527,
+            "drive": 1453.4139060452726,
+            "wait": 0,
+            "usage": 3.255020918586505,
+            "kg": 8.625805434254238
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+            "km": 16.25132024817777,
+            "depart": 67500,
+            "arrive": 69493.78062923849,
+            "drive": 1993.780629238492,
+            "wait": 0,
+            "usage": 4.073264261159694,
+            "kg": 10.794150292073189
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s",
+            "demo-green-access: osm-690674905:0:f @ 68359.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+            "km": 13.181673919835015,
+            "depart": 67565,
+            "arrive": 68996.35507396827,
+            "drive": 1431.3550739682687,
+            "wait": 65,
+            "usage": 3.249418030844332,
+            "kg": 8.61095778173748
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 1280,
+      "uniqueNodes": 152,
+      "rejected": {
+        "turn": 140,
+        "distance": 256
+      },
+      "uniqueScopedIncomingTimeMeters": 1274,
+      "topNodes": [
+        [
+          "3367156851",
+          78
+        ],
+        [
+          "3367156896",
+          76
+        ],
+        [
+          "3367156900",
+          76
+        ],
+        [
+          "3367156879",
+          68
+        ],
+        [
+          "3367156804",
+          64
+        ]
+      ]
+    }
+  },
+  {
+    "task": "0/medium/fuel/67500",
+    "input": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1230843748"
+    },
+    "limits": {
+      "transitions": 5000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 153.16589999999997,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 154.82010000000082,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 148.61019999999917,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 168.04060000000027,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        62,
+        63,
+        64,
+        65,
+        77,
+        78,
+        90,
+        91,
+        104,
+        105,
+        117,
+        118,
+        137,
+        138,
+        140,
+        141,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-690674905:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 68335.25602211028,
+        "shiftedEntry": 68400.25602211028,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+            "km": 13.170975225240284,
+            "depart": 67500,
+            "arrive": 68953.41390604527,
+            "drive": 1453.4139060452726,
+            "wait": 0,
+            "usage": 3.255020918586505,
+            "kg": 8.625805434254238
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+            "km": 16.25132024817777,
+            "depart": 67500,
+            "arrive": 69493.78062923849,
+            "drive": 1993.780629238492,
+            "wait": 0,
+            "usage": 4.073264261159694,
+            "kg": 10.794150292073189
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s",
+            "demo-green-access: osm-690674905:0:f @ 68359.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+            "km": 13.181673919835015,
+            "depart": 67565,
+            "arrive": 68996.35507396827,
+            "drive": 1431.3550739682687,
+            "wait": 65,
+            "usage": 3.249418030844332,
+            "kg": 8.61095778173748
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 6712,
+      "uniqueNodes": 287,
+      "rejected": {
+        "turn": 680,
+        "distance": 2276
+      },
+      "uniqueScopedIncomingTimeMeters": 5804,
+      "topNodes": [
+        [
+          "3367156900",
+          170
+        ],
+        [
+          "3367156851",
+          168
+        ],
+        [
+          "3367156896",
+          162
+        ],
+        [
+          "3367156879",
+          116
+        ],
+        [
+          "1540325292",
+          108
+        ]
+      ]
+    }
+  },
+  {
+    "task": "0/medium/fuel/67500",
+    "input": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1230843748"
+    },
+    "limits": {
+      "transitions": 20000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 164.6935999999987,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 160.0668000000005,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      },
+      {
+        "ms": 182.1363999999994,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          35,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          62,
+          63,
+          64,
+          65,
+          77,
+          78,
+          90,
+          91,
+          104,
+          105,
+          117,
+          118,
+          137,
+          138,
+          140,
+          141,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-690674905:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 68335.25602211028,
+          "shiftedEntry": 68400.25602211028,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+              "km": 13.170975225240284,
+              "depart": 67500,
+              "arrive": 68953.41390604527,
+              "drive": 1453.4139060452726,
+              "wait": 0,
+              "usage": 3.255020918586505,
+              "kg": 8.625805434254238
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+              "km": 16.25132024817777,
+              "depart": 67500,
+              "arrive": 69493.78062923849,
+              "drive": 1993.780629238492,
+              "wait": 0,
+              "usage": 4.073264261159694,
+              "kg": 10.794150292073189
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 68357.3s",
+              "demo-green-access: osm-690674905:0:f @ 68260.0s",
+              "demo-green-access: osm-690674905:0:f @ 68335.3s",
+              "demo-green-access: osm-690674905:0:f @ 68359.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+              "km": 13.181673919835015,
+              "depart": 67565,
+              "arrive": 68996.35507396827,
+              "drive": 1431.3550739682687,
+              "wait": 65,
+              "usage": 3.249418030844332,
+              "kg": 8.61095778173748
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 192.1574000000037,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        62,
+        63,
+        64,
+        65,
+        77,
+        78,
+        90,
+        91,
+        104,
+        105,
+        117,
+        118,
+        137,
+        138,
+        140,
+        141,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-690674905:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 68335.25602211028,
+        "shiftedEntry": 68400.25602211028,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+            "km": 13.170975225240284,
+            "depart": 67500,
+            "arrive": 68953.41390604527,
+            "drive": 1453.4139060452726,
+            "wait": 0,
+            "usage": 3.255020918586505,
+            "kg": 8.625805434254238
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "635730e26055a2003bdd7820b7cc8da2d1e07194b31339a5297609d52465f1b4",
+            "km": 16.25132024817777,
+            "depart": 67500,
+            "arrive": 69493.78062923849,
+            "drive": 1993.780629238492,
+            "wait": 0,
+            "usage": 4.073264261159694,
+            "kg": 10.794150292073189
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 68357.3s",
+            "demo-green-access: osm-690674905:0:f @ 68260.0s",
+            "demo-green-access: osm-690674905:0:f @ 68335.3s",
+            "demo-green-access: osm-690674905:0:f @ 68359.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "0e6246d593d1554200cfad8174cfdd3d3659ceb9188bcb4c5a7c1c8b1aa507f6",
+            "km": 13.181673919835015,
+            "depart": 67565,
+            "arrive": 68996.35507396827,
+            "drive": 1431.3550739682687,
+            "wait": 65,
+            "usage": 3.249418030844332,
+            "kg": 8.61095778173748
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 25260,
+      "uniqueNodes": 413,
+      "rejected": {
+        "turn": 3602,
+        "distance": 10812
+      },
+      "uniqueScopedIncomingTimeMeters": 18572,
+      "topNodes": [
+        [
+          "3367156900",
+          826
+        ],
+        [
+          "3367156851",
+          816
+        ],
+        [
+          "3367156896",
+          784
+        ],
+        [
+          "1233322871",
+          658
+        ],
+        [
+          "3367156874",
+          542
+        ]
+      ]
+    }
+  },
+  {
+    "task": "1/medium/fuel/67500",
+    "input": {
+      "pair": 1,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1230843748",
+      "destination": "4739304773"
+    },
+    "limits": {
+      "transitions": 1000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 59.79450000000361,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 60.9545999999973,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 58.83629999999539,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 61.44959999999992,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        585,
+        586,
+        587,
+        591,
+        592,
+        593,
+        594,
+        595,
+        600,
+        615,
+        616,
+        617,
+        618,
+        620,
+        621,
+        622,
+        623,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        642,
+        643,
+        663,
+        664,
+        679,
+        680,
+        694,
+        695,
+        710,
+        711,
+        726,
+        727,
+        745,
+        746,
+        749,
+        750,
+        752,
+        753,
+        759,
+        760,
+        769,
+        770,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-50538685:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 67630.54529359934,
+        "shiftedEntry": 68400.54529359934,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+            "km": 10.729081040742512,
+            "depart": 67500,
+            "arrive": 68724.86088931006,
+            "drive": 1224.8608893100609,
+            "wait": 0,
+            "usage": 2.6365269126786735,
+            "kg": 6.9867963185984845
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+            "km": 15.243475761839052,
+            "depart": 67500,
+            "arrive": 68832.5213771697,
+            "drive": 1332.5213771697017,
+            "wait": 0,
+            "usage": 3.8913087875348933,
+            "kg": 10.311968286967467
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s",
+            "demo-green-access: osm-50538685:0:f @ 67930.5s",
+            "demo-green-access: osm-616205498:0:f @ 68106.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+            "km": 10.800636061987682,
+            "depart": 68270,
+            "arrive": 69344.74710131554,
+            "drive": 1074.7471013155446,
+            "wait": 770,
+            "usage": 2.6168424097807357,
+            "kg": 6.934632385918949
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 900,
+      "uniqueNodes": 132,
+      "rejected": {
+        "policy": 2,
+        "turn": 738,
+        "distance": 144
+      },
+      "uniqueScopedIncomingTimeMeters": 896,
+      "topNodes": [
+        [
+          "6600251772",
+          42
+        ],
+        [
+          "8082927289",
+          42
+        ],
+        [
+          "8082927283",
+          42
+        ],
+        [
+          "13765114107",
+          40
+        ],
+        [
+          "6600289732",
+          38
+        ]
+      ]
+    }
+  },
+  {
+    "task": "1/medium/fuel/67500",
+    "input": {
+      "pair": 1,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1230843748",
+      "destination": "4739304773"
+    },
+    "limits": {
+      "transitions": 5000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 69.84619999999995,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 62.061900000000605,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 61.26259999999456,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 67.83929999999964,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        585,
+        586,
+        587,
+        591,
+        592,
+        593,
+        594,
+        595,
+        600,
+        615,
+        616,
+        617,
+        618,
+        620,
+        621,
+        622,
+        623,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        642,
+        643,
+        663,
+        664,
+        679,
+        680,
+        694,
+        695,
+        710,
+        711,
+        726,
+        727,
+        745,
+        746,
+        749,
+        750,
+        752,
+        753,
+        759,
+        760,
+        769,
+        770,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-50538685:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 67630.54529359934,
+        "shiftedEntry": 68400.54529359934,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+            "km": 10.729081040742512,
+            "depart": 67500,
+            "arrive": 68724.86088931006,
+            "drive": 1224.8608893100609,
+            "wait": 0,
+            "usage": 2.6365269126786735,
+            "kg": 6.9867963185984845
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+            "km": 15.243475761839052,
+            "depart": 67500,
+            "arrive": 68832.5213771697,
+            "drive": 1332.5213771697017,
+            "wait": 0,
+            "usage": 3.8913087875348933,
+            "kg": 10.311968286967467
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s",
+            "demo-green-access: osm-50538685:0:f @ 67930.5s",
+            "demo-green-access: osm-616205498:0:f @ 68106.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+            "km": 10.800636061987682,
+            "depart": 68270,
+            "arrive": 69344.74710131554,
+            "drive": 1074.7471013155446,
+            "wait": 770,
+            "usage": 2.6168424097807357,
+            "kg": 6.934632385918949
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 4860,
+      "uniqueNodes": 282,
+      "rejected": {
+        "policy": 2,
+        "turn": 3108,
+        "distance": 1798
+      },
+      "uniqueScopedIncomingTimeMeters": 4532,
+      "topNodes": [
+        [
+          "2466035539",
+          96
+        ],
+        [
+          "8082927283",
+          88
+        ],
+        [
+          "13604430243",
+          88
+        ],
+        [
+          "6600251772",
+          86
+        ],
+        [
+          "13604430236",
+          86
+        ]
+      ]
+    }
+  },
+  {
+    "task": "1/medium/fuel/67500",
+    "input": {
+      "pair": 1,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1230843748",
+      "destination": "4739304773"
+    },
+    "limits": {
+      "transitions": 20000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 72.32680000000255,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 67.3946999999971,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      },
+      {
+        "ms": 63.800999999999476,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          585,
+          586,
+          587,
+          591,
+          592,
+          593,
+          594,
+          595,
+          600,
+          615,
+          616,
+          617,
+          618,
+          620,
+          621,
+          622,
+          623,
+          625,
+          626,
+          627,
+          628,
+          629,
+          630,
+          631,
+          632,
+          633,
+          634,
+          642,
+          643,
+          663,
+          664,
+          679,
+          680,
+          694,
+          695,
+          710,
+          711,
+          726,
+          727,
+          745,
+          746,
+          749,
+          750,
+          752,
+          753,
+          759,
+          760,
+          769,
+          770,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 8,
+        "timing": {
+          "edge": "osm-50538685:0:f",
+          "rule": "demo-green-access",
+          "mode": "occupancy",
+          "plannedEntry": 67630.54529359934,
+          "shiftedEntry": 68400.54529359934,
+          "release": 68400
+        },
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+              "km": 10.729081040742512,
+              "depart": 67500,
+              "arrive": 68724.86088931006,
+              "drive": 1224.8608893100609,
+              "wait": 0,
+              "usage": 2.6365269126786735,
+              "kg": 6.9867963185984845
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+              "km": 15.243475761839052,
+              "depart": 67500,
+              "arrive": 68832.5213771697,
+              "drive": 1332.5213771697017,
+              "wait": 0,
+              "usage": 3.8913087875348933,
+              "kg": 10.311968286967467
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [
+              "demo-green-access: osm-50538685:0:f @ 67630.5s",
+              "demo-green-access: osm-616205498:0:f @ 67806.0s",
+              "demo-green-access: osm-50538685:0:f @ 67930.5s",
+              "demo-green-access: osm-616205498:0:f @ 68106.0s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+              "km": 10.800636061987682,
+              "depart": 68270,
+              "arrive": 69344.74710131554,
+              "drive": 1074.7471013155446,
+              "wait": 770,
+              "usage": 2.6168424097807357,
+              "kg": 6.934632385918949
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 79.18440000000555,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        585,
+        586,
+        587,
+        591,
+        592,
+        593,
+        594,
+        595,
+        600,
+        615,
+        616,
+        617,
+        618,
+        620,
+        621,
+        622,
+        623,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        642,
+        643,
+        663,
+        664,
+        679,
+        680,
+        694,
+        695,
+        710,
+        711,
+        726,
+        727,
+        745,
+        746,
+        749,
+        750,
+        752,
+        753,
+        759,
+        760,
+        769,
+        770,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 8,
+      "timing": {
+        "edge": "osm-50538685:0:f",
+        "rule": "demo-green-access",
+        "mode": "occupancy",
+        "plannedEntry": 67630.54529359934,
+        "shiftedEntry": 68400.54529359934,
+        "release": 68400
+      },
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "e5b06791e37c2da572ed93adbeb2811142bff91fd884fdf9d72c685f6755a699",
+            "km": 10.729081040742512,
+            "depart": 67500,
+            "arrive": 68724.86088931006,
+            "drive": 1224.8608893100609,
+            "wait": 0,
+            "usage": 2.6365269126786735,
+            "kg": 6.9867963185984845
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "494dc736d0ae5ff04ad2a896123c017926f0806909e292027b96405aae329887",
+            "km": 15.243475761839052,
+            "depart": 67500,
+            "arrive": 68832.5213771697,
+            "drive": 1332.5213771697017,
+            "wait": 0,
+            "usage": 3.8913087875348933,
+            "kg": 10.311968286967467
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [
+            "demo-green-access: osm-50538685:0:f @ 67630.5s",
+            "demo-green-access: osm-616205498:0:f @ 67806.0s",
+            "demo-green-access: osm-50538685:0:f @ 67930.5s",
+            "demo-green-access: osm-616205498:0:f @ 68106.0s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "2f9007c0e28cd8c082eb4115d4b986ed1ea876a2d795b524a7d8559a78906d5e",
+            "km": 10.800636061987682,
+            "depart": 68270,
+            "arrive": 69344.74710131554,
+            "drive": 1074.7471013155446,
+            "wait": 770,
+            "usage": 2.6168424097807357,
+            "kg": 6.934632385918949
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 16704,
+      "uniqueNodes": 343,
+      "rejected": {
+        "policy": 2,
+        "turn": 10704,
+        "distance": 12358
+      },
+      "uniqueScopedIncomingTimeMeters": 14022,
+      "topNodes": [
+        [
+          "2466035539",
+          304
+        ],
+        [
+          "13604430236",
+          272
+        ],
+        [
+          "5178943914",
+          268
+        ],
+        [
+          "13604430245",
+          258
+        ],
+        [
+          "1150922247",
+          254
+        ]
+      ]
+    }
+  },
+  {
+    "task": "2/medium/fuel/67500",
+    "input": {
+      "pair": 2,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1589270156",
+      "destination": "1589270150"
+    },
+    "limits": {
+      "transitions": 1000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 0.1463999999978114,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.08509999999660067,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.08039999999891734,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 0.10440000000380678,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 1,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": true,
+            "stopped": "complete",
+            "transitions": 3,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": false,
+            "stopped": "complete",
+            "transitions": 21,
+            "departures": 7,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 32,
+      "uniqueNodes": 4,
+      "rejected": {},
+      "uniqueScopedIncomingTimeMeters": 32,
+      "topNodes": [
+        [
+          "1589270156",
+          8
+        ],
+        [
+          "1589270152",
+          8
+        ],
+        [
+          "4540474319",
+          8
+        ],
+        [
+          "1589270150",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "task": "2/medium/fuel/67500",
+    "input": {
+      "pair": 2,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1589270156",
+      "destination": "1589270150"
+    },
+    "limits": {
+      "transitions": 5000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 0.09409999999479624,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.08209999999962747,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.07990000000427244,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 0.09260000000358559,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 1,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": true,
+            "stopped": "complete",
+            "transitions": 3,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": false,
+            "stopped": "complete",
+            "transitions": 21,
+            "departures": 7,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 32,
+      "uniqueNodes": 4,
+      "rejected": {},
+      "uniqueScopedIncomingTimeMeters": 32,
+      "topNodes": [
+        [
+          "1589270156",
+          8
+        ],
+        [
+          "1589270152",
+          8
+        ],
+        [
+          "4540474319",
+          8
+        ],
+        [
+          "1589270150",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "task": "2/medium/fuel/67500",
+    "input": {
+      "pair": 2,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "1589270156",
+      "destination": "1589270150"
+    },
+    "limits": {
+      "transitions": 20000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 0.08430000000225846,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.07989999999699648,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      },
+      {
+        "ms": 0.11570000000210712,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 1,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": true,
+              "stopped": "complete",
+              "transitions": 3,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          },
+          {
+            "status": "feasible",
+            "reasons": [],
+            "search": {
+              "complete": false,
+              "stopped": "complete",
+              "transitions": 21,
+              "departures": 7,
+              "scope": "event candidates only"
+            },
+            "plan": {
+              "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+              "km": 0.4825196518195205,
+              "depart": 67500,
+              "arrive": 67538.60157214556,
+              "drive": 38.601572145562386,
+              "wait": 0,
+              "usage": 0.12333202300506946,
+              "kg": 0.326829860963434
+            }
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 0.10699999999633292,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 1,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": true,
+            "stopped": "complete",
+            "transitions": 3,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        },
+        {
+          "status": "feasible",
+          "reasons": [],
+          "search": {
+            "complete": false,
+            "stopped": "complete",
+            "transitions": 21,
+            "departures": 7,
+            "scope": "event candidates only"
+          },
+          "plan": {
+            "route": "fc9d987a6ff66b1254ed05ff84828ce50afcf472e9b9ec633dd6b9966a2343f0",
+            "km": 0.4825196518195205,
+            "depart": 67500,
+            "arrive": 67538.60157214556,
+            "drive": 38.601572145562386,
+            "wait": 0,
+            "usage": 0.12333202300506946,
+            "kg": 0.326829860963434
+          }
+        }
+      ]
+    },
+    "profile": {
+      "visits": 32,
+      "uniqueNodes": 4,
+      "rejected": {},
+      "uniqueScopedIncomingTimeMeters": 32,
+      "topNodes": [
+        [
+          "1589270156",
+          8
+        ],
+        [
+          "1589270152",
+          8
+        ],
+        [
+          "4540474319",
+          8
+        ],
+        [
+          "1589270150",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "task": "3/medium/fuel/32400",
+    "input": {
+      "pair": 3,
+      "date": "2026-10-18",
+      "departure": 32400,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1877156670"
+    },
+    "limits": {
+      "transitions": 1000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 6.667500000003201,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 4.85399999999936,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 5.170899999997346,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 1000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 6.000599999999395,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 3,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+            "km": 9.467429164024216,
+            "depart": 32400,
+            "arrive": 33372.22383606806,
+            "drive": 972.2238360680567,
+            "wait": 0,
+            "usage": 2.297685428185257,
+            "kg": 6.088866384690931
+          }
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": null
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s",
+            "demo-green-access: osm-690674905:0:f @ 33557.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 1000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": null
+        }
+      ]
+    },
+    "profile": {
+      "visits": 1416,
+      "uniqueNodes": 189,
+      "rejected": {
+        "turn": 98,
+        "distance": 264
+      },
+      "uniqueScopedIncomingTimeMeters": 1352,
+      "topNodes": [
+        [
+          "3367156851",
+          54
+        ],
+        [
+          "3367156896",
+          52
+        ],
+        [
+          "3367156900",
+          50
+        ],
+        [
+          "3367156879",
+          44
+        ],
+        [
+          "3367156804",
+          42
+        ]
+      ]
+    }
+  },
+  {
+    "task": "3/medium/fuel/32400",
+    "input": {
+      "pair": 3,
+      "date": "2026-10-18",
+      "departure": 32400,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1877156670"
+    },
+    "limits": {
+      "transitions": 5000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 9.420799999999872,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 7.542600000000675,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 7.486900000003516,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 5000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 12.53859999999986,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 3,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+            "km": 9.467429164024216,
+            "depart": 32400,
+            "arrive": 33372.22383606806,
+            "drive": 972.2238360680567,
+            "wait": 0,
+            "usage": 2.297685428185257,
+            "kg": 6.088866384690931
+          }
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": null
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s",
+            "demo-green-access: osm-690674905:0:f @ 33557.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 5000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": null
+        }
+      ]
+    },
+    "profile": {
+      "visits": 6442,
+      "uniqueNodes": 345,
+      "rejected": {
+        "turn": 856,
+        "distance": 2474
+      },
+      "uniqueScopedIncomingTimeMeters": 5854,
+      "topNodes": [
+        [
+          "3367156851",
+          188
+        ],
+        [
+          "3367156900",
+          182
+        ],
+        [
+          "3367156896",
+          172
+        ],
+        [
+          "1233322871",
+          130
+        ],
+        [
+          "3367156879",
+          118
+        ]
+      ]
+    }
+  },
+  {
+    "task": "3/medium/fuel/32400",
+    "input": {
+      "pair": 3,
+      "date": "2026-10-18",
+      "departure": 32400,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all"
+    },
+    "od": {
+      "origin": "4739304773",
+      "destination": "1877156670"
+    },
+    "limits": {
+      "transitions": 20000,
+      "milliseconds": 3000
+    },
+    "samples": [
+      {
+        "ms": 16.507700000001932,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 16.766300000002957,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      },
+      {
+        "ms": 17.441099999996368,
+        "cacheHit": true,
+        "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+        "method": "competition-finite-plans-v2-event-label-v3",
+        "departures": [
+          0,
+          300,
+          600,
+          900,
+          1200,
+          1500,
+          1800
+        ],
+        "candidates": 3,
+        "outcomes": [
+          {
+            "status": "feasible",
+            "reasons": [],
+            "plan": {
+              "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+              "km": 9.467429164024216,
+              "depart": 32400,
+              "arrive": 33372.22383606806,
+              "drive": 972.2238360680567,
+              "wait": 0,
+              "usage": 2.297685428185257,
+              "kg": 6.088866384690931
+            }
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "fixed departure"
+            },
+            "plan": null
+          },
+          {
+            "status": "candidate_exhausted_unproven",
+            "reasons": [
+              "demo-green-access: osm-690674905:0:f @ 33257.3s",
+              "demo-green-access: osm-690674905:0:f @ 33160.0s",
+              "demo-green-access: osm-690674905:0:f @ 33235.3s",
+              "demo-green-access: osm-690674905:0:f @ 33557.3s"
+            ],
+            "search": {
+              "complete": false,
+              "stopped": "budget",
+              "transitions": 20000,
+              "departures": 1,
+              "scope": "event candidates only"
+            },
+            "plan": null
+          }
+        ]
+      }
+    ],
+    "profiled": {
+      "ms": 39.35650000000169,
+      "cacheHit": true,
+      "policy": "demo-policy-v1-2026-10-18-7-19-occupancy",
+      "method": "competition-finite-plans-v2-event-label-v3",
+      "departures": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800
+      ],
+      "candidates": 3,
+      "outcomes": [
+        {
+          "status": "feasible",
+          "reasons": [],
+          "plan": {
+            "route": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+            "km": 9.467429164024216,
+            "depart": 32400,
+            "arrive": 33372.22383606806,
+            "drive": 972.2238360680567,
+            "wait": 0,
+            "usage": 2.297685428185257,
+            "kg": 6.088866384690931
+          }
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "fixed departure"
+          },
+          "plan": null
+        },
+        {
+          "status": "candidate_exhausted_unproven",
+          "reasons": [
+            "demo-green-access: osm-690674905:0:f @ 33257.3s",
+            "demo-green-access: osm-690674905:0:f @ 33160.0s",
+            "demo-green-access: osm-690674905:0:f @ 33235.3s",
+            "demo-green-access: osm-690674905:0:f @ 33557.3s"
+          ],
+          "search": {
+            "complete": false,
+            "stopped": "budget",
+            "transitions": 20000,
+            "departures": 1,
+            "scope": "event candidates only"
+          },
+          "plan": null
+        }
+      ]
+    },
+    "profile": {
+      "visits": 26228,
+      "uniqueNodes": 411,
+      "rejected": {
+        "turn": 3180,
+        "distance": 10370
+      },
+      "uniqueScopedIncomingTimeMeters": 18354,
+      "topNodes": [
+        [
+          "7159632306",
+          532
+        ],
+        [
+          "7159632308",
+          506
+        ],
+        [
+          "3367156851",
+          476
+        ],
+        [
+          "7159632307",
+          472
+        ],
+        [
+          "7159632309",
+          466
+        ]
+      ]
+    }
+  }
+]
