@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "source_kind": "synthetic",
+  "input": {
+    "date": "2026-10-18",
+    "fleet": 384,
+    "seed": 20261018,
+    "policyStart": 7,
+    "policyEnd": 19,
+    "restriction": "occupancy"
+  },
+  "originMs": 1792252800000,
+  "simulationVersion": "daily-v2.0.2-citywide-independent-demand",
+  "networkVersion": "osm-acquired-city-network-20261019-v1",
+  "policyVersion": "demo-policy-v1-2026-10-18-7-19-occupancy",
+  "seed": 20261018,
+  "fleet": 384,
+  "networkCoverage": "Previously acquired Wuhan-area OSM responses only; 24,263 source ways before access/direction checks. Components remain disconnected where no source connection exists. Basemap coverage is independent of routing coverage.",
+  "scenarios": {
+    "baseline": {
+      "index": {
+        "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/baseline-index.json.gz",
+        "sha256": "ee76bc657f2733b534b595de382339aa3e49c0fbc18496682838b5c6674eb3dc",
+        "bytes": 10726390
+      },
+      "windows": [
+        {
+          "start": 0,
+          "end": 3600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-00.json.gz",
+          "sha256": "d78981499022026e35ff4aa5d3dd03f99cc630b96b826497be42501c7020fc74",
+          "bytes": 789486
+        },
+        {
+          "start": 3600,
+          "end": 7200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-01.json.gz",
+          "sha256": "159881a73209bb1a0902472a4e53a704f42fd4952a53aaf888ba1682b6bbf86d",
+          "bytes": 1161224
+        },
+        {
+          "start": 7200,
+          "end": 10800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-02.json.gz",
+          "sha256": "a30e459cd864c658c4809a0758cf3939f9fe04a1adb25f28f3b8f17a4ad275e6",
+          "bytes": 1171471
+        },
+        {
+          "start": 10800,
+          "end": 14400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-03.json.gz",
+          "sha256": "f94da5942fb460400347483f1c1ac0aea1e80045097715a4db42d5d71d99d21f",
+          "bytes": 1242106
+        },
+        {
+          "start": 14400,
+          "end": 18000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-04.json.gz",
+          "sha256": "4e3fbbbcb79aaf3f4839820d3aee04c30c99e95c9c5e2514ced5213e8fe80097",
+          "bytes": 1160492
+        },
+        {
+          "start": 18000,
+          "end": 21600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-05.json.gz",
+          "sha256": "e2a167d1e4df5bd74661b45316bdc7380b7633838e26fa431cd3d91b4446df49",
+          "bytes": 1590294
+        },
+        {
+          "start": 21600,
+          "end": 25200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-06.json.gz",
+          "sha256": "da6d0f2673095c17f6aaf5ed8a0cc3870e9023568316ebf68550aa101a7320ad",
+          "bytes": 2163060
+        },
+        {
+          "start": 25200,
+          "end": 28800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-07.json.gz",
+          "sha256": "a686abd1b271485a665927a7c2615587d17686c7764c46953a81a88c83f28c70",
+          "bytes": 2682347
+        },
+        {
+          "start": 28800,
+          "end": 32400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-08.json.gz",
+          "sha256": "d16d4408274aa09b7cd65dde4c07f342936f7218a1fec51ac0430e76d621fefc",
+          "bytes": 2697783
+        },
+        {
+          "start": 32400,
+          "end": 36000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-09.json.gz",
+          "sha256": "7a212087e13226bb2a14998789bf8d20b446d5f292aa56869c6eff09d7c77e71",
+          "bytes": 2619420
+        },
+        {
+          "start": 36000,
+          "end": 39600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-10.json.gz",
+          "sha256": "dfd7b1e831ae57869ab88de09d3e5206fb2aa1b8e242e3aca45b89179fa810d3",
+          "bytes": 2212654
+        },
+        {
+          "start": 39600,
+          "end": 43200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-11.json.gz",
+          "sha256": "1e4f58d7c41d073ce2a2175c57596ba6e3a597d83f0fcf5645ed0d8576e6e051",
+          "bytes": 2055079
+        },
+        {
+          "start": 43200,
+          "end": 46800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-12.json.gz",
+          "sha256": "a6bcb84e5824223808bc9960b731ab2de946fd69bbeadfb32a661b22158b6365",
+          "bytes": 1827785
+        },
+        {
+          "start": 46800,
+          "end": 50400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-13.json.gz",
+          "sha256": "37c4ca1ae9f8807b2eb4e6595079c01eceac16766151101b318457824ea4a418",
+          "bytes": 1552028
+        },
+        {
+          "start": 50400,
+          "end": 54000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-14.json.gz",
+          "sha256": "703101a3260950acbb2f98586683fee8c0c05e942eeca227274195b47050e26a",
+          "bytes": 1959115
+        },
+        {
+          "start": 54000,
+          "end": 57600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-15.json.gz",
+          "sha256": "09242f57fc83c561a4f8e6aa94d1171356ff8304898e51c2ad8ef4f4a89aebc4",
+          "bytes": 2561761
+        },
+        {
+          "start": 57600,
+          "end": 61200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-16.json.gz",
+          "sha256": "0e58f0b72aa59009581fcdda7e07afe5045ffd85dc6291124104d5f7870853dc",
+          "bytes": 2614282
+        },
+        {
+          "start": 61200,
+          "end": 64800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-17.json.gz",
+          "sha256": "3380e0960d6530a36006704b89346582687e000ac507ec0fe049428b1da615ec",
+          "bytes": 2881644
+        },
+        {
+          "start": 64800,
+          "end": 68400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-18.json.gz",
+          "sha256": "c914d10cb916d14c3598d56b0b335c836b4e73cc0d4c714d6559904056995214",
+          "bytes": 2705988
+        },
+        {
+          "start": 68400,
+          "end": 72000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-19.json.gz",
+          "sha256": "3a313bfeea5b39c9b0d974fef1bffad9086f3fa848d34f22daaa8946510ea9fa",
+          "bytes": 2365281
+        },
+        {
+          "start": 72000,
+          "end": 75600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-20.json.gz",
+          "sha256": "78073ed6de666787333b2c8e63401ded0e96a58b953748de779a100731d02d66",
+          "bytes": 2157445
+        },
+        {
+          "start": 75600,
+          "end": 79200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-21.json.gz",
+          "sha256": "55571b3f679936793dce1a65ca296240c0b1abecdd3d4636e71c1bd71d9a17c2",
+          "bytes": 2058441
+        },
+        {
+          "start": 79200,
+          "end": 82800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-22.json.gz",
+          "sha256": "3eaf3466a94b2477ce53814d7f390ec58ad68141eb869a48002294502ad9c971",
+          "bytes": 1553020
+        },
+        {
+          "start": 82800,
+          "end": 86400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/baseline-23.json.gz",
+          "sha256": "f127a17f8af4d70e08ce8955b5ebeb0b1e8a8fcb11b5711ac7882ac4c7fb5472",
+          "bytes": 1284412
+        }
+      ]
+    },
+    "policy": {
+      "index": {
+        "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/policy-index.json.gz",
+        "sha256": "f6da3c48544a10b85c03c04ff27b2eb0668bfe33110aba8fac461577a552c8a9",
+        "bytes": 11005940
+      },
+      "windows": [
+        {
+          "start": 0,
+          "end": 3600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-00.json.gz",
+          "sha256": "8f6e1df5b822b6b52d4b3973e0825ef10102aab2a31186860bb49714842a969c",
+          "bytes": 789447
+        },
+        {
+          "start": 3600,
+          "end": 7200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-01.json.gz",
+          "sha256": "dc9df1d935fff8cf7125fa58657caff225e1db78866c78140b1158456c7668d5",
+          "bytes": 1161191
+        },
+        {
+          "start": 7200,
+          "end": 10800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-02.json.gz",
+          "sha256": "a00d9cef2204eb5806333ef412b3c16e7aa92f36c7f45b97b5eb98aaab05e5d1",
+          "bytes": 1171432
+        },
+        {
+          "start": 10800,
+          "end": 14400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-03.json.gz",
+          "sha256": "2ee4a9273b76c243db4a460cf187a3bbe82086eb4d1148ea1dbad412e4ba309d",
+          "bytes": 1242061
+        },
+        {
+          "start": 14400,
+          "end": 18000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-04.json.gz",
+          "sha256": "005d4dc2a5f7e9b5442d7e6132a6e4d1b148495c7a7515bd165ed02e33dd6900",
+          "bytes": 1160455
+        },
+        {
+          "start": 18000,
+          "end": 21600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-05.json.gz",
+          "sha256": "5514f75d58df79604bb330f73a2b809f9203c947ecbcfe427275b8ca662bdd57",
+          "bytes": 1590264
+        },
+        {
+          "start": 21600,
+          "end": 25200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-06.json.gz",
+          "sha256": "3be7905e6c4e902f649246a73a4702d6a74cbe5ad102f4d350917bc54c34c16a",
+          "bytes": 2185594
+        },
+        {
+          "start": 25200,
+          "end": 28800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-07.json.gz",
+          "sha256": "83da0b9474d2a6ec7d450e14c6afdbed8daae09e1ec077a854a3ab123e3a6b3f",
+          "bytes": 2724233
+        },
+        {
+          "start": 28800,
+          "end": 32400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-08.json.gz",
+          "sha256": "00d9398920ac65b6670413657282828cc4f05c2da19bd5aeaf48814aa53fda93",
+          "bytes": 2784713
+        },
+        {
+          "start": 32400,
+          "end": 36000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-09.json.gz",
+          "sha256": "4a115b1597c02bc779d1efa430ab777a8fcda08915b2dec56346463aa65b332c",
+          "bytes": 2743770
+        },
+        {
+          "start": 36000,
+          "end": 39600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-10.json.gz",
+          "sha256": "2d5a1d5a584eb61c17ea72a5008f6671956fabca56d26a11ef8a537a83604766",
+          "bytes": 2280355
+        },
+        {
+          "start": 39600,
+          "end": 43200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-11.json.gz",
+          "sha256": "eba0c52022b25b87526994f5ac2968f638220d27ad6c3f16ee2bff3dd259bf7a",
+          "bytes": 2145751
+        },
+        {
+          "start": 43200,
+          "end": 46800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-12.json.gz",
+          "sha256": "1d7ab2ddb7129a3193489bf61c9579c163c8cab6cef7f0b1cd77ea25c2fa0328",
+          "bytes": 1883840
+        },
+        {
+          "start": 46800,
+          "end": 50400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-13.json.gz",
+          "sha256": "f120e356877024d1d7f53e98c2efdf6b2b6e1d5a9c6623c8a7e008aac7132a8e",
+          "bytes": 1579012
+        },
+        {
+          "start": 50400,
+          "end": 54000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-14.json.gz",
+          "sha256": "2b921fd1e927b3d66e1e2252ef38457f80bd01503fd643c4da88261e6e6825bc",
+          "bytes": 1998297
+        },
+        {
+          "start": 54000,
+          "end": 57600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-15.json.gz",
+          "sha256": "049d3e4627b0220db45227a165251c5f43438a124809bd691c09e581cd698f76",
+          "bytes": 2639759
+        },
+        {
+          "start": 57600,
+          "end": 61200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-16.json.gz",
+          "sha256": "0d38ffd3a3a653c4f11fae97fef56895a3cf17e0a03d8e5425fd113b3bc7d72e",
+          "bytes": 2698754
+        },
+        {
+          "start": 61200,
+          "end": 64800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-17.json.gz",
+          "sha256": "4ea6705e46a381df865782af391e3b6b16adc14ebab746db73605b47dc44886d",
+          "bytes": 2936818
+        },
+        {
+          "start": 64800,
+          "end": 68400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-18.json.gz",
+          "sha256": "3863316567a543b9abbaf98cdd4b9a7c6e15141baab96247e7f3328cbe55b5f1",
+          "bytes": 2829959
+        },
+        {
+          "start": 68400,
+          "end": 72000,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-19.json.gz",
+          "sha256": "450b8b4f84e7e510b22f58b6fdf930e2d357182f9c62b6b77ffeeca6cccbef96",
+          "bytes": 2395157
+        },
+        {
+          "start": 72000,
+          "end": 75600,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-20.json.gz",
+          "sha256": "017bd06db6f72dda023af3a778c93108636091f87ef3c63919fd732ddd237130",
+          "bytes": 2169571
+        },
+        {
+          "start": 75600,
+          "end": 79200,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-21.json.gz",
+          "sha256": "6bcf40ef92781594998bd9ed5a2168ddcd9e9cd900eee78662333b8df28d8a8c",
+          "bytes": 2058401
+        },
+        {
+          "start": 79200,
+          "end": 82800,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-22.json.gz",
+          "sha256": "ad6663f0cb882f105d8a3a14f2b0a8c05c90a88a9e67e4054567ad68795445c6",
+          "bytes": 1552977
+        },
+        {
+          "start": 82800,
+          "end": 86400,
+          "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/policy-23.json.gz",
+          "sha256": "3919e2ddfda16b96f4dd76406f38802309372adfe2a09bc52f799148ca2aa008",
+          "bytes": 1284393
+        }
+      ]
+    }
+  },
+  "independentWindows": true,
+  "windowActivityVersion": "independent-windows-v1"
+}
