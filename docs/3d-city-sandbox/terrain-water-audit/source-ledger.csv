@@ -1,0 +1,18 @@
+图层,本轮状态,来源或本地路径,版本或时间,许可及署名,坐标与高程,范围与限制
+行政区边界,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84经纬度,13条关系ID沿用citywide-lod1/statistics.json；用于本次统计分母
+水面与蓄水池,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84无水位,13区市界裁切；19469条面记录；可变水面与池盆另识别
+河道及人工水路,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84无河底高程,1694条；含河溪渠沟及暗渠；地表试验不画地下水路
+林地与低植被,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84经纬度,13区均有记录；未包含全部农田和城市树冠
+公园和花园,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84经纬度,921条管理范围；与水体及植被重叠
+山峰点,已提取,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,2026-12-01T20:58:13Z,© OpenStreetMap contributors / ODbL 1.0,WGS84；源ele未统一基准,171个市内点；不用于插值造山
+GLO-90原始DSM,已下载并核验,https://copernicus-dem-90m.s3.amazonaws.com/readme.html,COG对象2022-05-09；2026-12-09下载；逐幅见dem-files.json,Copernicus WorldDEM-90 Licence F；详见notice.txt,EPSG:4326 PixelIsPoint；EGM2008米,与武汉相交的5幅；全市格点核验；原始3角秒
+GLO-90制作与质量元数据,已保存一幅原始说明,https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N30_00_E114_00_DEM/Copernicus_DSM_30_N30_00_E114_00.xml,中央样幅；不可将同一采集日期推至另4幅,Copernicus WorldDEM-90 Licence F,XML列地理与垂直基准,各幅原始文件哈希单列
+GLO-90版权及改编条款,已核对第6条,https://copernicus-dem-90m.s3.amazonaws.com/Copernicus_DSM_COG_30_N30_00_E114_00_DEM/INFO/eula_F.pdf,对应已取COG,见notice.txt全文署名与免责,不适用,适用于原始数据和派生瓦片图件
+GLO-30,候选未下载,https://registry.opendata.aws/copernicus-dem/,选区后核定发布批次,Copernicus产品对应许可；下载前按幅核对,WGS84 / EGM2008,重点山脊与岸线对照
+SRTMGL1,候选未下载,https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003,v003；2000年雷达采集,NASA Earthdata产品使用与引用条款,WGS84 / EGM96,跨源比对应先统一垂直基准
+ESA WorldCover,候选未下载,https://esa-worldcover.org/en/data-access,2021 v200,ESA WorldCover / CC BY 4.0,WGS84分类栅格；无高程,10m土地覆盖类别；需另核年代变化
+旧水面,已审查,web/public/geo/water.geojson,现有工作台资产；单体版本多缺失,OSM派生 / ODbL 1.0,WGS84；无高程,4面含拼环的长江桥段；见inventory.json范围
+旧绿地和公园,已审查,web/public/geo/green.geojson 和 web/public/geo/city-sandbox/parks.geojson,现有工作台资产；公园来自2026-12-08走廊提取,OSM派生 / ODbL 1.0,WGS84；无高程,28个绿地面与10个公园面
+旧示意山体,已审查,web/scripts/city-sandbox/corridor-environment.json 和 web/public/geo/city-sandbox/woodland.glb,走廊输入2026-12-08,OSM几何 / ODbL 1.0；项目生成网格,局部米制相对标高,蛇山龟山一带林地；非DEM
+道路与建筑,只作现有业务参照,web/public/geo/citywide-roads.geojson 和 tmp/lod1-batch2-assets/geo/lod1/city-2a,既有路网；2A快照2026-12-01,OSM派生 / ODbL 1.0,道路WGS84；建筑高度相对地面,24263条道路要素及37283个入瓦建筑；不参与自然图层覆盖分母
+在线矢量底图,仅审查样式依赖,https://tiles.openfreemap.org/planet,滚动服务；本轮没有固定远端版本,OpenFreeMap / OpenMapTiles / © OpenStreetMap contributors,Web Mercator瓦片；无本地地形服务,本次离线验收未计入远端覆盖

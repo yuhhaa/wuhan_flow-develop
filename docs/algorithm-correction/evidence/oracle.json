@@ -1,0 +1,3522 @@
+[
+  {
+    "case": 0,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 0,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 0,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 1,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 1,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 1,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08668076388888889,
+      "arrive": 23,
+      "wait": 8,
+      "kg": 0.08668076388888889
+    },
+    "actual": {
+      "arrive": 23,
+      "kg": 0.08668076388888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 2,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 2,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 2,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.17115319444444443,
+      "arrive": 43,
+      "wait": 13,
+      "kg": 0.17115319444444443
+    },
+    "actual": {
+      "arrive": 43,
+      "kg": 0.17115319444444443
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 3,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 3,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 3,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 4,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 4,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 4,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 5,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 5,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 5,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 6,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 6,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 6,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08888909722222221,
+      "arrive": 26,
+      "wait": 11,
+      "kg": 0.08888909722222221
+    },
+    "actual": {
+      "arrive": 26,
+      "kg": 0.08888909722222224
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 7,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 7,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 7,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.13151140277777779,
+      "arrive": 46,
+      "wait": 25,
+      "kg": 0.13151140277777779
+    },
+    "actual": {
+      "arrive": 46,
+      "kg": 0.13151140277777779
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 8,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 8,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 8,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.10950020833333333,
+      "arrive": 54,
+      "wait": 39,
+      "kg": 0.10950020833333333
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.10950020833333333
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 9,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 9,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 9,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 10,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 10,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 45,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 10,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.242375625,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 11,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 11,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 11,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.13294755555555557,
+      "arrive": 29,
+      "wait": 5,
+      "kg": 0.13294755555555557
+    },
+    "actual": {
+      "arrive": 29,
+      "kg": 0.13294755555555557
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 12,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 12,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 12,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.06908623611111112,
+      "arrive": 37,
+      "wait": 28,
+      "kg": 0.06908623611111112
+    },
+    "actual": {
+      "arrive": 37,
+      "kg": 0.06908623611111112
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 13,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 13,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 45,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 13,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11170854166666666,
+      "arrive": 57,
+      "wait": 42,
+      "kg": 0.11170854166666666
+    },
+    "actual": {
+      "arrive": 57,
+      "kg": 0.11170854166666667
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 14,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 14,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 14,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 15,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 15,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 15,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 16,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 16,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 16,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.16158375,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 17,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 17,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 17,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11314469444444446,
+      "arrive": 40,
+      "wait": 22,
+      "kg": 0.11314469444444446
+    },
+    "actual": {
+      "arrive": 40,
+      "kg": 0.11314469444444446
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 18,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 18,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 18,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11391687499999999,
+      "arrive": 60,
+      "wait": 45,
+      "kg": 0.11391687499999999
+    },
+    "actual": {
+      "arrive": 60,
+      "kg": 0.11391687500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 19,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 19,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 48,
+      "arrive": 48,
+      "wait": 0,
+      "kg": 0.258534
+    },
+    "actual": {
+      "arrive": 48,
+      "kg": 0.258534
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 19,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.258534,
+      "arrive": 48,
+      "wait": 0,
+      "kg": 0.258534
+    },
+    "actual": {
+      "arrive": 48,
+      "kg": 0.258534
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 20,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 20,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 20,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 21,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 21,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 21,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.07273072222222222,
+      "arrive": 23,
+      "wait": 11,
+      "kg": 0.07273072222222222
+    },
+    "actual": {
+      "arrive": 23,
+      "kg": 0.07273072222222222
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 22,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 22,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 51,
+      "arrive": 51,
+      "wait": 0,
+      "kg": 0.27469237500000004
+    },
+    "actual": {
+      "arrive": 51,
+      "kg": 0.27469237500000004
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 22,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1153530277777778,
+      "arrive": 43,
+      "wait": 25,
+      "kg": 0.1153530277777778
+    },
+    "actual": {
+      "arrive": 43,
+      "kg": 0.1153530277777778
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 23,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 23,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 23,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 24,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 24,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 24,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 25,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 25,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 25,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.19390050000000003,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 26,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 26,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 26,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11678918055555557,
+      "arrive": 26,
+      "wait": 5,
+      "kg": 0.11678918055555557
+    },
+    "actual": {
+      "arrive": 26,
+      "kg": 0.11678918055555557
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 27,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 27,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 27,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11756136111111112,
+      "arrive": 46,
+      "wait": 28,
+      "kg": 0.11756136111111112
+    },
+    "actual": {
+      "arrive": 46,
+      "kg": 0.11756136111111112
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 28,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 28,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 28,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.09555016666666667,
+      "arrive": 54,
+      "wait": 42,
+      "kg": 0.09555016666666667
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.09555016666666667
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 29,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 29,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 29,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 30,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 30,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 30,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 31,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 31,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 31,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1189975138888889,
+      "arrive": 29,
+      "wait": 8,
+      "kg": 0.1189975138888889
+    },
+    "actual": {
+      "arrive": 29,
+      "kg": 0.1189975138888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 32,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 32,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 32,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.09698631944444444,
+      "arrive": 37,
+      "wait": 22,
+      "kg": 0.09698631944444444
+    },
+    "actual": {
+      "arrive": 37,
+      "kg": 0.09698631944444444
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 33,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 33,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 33,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.09775850000000001,
+      "arrive": 57,
+      "wait": 45,
+      "kg": 0.09775850000000001
+    },
+    "actual": {
+      "arrive": 57,
+      "kg": 0.09775850000000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 34,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 34,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 34,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 35,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 35,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 35,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 36,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 36,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 36,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.05657234722222223,
+      "arrive": 20,
+      "wait": 11,
+      "kg": 0.05657234722222223
+    },
+    "actual": {
+      "arrive": 20,
+      "kg": 0.05657234722222223
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 37,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 37,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 37,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1410447777777778,
+      "arrive": 40,
+      "wait": 16,
+      "kg": 0.1410447777777778
+    },
+    "actual": {
+      "arrive": 40,
+      "kg": 0.1410447777777778
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 38,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 38,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 38,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.14181695833333335,
+      "arrive": 60,
+      "wait": 39,
+      "kg": 0.14181695833333335
+    },
+    "actual": {
+      "arrive": 60,
+      "kg": 0.14181695833333335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 39,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 39,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 39,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 40,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 40,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 40,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 41,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 41,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.1939005
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 41,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.10063080555555558,
+      "arrive": 23,
+      "wait": 5,
+      "kg": 0.10063080555555558
+    },
+    "actual": {
+      "arrive": 23,
+      "kg": 0.10063080555555558
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 42,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 42,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 42,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1014029861111111,
+      "arrive": 43,
+      "wait": 28,
+      "kg": 0.1014029861111111
+    },
+    "actual": {
+      "arrive": 43,
+      "kg": 0.1014029861111111
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 43,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 43,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 45,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 43,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.242375625,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 44,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 44,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 44,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 45,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 45,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 45,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 46,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 46,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 46,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1028391388888889,
+      "arrive": 26,
+      "wait": 8,
+      "kg": 0.1028391388888889
+    },
+    "actual": {
+      "arrive": 26,
+      "kg": 0.1028391388888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 47,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 47,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 47,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.14546144444444445,
+      "arrive": 46,
+      "wait": 22,
+      "kg": 0.14546144444444445
+    },
+    "actual": {
+      "arrive": 46,
+      "kg": 0.14546144444444445
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 48,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 48,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 48,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08160012500000001,
+      "arrive": 54,
+      "wait": 45,
+      "kg": 0.08160012500000001
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.08160012500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 49,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 49,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 49,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 50,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 50,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 50,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 51,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 51,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 51,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.19390050000000003,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 52,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 52,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 52,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08303627777777776,
+      "arrive": 37,
+      "wait": 25,
+      "kg": 0.08303627777777776
+    },
+    "actual": {
+      "arrive": 37,
+      "kg": 0.08303627777777776
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 53,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 53,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 53,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.12565858333333335,
+      "arrive": 57,
+      "wait": 39,
+      "kg": 0.12565858333333335
+    },
+    "actual": {
+      "arrive": 57,
+      "kg": 0.12565858333333335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 54,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 54,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 54,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 55,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 55,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 55,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.19390050000000003,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 56,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 56,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 56,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08447243055555556,
+      "arrive": 20,
+      "wait": 5,
+      "kg": 0.08447243055555556
+    },
+    "actual": {
+      "arrive": 20,
+      "kg": 0.08447243055555556
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 57,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 57,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 57,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08524461111111112,
+      "arrive": 40,
+      "wait": 28,
+      "kg": 0.08524461111111112
+    },
+    "actual": {
+      "arrive": 40,
+      "kg": 0.08524461111111112
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 58,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 58,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 54,
+      "arrive": 54,
+      "wait": 0,
+      "kg": 0.29085075
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.29085075000000005
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 58,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.2115671666666667,
+      "arrive": 60,
+      "wait": 24,
+      "kg": 0.2115671666666667
+    },
+    "actual": {
+      "arrive": 60,
+      "kg": 0.2115671666666667
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 59,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 59,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 59,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 60,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 60,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 60,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 61,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 61,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 61,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08668076388888889,
+      "arrive": 23,
+      "wait": 8,
+      "kg": 0.08668076388888889
+    },
+    "actual": {
+      "arrive": 23,
+      "kg": 0.08668076388888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 62,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 62,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 62,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.12930306944444445,
+      "arrive": 43,
+      "wait": 22,
+      "kg": 0.12930306944444445
+    },
+    "actual": {
+      "arrive": 43,
+      "kg": 0.12930306944444445
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 63,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 63,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 63,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 64,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 64,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 64,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 65,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.1939005
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 65,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 65,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 66,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 66,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 66,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.08888909722222221,
+      "arrive": 26,
+      "wait": 11,
+      "kg": 0.08888909722222221
+    },
+    "actual": {
+      "arrive": 26,
+      "kg": 0.08888909722222224
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 67,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 67,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 67,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.13151140277777779,
+      "arrive": 46,
+      "wait": 25,
+      "kg": 0.13151140277777779
+    },
+    "actual": {
+      "arrive": 46,
+      "kg": 0.13151140277777779
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 68,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 68,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 68,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.10950020833333333,
+      "arrive": 54,
+      "wait": 39,
+      "kg": 0.10950020833333333
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.10950020833333333
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 69,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 69,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 69,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 70,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 70,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 45,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 70,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.242375625,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 71,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 71,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 42,
+      "arrive": 42,
+      "wait": 0,
+      "kg": 0.22621725
+    },
+    "actual": {
+      "arrive": 42,
+      "kg": 0.22621724999999998
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 71,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.13294755555555557,
+      "arrive": 29,
+      "wait": 5,
+      "kg": 0.13294755555555557
+    },
+    "actual": {
+      "arrive": 29,
+      "kg": 0.13294755555555557
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 72,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 72,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 72,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11093636111111112,
+      "arrive": 37,
+      "wait": 19,
+      "kg": 0.11093636111111112
+    },
+    "actual": {
+      "arrive": 37,
+      "kg": 0.1109363611111111
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 73,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 73,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 45,
+      "arrive": 45,
+      "wait": 0,
+      "kg": 0.242375625
+    },
+    "actual": {
+      "arrive": 45,
+      "kg": 0.242375625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 73,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11170854166666666,
+      "arrive": 57,
+      "wait": 42,
+      "kg": 0.11170854166666666
+    },
+    "actual": {
+      "arrive": 57,
+      "kg": 0.11170854166666667
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 74,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 74,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 74,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 75,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 75,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 75,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 76,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 76,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 76,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.0705223888888889,
+      "arrive": 20,
+      "wait": 8,
+      "kg": 0.0705223888888889
+    },
+    "actual": {
+      "arrive": 20,
+      "kg": 0.0705223888888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 77,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 77,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 77,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11314469444444446,
+      "arrive": 40,
+      "wait": 22,
+      "kg": 0.11314469444444446
+    },
+    "actual": {
+      "arrive": 40,
+      "kg": 0.11314469444444446
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 78,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 78,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 78,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11391687499999999,
+      "arrive": 60,
+      "wait": 45,
+      "kg": 0.11391687499999999
+    },
+    "actual": {
+      "arrive": 60,
+      "kg": 0.11391687500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 79,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 79,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 48,
+      "arrive": 48,
+      "wait": 0,
+      "kg": 0.258534
+    },
+    "actual": {
+      "arrive": 48,
+      "kg": 0.258534
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 79,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.258534,
+      "arrive": 48,
+      "wait": 0,
+      "kg": 0.258534
+    },
+    "actual": {
+      "arrive": 48,
+      "kg": 0.258534
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 80,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 80,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 80,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 81,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 81,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 81,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.07273072222222222,
+      "arrive": 23,
+      "wait": 11,
+      "kg": 0.07273072222222222
+    },
+    "actual": {
+      "arrive": 23,
+      "kg": 0.07273072222222222
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 82,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 82,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 51,
+      "arrive": 51,
+      "wait": 0,
+      "kg": 0.27469237500000004
+    },
+    "actual": {
+      "arrive": 51,
+      "kg": 0.27469237500000004
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 82,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1153530277777778,
+      "arrive": 43,
+      "wait": 25,
+      "kg": 0.1153530277777778
+    },
+    "actual": {
+      "arrive": 43,
+      "kg": 0.1153530277777778
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 83,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 83,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 83,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 84,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 9,
+      "arrive": 9,
+      "wait": 0,
+      "kg": 0.04847512500000001
+    },
+    "actual": {
+      "arrive": 9,
+      "kg": 0.04847512500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 84,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 84,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 85,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 85,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 36,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 85,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.19390050000000003,
+      "arrive": 36,
+      "wait": 0,
+      "kg": 0.19390050000000003
+    },
+    "actual": {
+      "arrive": 36,
+      "kg": 0.19390050000000003
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 86,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 86,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 86,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.16158375,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 87,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 87,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 87,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.11756136111111112,
+      "arrive": 46,
+      "wait": 28,
+      "kg": 0.11756136111111112
+    },
+    "actual": {
+      "arrive": 46,
+      "kg": 0.11756136111111112
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 88,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 12,
+      "arrive": 12,
+      "wait": 0,
+      "kg": 0.0646335
+    },
+    "actual": {
+      "arrive": 12,
+      "kg": 0.0646335
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 88,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 88,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.09555016666666667,
+      "arrive": 54,
+      "wait": 42,
+      "kg": 0.09555016666666667
+    },
+    "actual": {
+      "arrive": 54,
+      "kg": 0.09555016666666667
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 89,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 89,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 89,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 90,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.08079187500000001
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 90,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 90,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 91,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 21,
+      "arrive": 21,
+      "wait": 0,
+      "kg": 0.113108625
+    },
+    "actual": {
+      "arrive": 21,
+      "kg": 0.113108625
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 91,
+    "scenario": "S1",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 91,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.1189975138888889,
+      "arrive": 29,
+      "wait": 8,
+      "kg": 0.1189975138888889
+    },
+    "actual": {
+      "arrive": 29,
+      "kg": 0.1189975138888889
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 92,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 15,
+      "arrive": 15,
+      "wait": 0,
+      "kg": 0.080791875
+    },
+    "actual": {
+      "arrive": 15,
+      "kg": 0.080791875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 92,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 92,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.09698631944444444,
+      "arrive": 37,
+      "wait": 22,
+      "kg": 0.09698631944444444
+    },
+    "actual": {
+      "arrive": 37,
+      "kg": 0.09698631944444444
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 93,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 30,
+      "arrive": 30,
+      "wait": 0,
+      "kg": 0.16158375
+    },
+    "actual": {
+      "arrive": 30,
+      "kg": 0.16158375
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 93,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 93,
+    "scenario": "S2",
+    "oracle": {
+      "cost": 0.18145875,
+      "arrive": 57,
+      "wait": 27,
+      "kg": 0.18145875
+    },
+    "actual": {
+      "arrive": 57,
+      "kg": 0.18145875
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 94,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 18,
+      "arrive": 18,
+      "wait": 0,
+      "kg": 0.09695025000000002
+    },
+    "actual": {
+      "arrive": 18,
+      "kg": 0.09695025000000002
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 94,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 94,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 95,
+    "scenario": "S0",
+    "oracle": {
+      "cost": 24,
+      "arrive": 24,
+      "wait": 0,
+      "kg": 0.129267
+    },
+    "actual": {
+      "arrive": 24,
+      "kg": 0.129267
+    },
+    "status": "feasible"
+  },
+  {
+    "case": 95,
+    "scenario": "S1",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  },
+  {
+    "case": 95,
+    "scenario": "S2",
+    "oracle": null,
+    "actual": null,
+    "status": "proved_infeasible"
+  }
+]

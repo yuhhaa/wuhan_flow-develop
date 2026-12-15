@@ -1,0 +1,76 @@
+{
+  "browser": "158.0.4370.61",
+  "site": "http://127.0.0.1:5316",
+  "startup": [
+    {
+      "kind": "cold",
+      "early3d": [],
+      "playableMs": 2458.6772,
+      "interactiveMs": 2172.9356000000002,
+      "clickToClockMs": 285.9077000000002,
+      "statsObservedMs": 9283.8911
+    },
+    {
+      "kind": "repeat",
+      "early3d": [],
+      "playableMs": 1595.9069999999992,
+      "interactiveMs": 1449.1448,
+      "clickToClockMs": 146.77309999999852,
+      "statsObservedMs": 8455.051599999999
+    }
+  ],
+  "samples": [],
+  "switches": [
+    {
+      "page": "datasets",
+      "heapMiB": 65.49908065795898,
+      "workers": 2,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "returnMs": 439.9840000000004,
+      "createdWorkers": [],
+      "indexRequests": [],
+      "heapMiB": 154.62204360961914,
+      "workers": 2,
+      "canvases": 2,
+      "clock": "09:00:01"
+    },
+    {
+      "page": "datasets",
+      "heapMiB": 154.26667022705078,
+      "workers": 2,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "returnMs": 121.6849000000002,
+      "createdWorkers": [],
+      "indexRequests": [],
+      "heapMiB": 154.7570915222168,
+      "workers": 2,
+      "canvases": 2,
+      "clock": "09:00:01"
+    },
+    {
+      "page": "datasets",
+      "heapMiB": 154.58206176757812,
+      "workers": 2,
+      "canvases": 1,
+      "clock": null
+    },
+    {
+      "page": "workspace",
+      "returnMs": 105.97360000000117,
+      "createdWorkers": [],
+      "indexRequests": [],
+      "heapMiB": 155.07023239135742,
+      "workers": 2,
+      "canvases": 2,
+      "clock": "09:00:01"
+    }
+  ]
+}

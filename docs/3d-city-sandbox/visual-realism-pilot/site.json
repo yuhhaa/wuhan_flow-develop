@@ -1,0 +1,324 @@
+{
+  "tiles": [
+    {
+      "key": "47997-12834",
+      "anchor": [
+        114.27940215000001,
+        30.5582522
+      ],
+      "bounds": [
+        114.2787976,
+        30.5574056,
+        114.2800067,
+        30.5590988
+      ],
+      "url": "/geo/city-sandbox/districts/47997-12834",
+      "roofBytes": 38228,
+      "faceBytes": 87104,
+      "count": 16
+    },
+    {
+      "key": "47996-12834",
+      "anchor": [
+        114.27713460000001,
+        30.558294349999997
+      ],
+      "bounds": [
+        114.2762697,
+        30.5579382,
+        114.2779995,
+        30.5586505
+      ],
+      "url": "/geo/city-sandbox/districts/47996-12834",
+      "roofBytes": 14740,
+      "faceBytes": 41856,
+      "count": 6
+    },
+    {
+      "key": "47996-12833",
+      "anchor": [
+        114.27734055,
+        30.55577915
+      ],
+      "bounds": [
+        114.2759728,
+        30.5545837,
+        114.2787083,
+        30.5569746
+      ],
+      "url": "/geo/city-sandbox/districts/47996-12833",
+      "roofBytes": 23464,
+      "faceBytes": 78476,
+      "count": 8
+    },
+    {
+      "key": "47995-12833",
+      "anchor": [
+        114.27565165,
+        30.555688250000003
+      ],
+      "bounds": [
+        114.2749963,
+        30.5547268,
+        114.276307,
+        30.5566497
+      ],
+      "url": "/geo/city-sandbox/districts/47995-12833",
+      "roofBytes": 9412,
+      "faceBytes": 33880,
+      "count": 5
+    }
+  ],
+  "faces": [
+    {
+      "key": "47997-12834",
+      "id": "way/1314164137",
+      "part": "whole",
+      "category": "unknown",
+      "height": 18
+    },
+    {
+      "key": "47996-12834",
+      "id": "way/675102152",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47996-12834",
+      "id": "way/675102153",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47996-12834",
+      "id": "way/675102155",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47996-12834",
+      "id": "way/675102156",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675137415",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321023",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321025",
+      "part": "whole",
+      "category": "unknown",
+      "height": 9
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321027",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321028",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321030",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321032",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321038",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321040",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321055",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321056",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321057",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321058",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47997-12834",
+      "id": "way/675321059",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47996-12834",
+      "id": "way/675321076",
+      "part": "whole",
+      "category": "unknown",
+      "height": 12
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/675321082",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47995-12833",
+      "id": "way/675341963",
+      "part": "whole",
+      "category": "unknown",
+      "height": 6
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/675341964",
+      "part": "whole",
+      "category": "unknown",
+      "height": 9
+    },
+    {
+      "key": "47995-12833",
+      "id": "way/675341973",
+      "part": "whole",
+      "category": "unknown",
+      "height": 18
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988018",
+      "part": "whole",
+      "category": "unknown",
+      "height": 9
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988019",
+      "part": "whole",
+      "category": "unknown",
+      "height": 12
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988020",
+      "part": "whole",
+      "category": "unknown",
+      "height": 12
+    },
+    {
+      "key": "47995-12833",
+      "id": "way/707988021",
+      "part": "whole",
+      "category": "unknown",
+      "height": 9
+    },
+    {
+      "key": "47995-12833",
+      "id": "way/707988022",
+      "part": "whole",
+      "category": "unknown",
+      "height": 18
+    },
+    {
+      "key": "47995-12833",
+      "id": "way/707988023",
+      "part": "whole",
+      "category": "unknown",
+      "height": 15
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988024",
+      "part": "whole",
+      "category": "unknown",
+      "height": 12
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988025",
+      "part": "whole",
+      "category": "unknown",
+      "height": 9
+    },
+    {
+      "key": "47996-12833",
+      "id": "way/707988026",
+      "part": "whole",
+      "category": "unknown",
+      "height": 3
+    },
+    {
+      "key": "47996-12834",
+      "id": "relation/12662151",
+      "part": "675102158",
+      "category": "unknown",
+      "height": 18
+    },
+    {
+      "key": "47997-12834",
+      "id": "relation/18020883",
+      "part": "675321041",
+      "category": "public",
+      "height": 3.4
+    }
+  ],
+  "baselineIndex": "3f36208c625f809987b2969eb72b7d0165d770fdba73f7e70ce093c576bae56f",
+  "before": {
+    "web/src/map/nature/NatureControls.tsx": "de5403550118201753a2dd9fb165310fe1d1e03085b7780fd4923893febf6f20",
+    "web/src/map/sandbox/cityLayer.ts": "6359ce6d950f373e420292fcfc9b54b18778c2802287b93baff59c54e160886b"
+  }
+}

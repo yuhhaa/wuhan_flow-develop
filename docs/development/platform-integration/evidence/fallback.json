@@ -1,0 +1,75 @@
+{
+  "browser": "158.0.4370.61",
+  "noWebgl": {
+    "fallback": true,
+    "retry": true,
+    "coordinates": true,
+    "errors": []
+  },
+  "after503": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.30277139161115,
+      30.56607080692264
+    ],
+    "zoom": 11.213726667082591,
+    "pitch": 0,
+    "playing": false,
+    "clock": 0,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 1820,
+    "three": false,
+    "gl": {
+      "Buffer": 224,
+      "Texture": 69,
+      "Program": 15
+    },
+    "renderer": {
+      "geometries": 0,
+      "textures": 0
+    },
+    "heap": 171824272,
+    "mounted": []
+  },
+  "recovery": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.30277139161115,
+      30.56607080692264
+    ],
+    "zoom": 11.213726667082591,
+    "pitch": 44.969402744633534,
+    "playing": false,
+    "clock": 0,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 1900,
+    "three": true,
+    "gl": {
+      "Buffer": 1041,
+      "Texture": 310,
+      "Program": 18
+    },
+    "renderer": {
+      "geometries": 7,
+      "textures": 0
+    },
+    "heap": 343767292,
+    "mounted": [
+      "city-v1-land",
+      "city-v1-road",
+      "city-v1-real",
+      "city-v1-sim",
+      "nature-relief",
+      "nature-vector",
+      "terrain-d3-dem",
+      "wuhan-lod1-first"
+    ]
+  },
+  "errors": []
+}

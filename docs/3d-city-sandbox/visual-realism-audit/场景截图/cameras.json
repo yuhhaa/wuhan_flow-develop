@@ -1,0 +1,454 @@
+{
+  "version": "158.0.4370.61",
+  "build": "M2",
+  "viewport": [
+    1440,
+    900
+  ],
+  "errors": [],
+  "http": [],
+  "shots": [
+    {
+      "key": "jiangan",
+      "label": "汉口江岸 · 两江交汇",
+      "file": "jiangan-0.png",
+      "center": [
+        114.3,
+        30.58
+      ],
+      "zoom": 13.3,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "jiangan",
+      "label": "汉口江岸 · 两江交汇",
+      "file": "jiangan-45.png",
+      "center": [
+        114.3,
+        30.58
+      ],
+      "zoom": 13.3,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "jianghan",
+      "label": "江汉 · 汉口中心",
+      "file": "jianghan-0.png",
+      "center": [
+        114.27,
+        30.615
+      ],
+      "zoom": 13.1,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "jianghan",
+      "label": "江汉 · 汉口中心",
+      "file": "jianghan-45.png",
+      "center": [
+        114.27,
+        30.615
+      ],
+      "zoom": 13.1,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "qiaokou",
+      "label": "硚口 · 汉江北岸",
+      "file": "qiaokou-0.png",
+      "center": [
+        114.205,
+        30.59
+      ],
+      "zoom": 13.2,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "qiaokou",
+      "label": "硚口 · 汉江北岸",
+      "file": "qiaokou-45.png",
+      "center": [
+        114.205,
+        30.59
+      ],
+      "zoom": 13.2,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "hanyang",
+      "label": "汉阳 · 龟山桥头",
+      "file": "hanyang-0.png",
+      "center": [
+        114.278,
+        30.557
+      ],
+      "zoom": 14.2,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "hanyang",
+      "label": "汉阳 · 龟山桥头",
+      "file": "hanyang-45.png",
+      "center": [
+        114.278,
+        30.557
+      ],
+      "zoom": 14.2,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "wuchang",
+      "label": "武昌 · 蛇山与沙湖",
+      "file": "wuchang-0.png",
+      "center": [
+        114.316,
+        30.554
+      ],
+      "zoom": 13.1,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "wuchang",
+      "label": "武昌 · 蛇山与沙湖",
+      "file": "wuchang-45.png",
+      "center": [
+        114.316,
+        30.554
+      ],
+      "zoom": 13.1,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "guanggu",
+      "label": "洪山 · 光谷与南湖",
+      "file": "guanggu-0.png",
+      "center": [
+        114.391,
+        30.488
+      ],
+      "zoom": 13,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "guanggu",
+      "label": "洪山 · 光谷与南湖",
+      "file": "guanggu-45.png",
+      "center": [
+        114.391,
+        30.488
+      ],
+      "zoom": 13,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "qingshan",
+      "label": "青山 · 江岸",
+      "file": "qingshan-0.png",
+      "center": [
+        114.41,
+        30.635
+      ],
+      "zoom": 13,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "qingshan",
+      "label": "青山 · 江岸",
+      "file": "qingshan-45.png",
+      "center": [
+        114.41,
+        30.635
+      ],
+      "zoom": 13,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "hannan",
+      "label": "汉南 · 纱帽",
+      "file": "hannan-0.png",
+      "center": [
+        114.081,
+        30.312
+      ],
+      "zoom": 12.8,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "hannan",
+      "label": "汉南 · 纱帽",
+      "file": "hannan-45.png",
+      "center": [
+        114.081,
+        30.312
+      ],
+      "zoom": 12.8,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "huangpi",
+      "label": "黄陂 · 木兰山",
+      "file": "huangpi-0.png",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "zoom": 13.1,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": "nature-dem",
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "huangpi",
+      "label": "黄陂 · 木兰山",
+      "file": "huangpi-45.png",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "zoom": 13.1,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": "nature-dem",
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "xinzhou",
+      "label": "新洲 · 阳逻江岸",
+      "file": "xinzhou-0.png",
+      "center": [
+        114.567,
+        30.651
+      ],
+      "zoom": 12.8,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "xinzhou",
+      "label": "新洲 · 阳逻江岸",
+      "file": "xinzhou-45.png",
+      "center": [
+        114.567,
+        30.651
+      ],
+      "zoom": 12.8,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "jiangxia",
+      "label": "江夏 · 纸坊",
+      "file": "jiangxia-0.png",
+      "center": [
+        114.319,
+        30.355
+      ],
+      "zoom": 12.8,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "jiangxia",
+      "label": "江夏 · 纸坊",
+      "file": "jiangxia-45.png",
+      "center": [
+        114.319,
+        30.355
+      ],
+      "zoom": 12.8,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "caidian",
+      "label": "蔡甸 · 汉江",
+      "file": "caidian-0.png",
+      "center": [
+        114.03,
+        30.578
+      ],
+      "zoom": 12.8,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "caidian",
+      "label": "蔡甸 · 汉江",
+      "file": "caidian-45.png",
+      "center": [
+        114.03,
+        30.578
+      ],
+      "zoom": 12.8,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "dongxihu",
+      "label": "东西湖 · 金银湖",
+      "file": "dongxihu-0.png",
+      "center": [
+        114.197,
+        30.666
+      ],
+      "zoom": 12.8,
+      "pitch": 0,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    },
+    {
+      "key": "dongxihu",
+      "label": "东西湖 · 金银湖",
+      "file": "dongxihu-45.png",
+      "center": [
+        114.197,
+        30.666
+      ],
+      "zoom": 12.8,
+      "pitch": 45,
+      "bearing": 12,
+      "terrain": null,
+      "relief": true,
+      "water": "visible",
+      "wood": "visible",
+      "clock": "0"
+    }
+  ]
+}

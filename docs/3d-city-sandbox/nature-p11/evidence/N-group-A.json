@@ -1,0 +1,969 @@
+{
+  "variant": "N",
+  "gallery": false,
+  "version": "158.0.4370.61",
+  "errors": [],
+  "http": [],
+  "scenes": [
+    {
+      "key": "jiangan",
+      "label": "汉口江岸 · 两江交汇",
+      "center": [
+        114.3,
+        30.58
+      ],
+      "z": 13.3,
+      "features": 3950,
+      "bounds": [
+        114.16,
+        30.479999999999997,
+        114.44,
+        30.68
+      ],
+      "district": [
+        "江岸区"
+      ],
+      "zoom": 13.3,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "terrainTextures": null,
+      "buildings": 4453,
+      "gl": {
+        "Buffer": 1115,
+        "Texture": 334,
+        "Program": 16
+      },
+      "sourceTiles": {},
+      "resources": {
+        "gl": {
+          "Buffer": 1115,
+          "Texture": 334,
+          "Program": 16
+        },
+        "caches": {
+          "basemap": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "water": {
+            "active": 13,
+            "retired": 20,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "green": {
+            "active": 13,
+            "retired": 20,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "roads": {
+            "active": 13,
+            "retired": 20,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "buildings": {
+            "active": 13,
+            "retired": 12,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "regions": {
+            "active": 13,
+            "retired": 20,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "query-road-glow": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "sandbox-parks": {
+            "active": 13,
+            "retired": 12,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "wuhan-lod1-first": {
+            "active": 13,
+            "retired": 0,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          }
+        },
+        "pooledImages": {},
+        "trees": {
+          "batches": 0,
+          "instances": 0,
+          "geometries": 0,
+          "materials": 0
+        },
+        "terrain": {
+          "tiles": 0,
+          "stacks": [],
+          "slots": 0,
+          "unique": 0,
+          "sizes": [],
+          "formats": [],
+          "mipmap": 0,
+          "colorEstimateBytes": 0,
+          "sharedFbo": 0,
+          "recycled": 0,
+          "demUploadsResident": 0,
+          "distinctDEMHandles": 0
+        }
+      },
+      "frames": {
+        "count": 661,
+        "p50": 8.399999999441206,
+        "p95": 9.299999999813735
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 2643288064,
+        "gpu": 308035584,
+        "main": {
+          "usedSize": 358655624,
+          "totalSize": 427782144,
+          "embedderHeapUsedSize": 10670536,
+          "backingStorageSize": 82275942
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 196857420,
+            "totalSize": 261226496,
+            "embedderHeapUsedSize": 2192840,
+            "backingStorageSize": 13477702
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 824624604,
+            "totalSize": 894545920,
+            "embedderHeapUsedSize": 648536,
+            "backingStorageSize": 343573863
+          }
+        ],
+        "wddm": {
+          "shared": 61571072,
+          "dedicated": 146313216,
+          "instances": 1
+        }
+      }
+    },
+    {
+      "key": "huangpi",
+      "label": "黄陂 · 木兰山",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "z": 13.1,
+      "features": 1417,
+      "bounds": [
+        114.25187509999999,
+        30.9978099,
+        114.5318751,
+        31.197809900000003
+      ],
+      "district": [
+        "黄陂区"
+      ],
+      "zoom": 13.1,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "terrainTextures": null,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 421,
+        "Texture": 308,
+        "Program": 14
+      },
+      "sourceTiles": {},
+      "resources": {
+        "gl": {
+          "Buffer": 421,
+          "Texture": 308,
+          "Program": 14
+        },
+        "caches": {
+          "basemap": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "water": {
+            "active": 16,
+            "retired": 33,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "green": {
+            "active": 16,
+            "retired": 33,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "roads": {
+            "active": 16,
+            "retired": 33,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "buildings": {
+            "active": 16,
+            "retired": 25,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "regions": {
+            "active": 16,
+            "retired": 33,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "query-road-glow": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "sandbox-parks": {
+            "active": 16,
+            "retired": 25,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "wuhan-lod1-first": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          }
+        },
+        "pooledImages": {},
+        "trees": {
+          "batches": 0,
+          "instances": 0,
+          "geometries": 0,
+          "materials": 0
+        },
+        "terrain": {
+          "tiles": 0,
+          "stacks": [],
+          "slots": 0,
+          "unique": 0,
+          "sizes": [],
+          "formats": [],
+          "mipmap": 0,
+          "colorEstimateBytes": 0,
+          "sharedFbo": 0,
+          "recycled": 0,
+          "demUploadsResident": 0,
+          "distinctDEMHandles": 0
+        }
+      },
+      "frames": {
+        "count": 661,
+        "p50": 8.300000000745058,
+        "p95": 10
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1412612096,
+        "gpu": 279986176,
+        "main": {
+          "usedSize": 286358500,
+          "totalSize": 361385984,
+          "embedderHeapUsedSize": 10560592,
+          "backingStorageSize": 33088292
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 132962108,
+            "totalSize": 137838592,
+            "embedderHeapUsedSize": 586064,
+            "backingStorageSize": 5591224
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967092,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 495480,
+            "backingStorageSize": 20129
+          }
+        ],
+        "wddm": {
+          "shared": 61571072,
+          "dedicated": 146313216,
+          "instances": 1
+        }
+      }
+    },
+    {
+      "key": "forest",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "z": 16.2,
+      "zoom": 16.2,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "terrainTextures": null,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 421,
+        "Texture": 308,
+        "Program": 14
+      },
+      "sourceTiles": {},
+      "resources": {
+        "gl": {
+          "Buffer": 421,
+          "Texture": 308,
+          "Program": 14
+        },
+        "caches": {
+          "basemap": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "water": {
+            "active": 15,
+            "retired": 49,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "green": {
+            "active": 15,
+            "retired": 49,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "roads": {
+            "active": 15,
+            "retired": 49,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "buildings": {
+            "active": 15,
+            "retired": 41,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "regions": {
+            "active": 15,
+            "retired": 49,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "query-road-glow": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "sandbox-parks": {
+            "active": 15,
+            "retired": 41,
+            "canonical": 15,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "wuhan-lod1-first": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          }
+        },
+        "pooledImages": {},
+        "trees": {
+          "batches": 0,
+          "instances": 0,
+          "geometries": 0,
+          "materials": 0
+        },
+        "terrain": {
+          "tiles": 0,
+          "stacks": [],
+          "slots": 0,
+          "unique": 0,
+          "sizes": [],
+          "formats": [],
+          "mipmap": 0,
+          "colorEstimateBytes": 0,
+          "sharedFbo": 0,
+          "recycled": 0,
+          "demUploadsResident": 0,
+          "distinctDEMHandles": 0
+        }
+      },
+      "frames": {
+        "count": 661,
+        "p50": 8.299999999813735,
+        "p95": 9.800000000745058
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1600540672,
+        "gpu": 277516288,
+        "main": {
+          "usedSize": 458209828,
+          "totalSize": 531480576,
+          "embedderHeapUsedSize": 26733368,
+          "backingStorageSize": 33314155
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 133270364,
+            "totalSize": 137838592,
+            "embedderHeapUsedSize": 694072,
+            "backingStorageSize": 5591224
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967092,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 495480,
+            "backingStorageSize": 20129
+          }
+        ],
+        "wddm": {
+          "shared": 61571072,
+          "dedicated": 146313216,
+          "instances": 1
+        }
+      }
+    },
+    {
+      "key": "exit",
+      "label": "汉口江岸 · 两江交汇",
+      "center": [
+        114.3,
+        30.58
+      ],
+      "z": 13.3,
+      "features": 3950,
+      "bounds": [
+        114.16,
+        30.479999999999997,
+        114.44,
+        30.68
+      ],
+      "district": [
+        "江岸区"
+      ],
+      "zoom": 13.3,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "terrainTextures": null,
+      "buildings": 4453,
+      "gl": {
+        "Buffer": 1115,
+        "Texture": 334,
+        "Program": 16
+      },
+      "sourceTiles": {},
+      "resources": {
+        "gl": {
+          "Buffer": 1115,
+          "Texture": 334,
+          "Program": 16
+        },
+        "caches": {
+          "basemap": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "water": {
+            "active": 13,
+            "retired": 51,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "green": {
+            "active": 13,
+            "retired": 51,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "roads": {
+            "active": 13,
+            "retired": 51,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "buildings": {
+            "active": 13,
+            "retired": 43,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "regions": {
+            "active": 13,
+            "retired": 51,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "query-road-glow": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "sandbox-parks": {
+            "active": 13,
+            "retired": 43,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "wuhan-lod1-first": {
+            "active": 13,
+            "retired": 0,
+            "canonical": 13,
+            "activeImages": 0,
+            "imageProfiles": []
+          }
+        },
+        "pooledImages": {},
+        "trees": {
+          "batches": 0,
+          "instances": 0,
+          "geometries": 0,
+          "materials": 0
+        },
+        "terrain": {
+          "tiles": 0,
+          "stacks": [],
+          "slots": 0,
+          "unique": 0,
+          "sizes": [],
+          "formats": [],
+          "mipmap": 0,
+          "colorEstimateBytes": 0,
+          "sharedFbo": 0,
+          "recycled": 0,
+          "demUploadsResident": 0,
+          "distinctDEMHandles": 0
+        }
+      },
+      "frames": {
+        "count": 661,
+        "p50": 8.300000000745058,
+        "p95": 9.200000000186265
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1839677440,
+        "gpu": 286339072,
+        "main": {
+          "usedSize": 667767552,
+          "totalSize": 734584832,
+          "embedderHeapUsedSize": 34153232,
+          "backingStorageSize": 44825577
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 131100616,
+            "totalSize": 144252928,
+            "embedderHeapUsedSize": 313392,
+            "backingStorageSize": 10335905
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967092,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 619976,
+            "backingStorageSize": 20129
+          }
+        ],
+        "wddm": {
+          "shared": 63406080,
+          "dedicated": 146313216,
+          "instances": 1
+        }
+      }
+    },
+    {
+      "key": "reentry",
+      "label": "黄陂 · 木兰山",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "z": 13.1,
+      "features": 1417,
+      "bounds": [
+        114.25187509999999,
+        30.9978099,
+        114.5318751,
+        31.197809900000003
+      ],
+      "district": [
+        "黄陂区"
+      ],
+      "zoom": 13.1,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "terrainTextures": null,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 421,
+        "Texture": 308,
+        "Program": 14
+      },
+      "sourceTiles": {},
+      "resources": {
+        "gl": {
+          "Buffer": 421,
+          "Texture": 308,
+          "Program": 14
+        },
+        "caches": {
+          "basemap": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "water": {
+            "active": 16,
+            "retired": 48,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "green": {
+            "active": 16,
+            "retired": 48,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "roads": {
+            "active": 16,
+            "retired": 48,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "buildings": {
+            "active": 16,
+            "retired": 40,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "regions": {
+            "active": 16,
+            "retired": 48,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "query-road-glow": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "sandbox-parks": {
+            "active": 16,
+            "retired": 40,
+            "canonical": 16,
+            "activeImages": 0,
+            "imageProfiles": []
+          },
+          "wuhan-lod1-first": {
+            "active": 0,
+            "retired": 0,
+            "canonical": 0,
+            "activeImages": 0,
+            "imageProfiles": []
+          }
+        },
+        "pooledImages": {},
+        "trees": {
+          "batches": 0,
+          "instances": 0,
+          "geometries": 0,
+          "materials": 0
+        },
+        "terrain": {
+          "tiles": 0,
+          "stacks": [],
+          "slots": 0,
+          "unique": 0,
+          "sizes": [],
+          "formats": [],
+          "mipmap": 0,
+          "colorEstimateBytes": 0,
+          "sharedFbo": 0,
+          "recycled": 0,
+          "demUploadsResident": 0,
+          "distinctDEMHandles": 0
+        }
+      },
+      "frames": {
+        "count": 661,
+        "p50": 8.299999999813735,
+        "p95": 9.600000000558794
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 2073300992,
+        "gpu": 281624576,
+        "main": {
+          "usedSize": 854827560,
+          "totalSize": 937459712,
+          "embedderHeapUsedSize": 39741704,
+          "backingStorageSize": 44850871
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 131117280,
+            "totalSize": 144252928,
+            "embedderHeapUsedSize": 495024,
+            "backingStorageSize": 10335927
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967092,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 619976,
+            "backingStorageSize": 20129
+          }
+        ],
+        "wddm": {
+          "shared": 63406080,
+          "dedicated": 146313216,
+          "instances": 1
+        }
+      }
+    }
+  ],
+  "intentionalFailure": false,
+  "flatBytes": 0,
+  "firstEnvironmentBody": 0,
+  "entryResources": [
+    {
+      "path": "/trial-config.js",
+      "encoded": 62498,
+      "transfer": 62798
+    },
+    {
+      "path": "/assets/index-DIYQbB6V.js",
+      "encoded": 339549,
+      "transfer": 339849
+    },
+    {
+      "path": "/assets/maplibre-DCyyX-h2.js",
+      "encoded": 1038333,
+      "transfer": 1038633
+    },
+    {
+      "path": "/assets/maplibre-JR8eJ17e.css",
+      "encoded": 83017,
+      "transfer": 83317
+    },
+    {
+      "path": "/assets/index-CowsZS0_.css",
+      "encoded": 51444,
+      "transfer": 51744
+    },
+    {
+      "path": "/assets/Workspace-BenNUnka.js",
+      "encoded": 978477,
+      "transfer": 978777
+    },
+    {
+      "path": "/assets/style-75aJGmKE.js",
+      "encoded": 7865,
+      "transfer": 8165
+    },
+    {
+      "path": "/assets/WorkspaceRoute-C6AZaRQm.js",
+      "encoded": 3681,
+      "transfer": 3981
+    },
+    {
+      "path": "/assets/maplibreWorker-l7iZwShV.js",
+      "encoded": 98,
+      "transfer": 398
+    },
+    {
+      "path": "/assets/ui-HbKUJioj.js",
+      "encoded": 2184,
+      "transfer": 2484
+    },
+    {
+      "path": "/assets/chevron-down-BaIn-eCx.js",
+      "encoded": 129,
+      "transfer": 429
+    },
+    {
+      "path": "/assets/summary-BpMDe7gs.js",
+      "encoded": 915,
+      "transfer": 1215
+    },
+    {
+      "path": "/assets/Workspace-DdL5ISLt.css",
+      "encoded": 6015,
+      "transfer": 6315
+    },
+    {
+      "path": "/geo/regions.geojson",
+      "encoded": 414188,
+      "transfer": 414488
+    },
+    {
+      "path": "/favicon.svg",
+      "encoded": 229,
+      "transfer": 529
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/manifest.json",
+      "encoded": 15784,
+      "transfer": 16084
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+      "encoded": 4017222,
+      "transfer": 4017522
+    },
+    {
+      "path": "/geo/citywide-road-glow.geojson",
+      "encoded": 1539844,
+      "transfer": 1540144
+    },
+    {
+      "path": "/geo/labels.geojson",
+      "encoded": 5618,
+      "transfer": 5918
+    },
+    {
+      "path": "/favicon.svg",
+      "encoded": 229,
+      "transfer": 529
+    },
+    {
+      "path": "/assets/maplibre-gl-worker-Bn3N37MR.js",
+      "encoded": 506787,
+      "transfer": 507087
+    },
+    {
+      "path": "/assets/activity.worker-C38Rjafd.js",
+      "encoded": 20490,
+      "transfer": 20790
+    },
+    {
+      "path": "/assets/Chart-CLRRbSNC.js",
+      "encoded": 558,
+      "transfer": 858
+    },
+    {
+      "path": "/assets/charts-Bx52NxXk.js",
+      "encoded": 536547,
+      "transfer": 536847
+    },
+    {
+      "path": "/assets/cityLayer-CmCv_ChV.js",
+      "encoded": 607015,
+      "transfer": 607315
+    },
+    {
+      "path": "/geo/city-sandbox/woodland.glb",
+      "encoded": 944204,
+      "transfer": 944504
+    },
+    {
+      "path": "/geo/city-sandbox/tower.glb",
+      "encoded": 24380,
+      "transfer": 24680
+    },
+    {
+      "path": "/geo/city-sandbox/customs.glb",
+      "encoded": 59908,
+      "transfer": 60208
+    },
+    {
+      "path": "/geo/city-sandbox/bridge.glb",
+      "encoded": 57044,
+      "transfer": 57344
+    },
+    {
+      "path": "/geo/lod1/city-2a/tiles.json",
+      "encoded": 2168,
+      "transfer": 2468
+    }
+  ],
+  "complete": true
+}

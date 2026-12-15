@@ -1,0 +1,716 @@
+[
+  {
+    "i": 0,
+    "port": 5256,
+    "version": "158.0.4370.61",
+    "errors": [],
+    "foreign": [],
+    "network": [],
+    "views": {
+      "2D": {
+        "elapsed": 3983.39999999851,
+        "frames": 260,
+        "fps": 65.27087412765408,
+        "p95ms": 20.5,
+        "clock0": 32400,
+        "clock1": 32439.9140000001,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 11.4,
+        "pitch": 0,
+        "playing": false,
+        "clock": 32439.9140000001,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 339,
+        "represented": 1395,
+        "three": false,
+        "gl": {
+          "Buffer": 215,
+          "Texture": 61,
+          "Program": 11
+        },
+        "heap": 367359332,
+        "mounted": [],
+        "readyMs": 422.43830000000025
+      },
+      "city": {
+        "elapsed": 3984.3000000044703,
+        "frames": 294,
+        "fps": 73.78962427519768,
+        "p95ms": 15.600000001490116,
+        "clock0": 32400,
+        "clock1": 32439.752000000084,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 10,
+        "pitch": 32,
+        "playing": false,
+        "clock": 32439.752000000084,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 1997,
+        "three": true,
+        "gl": {
+          "Buffer": 716,
+          "Texture": 262,
+          "Program": 14
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 548345426,
+        "mounted": [
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 445.96260000000075
+      },
+      "street": {
+        "elapsed": 3984.60000000149,
+        "frames": 404,
+        "fps": 101.39035285846732,
+        "p95ms": 11.899999998509884,
+        "clock0": 32400,
+        "clock1": 32439.752999999702,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.2931,
+          30.5828
+        ],
+        "zoom": 17.3,
+        "pitch": 51.99999999999999,
+        "playing": false,
+        "clock": 32439.752999999702,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 1,
+        "represented": 20,
+        "three": true,
+        "gl": {
+          "Buffer": 1157,
+          "Texture": 444,
+          "Program": 17
+        },
+        "renderer": {
+          "geometries": 29,
+          "textures": 0
+        },
+        "heap": 563154189,
+        "mounted": [
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 450.34079999999994
+      }
+    },
+    "interactiveMs": 3014.4878,
+    "enter3dMs": 655.2987000000012,
+    "exit3dMs": 216.91200000000026,
+    "after": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.29309999999998,
+        30.582800000000034
+      ],
+      "zoom": 17.3,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32439.752999999702,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 19,
+      "three": false,
+      "gl": {
+        "Buffer": 488,
+        "Texture": 304,
+        "Program": 15
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 582872273,
+      "mounted": []
+    },
+    "gpu": [
+      "AMD Radeon 780M Graphics",
+      "Microsoft Basic Render Driver"
+    ]
+  },
+  {
+    "i": 1,
+    "port": 5257,
+    "version": "158.0.4370.61",
+    "errors": [],
+    "foreign": [],
+    "network": [],
+    "views": {
+      "2D": {
+        "elapsed": 3979.6999999955297,
+        "frames": 284,
+        "fps": 71.36216297718899,
+        "p95ms": 17.299999997019768,
+        "clock0": 32400,
+        "clock1": 32439.83600000003,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 11.4,
+        "pitch": 0,
+        "playing": false,
+        "clock": 32439.83600000003,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 339,
+        "represented": 1395,
+        "three": false,
+        "gl": {
+          "Buffer": 215,
+          "Texture": 69,
+          "Program": 11
+        },
+        "heap": 482730174,
+        "mounted": [],
+        "readyMs": 484.43710000000283
+      },
+      "city": {
+        "elapsed": 3975.8000000044703,
+        "frames": 171,
+        "fps": 43.010211781228364,
+        "p95ms": 26.69999999552965,
+        "clock0": 32400,
+        "clock1": 32439.668000000045,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 10,
+        "pitch": 32,
+        "playing": false,
+        "clock": 32439.668000000045,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 1997,
+        "three": true,
+        "gl": {
+          "Buffer": 2029,
+          "Texture": 378,
+          "Program": 20
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 456304395,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 1817.5349999999999
+      },
+      "street": {
+        "elapsed": 3987.2000000029802,
+        "frames": 240,
+        "fps": 60.19261637234666,
+        "p95ms": 19.19999999552965,
+        "clock0": 32400,
+        "clock1": 32439.83600000023,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.2931,
+          30.5828
+        ],
+        "zoom": 17.3,
+        "pitch": 51.99999999999999,
+        "playing": false,
+        "clock": 32439.83600000023,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 1,
+        "represented": 20,
+        "terrain": "terrain-d3-dem",
+        "three": true,
+        "gl": {
+          "Buffer": 934,
+          "Texture": 305,
+          "Program": 40
+        },
+        "renderer": {
+          "geometries": 29,
+          "textures": 0
+        },
+        "heap": 491505417,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first",
+          "terrain-d3-dem"
+        ],
+        "readyMs": 1691.2123999999967
+      },
+      "panorama": {
+        "elapsed": 3989.10000000149,
+        "frames": 204,
+        "fps": 51.13935474165195,
+        "p95ms": 21.799999997019768,
+        "clock0": 32400,
+        "clock1": 32439.75200000014,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.38679,
+          30.67
+        ],
+        "zoom": 8.65,
+        "pitch": 12,
+        "playing": false,
+        "clock": 32439.75200000014,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 2000,
+        "three": true,
+        "gl": {
+          "Buffer": 1849,
+          "Texture": 280,
+          "Program": 37
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 654117303,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 1436.8289000000004
+      }
+    },
+    "interactiveMs": 1959.1949999999997,
+    "enter3dMs": 1598.2267999999967,
+    "exit3dMs": 227.97080000000278,
+    "after": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.38679000000002,
+        30.67
+      ],
+      "zoom": 8.65,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32439.75200000014,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 377,
+      "represented": 2000,
+      "three": false,
+      "gl": {
+        "Buffer": 185,
+        "Texture": 58,
+        "Program": 36
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 660379977,
+      "mounted": []
+    },
+    "gpu": [
+      "AMD Radeon 780M Graphics",
+      "Microsoft Basic Render Driver"
+    ]
+  },
+  {
+    "i": 2,
+    "port": 5257,
+    "version": "158.0.4370.61",
+    "errors": [],
+    "foreign": [],
+    "network": [],
+    "views": {
+      "2D": {
+        "elapsed": 3981.10000000149,
+        "frames": 260,
+        "fps": 65.30858305491012,
+        "p95ms": 19,
+        "clock0": 32400,
+        "clock1": 32439.836000000127,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 11.4,
+        "pitch": 0,
+        "playing": false,
+        "clock": 32439.836000000127,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 339,
+        "represented": 1395,
+        "three": false,
+        "gl": {
+          "Buffer": 215,
+          "Texture": 61,
+          "Program": 11
+        },
+        "heap": 565315361,
+        "mounted": [],
+        "readyMs": 414.697699999997
+      },
+      "city": {
+        "elapsed": 3987.60000000149,
+        "frames": 151,
+        "fps": 37.86738890559323,
+        "p95ms": 29.600000001490116,
+        "clock0": 32400,
+        "clock1": 32439.836000000003,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 10,
+        "pitch": 32,
+        "playing": false,
+        "clock": 32439.836000000003,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 1997,
+        "three": true,
+        "gl": {
+          "Buffer": 2027,
+          "Texture": 378,
+          "Program": 20
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 492827100,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 1819.8826000000045
+      },
+      "street": {
+        "elapsed": 3985.7000000029802,
+        "frames": 238,
+        "fps": 59.7134756754954,
+        "p95ms": 19,
+        "clock0": 32400,
+        "clock1": 32439.83700000022,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.2931,
+          30.5828
+        ],
+        "zoom": 17.3,
+        "pitch": 51.99999999999999,
+        "playing": false,
+        "clock": 32439.83700000022,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 1,
+        "represented": 20,
+        "terrain": "terrain-d3-dem",
+        "three": true,
+        "gl": {
+          "Buffer": 934,
+          "Texture": 304,
+          "Program": 40
+        },
+        "renderer": {
+          "geometries": 29,
+          "textures": 0
+        },
+        "heap": 508676116,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first",
+          "terrain-d3-dem"
+        ],
+        "readyMs": 1531.2129999999888
+      },
+      "panorama": {
+        "elapsed": 3979.89999999851,
+        "frames": 182,
+        "fps": 45.72979220585144,
+        "p95ms": 26.200000002980232,
+        "clock0": 32400,
+        "clock1": 32439.836000000087,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.38679,
+          30.67
+        ],
+        "zoom": 8.65,
+        "pitch": 12,
+        "playing": false,
+        "clock": 32439.836000000087,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 2000,
+        "three": true,
+        "gl": {
+          "Buffer": 1849,
+          "Texture": 280,
+          "Program": 37
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 656422711,
+        "mounted": [
+          "city-v1-land",
+          "city-v1-road",
+          "city-v1-real",
+          "city-v1-sim",
+          "nature-relief",
+          "nature-vector",
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 1507.3118000000104
+      }
+    },
+    "interactiveMs": 1732.0009999999966,
+    "enter3dMs": 1644.1578000000009,
+    "exit3dMs": 237.46239999998943,
+    "after": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.38679000000002,
+        30.67
+      ],
+      "zoom": 8.65,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32439.836000000087,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 377,
+      "represented": 2000,
+      "three": false,
+      "gl": {
+        "Buffer": 185,
+        "Texture": 58,
+        "Program": 36
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 674098151,
+      "mounted": []
+    },
+    "gpu": [
+      "AMD Radeon 780M Graphics",
+      "Microsoft Basic Render Driver"
+    ]
+  },
+  {
+    "i": 3,
+    "port": 5256,
+    "version": "158.0.4370.61",
+    "errors": [],
+    "foreign": [],
+    "network": [],
+    "views": {
+      "2D": {
+        "elapsed": 3981.89999999851,
+        "frames": 268,
+        "fps": 67.30455310281532,
+        "p95ms": 20,
+        "clock0": 32400,
+        "clock1": 32439.920000000093,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 11.4,
+        "pitch": 0,
+        "playing": false,
+        "clock": 32439.920000000093,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 339,
+        "represented": 1395,
+        "three": false,
+        "gl": {
+          "Buffer": 215,
+          "Texture": 61,
+          "Program": 11
+        },
+        "heap": 542552245,
+        "mounted": [],
+        "readyMs": 417.5761000000057
+      },
+      "city": {
+        "elapsed": 3992.89999999851,
+        "frames": 256,
+        "fps": 64.11380199857135,
+        "p95ms": 19.30000000447035,
+        "clock0": 32400,
+        "clock1": 32439.836000000167,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.32,
+          30.61
+        ],
+        "zoom": 10,
+        "pitch": 32,
+        "playing": false,
+        "clock": 32439.836000000167,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 377,
+        "represented": 1997,
+        "three": true,
+        "gl": {
+          "Buffer": 498,
+          "Texture": 220,
+          "Program": 14
+        },
+        "renderer": {
+          "geometries": 7,
+          "textures": 0
+        },
+        "heap": 290044941,
+        "mounted": [
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 480.2841000000044
+      },
+      "street": {
+        "elapsed": 3988.8000000044703,
+        "frames": 303,
+        "fps": 75.96269554744796,
+        "p95ms": 17.30000000447035,
+        "clock0": 32400,
+        "clock1": 32439.753000000033,
+        "sameMap": true,
+        "canvases": 1,
+        "position": [
+          114.2931,
+          30.5828
+        ],
+        "zoom": 17.3,
+        "pitch": 51.99999999999999,
+        "playing": false,
+        "clock": 32439.753000000033,
+        "region": [],
+        "vehicles": 2000,
+        "particles": 1,
+        "represented": 20,
+        "three": true,
+        "gl": {
+          "Buffer": 939,
+          "Texture": 402,
+          "Program": 17
+        },
+        "renderer": {
+          "geometries": 29,
+          "textures": 0
+        },
+        "heap": 305298066,
+        "mounted": [
+          "wuhan-lod1-first"
+        ],
+        "readyMs": 452.247000000003
+      }
+    },
+    "interactiveMs": 1909.9771000000037,
+    "enter3dMs": 650.2609999999986,
+    "exit3dMs": 231.29469999999856,
+    "after": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.29309999999998,
+        30.582800000000034
+      ],
+      "zoom": 17.3,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32439.753000000033,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 19,
+      "three": false,
+      "gl": {
+        "Buffer": 483,
+        "Texture": 302,
+        "Program": 15
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 316228930,
+      "mounted": []
+    },
+    "gpu": [
+      "AMD Radeon 780M Graphics",
+      "Microsoft Basic Render Driver"
+    ]
+  }
+]

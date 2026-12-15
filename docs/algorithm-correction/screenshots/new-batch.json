@@ -1,0 +1,74 @@
+{
+  "model": "competition-finite-plans-v2-event-label-v2",
+  "network": "osm-acquired-city-network-20261019-v1",
+  "fingerprint": "2cc386f7c2ce51c184fe38db7f12b5b0a18eb4c333628f8bd7c9e97d2e26e810",
+  "variants": [
+    {
+      "label": "参考参数",
+      "summary": {
+        "tasks": 4,
+        "completed": [
+          4,
+          4,
+          4
+        ],
+        "policy": {
+          "n": 4,
+          "totals": {
+            "kg": 6.238463685396997,
+            "km": 8.607294895879555,
+            "elapsed": 654.5987914341385,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 2.354137239772452
+          }
+        },
+        "optimization": {
+          "n": 4,
+          "totals": {
+            "kg": -6.297854295464033,
+            "km": -8.564500117500629,
+            "elapsed": -612.8341197421541,
+            "wait": 130,
+            "waitEnergy": 0,
+            "energy": -2.3765487907411447
+          }
+        }
+      }
+    },
+    {
+      "label": "行驶参考能耗 +20%",
+      "summary": {
+        "tasks": 4,
+        "completed": [
+          4,
+          4,
+          4
+        ],
+        "policy": {
+          "n": 4,
+          "totals": {
+            "kg": 7.486156422476395,
+            "km": 8.607294895879555,
+            "elapsed": 654.5987914341385,
+            "wait": 0,
+            "waitEnergy": 0,
+            "energy": 2.8249646877269416
+          }
+        },
+        "optimization": {
+          "n": 4,
+          "totals": {
+            "kg": -7.5574251545568405,
+            "km": -8.564500117500629,
+            "elapsed": -612.8341197421541,
+            "wait": 130,
+            "waitEnergy": 0,
+            "energy": -2.851858548889373
+          }
+        }
+      }
+    }
+  ],
+  "importedResultEqualsOriginal": true
+}

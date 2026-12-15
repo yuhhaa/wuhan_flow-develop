@@ -1,0 +1,38 @@
+{
+  "browser": "158.0.4370.33",
+  "at": "2026-11-21T15:11:54.418Z",
+  "errors": [],
+  "switching": {
+    "switchTimesMs": [
+      45.8,
+      52.2,
+      56.2,
+      55.2,
+      48.6,
+      52.1
+    ],
+    "additionalRoadRequests": 0,
+    "additionalWorkers": 0,
+    "observedResources": [
+      "/geo/citywide-network.json",
+      "/geo/citywide-roads.geojson",
+      "/geo/citywide-roads.geojson"
+    ],
+    "observedWorkers": [
+      "/node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs",
+      "/src/competition/planner.worker.ts"
+    ],
+    "cameraRetained": true,
+    "sameCanvas": true
+  },
+  "frames": {
+    "sampleMs": 3000.2999999999997,
+    "frames": 360,
+    "medianMs": 8.300000000000182,
+    "p95Ms": 8.600000000000364
+  },
+  "import": "有效记录 600\n无效记录 0\n去重合成车辆 600",
+  "workspaceMapStatus": "在线地理底图 · OpenFreeMap / OSM\n道路 / 建筑来源：OSM",
+  "narrow": "680×800",
+  "reducedMotion": true
+}

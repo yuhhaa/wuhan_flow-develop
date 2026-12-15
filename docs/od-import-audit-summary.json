@@ -1,0 +1,434 @@
+{
+  "auditVersion": "candidate-od-audit-v1.0.0",
+  "status": "completed",
+  "inputAccessible": true,
+  "archiveBasename": "return_small.zip",
+  "archiveBytes": 658885,
+  "archiveSha256": "726a588c0f3aa831f93a6a89376b50ef93c7fbd64c9f22a00b6e0db2dadc7cb7",
+  "archiveInventory": {
+    "zipMembers": 21,
+    "previewGzipMembers": 4,
+    "vehicleCoverageCsvMembersNotCandidates": 4,
+    "sourceInventoryJsonMembers": 4,
+    "fullCandidateDetailFilesPresent": false,
+    "unhandledOtherTabularMembers": 0
+  },
+  "sourceManifestClaimsOnly": {
+    "full_fleet_candidate_extraction_completed": true,
+    "all_four_tables_completed": true,
+    "independent_accuracy_established": false,
+    "sql_source_modified": false,
+    "threshold_retuned": false
+  },
+  "actualCandidateRows": 800,
+  "totals": {
+    "recordsRead": 800,
+    "coordinateValid": 800,
+    "orderedCandidateTimes": 800,
+    "insideLoadedNetworkBbox": 786,
+    "qualityPassed": 219,
+    "qualityRejected": 581,
+    "sourceReportedBlock": 0,
+    "expectedAdjacentParkingDefinition": 800,
+    "nearZeroUnder100mRecomputed": 517,
+    "nearZeroUnder100mReported": 517,
+    "minimumSpeedOverTrialLimit": 0,
+    "privateNormalizedRowsWritten": 800,
+    "invalidCoordinateRows": 0,
+    "invalidOrNonpositiveTimeRows": 0,
+    "outsideLoadedNetworkBbox": 14
+  },
+  "qualityRejectionReasonsNonExclusive": {
+    "below_trial_minimum_distance": 573,
+    "below_trial_minimum_duration": 381,
+    "outside_loaded_network_extent": 14
+  },
+  "rawTravelTrajectoryChecked": {
+    "false": 800
+  },
+  "batches": [
+    {
+      "sourceBatch": "Jan_2025",
+      "memberBasename": "Jan_2025_od_preview_first200.csv.gz",
+      "counts": {
+        "recordsRead": 200,
+        "coordinateValid": 200,
+        "orderedCandidateTimes": 200,
+        "insideLoadedNetworkBbox": 193,
+        "qualityPassed": 22,
+        "qualityRejected": 178,
+        "sourceReportedBlock": 0,
+        "expectedAdjacentParkingDefinition": 200,
+        "nearZeroUnder100mRecomputed": 172,
+        "nearZeroUnder100mReported": 172,
+        "minimumSpeedOverTrialLimit": 0,
+        "privateNormalizedRowsWritten": 200
+      },
+      "qualityRejectionReasonsNonExclusive": {
+        "below_trial_minimum_distance": 177,
+        "below_trial_minimum_duration": 121,
+        "outside_loaded_network_extent": 7
+      },
+      "warningsNonExclusive": {
+        "activity_purpose_unknown": 200,
+        "intermediate_gps_not_verified": 200,
+        "outside_loaded_network_bbox_not_reality_unreachable": 7
+      },
+      "basicConnectionPass": {
+        "true": 200
+      },
+      "rawTravelTrajectoryChecked": {
+        "false": 200
+      },
+      "geodesicDistanceBins": {
+        "under100m": 172,
+        "atLeast1000m": 21,
+        "500to1000m": 2,
+        "100to300m": 5
+      },
+      "previewDepartureDates": [
+        "2025-01-06",
+        "2025-01-07",
+        "2025-01-08",
+        "2025-01-09",
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12"
+      ],
+      "previewArrivalDates": [
+        "2025-01-06",
+        "2025-01-07",
+        "2025-01-08",
+        "2025-01-09",
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12"
+      ],
+      "previewDistinctVehicleGroups": 5,
+      "thresholdSensitivityPassCounts": {
+        "distance_100m_duration_0s": 27,
+        "distance_100m_duration_60s": 27,
+        "distance_100m_duration_300s": 16,
+        "distance_300m_duration_0s": 22,
+        "distance_300m_duration_60s": 22,
+        "distance_300m_duration_300s": 16,
+        "distance_500m_duration_0s": 22,
+        "distance_500m_duration_60s": 22,
+        "distance_500m_duration_300s": 16
+      },
+      "sourceInventoryDates": {
+        "startDate": "2025-01-06",
+        "endDate": "2025-01-12",
+        "elapsedCalendarDaysInclusive": 7
+      },
+      "sourceSummaryCountsOnly": {
+        "source_rows": 168934984,
+        "clean_rows": 131604538,
+        "candidates": 857269,
+        "adjacent_pairs": 851442,
+        "inside_pairs_basic_pass": 354485,
+        "processed_vin_groups": 6217,
+        "vins_with_clean_points": 6217,
+        "raw_nonblank_vins": 6217,
+        "missing_or_blank_vin_rows": 0
+      },
+      "sourceExportCompletedClaim": true,
+      "warning": "Source summary counts do not provide candidate detail rows; table and database row IDs are excluded.",
+      "vehicleCoverageRowsNotOdRows": 6217
+    },
+    {
+      "sourceBatch": "Apr_2025",
+      "memberBasename": "Apr_2025_od_preview_first200.csv.gz",
+      "counts": {
+        "recordsRead": 200,
+        "coordinateValid": 200,
+        "orderedCandidateTimes": 200,
+        "insideLoadedNetworkBbox": 200,
+        "qualityPassed": 29,
+        "qualityRejected": 171,
+        "sourceReportedBlock": 0,
+        "expectedAdjacentParkingDefinition": 200,
+        "nearZeroUnder100mRecomputed": 163,
+        "nearZeroUnder100mReported": 163,
+        "minimumSpeedOverTrialLimit": 0,
+        "privateNormalizedRowsWritten": 200
+      },
+      "qualityRejectionReasonsNonExclusive": {
+        "below_trial_minimum_distance": 171,
+        "below_trial_minimum_duration": 114
+      },
+      "warningsNonExclusive": {
+        "activity_purpose_unknown": 200,
+        "intermediate_gps_not_verified": 200
+      },
+      "basicConnectionPass": {
+        "true": 200
+      },
+      "rawTravelTrajectoryChecked": {
+        "false": 200
+      },
+      "geodesicDistanceBins": {
+        "under100m": 163,
+        "atLeast1000m": 25,
+        "500to1000m": 2,
+        "100to300m": 8,
+        "300to500m": 2
+      },
+      "previewDepartureDates": [
+        "2025-04-07",
+        "2025-04-08",
+        "2025-04-09",
+        "2025-04-10",
+        "2025-04-11",
+        "2025-04-12",
+        "2025-04-13"
+      ],
+      "previewArrivalDates": [
+        "2025-04-07",
+        "2025-04-08",
+        "2025-04-09",
+        "2025-04-10",
+        "2025-04-11",
+        "2025-04-12",
+        "2025-04-13"
+      ],
+      "previewDistinctVehicleGroups": 3,
+      "thresholdSensitivityPassCounts": {
+        "distance_100m_duration_0s": 37,
+        "distance_100m_duration_60s": 37,
+        "distance_100m_duration_300s": 28,
+        "distance_300m_duration_0s": 29,
+        "distance_300m_duration_60s": 29,
+        "distance_300m_duration_300s": 27,
+        "distance_500m_duration_0s": 27,
+        "distance_500m_duration_60s": 27,
+        "distance_500m_duration_300s": 27
+      },
+      "sourceInventoryDates": {
+        "startDate": "2025-04-07",
+        "endDate": "2025-04-13",
+        "elapsedCalendarDaysInclusive": 7
+      },
+      "sourceSummaryCountsOnly": {
+        "source_rows": 147360519,
+        "clean_rows": 127681731,
+        "candidates": 827250,
+        "adjacent_pairs": 821655,
+        "inside_pairs_basic_pass": 359517,
+        "processed_vin_groups": 5993,
+        "vins_with_clean_points": 5993,
+        "raw_nonblank_vins": 5993,
+        "missing_or_blank_vin_rows": 0
+      },
+      "sourceExportCompletedClaim": true,
+      "warning": "Source summary counts do not provide candidate detail rows; table and database row IDs are excluded.",
+      "vehicleCoverageRowsNotOdRows": 5993
+    },
+    {
+      "sourceBatch": "July_2025",
+      "memberBasename": "July_2025_od_preview_first200.csv.gz",
+      "counts": {
+        "recordsRead": 200,
+        "coordinateValid": 200,
+        "orderedCandidateTimes": 200,
+        "insideLoadedNetworkBbox": 194,
+        "qualityPassed": 94,
+        "qualityRejected": 106,
+        "sourceReportedBlock": 0,
+        "expectedAdjacentParkingDefinition": 200,
+        "nearZeroUnder100mRecomputed": 73,
+        "nearZeroUnder100mReported": 73,
+        "minimumSpeedOverTrialLimit": 0,
+        "privateNormalizedRowsWritten": 200
+      },
+      "qualityRejectionReasonsNonExclusive": {
+        "below_trial_minimum_distance": 100,
+        "below_trial_minimum_duration": 60,
+        "outside_loaded_network_extent": 6
+      },
+      "warningsNonExclusive": {
+        "activity_purpose_unknown": 200,
+        "intermediate_gps_not_verified": 200,
+        "outside_loaded_network_bbox_not_reality_unreachable": 6
+      },
+      "basicConnectionPass": {
+        "true": 200
+      },
+      "rawTravelTrajectoryChecked": {
+        "false": 200
+      },
+      "geodesicDistanceBins": {
+        "under100m": 73,
+        "500to1000m": 16,
+        "atLeast1000m": 80,
+        "100to300m": 27,
+        "300to500m": 4
+      },
+      "previewDepartureDates": [
+        "2025-07-07",
+        "2025-07-08",
+        "2025-07-09"
+      ],
+      "previewArrivalDates": [
+        "2025-07-07",
+        "2025-07-08",
+        "2025-07-09"
+      ],
+      "previewDistinctVehicleGroups": 9,
+      "thresholdSensitivityPassCounts": {
+        "distance_100m_duration_0s": 121,
+        "distance_100m_duration_60s": 115,
+        "distance_100m_duration_300s": 82,
+        "distance_300m_duration_0s": 94,
+        "distance_300m_duration_60s": 94,
+        "distance_300m_duration_300s": 80,
+        "distance_500m_duration_0s": 91,
+        "distance_500m_duration_60s": 91,
+        "distance_500m_duration_300s": 80
+      },
+      "sourceInventoryDates": {
+        "startDate": "2025-07-07",
+        "endDate": "2025-07-13",
+        "elapsedCalendarDaysInclusive": 7
+      },
+      "sourceSummaryCountsOnly": {
+        "source_rows": 129668561,
+        "clean_rows": 105091617,
+        "candidates": 723265,
+        "adjacent_pairs": 716765,
+        "inside_pairs_basic_pass": 291622,
+        "processed_vin_groups": 6899,
+        "vins_with_clean_points": 6899,
+        "raw_nonblank_vins": 6899,
+        "missing_or_blank_vin_rows": 0
+      },
+      "sourceExportCompletedClaim": true,
+      "warning": "Source summary counts do not provide candidate detail rows; table and database row IDs are excluded.",
+      "vehicleCoverageRowsNotOdRows": 6899
+    },
+    {
+      "sourceBatch": "Oct_2025",
+      "memberBasename": "Oct_2025_od_preview_first200.csv.gz",
+      "counts": {
+        "recordsRead": 200,
+        "coordinateValid": 200,
+        "orderedCandidateTimes": 200,
+        "insideLoadedNetworkBbox": 199,
+        "qualityPassed": 74,
+        "qualityRejected": 126,
+        "sourceReportedBlock": 0,
+        "expectedAdjacentParkingDefinition": 200,
+        "nearZeroUnder100mRecomputed": 109,
+        "nearZeroUnder100mReported": 109,
+        "minimumSpeedOverTrialLimit": 0,
+        "privateNormalizedRowsWritten": 200
+      },
+      "qualityRejectionReasonsNonExclusive": {
+        "below_trial_minimum_distance": 125,
+        "below_trial_minimum_duration": 86,
+        "outside_loaded_network_extent": 1
+      },
+      "warningsNonExclusive": {
+        "activity_purpose_unknown": 200,
+        "intermediate_gps_not_verified": 200,
+        "outside_loaded_network_bbox_not_reality_unreachable": 1
+      },
+      "basicConnectionPass": {
+        "true": 200
+      },
+      "rawTravelTrajectoryChecked": {
+        "false": 200
+      },
+      "geodesicDistanceBins": {
+        "500to1000m": 13,
+        "100to300m": 16,
+        "under100m": 109,
+        "atLeast1000m": 53,
+        "300to500m": 9
+      },
+      "previewDepartureDates": [
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-10",
+        "2025-10-11",
+        "2025-10-12"
+      ],
+      "previewArrivalDates": [
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-10",
+        "2025-10-11",
+        "2025-10-12"
+      ],
+      "previewDistinctVehicleGroups": 6,
+      "thresholdSensitivityPassCounts": {
+        "distance_100m_duration_0s": 90,
+        "distance_100m_duration_60s": 89,
+        "distance_100m_duration_300s": 59,
+        "distance_300m_duration_0s": 74,
+        "distance_300m_duration_60s": 74,
+        "distance_300m_duration_300s": 58,
+        "distance_500m_duration_0s": 65,
+        "distance_500m_duration_60s": 65,
+        "distance_500m_duration_300s": 54
+      },
+      "sourceInventoryDates": {
+        "startDate": "2025-10-06",
+        "endDate": "2025-10-12",
+        "elapsedCalendarDaysInclusive": 7
+      },
+      "sourceSummaryCountsOnly": {
+        "source_rows": 158117050,
+        "clean_rows": 137194673,
+        "candidates": 873824,
+        "adjacent_pairs": 867303,
+        "inside_pairs_basic_pass": 353306,
+        "processed_vin_groups": 6855,
+        "vins_with_clean_points": 6855,
+        "raw_nonblank_vins": 6855,
+        "missing_or_blank_vin_rows": 0
+      },
+      "sourceExportCompletedClaim": true,
+      "warning": "Source summary counts do not provide candidate detail rows; table and database row IDs are excluded.",
+      "vehicleCoverageRowsNotOdRows": 6855
+    }
+  ],
+  "thresholds": {
+    "version": "engineering-trial-300m-60s-v1",
+    "min_distance_m": 300,
+    "min_duration_seconds": 60,
+    "max_duration_seconds": 86400,
+    "max_minimum_speed_kmh": 110,
+    "duration_tolerance_seconds": 1.0,
+    "extent_filter": true
+  },
+  "thresholdCaution": "Engineering trial filters only; sensitivity counts are not scientific validation.",
+  "network": {
+    "version": "osm-acquired-city-network-20261019-v1",
+    "sha256": "f5c2496a7fdcb7735299d5a735e1928eb2bc0cbc741f130e90b34242b5f093f6",
+    "bboxIsCoarseOnly": true,
+    "note": "Inside the loaded road bounding box is not proof of access, road level, connectivity or a route."
+  },
+  "candidateDetailsArePreviewOnly": true,
+  "privateCandidateExportRequested": true,
+  "publicReleaseAuthorized": false,
+  "privacy": {
+    "vinPoiDatabaseIdsCopied": false,
+    "identityOnlyInMemory": true,
+    "privateLinkageIsNotAnonymity": true,
+    "clientReleaseRequiresDistinctVehicleThresholdAndReview": true
+  },
+  "cache": {
+    "completedBatchesReused": 0,
+    "identityIncludesArchiveThresholdNetworkAndVersion": true,
+    "resumeGranularity": "completed source batch; cancelled partial batch is restarted"
+  },
+  "durationSeconds": 0.4745,
+  "routing": {
+    "status": "not_performed_by_audit",
+    "successfulRoutes": null,
+    "unreachableRoutes": null
+  }
+}

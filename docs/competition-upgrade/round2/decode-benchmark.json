@@ -1,0 +1,62 @@
+[
+  {
+    "version": "before",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "d4b5a5355ba2c6cbeccc298f430648dbfb7957094ea8c949d71870ded2a5e28f",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 3245.1547,
+    "heap": 669782408,
+    "peakRssKiB": 2479740
+  },
+  {
+    "version": "after",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "5f83c283f8a0558e7a2ad662218f0b08c9eb9740505dcff98e6230027bb8be61",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 2086.6286,
+    "heap": 1177287600,
+    "peakRssKiB": 2482692
+  },
+  {
+    "version": "after",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "5f83c283f8a0558e7a2ad662218f0b08c9eb9740505dcff98e6230027bb8be61",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 1996.3783000000003,
+    "heap": 670107656,
+    "peakRssKiB": 2482168
+  },
+  {
+    "version": "before",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "d4b5a5355ba2c6cbeccc298f430648dbfb7957094ea8c949d71870ded2a5e28f",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 2636.2026,
+    "heap": 1185627336,
+    "peakRssKiB": 2477864
+  },
+  {
+    "version": "before",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "d4b5a5355ba2c6cbeccc298f430648dbfb7957094ea8c949d71870ded2a5e28f",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 2557.2014000000004,
+    "heap": 669782568,
+    "peakRssKiB": 2478816
+  },
+  {
+    "version": "after",
+    "inputSha256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+    "codecSha256": "5f83c283f8a0558e7a2ad662218f0b08c9eb9740505dcff98e6230027bb8be61",
+    "rows": 780522,
+    "rowDigest": "5c3dc55418681640ec8d90ed3f5918d5ebb3c211f48507577719da74e7d99208",
+    "ms": 1904.4926999999998,
+    "heap": 670107584,
+    "peakRssKiB": 2482540
+  }
+]

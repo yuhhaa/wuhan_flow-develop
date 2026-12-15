@@ -1,0 +1,26 @@
+{
+  "network": "osm-acquired-city-network-20261019-v1",
+  "tasks": 192,
+  "uniqueRoutes": 16,
+  "uniqueArcsChecked": 1503,
+  "counts": {
+    "baseline/S0/verified": 192,
+    "baseline/S1/verified": 183,
+    "baseline/S2/verified": 186,
+    "event/S0/verified": 192,
+    "event/S1/verified": 183,
+    "event/S2/verified": 186,
+    "baseline/S1/no_certificate": 9,
+    "baseline/S2/no_certificate": 6,
+    "event/S1/no_certificate": 9,
+    "event/S2/no_certificate": 6
+  },
+  "maxAbsoluteDifferences": {
+    "arrive": 2.546585164964199e-10,
+    "seconds": 2.546585164964199e-10,
+    "usage": 2.0170531911389844e-12,
+    "kg": 1.2276846206304981e-12,
+    "km": 1.2860823517257813e-12
+  },
+  "scope": "Feasibility of returned paths in recorded network and assumed LT-01 polygon. No global infeasibility or optimality certificate."
+}

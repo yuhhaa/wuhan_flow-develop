@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-19T10:28:48.047Z",
+  "url": "http://127.0.0.1:5243",
+  "checks": [],
+  "errors": [],
+  "screens": [],
+  "routeTimings": [],
+  "privateRequests": [],
+  "browser": "157.0.4341.60",
+  "failure": "Error: expect(received).toBeGreaterThan(expected)\n\nExpected: > 0\nReceived:   0"
+}

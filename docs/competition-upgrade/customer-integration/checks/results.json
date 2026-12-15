@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-20T14:27:02.032Z",
+  "checks": [
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "milliseconds": 5427.4543,
+      "log": "typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "milliseconds": 3751.098900000001,
+      "log": "lint.log"
+    },
+    {
+      "command": "npm run test",
+      "exitCode": 0,
+      "milliseconds": 9681.625499999998,
+      "log": "test.log"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "milliseconds": 18724.597100000003,
+      "log": "build.log"
+    }
+  ],
+  "historicalDiagnosticRestored": true,
+  "historicalDiagnosticSha256": "6ef98aa5660b2ce98adfa01c231b93ba49bfc28918baab8dce569266c85a2969"
+}

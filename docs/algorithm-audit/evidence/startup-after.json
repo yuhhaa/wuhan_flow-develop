@@ -1,0 +1,203 @@
+{
+  "mode": "startup",
+  "url": "http://127.0.0.1:5293",
+  "started": "2026-11-22T05:30:39.623Z",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "memoryGiB": 27.809436798095703,
+  "browser": "158.0.4370.33",
+  "rows": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 1,
+      "cache": "cold",
+      "shellMs": 390.7249999999999,
+      "windowMs": 3325.9851,
+      "statsMs": 16521.2939,
+      "playingMs": 16805.0659,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 1415.6000000238419
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 1,
+      "cache": "warm",
+      "shellMs": 269.2595999999976,
+      "windowMs": 1728.7703000000001,
+      "statsMs": 10421.714100000001,
+      "playingMs": 10687.238699999998,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 1.2000000476837158
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 2,
+      "cache": "cold",
+      "shellMs": 165.29550000000017,
+      "windowMs": 1515.812600000001,
+      "statsMs": 10816.043099999999,
+      "playingMs": 11069.579199999996,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 1013.2999999523163
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 2,
+      "cache": "warm",
+      "shellMs": 123.54750000000058,
+      "windowMs": 1251.9303999999975,
+      "statsMs": 9442.8744,
+      "playingMs": 9691.912300000004,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 0.8999999761581421
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 3,
+      "cache": "cold",
+      "shellMs": 156.86889999999403,
+      "windowMs": 1389.8547999999937,
+      "statsMs": 8987.4058,
+      "playingMs": 9229.704899999997,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 803.5
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "run": 3,
+      "cache": "warm",
+      "shellMs": 135.3165999999983,
+      "windowMs": 2077.4963999999964,
+      "statsMs": 7184.010200000004,
+      "playingMs": 7440.181400000001,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 0.8999999761581421
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 1,
+      "cache": "cold",
+      "shellMs": 157.07270000000426,
+      "windowMs": 1458.4521999999997,
+      "statsMs": 8969.542799999996,
+      "playingMs": 9198.683799999999,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 426.5
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 1,
+      "cache": "warm",
+      "shellMs": 110.10639999998966,
+      "windowMs": 2246.0420999999915,
+      "statsMs": 8704.0965,
+      "playingMs": 8946.840599999996,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 1
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 2,
+      "cache": "cold",
+      "shellMs": 150.95669999999518,
+      "windowMs": 1400.6618000000017,
+      "statsMs": 8910.879799999995,
+      "playingMs": 9141.772100000002,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 941.5
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 2,
+      "cache": "warm",
+      "shellMs": 129.5804999999964,
+      "windowMs": 2028.9465999999957,
+      "statsMs": 7188.235000000001,
+      "playingMs": 7452.134099999996,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 1.0999999046325684
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 3,
+      "cache": "cold",
+      "shellMs": 164.71830000000773,
+      "windowMs": 1523.5337,
+      "statsMs": 10716.541800000006,
+      "playingMs": 10953.687300000005,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 710.1000000238419
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 3,
+      "cache": "warm",
+      "shellMs": 126.55550000000221,
+      "windowMs": 1266.2567999999883,
+      "statsMs": 8199.99519999999,
+      "playingMs": 8449.256199999989,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 0.8999999761581421
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

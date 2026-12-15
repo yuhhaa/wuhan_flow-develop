@@ -1,0 +1,187 @@
+{
+  "zoom": 13,
+  "interior_min_setback_degrees": 0.002,
+  "sample_grid_degrees": 0.002,
+  "waterObjects": [
+    {
+      "uid": "way/98965693",
+      "name": "南湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 0,
+      "displayPercentiles": null
+    },
+    {
+      "uid": "way/101800312",
+      "name": "汤逊湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 4,
+      "displayPercentiles": [
+        0.055,
+        0.055,
+        0.055,
+        0.055,
+        0.055
+      ]
+    },
+    {
+      "uid": "relation/6358285",
+      "name": "墨水湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 14,
+      "displayPercentiles": [
+        4.008,
+        4.008,
+        4.008,
+        4.008,
+        4.008
+      ]
+    },
+    {
+      "uid": "way/454908113",
+      "name": "汤逊湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 4,
+      "displayPercentiles": [
+        0.73,
+        0.73,
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    {
+      "uid": "relation/15354064",
+      "name": "金银湖",
+      "parts": 1,
+      "sourceHoles": 1,
+      "dryHoleRepresentativesOnDSM": 1,
+      "interiorSamples": 9,
+      "displayPercentiles": [
+        1.75,
+        1.75,
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    {
+      "uid": "way/1170493995",
+      "name": "汤逊湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 0,
+      "displayPercentiles": null
+    },
+    {
+      "uid": "relation/20174744",
+      "name": "东湖",
+      "parts": 2,
+      "sourceHoles": 7,
+      "dryHoleRepresentativesOnDSM": 6,
+      "interiorSamples": 351,
+      "displayPercentiles": [
+        1.75,
+        1.75,
+        3.188,
+        3.188,
+        4.008
+      ]
+    },
+    {
+      "uid": "relation/10811688",
+      "name": "南湖",
+      "parts": 1,
+      "sourceHoles": 1,
+      "dryHoleRepresentativesOnDSM": 1,
+      "interiorSamples": 82,
+      "displayPercentiles": [
+        2.426,
+        2.426,
+        2.426,
+        2.426,
+        2.426
+      ]
+    },
+    {
+      "uid": "relation/7160933",
+      "name": "沙湖",
+      "parts": 1,
+      "sourceHoles": 4,
+      "dryHoleRepresentativesOnDSM": 4,
+      "interiorSamples": 24,
+      "displayPercentiles": [
+        3.188,
+        3.188,
+        3.188,
+        3.188,
+        3.188
+      ]
+    },
+    {
+      "uid": "relation/14069780",
+      "name": "两江桥头对应的 OSM 水面",
+      "parts": 1,
+      "sourceHoles": 2,
+      "dryHoleRepresentativesOnDSM": 2,
+      "interiorSamples": 179,
+      "displayPercentiles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.026
+      ]
+    },
+    {
+      "uid": "relation/14515078",
+      "name": "汤逊湖",
+      "parts": 1,
+      "sourceHoles": 0,
+      "dryHoleRepresentativesOnDSM": 0,
+      "interiorSamples": 543,
+      "displayPercentiles": [
+        0.398,
+        0.398,
+        0.398,
+        0.398,
+        0.491
+      ]
+    }
+  ],
+  "controls_lon_lat_m": [
+    [
+      114.283,
+      30.552,
+      0.0
+    ],
+    [
+      114.294,
+      30.568,
+      0.0
+    ],
+    [
+      114.285,
+      30.567,
+      0.0
+    ],
+    [
+      114.301,
+      30.582,
+      0.0
+    ],
+    [
+      114.4116,
+      30.5531,
+      68.6961
+    ]
+  ]
+}

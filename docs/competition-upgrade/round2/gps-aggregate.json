@@ -1,0 +1,104 @@
+{
+  "source": "registered_private_sample",
+  "observations": 23616,
+  "fragments": 50,
+  "lowEvents": 163,
+  "candidateOD": 106,
+  "pairRejections": {
+    "no_intermediate_movement": 21
+  },
+  "network": "osm-acquired-city-network-20261019-v1",
+  "roadIntervals": {
+    "intervals": 23566,
+    "matched": 807,
+    "gapOrSpeed": 4,
+    "shortDisplacement": 17574,
+    "noAlignedRoad": 4519,
+    "ambiguous": 500,
+    "disconnected": 162
+  },
+  "odInference": {
+    "routed": 3,
+    "quality_rejected": 74,
+    "outside_network": 28,
+    "ambiguous_access": 1
+  },
+  "alignment": "unverified",
+  "verifiedHistoricalRoutes": 0,
+  "quality": {
+    "input_rows": 23616,
+    "accepted_unique_observations": 23616,
+    "quarantined_rows": 0,
+    "duplicate_rows_removed": 0,
+    "vehicles": 8,
+    "unknown_speed": 50,
+    "abnormal_source_speed": 2
+  },
+  "b4": {
+    "method": "B4",
+    "bytes": 287102,
+    "encodeMs": 2277.7852000435814,
+    "decodeMs": 419.4339000387117,
+    "p95ProjectedM": 4.575525837327458,
+    "speedMaeKmh": 0.1598277979717347,
+    "decodePythonPeakBytes": 4886614,
+    "candidates": {
+      "segment": {
+        "expected": 50,
+        "decodedMissing": 0,
+        "decodedExtra": 0,
+        "indexMissing": 0,
+        "indexExtra": 0,
+        "queryMs": 39.14730006363243,
+        "rows": 50,
+        "bodyRead": 0
+      },
+      "motion": {
+        "expected": 1985,
+        "decodedMissing": 0,
+        "decodedExtra": 0,
+        "indexMissing": 0,
+        "indexExtra": 0,
+        "queryMs": 33.86830003000796,
+        "rows": 1985,
+        "bodyRead": 0
+      },
+      "low": {
+        "expected": 163,
+        "decodedMissing": 0,
+        "decodedExtra": 0,
+        "indexMissing": 0,
+        "indexExtra": 0,
+        "queryMs": 29.77150003425777,
+        "rows": 163,
+        "bodyRead": 0
+      },
+      "region": {
+        "expected": 854,
+        "decodedMissing": 0,
+        "decodedExtra": 0,
+        "indexMissing": 0,
+        "indexExtra": 0,
+        "queryMs": 33.198699937202036,
+        "rows": 854,
+        "bodyRead": 0
+      },
+      "turn": {
+        "expected": 750,
+        "decodedMissing": 0,
+        "decodedExtra": 0,
+        "indexMissing": 0,
+        "indexExtra": 0,
+        "queryMs": 29.71090003848076,
+        "rows": 750,
+        "bodyRead": 0
+      }
+    }
+  },
+  "privateReplay": {
+    "framesDecoded": 55,
+    "observationCount": 55,
+    "mapWays": 106,
+    "inferredOverlay": true
+  }
+}

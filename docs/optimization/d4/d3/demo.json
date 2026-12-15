@@ -1,0 +1,13 @@
+{
+  "elapsedMs": 4497.497799999997,
+  "browser": "158.0.4370.61",
+  "steps": [
+    "routing",
+    "S2",
+    "play",
+    "pause",
+    "linked batch",
+    "compute",
+    "CSV"
+  ]
+}

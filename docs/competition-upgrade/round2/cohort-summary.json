@@ -1,0 +1,1956 @@
+{
+  "schema": "competition-cohort-2",
+  "source": "synthetic_fixed_factorial",
+  "tasks": 192,
+  "variantCount": 8,
+  "requestCount": 1536,
+  "network": "osm-acquired-city-network-20261019-v1",
+  "variants": {
+    "reference": "参考假设",
+    "loadHigh": "行驶单位用量 +25%",
+    "factorLow": "排放因子 −20%",
+    "factorHigh": "排放因子 +20%",
+    "idleUse": "等待用量 2 L/h 或 4 kWh/h",
+    "flatSpeed": "取消速度偏离惩罚",
+    "tightDelivery": "到达期限 25 分钟",
+    "fixedDispatch": "固定发车时刻"
+  },
+  "results": {
+    "reference": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 628.4390082256476
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 529.8811199204436,
+          "kg": 616.447878729778
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1013.5681312424538,
+          "driveS": 110312.13374190408,
+          "waitS": 4500,
+          "totalS": 114812.13374190408,
+          "fuelL": 122.30643927978127,
+          "electricKwh": 528.1570340967492,
+          "kg": 614.5984328446327
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0.0,
+          "kg": 42.80866796634886,
+          "meanKg": 0.23392714735709758,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -20.427502927099795,
+          "driveS": -4344.650222658591,
+          "waitS": 3600,
+          "totalS": -744.6502226585908,
+          "fuelL": -7.216322595711226,
+          "electricKwh": -1.7240858236941996,
+          "kg": -20.071502081666537,
+          "meanKg": -0.10968033924407944,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.1036000000003696,
+      "p95Ms": 338.0691999999999,
+      "catalogHits": 144
+    },
+    "loadHigh": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 158.96433597613296,
+          "electricKwh": 662.3513999005545,
+          "kg": 785.5487602820583
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 153.30814281770395,
+          "electricKwh": 662.3513999005545,
+          "kg": 770.5598484122211
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1013.5681312424538,
+          "driveS": 110312.13374190408,
+          "waitS": 4500,
+          "totalS": 114812.13374190408,
+          "fuelL": 152.8830490997265,
+          "electricKwh": 660.1962926209369,
+          "kg": 768.2480410557916
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 20.192767908655107,
+          "electricKwh": 0.0,
+          "kg": 53.51083495793604,
+          "meanKg": 0.2924089341963718,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -20.427502927099795,
+          "driveS": -4344.650222658591,
+          "waitS": 3600,
+          "totalS": -744.6502226585908,
+          "fuelL": -9.020403244639034,
+          "electricKwh": -2.1551072796177397,
+          "kg": -25.089377602083204,
+          "meanKg": -0.13710042405509948,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 2.973949999999604,
+      "p95Ms": 318.83969999999954,
+      "catalogHits": 144
+    },
+    "factorLow": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 502.7512065805174
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 529.8811199204436,
+          "kg": 493.1583029838217
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1013.5681312424538,
+          "driveS": 110312.13374190408,
+          "waitS": 4500,
+          "totalS": 114812.13374190408,
+          "fuelL": 122.30643927978127,
+          "electricKwh": 528.1570340967492,
+          "kg": 491.6787462757066
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0.0,
+          "kg": 34.246934373079085,
+          "meanKg": 0.18714171788567807,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -20.427502927099795,
+          "driveS": -4344.650222658591,
+          "waitS": 3600,
+          "totalS": -744.6502226585908,
+          "fuelL": -7.216322595711226,
+          "electricKwh": -1.7240858236941996,
+          "kg": -16.057201665333242,
+          "meanKg": -0.08774427139526361,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.79490000000078,
+      "p95Ms": 16.853900000000067,
+      "catalogHits": 192
+    },
+    "factorHigh": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 754.1268098707764
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 529.8811199204436,
+          "kg": 739.737454475733
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1013.5681312424538,
+          "driveS": 110312.13374190408,
+          "waitS": 4500,
+          "totalS": 114812.13374190408,
+          "fuelL": 122.30643927978127,
+          "electricKwh": 528.1570340967492,
+          "kg": 737.5181194135591
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0.0,
+          "kg": 51.3704015596186,
+          "meanKg": 0.2807125768285169,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -20.427502927099795,
+          "driveS": -4344.650222658591,
+          "waitS": 3600,
+          "totalS": -744.6502226585908,
+          "fuelL": -7.216322595711226,
+          "electricKwh": -1.7240858236941996,
+          "kg": -24.08580249799985,
+          "meanKg": -0.13161640709289535,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.7908999999999651,
+      "p95Ms": 16.54950000000099,
+      "catalogHits": 192
+    },
+    "idleUse": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 628.4390082256476
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 529.8811199204436,
+          "kg": 616.447878729778
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1013.5681312424538,
+          "driveS": 110312.13374190408,
+          "waitS": 4500,
+          "totalS": 114812.13374190408,
+          "fuelL": 124.80643927978124,
+          "electricKwh": 528.1570340967492,
+          "kg": 621.2234328446327
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0.0,
+          "kg": 42.80866796634886,
+          "meanKg": 0.23392714735709758,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -20.427502927099795,
+          "driveS": -4344.650222658591,
+          "waitS": 3600,
+          "totalS": -744.6502226585908,
+          "fuelL": -5.216322595711226,
+          "electricKwh": -1.7240858236941996,
+          "kg": -14.77150208166654,
+          "meanKg": -0.08071859061019968,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.8097500000003492,
+      "p95Ms": 16.415600000000268,
+      "catalogHits": 192
+    },
+    "flatSpeed": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 123.87182586494154,
+          "electricKwh": 516.1326077705901,
+          "kg": 612.1332728159192
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 117.46287427754521,
+          "electricKwh": 516.1326077705901,
+          "kg": 595.1495511093188
+        },
+        {
+          "completed": 186,
+          "infeasible": 6,
+          "rate": 0.96875,
+          "km": 1009.9481775217625,
+          "driveS": 113344.43253845701,
+          "waitS": 4500,
+          "totalS": 117844.43253845701,
+          "fuelL": 118.51573674028083,
+          "electricKwh": 516.1326077705901,
+          "kg": 597.9396366355681
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 14.040695406896035,
+          "electricKwh": 0.0,
+          "kg": 37.207842828274494,
+          "meanKg": 0.2033215455096967,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -24.015360564007768,
+          "driveS": -1378.5279223366088,
+          "waitS": 3600,
+          "totalS": 2221.4720776633912,
+          "fuelL": -5.763686535361847,
+          "electricKwh": 0.0,
+          "kg": -15.273769318708895,
+          "meanKg": -0.08346322032081363,
+          "lower": 6,
+          "higher": 0
+        }
+      ],
+      "medianMs": 2.313000000000102,
+      "p95Ms": 305.9858000000004,
+      "catalogHits": 144
+    },
+    "tightDelivery": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 628.4390082256476
+        },
+        {
+          "completed": 174,
+          "infeasible": 18,
+          "rate": 0.90625,
+          "km": 855.605944364381,
+          "driveS": 95558.92442190892,
+          "waitS": 0,
+          "totalS": 95558.92442190892,
+          "fuelL": 84.72580290909785,
+          "electricKwh": 529.8811199204436,
+          "kg": 515.9579936653538
+        },
+        {
+          "completed": 177,
+          "infeasible": 15,
+          "rate": 0.921875,
+          "km": 887.0875269753276,
+          "driveS": 95366.76564926162,
+          "waitS": 900,
+          "totalS": 96266.76564926162,
+          "fuelL": 91.23101536133686,
+          "electricKwh": 528.1570340967492,
+          "kg": 532.2485594607554
+        }
+      ],
+      "delta": [
+        {
+          "paired": 174,
+          "excluded": 18,
+          "unpairedGain": 0,
+          "km": 27.08636832657924,
+          "driveS": 645.962927157867,
+          "waitS": 0,
+          "totalS": 645.962927157867,
+          "fuelL": 7.528691249137305,
+          "electricKwh": 0.0,
+          "kg": 19.95103181021386,
+          "meanKg": 0.11466110235755092,
+          "lower": 0,
+          "higher": 6
+        },
+        {
+          "paired": 174,
+          "excluded": 18,
+          "unpairedGain": 3,
+          "km": 3.0471990350910794,
+          "driveS": -3042.6537846204956,
+          "waitS": 0,
+          "totalS": -3042.6537846204956,
+          "fuelL": -0.3710351690902369,
+          "electricKwh": -1.7240858236941996,
+          "kg": -1.9314904011209317,
+          "meanKg": -0.011100519546672022,
+          "lower": 78,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.8005500000035681,
+      "p95Ms": 16.495100000000093,
+      "catalogHits": 192
+    },
+    "fixedDispatch": {
+      "tasks": 192,
+      "scenarios": [
+        {
+          "completed": 192,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 1032.265215541182,
+          "driveS": 116743.70117377152,
+          "waitS": 0,
+          "totalS": 116743.70117377152,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 529.8811199204436,
+          "kg": 628.4390082256476
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1005.5612505936975,
+          "driveS": 111806.28895258944,
+          "waitS": 0,
+          "totalS": 111806.28895258944,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 529.8811199204436,
+          "kg": 616.447878729778
+        },
+        {
+          "completed": 183,
+          "infeasible": 9,
+          "rate": 0.953125,
+          "km": 1009.8779690399097,
+          "driveS": 109995.40715825648,
+          "waitS": 0,
+          "totalS": 109995.40715825648,
+          "fuelL": 121.94846100265559,
+          "electricKwh": 528.1570340967492,
+          "kg": 613.6497904102497
+        }
+      ],
+      "delta": [
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0.0,
+          "kg": 42.80866796634886,
+          "meanKg": 0.23392714735709758,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 183,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 4.316718446212953,
+          "driveS": -1810.8817943330687,
+          "waitS": 0,
+          "totalS": -1810.8817943330687,
+          "fuelL": -0.6980532515076299,
+          "electricKwh": -1.7240858236941996,
+          "kg": -2.79808831952702,
+          "meanKg": -0.015290100106705026,
+          "lower": 87,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.52730000000156,
+      "p95Ms": 8.69589999999971,
+      "catalogHits": 192
+    }
+  },
+  "groups": [
+    {
+      "dimension": "geography",
+      "value": "跨区去程",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 316.1034054057668,
+          "driveS": 34881.933745087656,
+          "waitS": 0,
+          "totalS": 34881.933745087656,
+          "fuelL": 39.06025102303807,
+          "electricKwh": 162.75104592932527,
+          "kg": 193.02274047217983
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 347.51993460792124,
+          "driveS": 38048.57312136019,
+          "waitS": 0,
+          "totalS": 38048.57312136019,
+          "fuelL": 47.685774100824865,
+          "electricKwh": 162.75104592932527,
+          "kg": 215.88037662831482
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 338.0866809839896,
+          "driveS": 37417.14901207465,
+          "waitS": 900,
+          "totalS": 38317.14901207465,
+          "fuelL": 44.55897036016463,
+          "electricKwh": 162.4709015422166,
+          "kg": 207.44026730265546
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 31.416529202154443,
+          "driveS": 3166.6393762725347,
+          "waitS": 0,
+          "totalS": 3166.6393762725347,
+          "fuelL": 8.625523077786792,
+          "electricKwh": 0.0,
+          "kg": 22.857636156134994,
+          "meanKg": 0.9524015065056247,
+          "lower": 0,
+          "higher": 9
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": -9.43325362393173,
+          "driveS": -631.4241092855409,
+          "waitS": 900,
+          "totalS": 268.5758907144591,
+          "fuelL": -3.1268037406602325,
+          "electricKwh": -0.2801443871086349,
+          "kg": -8.44010932565936,
+          "meanKg": -0.35167122190247335,
+          "lower": 24,
+          "higher": 0
+        }
+      ],
+      "medianMs": 17.393049999999675,
+      "p95Ms": 366.2379999999994,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "跨区返程",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 257.49794497782017,
+          "driveS": 29396.66134344251,
+          "waitS": 0,
+          "totalS": 29396.66134344251,
+          "fuelL": 31.638322952144097,
+          "electricKwh": 131.82634563393387,
+          "kg": 156.3460459218455
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 284.5843133043995,
+          "driveS": 30042.624270600376,
+          "waitS": 0,
+          "totalS": 30042.624270600376,
+          "fuelL": 39.167014201281404,
+          "electricKwh": 131.82634563393387,
+          "kg": 176.29707773205936
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 273.0962334070426,
+          "driveS": 26795.38524148088,
+          "waitS": 2700,
+          "totalS": 29495.38524148088,
+          "fuelL": 35.13740126655612,
+          "electricKwh": 130.84212048903692,
+          "kg": 165.077279625344
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 27.08636832657924,
+          "driveS": 645.962927157867,
+          "waitS": 0,
+          "totalS": 645.962927157867,
+          "fuelL": 7.528691249137305,
+          "electricKwh": 0.0,
+          "kg": 19.95103181021386,
+          "meanKg": 0.8312929920922442,
+          "lower": 0,
+          "higher": 6
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": -11.488079897357032,
+          "driveS": -3247.239029119497,
+          "waitS": 2700,
+          "totalS": -547.239029119497,
+          "fuelL": -4.029612934725286,
+          "electricKwh": -0.9842251448969677,
+          "kg": -11.219798106715334,
+          "meanKg": -0.4674915877798056,
+          "lower": 24,
+          "higher": 0
+        }
+      ],
+      "medianMs": 9.184650000000147,
+      "p95Ms": 116.79079999999885,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "通道",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 11.5804716436685,
+          "driveS": 926.4377314934973,
+          "waitS": 0,
+          "totalS": 926.4377314934973,
+          "fuelL": 1.479984276060833,
+          "electricKwh": 6.166601150253471,
+          "kg": 7.313588964200617
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 11.5804716436685,
+          "driveS": 926.4377314934973,
+          "waitS": 0,
+          "totalS": 926.4377314934973,
+          "fuelL": 1.479984276060833,
+          "electricKwh": 6.166601150253471,
+          "kg": 7.313588964200617
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 11.5804716436685,
+          "driveS": 926.4377314934973,
+          "waitS": 0,
+          "totalS": 926.4377314934973,
+          "fuelL": 1.479984276060833,
+          "electricKwh": 6.166601150253471,
+          "kg": 7.313588964200617
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.03439999999864085,
+      "p95Ms": 51.23329999999987,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "限行面内终点",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 227.21829993658125,
+          "driveS": 23333.37206563312,
+          "waitS": 0,
+          "totalS": 23333.37206563312,
+          "fuelL": 27.572225138223093,
+          "electricKwh": 114.88427140926287,
+          "kg": 136.25274589138579
+        },
+        {
+          "completed": 15,
+          "infeasible": 9,
+          "rate": 0.625,
+          "km": 142.01143746036323,
+          "driveS": 14583.357541020709,
+          "waitS": 0,
+          "totalS": 14583.357541020709,
+          "fuelL": 6.893056284555774,
+          "electricKwh": 114.88427140926287,
+          "kg": 81.45294842916739
+        },
+        {
+          "completed": 18,
+          "infeasible": 6,
+          "rate": 0.75,
+          "km": 170.60630145514108,
+          "driveS": 17102.970071838678,
+          "waitS": 900,
+          "totalS": 18002.970071838678,
+          "fuelL": 13.752495242658508,
+          "electricKwh": 114.60412702215423,
+          "kg": 99.47638225522984
+        }
+      ],
+      "delta": [
+        {
+          "paired": 15,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 15,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": 0.1604804189209741,
+          "driveS": -330.8824811551676,
+          "waitS": 0,
+          "totalS": -330.8824811551676,
+          "fuelL": -0.01680866322651897,
+          "electricKwh": -0.2801443871086491,
+          "kg": -0.19862237046003406,
+          "meanKg": -0.01324149136400227,
+          "lower": 15,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.636449999999968,
+      "p95Ms": 1343.430400000001,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "东湖附近",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 42.9800883182586,
+          "driveS": 4704.187803237306,
+          "waitS": 0,
+          "totalS": 4704.187803237306,
+          "fuelL": 5.211334480348814,
+          "electricKwh": 21.71389366812005,
+          "kg": 25.752677890390384
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 42.9800883182586,
+          "driveS": 4704.187803237306,
+          "waitS": 0,
+          "totalS": 4704.187803237306,
+          "fuelL": 5.211334480348814,
+          "electricKwh": 21.71389366812005,
+          "kg": 25.752677890390384
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 42.9800883182586,
+          "driveS": 4704.187803237306,
+          "waitS": 0,
+          "totalS": 4704.187803237306,
+          "fuelL": 5.211334480348814,
+          "electricKwh": 21.71389366812005,
+          "kg": 25.752677890390384
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.7848500000000058,
+      "p95Ms": 52.701600000000326,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "杨春湖附近",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 64.61890321966727,
+          "driveS": 7759.60088728572,
+          "waitS": 0,
+          "totalS": 7759.60088728572,
+          "fuelL": 7.965290775124562,
+          "electricKwh": 33.18871156301899,
+          "kg": 39.361811913740524
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 64.61890321966727,
+          "driveS": 7759.60088728572,
+          "waitS": 0,
+          "totalS": 7759.60088728572,
+          "fuelL": 7.965290775124562,
+          "electricKwh": 33.18871156301899,
+          "kg": 39.361811913740524
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 64.95225339493531,
+          "driveS": 7624.496284187335,
+          "waitS": 0,
+          "totalS": 7624.496284187335,
+          "fuelL": 7.922193518025375,
+          "electricKwh": 33.00913965843905,
+          "kg": 39.148839634908725
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.33335017526801636,
+          "driveS": -135.10460309838527,
+          "waitS": 0,
+          "totalS": -135.10460309838527,
+          "fuelL": -0.04309725709918699,
+          "electricKwh": -0.17957190457994798,
+          "kg": -0.21297227883181558,
+          "meanKg": -0.008873844951325649,
+          "lower": 24,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.8200500000020838,
+      "p95Ms": 55.47989999999845,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "东西湖附近",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 62.413029682250475,
+          "driveS": 8644.492594890733,
+          "waitS": 0,
+          "totalS": 8644.492594890733,
+          "fuelL": 7.892782921549331,
+          "electricKwh": 32.886595506455556,
+          "kg": 39.00350227065628
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 62.413029682250475,
+          "driveS": 8644.492594890733,
+          "waitS": 0,
+          "totalS": 8644.492594890733,
+          "fuelL": 7.892782921549331,
+          "electricKwh": 32.886595506455556,
+          "kg": 39.00350227065628
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 62.413029682250475,
+          "driveS": 8644.492594890733,
+          "waitS": 0,
+          "totalS": 8644.492594890733,
+          "fuelL": 7.892782921549331,
+          "electricKwh": 32.886595506455556,
+          "kg": 39.00350227065628
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.259249999999156,
+      "p95Ms": 51.32470000000467,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "geography",
+      "value": "江夏纸坊附近",
+      "tasks": 24,
+      "scenarios": [
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 49.85307235716665,
+          "driveS": 7097.015002700922,
+          "waitS": 0,
+          "totalS": 7097.015002700922,
+          "fuelL": 6.351277214417665,
+          "electricKwh": 26.463655060073595,
+          "kg": 31.3858949012473
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 49.85307235716665,
+          "driveS": 7097.015002700922,
+          "waitS": 0,
+          "totalS": 7097.015002700922,
+          "fuelL": 6.351277214417665,
+          "electricKwh": 26.463655060073595,
+          "kg": 31.3858949012473
+        },
+        {
+          "completed": 24,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 49.85307235716665,
+          "driveS": 7097.015002700922,
+          "waitS": 0,
+          "totalS": 7097.015002700922,
+          "fuelL": 6.351277214417665,
+          "electricKwh": 26.463655060073595,
+          "kg": 31.3858949012473
+        }
+      ],
+      "delta": [
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 24,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.22355000000243308,
+      "p95Ms": 50.988499999999476,
+      "catalogHits": 18
+    },
+    {
+      "dimension": "departure",
+      "value": 24600,
+      "tasks": 48,
+      "scenarios": [
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.06630388529516,
+          "driveS": 29185.92529344365,
+          "waitS": 0,
+          "totalS": 29185.92529344365,
+          "fuelL": 31.792867195226616,
+          "electricKwh": 132.4702799801109,
+          "kg": 157.10975205641142
+        },
+        {
+          "completed": 45,
+          "infeasible": 3,
+          "rate": 0.9375,
+          "km": 240.13619279394064,
+          "driveS": 27324.80024399696,
+          "waitS": 0,
+          "totalS": 27324.80024399696,
+          "fuelL": 27.774985269933108,
+          "electricKwh": 132.4702799801109,
+          "kg": 146.46236495438364
+        },
+        {
+          "completed": 45,
+          "infeasible": 3,
+          "rate": 0.9375,
+          "km": 241.13622576983784,
+          "driveS": 26668.57903622155,
+          "waitS": 0,
+          "totalS": 26668.57903622155,
+          "fuelL": 27.596151419492035,
+          "electricKwh": 132.03925852418735,
+          "kg": 145.75139344995685
+        }
+      ],
+      "delta": [
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 10.472176400718148,
+          "driveS": 1055.5464587574024,
+          "waitS": 0,
+          "totalS": 1055.5464587574024,
+          "fuelL": 2.875174359262264,
+          "electricKwh": 0.0,
+          "kg": 7.619212052044999,
+          "meanKg": 0.16931582337877774,
+          "lower": 0,
+          "higher": 3
+        },
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 1.0000329758970334,
+          "driveS": -656.221207775412,
+          "waitS": 0,
+          "totalS": -656.221207775412,
+          "fuelL": -0.1788338504410752,
+          "electricKwh": -0.4310214559235499,
+          "kg": -0.7109715044267994,
+          "meanKg": -0.015799366765039985,
+          "lower": 21,
+          "higher": 0
+        }
+      ],
+      "medianMs": 52.80850000000282,
+      "p95Ms": 1245.8356999999996,
+      "catalogHits": 0
+    },
+    {
+      "dimension": "departure",
+      "value": 32400,
+      "tasks": 48,
+      "scenarios": [
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.06630388529516,
+          "driveS": 29185.92529344374,
+          "waitS": 0,
+          "totalS": 29185.92529344374,
+          "fuelL": 31.792867195226616,
+          "electricKwh": 132.4702799801109,
+          "kg": 157.10975205641142
+        },
+        {
+          "completed": 45,
+          "infeasible": 3,
+          "rate": 0.9375,
+          "km": 253.67937695723026,
+          "driveS": 27647.78170757596,
+          "waitS": 0,
+          "totalS": 27647.78170757596,
+          "fuelL": 31.53933089450176,
+          "electricKwh": 132.4702799801109,
+          "kg": 156.43788085949055
+        },
+        {
+          "completed": 45,
+          "infeasible": 3,
+          "rate": 0.9375,
+          "km": 255.01719368917594,
+          "driveS": 27670.03384612973,
+          "waitS": 0,
+          "totalS": 27670.03384612973,
+          "fuelL": 31.33144376867931,
+          "electricKwh": 132.03925852418735,
+          "kg": 155.64991817530313
+        }
+      ],
+      "delta": [
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 24.015360564007768,
+          "driveS": 1378.5279223363905,
+          "waitS": 0,
+          "totalS": 1378.5279223363905,
+          "fuelL": 6.639519983830916,
+          "electricKwh": 0.0,
+          "kg": 17.594727957151928,
+          "meanKg": 0.39099395460337616,
+          "lower": 0,
+          "higher": 6
+        },
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 1.3378167319455603,
+          "driveS": 22.252138553769328,
+          "waitS": 0,
+          "totalS": 22.252138553769328,
+          "fuelL": -0.20788712582245222,
+          "electricKwh": -0.4310214559235499,
+          "kg": -0.7879626841874489,
+          "meanKg": -0.017510281870832197,
+          "lower": 21,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.7996999999995751,
+      "p95Ms": 14.386000000000422,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "departure",
+      "value": 67500,
+      "tasks": 48,
+      "scenarios": [
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.06630388529516,
+          "driveS": 29185.925293442036,
+          "waitS": 0,
+          "totalS": 29185.925293442036,
+          "fuelL": 31.792867195226616,
+          "electricKwh": 132.4702799801109,
+          "kg": 157.10975205641142
+        },
+        {
+          "completed": 45,
+          "infeasible": 3,
+          "rate": 0.9375,
+          "km": 253.67937695723026,
+          "driveS": 27647.781707574497,
+          "waitS": 0,
+          "totalS": 27647.781707574497,
+          "fuelL": 31.53933089450176,
+          "electricKwh": 132.4702799801109,
+          "kg": 156.43788085949055
+        },
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.70735589172006,
+          "driveS": 27986.76042977636,
+          "waitS": 4500,
+          "totalS": 32486.76042977636,
+          "fuelL": 31.689422045804967,
+          "electricKwh": 132.03925852418735,
+          "kg": 156.59856060968613
+        }
+      ],
+      "delta": [
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 24.015360564007768,
+          "driveS": 1378.5279223366088,
+          "waitS": 0,
+          "totalS": 1378.5279223366088,
+          "fuelL": 6.639519983830916,
+          "electricKwh": 0.0,
+          "kg": 17.594727957151928,
+          "meanKg": 0.39099395460337616,
+          "lower": 0,
+          "higher": 6
+        },
+        {
+          "paired": 45,
+          "excluded": 3,
+          "unpairedGain": 3,
+          "km": -23.406404641367168,
+          "driveS": -2511.5162897712726,
+          "waitS": 3600,
+          "totalS": 1088.4837102287274,
+          "fuelL": -6.726156470026047,
+          "electricKwh": -0.4310214559235499,
+          "kg": -18.06137644632697,
+          "meanKg": -0.40136392102948826,
+          "lower": 21,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.7965000000003783,
+      "p95Ms": 15.529300000000148,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "departure",
+      "value": 85800,
+      "tasks": 48,
+      "scenarios": [
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.06630388529516,
+          "driveS": 29185.925293442036,
+          "waitS": 0,
+          "totalS": 29185.925293442036,
+          "fuelL": 31.792867195226616,
+          "electricKwh": 132.4702799801109,
+          "kg": 157.10975205641142
+        },
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.06630388529516,
+          "driveS": 29185.925293442036,
+          "waitS": 0,
+          "totalS": 29185.925293442036,
+          "fuelL": 31.792867195226616,
+          "electricKwh": 132.4702799801109,
+          "kg": 157.10975205641142
+        },
+        {
+          "completed": 48,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 258.70735589172006,
+          "driveS": 27986.76042977636,
+          "waitS": 0,
+          "totalS": 27986.76042977636,
+          "fuelL": 31.689422045804967,
+          "electricKwh": 132.03925852418735,
+          "kg": 156.59856060968613
+        }
+      ],
+      "delta": [
+        {
+          "paired": 48,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0.0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 48,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.6410520064247986,
+          "driveS": -1199.1648636656755,
+          "waitS": 0,
+          "totalS": -1199.1648636656755,
+          "fuelL": -0.10344514942165,
+          "electricKwh": -0.4310214559235499,
+          "kg": -0.5111914467253228,
+          "meanKg": -0.010649821806777558,
+          "lower": 24,
+          "higher": 0
+        }
+      ],
+      "medianMs": 0.7714000000014494,
+      "p95Ms": 19.140300000000025,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "vehicleClass",
+      "value": "light",
+      "tasks": 64,
+      "scenarios": [
+        {
+          "completed": 64,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 344.088405180393,
+          "driveS": 38914.567057923836,
+          "waitS": 0,
+          "totalS": 38914.567057923836,
+          "fuelL": 24.727785596287372,
+          "electricKwh": 91.84606078621022,
+          "kg": 116.04396526257712
+        },
+        {
+          "completed": 61,
+          "infeasible": 3,
+          "rate": 0.953125,
+          "km": 335.1870835312316,
+          "driveS": 37268.762984196495,
+          "waitS": 0,
+          "totalS": 37268.762984196495,
+          "fuelL": 23.847933327198422,
+          "electricKwh": 91.84606078621022,
+          "kg": 113.71235674949136
+        },
+        {
+          "completed": 62,
+          "infeasible": 2,
+          "rate": 0.96875,
+          "km": 337.85604374748397,
+          "driveS": 36770.71124730134,
+          "waitS": 1500,
+          "totalS": 38270.71124730134,
+          "fuelL": 23.781807637735252,
+          "electricKwh": 91.54721924343654,
+          "kg": 113.37276082388846
+        }
+      ],
+      "delta": [
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 19.500965842911228,
+          "driveS": 1270.8674344768006,
+          "waitS": 0,
+          "totalS": 1270.8674344768006,
+          "fuelL": 3.141097230235241,
+          "electricKwh": 0.0,
+          "kg": 8.323907660123389,
+          "meanKg": 0.13645750262497358,
+          "lower": 0,
+          "higher": 5
+        },
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 1,
+          "km": -6.809167642366591,
+          "driveS": -1448.216740886197,
+          "waitS": 1200,
+          "totalS": -248.21674088619693,
+          "fuelL": -1.4031738380549608,
+          "electricKwh": -0.29884154277367436,
+          "kg": -3.882773519371165,
+          "meanKg": -0.06365202490772402,
+          "lower": 29,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.152299999999741,
+      "p95Ms": 286.84320000000025,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "vehicleClass",
+      "value": "medium",
+      "tasks": 64,
+      "scenarios": [
+        {
+          "completed": 64,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 344.088405180393,
+          "driveS": 38914.567057923836,
+          "waitS": 0,
+          "totalS": 38914.567057923836,
+          "fuelL": 42.3904895936355,
+          "electricKwh": 176.62703997348117,
+          "kg": 209.47966940854857
+        },
+        {
+          "completed": 61,
+          "infeasible": 3,
+          "rate": 0.953125,
+          "km": 335.1870835312316,
+          "driveS": 37268.762984196495,
+          "waitS": 0,
+          "totalS": 37268.762984196495,
+          "fuelL": 40.88217141805445,
+          "electricKwh": 176.62703997348117,
+          "kg": 205.4826262432588
+        },
+        {
+          "completed": 62,
+          "infeasible": 2,
+          "rate": 0.96875,
+          "km": 337.85604374748397,
+          "driveS": 36770.71124730134,
+          "waitS": 1500,
+          "totalS": 38270.71124730134,
+          "fuelL": 40.76881309326043,
+          "electricKwh": 176.0523446989164,
+          "kg": 204.8661442815442
+        }
+      ],
+      "delta": [
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 19.500965842911228,
+          "driveS": 1270.8674344768006,
+          "waitS": 0,
+          "totalS": 1270.8674344768006,
+          "fuelL": 5.384738108974719,
+          "electricKwh": 0.0,
+          "kg": 14.269555988783004,
+          "meanKg": 0.23392714735709844,
+          "lower": 0,
+          "higher": 5
+        },
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 1,
+          "km": -6.809167642366591,
+          "driveS": -1448.216740886197,
+          "waitS": 1200,
+          "totalS": -248.21674088619693,
+          "fuelL": -2.405440865237086,
+          "electricKwh": -0.5746952745647338,
+          "kg": -6.690500693888881,
+          "meanKg": -0.10968033924408001,
+          "lower": 29,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.0324000000000524,
+      "p95Ms": 339.8245000000006,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "vehicleClass",
+      "value": "heavy",
+      "tasks": 64,
+      "scenarios": [
+        {
+          "completed": 64,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 344.088405180393,
+          "driveS": 38914.567057923836,
+          "waitS": 0,
+          "totalS": 38914.567057923836,
+          "fuelL": 60.05319359098364,
+          "electricKwh": 261.40801916075225,
+          "kg": 302.91537355452044
+        },
+        {
+          "completed": 61,
+          "infeasible": 3,
+          "rate": 0.953125,
+          "km": 335.1870835312316,
+          "driveS": 37268.762984196495,
+          "waitS": 0,
+          "totalS": 37268.762984196495,
+          "fuelL": 57.91640950891042,
+          "electricKwh": 261.40801916075225,
+          "kg": 297.2528957370264
+        },
+        {
+          "completed": 62,
+          "infeasible": 2,
+          "rate": 0.96875,
+          "km": 337.85604374748397,
+          "driveS": 36770.71124730134,
+          "waitS": 1500,
+          "totalS": 38270.71124730134,
+          "fuelL": 57.75581854878561,
+          "electricKwh": 260.5574701543964,
+          "kg": 296.3595277392
+        }
+      ],
+      "delta": [
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 0,
+          "km": 19.500965842911228,
+          "driveS": 1270.8674344768006,
+          "waitS": 0,
+          "totalS": 1270.8674344768006,
+          "fuelL": 7.628378987714136,
+          "electricKwh": 0.0,
+          "kg": 20.215204317442463,
+          "meanKg": 0.33139679208922074,
+          "lower": 0,
+          "higher": 5
+        },
+        {
+          "paired": 61,
+          "excluded": 3,
+          "unpairedGain": 1,
+          "km": -6.809167642366591,
+          "driveS": -1448.216740886197,
+          "waitS": 1200,
+          "totalS": -248.21674088619693,
+          "fuelL": -3.4077078924191775,
+          "electricKwh": -0.8505490063557914,
+          "kg": -9.498227868406499,
+          "meanKg": -0.1557086535804344,
+          "lower": 29,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.4183000000011816,
+      "p95Ms": 286.8562000000002,
+      "catalogHits": 48
+    },
+    {
+      "dimension": "energy",
+      "value": "fuel",
+      "tasks": 96,
+      "scenarios": [
+        {
+          "completed": 96,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 516.1326077705896,
+          "driveS": 58371.85058688576,
+          "waitS": 0,
+          "totalS": 58371.85058688576,
+          "fuelL": 127.17146878090638,
+          "electricKwh": 0,
+          "kg": 337.00439226940205
+        },
+        {
+          "completed": 87,
+          "infeasible": 9,
+          "rate": 0.90625,
+          "km": 489.4286428231054,
+          "driveS": 53434.43836570377,
+          "waitS": 0,
+          "totalS": 53434.43836570377,
+          "fuelL": 122.64651425416315,
+          "electricKwh": 0,
+          "kg": 325.01326277353246
+        },
+        {
+          "completed": 90,
+          "infeasible": 6,
+          "rate": 0.9375,
+          "km": 496.15341945901275,
+          "driveS": 54338.61288235063,
+          "waitS": 4500,
+          "totalS": 58838.61288235063,
+          "fuelL": 122.30643927978127,
+          "electricKwh": 0,
+          "kg": 324.11206409142017
+        }
+      ],
+      "delta": [
+        {
+          "paired": 87,
+          "excluded": 9,
+          "unpairedGain": 0,
+          "km": 58.50289752873367,
+          "driveS": 3812.6023034304017,
+          "waitS": 0,
+          "totalS": 3812.6023034304017,
+          "fuelL": 16.154214326924098,
+          "electricKwh": 0,
+          "kg": 42.80866796634886,
+          "meanKg": 0.492053654785619,
+          "lower": 0,
+          "higher": 15
+        },
+        {
+          "paired": 87,
+          "excluded": 9,
+          "unpairedGain": 3,
+          "km": -21.709606939949367,
+          "driveS": -1946.3204953262684,
+          "waitS": 3600,
+          "totalS": 1653.6795046737316,
+          "fuelL": -7.216322595711226,
+          "electricKwh": 0,
+          "kg": -19.12325487863474,
+          "meanKg": -0.2198075273406292,
+          "lower": 39,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.00090000000273,
+      "p95Ms": 366.2379999999994,
+      "catalogHits": 72
+    },
+    {
+      "dimension": "energy",
+      "value": "electric",
+      "tasks": 96,
+      "scenarios": [
+        {
+          "completed": 96,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 516.1326077705896,
+          "driveS": 58371.85058688576,
+          "waitS": 0,
+          "totalS": 58371.85058688576,
+          "fuelL": 0,
+          "electricKwh": 529.8811199204436,
+          "kg": 291.434615956244
+        },
+        {
+          "completed": 96,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 516.1326077705896,
+          "driveS": 58371.85058688576,
+          "waitS": 0,
+          "totalS": 58371.85058688576,
+          "fuelL": 0,
+          "electricKwh": 529.8811199204436,
+          "kg": 291.434615956244
+        },
+        {
+          "completed": 96,
+          "infeasible": 0,
+          "rate": 1.0,
+          "km": 517.4147117834394,
+          "driveS": 55973.520859553464,
+          "waitS": 0,
+          "totalS": 55973.520859553464,
+          "fuelL": 0,
+          "electricKwh": 528.1570340967492,
+          "kg": 290.4863687532124
+        }
+      ],
+      "delta": [
+        {
+          "paired": 96,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 0.0,
+          "driveS": 0.0,
+          "waitS": 0,
+          "totalS": 0.0,
+          "fuelL": 0,
+          "electricKwh": 0.0,
+          "kg": 0.0,
+          "meanKg": 0.0,
+          "lower": 0,
+          "higher": 0
+        },
+        {
+          "paired": 96,
+          "excluded": 0,
+          "unpairedGain": 0,
+          "km": 1.2821040128495973,
+          "driveS": -2398.3297273323224,
+          "waitS": 0,
+          "totalS": -2398.3297273323224,
+          "fuelL": 0,
+          "electricKwh": -1.7240858236941996,
+          "kg": -0.9482472030318081,
+          "meanKg": -0.009877575031581334,
+          "lower": 48,
+          "higher": 0
+        }
+      ],
+      "medianMs": 3.3624500000005355,
+      "p95Ms": 338.0691999999999,
+      "catalogHits": 72
+    }
+  ]
+}

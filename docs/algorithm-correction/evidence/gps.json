@@ -1,0 +1,565 @@
+{
+  "source": "synthetic_20261119",
+  "audit": {
+    "input_rows": 12291,
+    "accepted_unique_observations": 12287,
+    "quarantined_rows": 3,
+    "duplicate_rows_removed": 1,
+    "vehicles": 8,
+    "fragments": 27,
+    "supported_speed_rows": 12220,
+    "unknown_speed": 67,
+    "abnormal_source_speed": 0,
+    "reasons": {
+      "SAME_TIME_CONFLICT": 2,
+      "INVALID_COORDINATE_OR_TIME": 1
+    }
+  },
+  "canonical": {
+    "parquetUncompressedBytes": 414190,
+    "writeMs": 20.378599991090596
+  },
+  "methods": [
+    {
+      "method": "B0",
+      "bytes": 216658,
+      "encodeMs": 37.4789999332279,
+      "decodeMs": 52.68270010128617,
+      "p95ProjectedM": 0.0,
+      "speedMaeKmh": 0.0,
+      "decodePythonPeakBytes": 1907948,
+      "candidates": {
+        "segment": {
+          "expected": 27,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 387.863100040704,
+          "rows": 27,
+          "bodyRead": 12287
+        },
+        "motion": {
+          "expected": 285,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 413.61319995485246,
+          "rows": 285,
+          "bodyRead": 12287
+        },
+        "low": {
+          "expected": 80,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 374.129599891603,
+          "rows": 80,
+          "bodyRead": 12287
+        },
+        "region": {
+          "expected": 717,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 408.8447999674827,
+          "rows": 717,
+          "bodyRead": 12287
+        },
+        "turn": {
+          "expected": 0,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 404.9089999170974,
+          "rows": 0,
+          "bodyRead": 12287
+        }
+      }
+    },
+    {
+      "method": "B2",
+      "bytes": 182268,
+      "encodeMs": 41.27000004518777,
+      "decodeMs": 52.095099934376776,
+      "p95ProjectedM": 0.0,
+      "speedMaeKmh": 0.0,
+      "decodePythonPeakBytes": 1908185,
+      "candidates": {
+        "segment": {
+          "expected": 27,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 538.6870999354869,
+          "rows": 27,
+          "bodyRead": 12287
+        },
+        "motion": {
+          "expected": 285,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 476.5616999939084,
+          "rows": 285,
+          "bodyRead": 12287
+        },
+        "low": {
+          "expected": 80,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 457.9457000363618,
+          "rows": 80,
+          "bodyRead": 12287
+        },
+        "region": {
+          "expected": 717,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 457.5697999680415,
+          "rows": 717,
+          "bodyRead": 12287
+        },
+        "turn": {
+          "expected": 0,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 388.33029998932034,
+          "rows": 0,
+          "bodyRead": 12287
+        }
+      }
+    },
+    {
+      "method": "B3",
+      "bytes": 126349,
+      "encodeMs": 1336.1986000090837,
+      "decodeMs": 298.30439994111657,
+      "p95ProjectedM": 14.880764468699656,
+      "speedMaeKmh": 0.5480227074147495,
+      "decodePythonPeakBytes": 2747716,
+      "candidates": {
+        "segment": {
+          "expected": 27,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 84.9381999578327,
+          "rows": 27,
+          "bodyRead": 0
+        },
+        "motion": {
+          "expected": 285,
+          "decodedMissing": 88,
+          "decodedExtra": 969,
+          "indexMissing": 88,
+          "indexExtra": 969,
+          "queryMs": 56.35179998353124,
+          "rows": 1166,
+          "bodyRead": 0
+        },
+        "low": {
+          "expected": 80,
+          "decodedMissing": 80,
+          "decodedExtra": 0,
+          "indexMissing": 80,
+          "indexExtra": 0,
+          "queryMs": 37.4789999332279,
+          "rows": 0,
+          "bodyRead": 0
+        },
+        "region": {
+          "expected": 717,
+          "decodedMissing": 63,
+          "decodedExtra": 71,
+          "indexMissing": 63,
+          "indexExtra": 71,
+          "queryMs": 44.41299999598414,
+          "rows": 725,
+          "bodyRead": 0
+        },
+        "turn": {
+          "expected": 0,
+          "decodedMissing": 0,
+          "decodedExtra": 62,
+          "indexMissing": 0,
+          "indexExtra": 62,
+          "queryMs": 36.799399997107685,
+          "rows": 62,
+          "bodyRead": 0
+        }
+      }
+    },
+    {
+      "method": "B4",
+      "bytes": 124005,
+      "encodeMs": 1876.6287999460474,
+      "decodeMs": 370.4695999622345,
+      "p95ProjectedM": 3.0110198329679396,
+      "speedMaeKmh": 0.4748467133684562,
+      "decodePythonPeakBytes": 2798332,
+      "candidates": {
+        "segment": {
+          "expected": 27,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 53.286599926650524,
+          "rows": 27,
+          "bodyRead": 0
+        },
+        "motion": {
+          "expected": 285,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 37.707600044086576,
+          "rows": 285,
+          "bodyRead": 0
+        },
+        "low": {
+          "expected": 80,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 36.10040002968162,
+          "rows": 80,
+          "bodyRead": 0
+        },
+        "region": {
+          "expected": 717,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 41.81199998129159,
+          "rows": 717,
+          "bodyRead": 0
+        },
+        "turn": {
+          "expected": 0,
+          "decodedMissing": 0,
+          "decodedExtra": 0,
+          "indexMissing": 0,
+          "indexExtra": 0,
+          "queryMs": 29.34020000975579,
+          "rows": 0,
+          "bodyRead": 0
+        }
+      }
+    }
+  ],
+  "windows": {
+    "0": {
+      "segment": 8,
+      "motion": 72,
+      "low": 24,
+      "region": 163,
+      "turn": 0
+    },
+    "1": {
+      "segment": 19,
+      "motion": 77,
+      "low": 16,
+      "region": 172,
+      "turn": 0
+    },
+    "2": {
+      "segment": 16,
+      "motion": 72,
+      "low": 16,
+      "region": 173,
+      "turn": 0
+    },
+    "3": {
+      "segment": 8,
+      "motion": 56,
+      "low": 16,
+      "region": 172,
+      "turn": 0
+    },
+    "4": {
+      "segment": 8,
+      "motion": 32,
+      "low": 8,
+      "region": 39,
+      "turn": 0
+    }
+  },
+  "od": {
+    "before": 47,
+    "after": 47,
+    "same": 47,
+    "lost": 0,
+    "added": 0
+  },
+  "thresholds": {
+    "low_min_seconds": {
+      "0.8": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      },
+      "1.2": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "stay_r95_projected_m": {
+      "0.8": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      },
+      "1.2": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      }
+    },
+    "stop_speed_kmh": {
+      "0.8": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      },
+      "1.2": {
+        "count": 47,
+        "lost": 0,
+        "added": 0
+      }
+    }
+  },
+  "observedAssociations": 67,
+  "restoredAssociations": 69,
+  "sameAssociations": 66,
+  "road5minL1": 4,
+  "linearBoundaryCrossings": {
+    "observed": 13,
+    "restored": 13,
+    "both": 13
+  },
+  "sparseObserved": {
+    "30s/no_supported_path": 998,
+    "60s/no_supported_path": 498,
+    "30s/candidate": 4,
+    "60s/candidate": 1,
+    "30s/ambiguous": 6,
+    "60s/ambiguous": 3
+  },
+  "sparseRestored": {
+    "30s/no_supported_path": 998,
+    "60s/no_supported_path": 498,
+    "30s/candidate": 4,
+    "60s/candidate": 1,
+    "30s/ambiguous": 6,
+    "60s/ambiguous": 3
+  },
+  "maxTimeErrorUs": 0,
+  "moduleHashes": {
+    "common.py": "aae2d6d028a742bced3efa988cafaf87930f7ebdb38731aa4ca44b11fa13604f",
+    "codec.py": "1fc5368bda9e8c0aa62926293ec67a982c1c1a7f31c5f3f0b5f9f96cc424c95a",
+    "query.py": "8faac4b520d086a154382ddeed522ad330557cc8e78f5cfdc38a2f13cb82b8fb",
+    "input_data.py": "56e1ecf6792af9937b2a6fe7ab6ce57ad7c8c7627c502aebb314f8ff20d90481",
+    "semantics.py": "40b38309f874432ed5c02d631af5691331a4344c890c15b268df1c468cea047e",
+    "cleaning.py": "655fa7a3489764ef8c73b869b438ec4e381ad18d73b4b7184fc18e048db56240",
+    "spatial.py": "755c5726f3afceae1894ce9fb905c33959a6b975aca0583a9729a72dc11120de"
+  },
+  "contract": {
+    "version": "joint-encoding-1",
+    "block_points": 32,
+    "max_gap_seconds": 300,
+    "stop_speed_kmh": 1.0,
+    "moving_speed_kmh": 5.0,
+    "low_min_seconds": 120,
+    "stay_r95_projected_m": 50.0,
+    "grid_cell_projected_m": 1000.0,
+    "grid_origin_xy": [
+      0.0,
+      0.0
+    ],
+    "coarse_xy_step": 25.0,
+    "fine_xy_step": 5.0,
+    "coarse_speed_step": 2.5,
+    "fine_speed_step": 0.1,
+    "turn_degrees": 35.0,
+    "turn_min_leg_projected_m": 10.0,
+    "float_guard": 1e-07,
+    "time_contract": "exact UTC microseconds, half-open query windows",
+    "region_contract": "explicit projected regular-grid observation regions, not administrative zones",
+    "truth_contract": "candidate consistency relative to supplied observations, no true OD/parking/road-flow assertion",
+    "projection": "EPSG3857 numeric transform, original CRS alignment not independently verified"
+  },
+  "comparison": {
+    "reference": "canonical synthetic derived labels; no ground truth",
+    "constructedSwitchTest": {
+      "constructed": true,
+      "appliedOffsetSeconds": -4048.3553354740143,
+      "referenceActive": true,
+      "recoveredActive": false,
+      "kind": "exit"
+    },
+    "odEndpoints": {
+      "reference": 47,
+      "restored": 47,
+      "both": 47,
+      "added": 0,
+      "lost": 0
+    },
+    "lowIntervals": {
+      "reference": 80,
+      "restored": 80,
+      "both": 80,
+      "added": 0,
+      "lost": 0
+    },
+    "roadSequence": {
+      "reference": 67,
+      "restored": 69,
+      "both": 66,
+      "added": 3,
+      "lost": 1
+    },
+    "observedIntervalDecisions": {
+      "intervals": 12260,
+      "matched": 67,
+      "gapOrSpeed": 0,
+      "shortDisplacement": 1752,
+      "noAlignedRoad": 10314,
+      "ambiguous": 107,
+      "disconnected": 20
+    },
+    "restoredIntervalDecisions": {
+      "intervals": 12260,
+      "matched": 69,
+      "gapOrSpeed": 0,
+      "shortDisplacement": 1752,
+      "noAlignedRoad": 10315,
+      "ambiguous": 103,
+      "disconnected": 21
+    },
+    "odAccess": {
+      "outside_network": 42,
+      "ambiguous_access": 5
+    },
+    "hourly": [
+      {
+        "hourShanghai": 8,
+        "reference": 67,
+        "restored": 69,
+        "both": 66,
+        "added": 3,
+        "lost": 1,
+        "intervals": 2880,
+        "countL1": 4
+      },
+      {
+        "hourShanghai": 9,
+        "reference": 0,
+        "restored": 0,
+        "both": 0,
+        "added": 0,
+        "lost": 0,
+        "intervals": 2868,
+        "countL1": 0
+      },
+      {
+        "hourShanghai": 10,
+        "reference": 0,
+        "restored": 0,
+        "both": 0,
+        "added": 0,
+        "lost": 0,
+        "intervals": 2872,
+        "countL1": 0
+      },
+      {
+        "hourShanghai": 11,
+        "reference": 0,
+        "restored": 0,
+        "both": 0,
+        "added": 0,
+        "lost": 0,
+        "intervals": 2880,
+        "countL1": 0
+      },
+      {
+        "hourShanghai": 12,
+        "reference": 0,
+        "restored": 0,
+        "both": 0,
+        "added": 0,
+        "lost": 0,
+        "intervals": 760,
+        "countL1": 0
+      }
+    ],
+    "crossings": {
+      "entry": {
+        "reference": 5,
+        "restored": 5,
+        "both": 5,
+        "added": 0,
+        "lost": 0
+      },
+      "exit": {
+        "reference": 8,
+        "restored": 8,
+        "both": 8,
+        "added": 0,
+        "lost": 0
+      }
+    },
+    "maxInterpolatedTimeShiftS": 0.374065,
+    "crossingChanged5minBucket": 0,
+    "assumedWindow": [
+      25200,
+      68400
+    ],
+    "nearBoundary": {
+      "60": {
+        "nearSwitchCrossings": {
+          "reference": 0,
+          "restored": 0,
+          "both": 0,
+          "added": 0,
+          "lost": 0
+        },
+        "observationsNearSwitch": 0,
+        "classificationChanged": 0
+      },
+      "300": {
+        "nearSwitchCrossings": {
+          "reference": 0,
+          "restored": 0,
+          "both": 0,
+          "added": 0,
+          "lost": 0
+        },
+        "observationsNearSwitch": 0,
+        "classificationChanged": 0
+      }
+    },
+    "canonicalOdAccess": {
+      "outside_network": 42,
+      "ambiguous_access": 5
+    }
+  }
+}

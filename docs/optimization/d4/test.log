@@ -1,0 +1,634 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/od-demo.test.ts (0 test)
+ ❯ tests/prebuilt-codec.test.ts (0 test)
+ ❯ tests/regional-fleet.test.ts (0 test)
+ ❯ tests/traffic-flow-enhancement.test.ts (0 test)
+ ❯ tests/daily.test.ts (0 test)
+ ❯ tests/reliability-playback.test.ts (0 test)
+ ❯ tests/od-routing.test.ts (0 test)
+ ❯ tests/prebuilt-replay.test.ts (0 test)
+ ❯ tests/first-round-routing.test.ts (0 test)
+ ❯ tests/reliability-frozen.test.ts (0 test)
+ ❯ tests/competition-planner.test.ts (0 test)
+ ❯ tests/configuration.test.ts (0 test)
+ ❯ tests/region-spatial.test.ts (0 test)
+ ❯ tests/continuous-cleanup.test.ts (0 test)
+ ❯ tests/glow-emissions.test.ts (0 test)
+ ❯ tests/region-membership-regression.test.ts (0 test)
+ ❯ tests/continuous-fleet.test.ts (0 test)
+ ❯ tests/policy-boundaries.test.ts (0 test)
+ ❯ tests/core.test.ts (0 test)
+ ❯ tests/moving-groups.test.ts (0 test)
+ ❯ tests/tabular.test.ts (0 test)
+ ❯ tests/replay-date.test.ts (0 test)
+ ❯ tests/road-decoupling.test.ts (0 test)
+ ❯ tests/correction-oracle.test.ts (0 test)
+ ❯ tests/terminology.test.ts (0 test)
+ ❯ tests/custom-policy.test.ts (0 test)
+ ❯ tests/local-observations.test.ts (0 test)
+ ❯ tests/landform-terrain.test.ts (1 test | 1 failed) 1258ms
+   × replaces the active mountain source on a direct regional jump and disposes it on exit 1256ms
+ ❯ tests/customer-planning.test.ts (0 test)
+ ❯ tests/single-road-highlight.test.ts (0 test)
+ ❯ tests/replay-time-format.test.ts (0 test)
+ ❯ tests/algorithm-audit.test.ts (0 test)
+ ❯ tests/overview-motion.test.ts (0 test)
+ ❯ tests/od-provider.test.ts (0 test)
+ ❯ tests/city-visual.test.js (0 test)
+ ❯ tests/basemap-recovery.test.ts (0 test)
+ ❯ tests/selected-region-layers.test.ts (0 test)
+ ❯ tests/reliability-access.test.ts (0 test)
+ ❯ tests/nature-layers.test.ts (0 test)
+ ❯ tests/citywide-activity.test.ts (0 test)
+ ❯ tests/scenario-state.test.ts (0 test)
+ ❯ tests/nature-memory.test.ts (0 test)
+ ❯ tests/d4-comparison.test.ts (0 test)
+ ❯ tests/phase4-handoff.test.ts (0 test)
+ ❯ tests/competition-accounting.test.ts (0 test)
+ ❯ tests/visual-pilot.test.ts (0 test)
+ ❯ tests/building-height.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 46 ⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/algorithm-audit.test.ts [ tests/algorithm-audit.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ ../tools/competition/sparse_match.ts:2:1
+      1| // Offline Viterbi comparison for sparse synthetic/authorized observat…
+      2| import {
+       | ^
+      3|   searchGraph,
+      4|   type Arc,
+ ❯ tests/algorithm-audit.test.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/47]⎯
+
+ FAIL  tests/basemap-recovery.test.ts [ tests/basemap-recovery.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\940979382a8094293c806f739cc883959bee1c77'
+ ❯ tests/basemap-recovery.test.ts:4:1
+      2| import type { Map as GLMap } from 'maplibre-gl';
+      3| import { attachBasemapRecovery, BASEMAP_URL, isBasemapMetadataError, t…
+      4| import { localStyle } from '../src/map/style';
+       | ^
+      5|
+      6| function fixture() {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/47]⎯
+
+ FAIL  tests/building-height.test.ts [ tests/building-height.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\369d7dcbd13df1944114ae7269ddcac6662b7470'
+ ❯ tests/building-height.test.ts:3:1
+      1| import {it,expect} from 'vitest';
+      2| // @ts-expect-error Build-time asset utility is plain JavaScript, not …
+      3| import {heightMeters,buildingProperties} from '../scripts/prepare-buil…
+       | ^
+      4| import {buildingHeight} from '../src/map/Buildings';
+      5| it('normalizes explicit units, retains unknown/invalid provenance and …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/47]⎯
+
+ FAIL  tests/city-visual.test.js [ tests/city-visual.test.js ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\a4bbda630d516037acf3e93dc713945e59156cfa'
+ ❯ src/map/sandbox/detailAssets.ts:2:23
+      1| import type { Map as GLMap } from "maplibre-gl";
+      2| import landmarks from "./landmarks.json";
+       |                       ^
+      3| import districts from "./districts.json";
+      4| import waterReview from "../../../scripts/lod1/legacy-water.json";
+ ❯ tests/city-visual.test.js:4:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/47]⎯
+
+ FAIL  tests/citywide-activity.test.ts [ tests/citywide-activity.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\e7871e1b90433a8b70ac2ddd6f31fdfcbea8fc63'
+ ❯ src/analytics/regionActivity.ts:3:1
+      1| import type { Feature, Polygon, MultiPolygon } from 'geojson';
+      2| import type { QueryFilter, RegionFeature, TripSegment } from '../contr…
+      3| import { clipRoad } from '../map/StructuralRoads';
+       | ^
+      4| import { clipSegment } from '../traffic/engine';
+      5| import { pathKm } from '../emissions/DemoEmissionProvider';
+ ❯ tests/citywide-activity.test.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/47]⎯
+
+ FAIL  tests/competition-accounting.test.ts [ tests/competition-accounting.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\0dc49ff8c842912fce0ca41e0a0090b169ab1d15'
+ ❯ tests/competition-accounting.test.ts:2:1
+      1| import { expect,it } from "vitest";
+      2| import { evaluate,defaults,shortest } from "../src/competition/planner…
+       | ^
+      3| import type {Arc,Graph} from "../src/demo/DemoOdSchedule";
+      4|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/47]⎯
+
+ FAIL  tests/competition-planner.test.ts [ tests/competition-planner.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\f0368880f0d0f10e1f8b76fe66b8876139722e8c'
+ ❯ src/demo/DemoOdSchedule.ts:2:1
+      1| import { splitMotionOperations } from "./MotionOperations";
+      2| import { vehicleClasses } from "../filters/dictionaries";
+       | ^
+      3| import type { Roads, TripSegment, Energy } from "../contracts";
+      4| import { pathKm } from "../emissions/DemoEmissionProvider";
+ ❯ tests/competition-planner.test.ts:3:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/47]⎯
+
+ FAIL  tests/configuration.test.ts [ tests/configuration.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\59bd95e27ac2bd856a1f5d855f50f8cdca86f24f'
+ ❯ src/providers/DemoDataProvider.ts:11:1
+      9|   VehicleAttributes,
+     10| } from "../contracts";
+     11| import {
+       | ^
+     12|   matches,
+     13|   calculateStats,
+ ❯ src/datasets/configuration.ts:15:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/47]⎯
+
+ FAIL  tests/continuous-cleanup.test.ts [ tests/continuous-cleanup.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\f2255f30492007c36bb228d82b789cc9bcf6bab5'
+ ❯ src/map/geography.ts:3:1
+      1| import type { Geometry } from "geojson";
+      2| import type { RegionFeature, TripSegment } from "../contracts";
+      3| import { createRegionMatcher, regionSemantic } from './RegionMembershi…
+       | ^
+      4| import type { DemoSchedule } from "../demo/DemoOdSchedule";
+      5| export type Bounds = [number, number, number, number];
+ ❯ src/map/StructuralRoads.ts:14:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/47]⎯
+
+ FAIL  tests/continuous-fleet.test.ts [ tests/continuous-fleet.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ tests/continuous-fleet.test.ts:3:1
+      1| import { readFileSync } from "node:fs";
+      2| import { expect, it } from "vitest";
+      3| import { generateSchedule, stateAt } from "../src/demo/DemoOdSchedule";
+       | ^
+      4| import {
+      5|   createVehiclePool,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/47]⎯
+
+ FAIL  tests/core.test.ts [ tests/core.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\099946db3f535ad2a3966e2af87e5b1bbbcdec04'
+ ❯ tests/core.test.ts:4:1
+      2| import { readFileSync } from "node:fs";
+      3| import { PlaybackClock } from "../src/timeline/clock";
+      4| import {
+       | ^
+      5|   generate,
+      6|   DemoDataProvider,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/47]⎯
+
+ FAIL  tests/correction-oracle.test.ts [ tests/correction-oracle.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/simulation/policy.ts:4:1
+      2| import type { Polygon, MultiPolygon } from "geojson";
+      3| import type { Energy, VehicleClass } from "../contracts";
+      4| import {knotIndex,type Arc,type Graph,type Motion} from "../demo/DemoO…
+       | ^
+      5|
+      6| export interface PolicyRule {
+ ❯ src/competition/departureEvents.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/47]⎯
+
+ FAIL  tests/custom-policy.test.ts [ tests/custom-policy.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\38866b55b5b99dff96d132817ed482760668a190'
+ ❯ src/competition/customPolicy.ts:3:1
+      1| import type { RegionFeature } from "../contracts";
+      2| import type { Graph, RoutingNetwork } from "../demo/DemoOdSchedule";
+      3| import { interiorIntervals, type IndexedRule } from "../simulation/pol…
+       | ^
+      4|
+      5| export const policySchema = "wuhan-hypothesis-v1";
+ ❯ tests/custom-policy.test.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/47]⎯
+
+ FAIL  tests/customer-planning.test.ts [ tests/customer-planning.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\0dc49ff8c842912fce0ca41e0a0090b169ab1d15'
+ ❯ tests/customer-planning.test.ts:3:1
+      1| import { expect, it } from "vitest";
+      2| import { readFileSync } from "node:fs";
+      3| import {
+       | ^
+      4|   defaults,
+      5|   endpoints,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/47]⎯
+
+ FAIL  tests/d4-comparison.test.ts [ tests/d4-comparison.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\0dc49ff8c842912fce0ca41e0a0090b169ab1d15'
+ ❯ src/competition/customBatch.ts:1:1
+      1| import {
+       | ^
+      2|   defaults,
+      3|   endpoints,
+ ❯ src/competition/batchLedger.ts:1:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/47]⎯
+
+ FAIL  tests/daily.test.ts [ tests/daily.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/simulation/daily.ts:7:1
+      5|   TripSegment,
+      6| } from "../contracts";
+      7| import {
+       | ^
+      8|   buildGraph,
+      9|   motionFor,
+ ❯ tests/daily.test.ts:4:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/47]⎯
+
+ FAIL  tests/first-round-routing.test.ts [ tests/first-round-routing.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\f0368880f0d0f10e1f8b76fe66b8876139722e8c'
+ ❯ src/demo/DemoOdSchedule.ts:2:1
+      1| import { splitMotionOperations } from "./MotionOperations";
+      2| import { vehicleClasses } from "../filters/dictionaries";
+       | ^
+      3| import type { Roads, TripSegment, Energy } from "../contracts";
+      4| import { pathKm } from "../emissions/DemoEmissionProvider";
+ ❯ tests/first-round-routing.test.ts:4:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/47]⎯
+
+ FAIL  tests/glow-emissions.test.ts [ tests/glow-emissions.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\099946db3f535ad2a3966e2af87e5b1bbbcdec04'
+ ❯ tests/glow-emissions.test.ts:4:1
+      2| import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+      3| import type { Roads, QuerySnapshot, TripSegment } from "../src/contrac…
+      4| import { manifest, initialFilter } from "../src/providers/DemoDataProv…
+       | ^
+      5| import {
+      6|   calculateStats,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/47]⎯
+
+ FAIL  tests/local-observations.test.ts [ tests/local-observations.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\4a95238ec3d19a79703d974279e720d5fcc24071'
+ ❯ src/map/SelectedRegionLayers.ts:6:1
+      4| import type { RegionFeature } from "../contracts";
+      5| import type { DisplayStyle } from "../stores/displaySettings";
+      6| import { isArea, regionDisplayFeatures } from "./RegionGeometry";
+       | ^
+      7|
+      8| export type RegionDisplaySettings = Pick<DisplayStyle, "regions" | "se…
+ ❯ src/map/style.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[19/47]⎯
+
+ FAIL  tests/moving-groups.test.ts [ tests/moving-groups.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b985b1043a406d09f4bddcea1c55431d029c6778'
+ ❯ tests/moving-groups.test.ts:3:1
+      1| import { readFileSync } from "node:fs";
+      2| import { expect, it } from "vitest";
+      3| import { regionalSchedule } from "../src/demo/RegionalSchedule";
+       | ^
+      4| import {
+      5|   createVehiclePool,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[20/47]⎯
+
+ FAIL  tests/nature-layers.test.ts [ tests/nature-layers.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\0b7af384dc682e2179d808096b1edda8d54c0d48'
+ ❯ tests/nature-layers.test.ts:3:1
+      1| import {afterEach,expect,it,vi} from 'vitest';
+      2| import type {Map as GLMap,LayerSpecification} from 'maplibre-gl';
+      3| import {defaultNature,mountNature} from '../src/map/nature/layers';
+       | ^
+      4|
+      5| function harness(){
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[21/47]⎯
+
+ FAIL  tests/nature-memory.test.ts [ tests/nature-memory.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\5050beb4f320082b536ecd9c5b13fa23c3159623'
+ ❯ tests/nature-memory.test.ts:3:1
+      1| import {expect,it,vi} from 'vitest';
+      2| import type {Map as GLMap} from 'maplibre-gl';
+      3| import {boundNatureCache,contextualTileBudget,emptyTerrainGroup,tuneMo…
+       | ^
+      4|
+      5| it('restores previous context cache budgets on exit and handles replac…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[22/47]⎯
+
+ FAIL  tests/od-demo.test.ts [ tests/od-demo.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ tests/od-demo.test.ts:4:1
+      2| import { describe, expect, it } from "vitest";
+      3| import type { Roads } from "../src/contracts";
+      4| import {
+       | ^
+      5|   generateSchedule,
+      6|   buildGraph,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[23/47]⎯
+
+ FAIL  tests/od-provider.test.ts [ tests/od-provider.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\866625aee5bd16c9eb462c3928c59d273bf52090'
+ ❯ src/providers/OdRoutePreviewProvider.ts:2:1
+      1| import type { Configuration } from '../datasets/configuration';
+      2| import { ConfigurationProvider } from '../datasets/configuration';
+       | ^
+      3| import type { QueryFilter, QuerySnapshot, RegionFeature, TripSegment }…
+      4| import type { OdAggregateGroup } from '../od/contracts';
+ ❯ tests/od-provider.test.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[24/47]⎯
+
+ FAIL  tests/od-routing.test.ts [ tests/od-routing.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/od/router.ts:2:1
+      1| import type { Roads } from "../contracts";
+      2| import { buildGraph, searchGraph, type Arc, type RoutingNetwork } from…
+       | ^
+      3| import { pathKm } from "../emissions/DemoEmissionProvider";
+      4| import type { OdCandidate, OdQualityOptions, RoutedOdTrip, RoutedOdEdg…
+ ❯ tests/od-routing.test.ts:6:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[25/47]⎯
+
+ FAIL  tests/overview-motion.test.ts [ tests/overview-motion.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\59bd95e27ac2bd856a1f5d855f50f8cdca86f24f'
+ ❯ src/traffic/zoomTraffic.ts:1:1
+      1| import { positionAt, type Particle } from "./engine";
+       | ^
+      2| export const stableRank = (id: string) => {
+      3|   let hash = 2166136261;
+ ❯ tests/overview-motion.test.ts:2:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[26/47]⎯
+
+ FAIL  tests/phase4-handoff.test.ts [ tests/phase4-handoff.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\dc979c75b9210bf0c8dd62bc355d72f279e72f07'
+ ❯ tests/phase4-handoff.test.ts:2:1
+      1| import { describe, it, expect } from "vitest";
+      2| import {
+       | ^
+      3|   batchFromRequest,
+      4|   linkedPair,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[27/47]⎯
+
+ FAIL  tests/policy-boundaries.test.ts [ tests/policy-boundaries.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\4a95238ec3d19a79703d974279e720d5fcc24071'
+ ❯ tests/policy-boundaries.test.ts:4:1
+      2| import { expect, it } from "vitest";
+      3| import type { RegionFeature } from "../src/contracts";
+      4| import {
+       | ^
+      5|   areaGeometryIssue,
+      6|   regionDisplayFeatures,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[28/47]⎯
+
+ FAIL  tests/prebuilt-codec.test.ts [ tests/prebuilt-codec.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\eaa3142d635258216dfccf6d2e9bf7a10de4c513'
+ ❯ tests/prebuilt-codec.test.ts:3:1
+      1| import fs from 'node:fs';
+      2| import { expect, it } from 'vitest';
+      3| import { generateDailyPair, defaultDailyInput, dailyMetrics } from '..…
+       | ^
+      4| import { decodeIndex, decodeWindow, decodeIndependentWindow, encodeInd…
+      5| import { stateAt } from '../src/demo/DemoOdSchedule';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[29/47]⎯
+
+ FAIL  tests/prebuilt-replay.test.ts [ tests/prebuilt-replay.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\eaa3142d635258216dfccf6d2e9bf7a10de4c513'
+ ❯ tests/prebuilt-replay.test.ts:6:1
+      4| import type { RegionFeature, Roads, TripSegment } from "../src/contrac…
+      5| import type { DemoSchedule, DemoVehicle } from "../src/demo/DemoOdSche…
+      6| import { defaultDailyInput, type DailyInput } from "../src/simulation/…
+       | ^
+      7| import { encodeIndex, encodeWindow, windowActivityIndex } from "../src…
+      8| const pinned = vi.hoisted(() => ({ schema: 1, manifests: [] as unknown…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[30/47]⎯
+
+ FAIL  tests/region-membership-regression.test.ts [ tests/region-membership-regression.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/demo/CorridorSchedule.ts:2:1
+      1| import type { Roads, RegionFeature } from '../contracts';
+      2| import { buildGraph, generateSchedule, route, type Arc, type RoutingNe…
+       | ^
+      3|
+      4| const namedControl=/长江大桥|长江二桥|江汉桥|江汉一桥/;
+ ❯ tests/region-membership-regression.test.ts:6:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[31/47]⎯
+
+ FAIL  tests/region-spatial.test.ts [ tests/region-spatial.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\866625aee5bd16c9eb462c3928c59d273bf52090'
+ ❯ tests/region-spatial.test.ts:6:1
+      4| import { createRegionMatcher } from '../src/map/RegionMembership';
+      5| import { assignRegions } from '../src/map/geography';
+      6| import { ConfigurationProvider, type Configuration } from '../src/data…
+       | ^
+      7| import { manifest } from '../src/providers/DemoDataProvider';
+      8| import { corridorSchedules } from '../src/demo/CorridorSchedule';
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[32/47]⎯
+
+ FAIL  tests/regional-fleet.test.ts [ tests/regional-fleet.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/demo/RegionalSchedule.ts:2:1
+      1| import type { Roads, RegionFeature } from "../contracts";
+      2| import { generateSchedule, type RoutingNetwork } from "./DemoOdSchedul…
+       | ^
+      3| import { generateSyntheticGroups } from "./SyntheticGroups";
+      4| import { corridorSchedules } from './CorridorSchedule';
+ ❯ tests/regional-fleet.test.ts:5:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[33/47]⎯
+
+ FAIL  tests/reliability-access.test.ts [ tests/reliability-access.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\f08ea5780b3a701c3cc2f1023d7e757de439cbb4'
+ ❯ tests/reliability-access.test.ts:1:1
+      1| import { headTransitions, type ZoomParticle } from "../src/traffic/zoo…
+       | ^
+      2| import { expect, it } from "vitest";
+      3| import {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[34/47]⎯
+
+ FAIL  tests/reliability-frozen.test.ts [ tests/reliability-frozen.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\f0368880f0d0f10e1f8b76fe66b8876139722e8c'
+ ❯ src/demo/DemoOdSchedule.ts:2:1
+      1| import { splitMotionOperations } from "./MotionOperations";
+      2| import { vehicleClasses } from "../filters/dictionaries";
+       | ^
+      3| import type { Roads, TripSegment, Energy } from "../contracts";
+      4| import { pathKm } from "../emissions/DemoEmissionProvider";
+ ❯ tests/reliability-frozen.test.ts:4:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[35/47]⎯
+
+ FAIL  tests/reliability-playback.test.ts [ tests/reliability-playback.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ tests/reliability-playback.test.ts:5:1
+      3| import { gunzipSync } from "node:zlib";
+      4| import { decodeIndependentWindow } from "../src/simulation/prebuiltCod…
+      5| import { stateAt } from "../src/demo/DemoOdSchedule";
+       | ^
+      6| import { pathKm } from "../src/emissions/DemoEmissionProvider";
+      7|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[36/47]⎯
+
+ FAIL  tests/replay-date.test.ts [ tests/replay-date.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\59bd95e27ac2bd856a1f5d855f50f8cdca86f24f'
+ ❯ src/demo/DemoOdDataProvider.ts:2:1
+      1| import type { QueryFilter, QuerySnapshot, RegionFeature } from "../con…
+      2| import { aggregate } from '../traffic/engine';
+       | ^
+      3| import type { ActivityClient } from '../simulation/activityClient';
+      4| import {
+ ❯ tests/replay-date.test.ts:13:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[37/47]⎯
+
+ FAIL  tests/replay-time-format.test.ts [ tests/replay-time-format.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\866625aee5bd16c9eb462c3928c59d273bf52090'
+ ❯ src/datasets/localObservations.ts:1:1
+      1| import {
+       | ^
+      2|   digestText,
+      3|   type Configuration,
+ ❯ src/stores/app.ts:1:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[38/47]⎯
+
+ FAIL  tests/road-decoupling.test.ts [ tests/road-decoupling.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\be6c38cd39ace78e432799c401a359ea884f566e'
+ ❯ src/map/RoadGlowLayer.ts:1:40
+      1| import { roadOpacity, roadWidth } from "./RoadHierarchyPolicy";
+       |                                        ^
+      2| import type { Map, GeoJSONSource } from "maplibre-gl";
+      3| import type { StructuralGeometry } from "./StructuralRoads";
+ ❯ tests/road-decoupling.test.ts:3:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39/47]⎯
+
+ FAIL  tests/scenario-state.test.ts [ tests/scenario-state.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\a4e6582df2c197dfa5ae6952f033bc052add2f32'
+ ❯ src/simulation/store.ts:3:1
+      1| import { create } from "zustand";
+      2| import { useApp, activateConfiguration } from "../stores/app";
+      3| import { odConfiguration } from "../demo/DemoOdDataProvider";
+       | ^
+      4| import { loadDefaultDemo, selectPrebuiltScenario, ensurePrebuiltDailyP…
+      5| import {
+ ❯ tests/scenario-state.test.ts:11:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[40/47]⎯
+
+ FAIL  tests/selected-region-layers.test.ts [ tests/selected-region-layers.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\4a95238ec3d19a79703d974279e720d5fcc24071'
+ ❯ tests/selected-region-layers.test.ts:6:1
+      4| import type { RegionFeature } from "../src/contracts";
+      5| import { defaultStyle, displayRecord, migrateDisplay } from "../src/st…
+      6| import { regionDisplayFeatures } from "../src/map/RegionGeometry";
+       | ^
+      7| import { regionDisplayData, restoreRegionLayers } from "../src/map/Sel…
+      8|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[41/47]⎯
+
+ FAIL  tests/single-road-highlight.test.ts [ tests/single-road-highlight.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\6ba4d71a490f3e4afa4f5dc23f44bd7332555939'
+ ❯ tests/single-road-highlight.test.ts:2:1
+      1| import { it, expect } from "vitest";
+      2| import { singleRoadHighlight } from "../src/map/SingleRoadHighlight";
+       | ^
+      3| import type { Roads } from "../src/contracts";
+      4| import type { RoutingNetwork } from "../src/demo/DemoOdSchedule";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[42/47]⎯
+
+ FAIL  tests/tabular.test.ts [ tests/tabular.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\866625aee5bd16c9eb462c3928c59d273bf52090'
+ ❯ src/datasets/tabular.ts:1:1
+      1| import {
+       | ^
+      2|   digestText,
+      3|   validateStructure,
+ ❯ tests/tabular.test.ts:3:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[43/47]⎯
+
+ FAIL  tests/terminology.test.ts [ tests/terminology.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\01332dafd9d1a4c75da2139588a83bebfd183e3c'
+ ❯ tests/terminology.test.ts:2:1
+      1| import { describe, it, expect } from "vitest";
+      2| import {
+       | ^
+      3|   metrics,
+      4|   queryNotice,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[44/47]⎯
+
+ FAIL  tests/traffic-flow-enhancement.test.ts [ tests/traffic-flow-enhancement.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\b27c9e95c9b451d1e38c67d2521e02161ebbae57'
+ ❯ src/simulation/daily.ts:7:1
+      5|   TripSegment,
+      6| } from "../contracts";
+      7| import {
+       | ^
+      8|   buildGraph,
+      9|   motionFor,
+ ❯ tests/traffic-flow-enhancement.test.ts:3:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[45/47]⎯
+
+ FAIL  tests/visual-pilot.test.ts [ tests/visual-pilot.test.ts ]
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\d24c00afe09f9070718d54df0ea72c4ceaaab515'
+ ❯ tests/visual-pilot.test.ts:4:1
+      2| import {createExpression} from '@maplibre/maplibre-gl-style-spec';
+      3| import type {ExpressionSpecification,Map as GLMap} from 'maplibre-gl';
+      4| import {mountAppearance,pilotScenes} from '../src/map/nature/visualPil…
+       | ^
+      5|
+      6| it('colors the selected part of a relation and preserves its adjacent …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[46/47]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/landform-terrain.test.ts > replaces the active mountain source on a direct regional jump and disposes it on exit
+Error: ENOENT: no such file or directory, open 'C:\Users\11098\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{924152b8-d222-454e-92ab-b1d95e0c720e}\Temp\bvjPJ3HjEZ4CkduMUifei\ssr\4f9023a814ade929bc5249d50ec0bc27ddc9dc69'
+ ❯ src/map/sandbox/lod1.ts:7:38
+      5|   VectorTileSource,
+      6| } from "maplibre-gl";
+      7| import { hasBuildingFragments } from "./buildingOccupancy";
+       |                                      ^
+      8| import { coalesceBuildingZoom } from "./buildingZoom";
+      9| import { buildingTrial,hasBatch2A } from "./buildingTrial";
+ ❯ src/map/nature/landform.ts:5:1
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[47/47]⎯
+
+
+ Test Files  47 failed | 12 passed (59)
+      Tests  1 failed | 35 passed (36)
+   Start at  13:29:06
+   Duration  4.42s (transform 38%, tests 32%, worker 17%, import 12%, environment 1%)
+
+  Transform  transforming modules took 2.82s · 38% of tracked time, re-done on every run
+             persist transforms across runs with fsModuleCache: true
+             learn more: https://vitest.dev/guide/improving-performance#caching-between-reruns
+

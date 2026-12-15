@@ -1,0 +1,63 @@
+{
+  "schema": "wuhan-hypothesis-v1",
+  "rules": [
+    {
+      "id": "R1",
+      "enabled": true,
+      "scope": "region",
+      "target": "LT-01",
+      "direction": "both",
+      "from": "2026-10-18",
+      "to": "2026-10-18",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "start": 420,
+      "end": 1140,
+      "classes": [
+        "light",
+        "medium",
+        "heavy"
+      ],
+      "energies": [
+        "fuel"
+      ],
+      "access": "occupancy"
+    },
+    {
+      "id": "R2",
+      "enabled": true,
+      "scope": "way",
+      "target": "osm-27402443",
+      "direction": "both",
+      "from": "2026-10-18",
+      "to": "2026-10-18",
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        0
+      ],
+      "start": 420,
+      "end": 1140,
+      "classes": [
+        "light",
+        "medium",
+        "heavy"
+      ],
+      "energies": [
+        "fuel"
+      ],
+      "access": "entry"
+    }
+  ]
+}

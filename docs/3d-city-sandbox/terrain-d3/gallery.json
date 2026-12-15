@@ -1,0 +1,420 @@
+[
+  {
+    "mode": "D2",
+    "name": "两江桥头",
+    "camera": [
+      114.284,
+      30.552,
+      15.15,
+      58,
+      -38
+    ],
+    "center": [
+      114.284,
+      30.552
+    ],
+    "z": 15.15,
+    "pitch": 58.00000000000001,
+    "bearing": -37.99999999999999,
+    "terrain": null,
+    "height": null,
+    "bridgeY": 0,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 1925,
+      "Texture": 504,
+      "Program": 22
+    },
+    "terrainTiles": 0,
+    "relief": [
+      "http://127.0.0.1:53736/geo/landform-r1/relief/{z}/{x}/{y}.png"
+    ],
+    "water": 31,
+    "woods": 45,
+    "errors": []
+  },
+  {
+    "mode": "D2",
+    "name": "东湖磨山",
+    "camera": [
+      114.4116,
+      30.5531,
+      14.68,
+      58,
+      -30
+    ],
+    "center": [
+      114.4116,
+      30.5531
+    ],
+    "z": 14.68,
+    "pitch": 58.00000000000001,
+    "bearing": -30,
+    "terrain": {
+      "source": "nature-dem",
+      "exaggeration": 1
+    },
+    "height": 74.16760226938705,
+    "bridgeY": 0,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 1062,
+      "Texture": 373,
+      "Program": 36
+    },
+    "terrainTiles": 31,
+    "relief": [
+      "http://127.0.0.1:53736/geo/landform-r1/relief/{z}/{x}/{y}.png"
+    ],
+    "water": 214,
+    "woods": 155,
+    "errors": []
+  },
+  {
+    "mode": "D2",
+    "name": "木兰山外延",
+    "camera": [
+      114.38,
+      31.069,
+      13.2,
+      60,
+      36
+    ],
+    "center": [
+      114.38,
+      31.069
+    ],
+    "z": 13.2,
+    "pitch": 60,
+    "bearing": 36,
+    "terrain": null,
+    "height": null,
+    "bridgeY": 0,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 995,
+      "Texture": 348,
+      "Program": 36
+    },
+    "terrainTiles": 0,
+    "relief": [
+      "http://127.0.0.1:53736/geo/landform-r1/relief/{z}/{x}/{y}.png"
+    ],
+    "water": 994,
+    "woods": 144,
+    "errors": []
+  },
+  {
+    "mode": "D2",
+    "name": "东北山脊",
+    "camera": [
+      115.036667,
+      30.880833,
+      13.9,
+      55,
+      -117
+    ],
+    "center": [
+      115.036667,
+      30.880833
+    ],
+    "z": 13.9,
+    "pitch": 55.00000000000001,
+    "bearing": -117,
+    "terrain": null,
+    "height": null,
+    "bridgeY": 0,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 318,
+      "Texture": 185,
+      "Program": 36
+    },
+    "terrainTiles": 0,
+    "relief": [
+      "http://127.0.0.1:53736/geo/landform-r1/relief/{z}/{x}/{y}.png"
+    ],
+    "water": 69,
+    "woods": 32,
+    "errors": []
+  },
+  {
+    "mode": "D2",
+    "name": "沌口平原",
+    "camera": [
+      114.1796,
+      30.4787,
+      15.85,
+      53,
+      -38
+    ],
+    "center": [
+      114.1796,
+      30.4787
+    ],
+    "z": 15.85,
+    "pitch": 53,
+    "bearing": -37.99999999999999,
+    "terrain": null,
+    "height": null,
+    "bridgeY": 0,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 812,
+      "Texture": 223,
+      "Program": 39
+    },
+    "terrainTiles": 0,
+    "relief": [
+      "http://127.0.0.1:53736/geo/landform-r1/relief/{z}/{x}/{y}.png"
+    ],
+    "water": 2,
+    "woods": 0,
+    "errors": []
+  },
+  {
+    "mode": "D3",
+    "name": "两江桥头",
+    "camera": [
+      114.284,
+      30.552,
+      15.15,
+      58,
+      -38
+    ],
+    "center": [
+      114.284,
+      30.552
+    ],
+    "z": 15.15,
+    "pitch": 58.00000000000001,
+    "bearing": -37.99999999999999,
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 0,
+    "bridgeY": 30.39,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 1412,
+      "Texture": 380,
+      "Program": 36
+    },
+    "terrainTiles": 13,
+    "relief": [
+      "http://127.0.0.1:5315/geo/terrain-d3/surface/{z}/{x}/{y}.png"
+    ],
+    "water": 22,
+    "woods": 40,
+    "errors": []
+  },
+  {
+    "mode": "D3",
+    "name": "东湖磨山",
+    "camera": [
+      114.4116,
+      30.5531,
+      14.68,
+      58,
+      -30
+    ],
+    "center": [
+      114.4116,
+      30.5531
+    ],
+    "z": 14.68,
+    "pitch": 58.00000000000001,
+    "bearing": -30,
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 68.69607115552267,
+    "bridgeY": 30.39,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 1108,
+      "Texture": 303,
+      "Program": 33
+    },
+    "terrainTiles": 12,
+    "relief": [
+      "http://127.0.0.1:5315/geo/terrain-d3/surface/{z}/{x}/{y}.png"
+    ],
+    "water": 210,
+    "woods": 147,
+    "errors": []
+  },
+  {
+    "mode": "D3",
+    "name": "木兰山外延",
+    "camera": [
+      114.38,
+      31.069,
+      13.2,
+      60,
+      36
+    ],
+    "center": [
+      114.38,
+      31.069
+    ],
+    "z": 13.2,
+    "pitch": 60,
+    "bearing": 36,
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 220.7255453544144,
+    "bridgeY": 30.39,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 799,
+      "Texture": 348,
+      "Program": 33
+    },
+    "terrainTiles": 21,
+    "relief": [
+      "http://127.0.0.1:5315/geo/terrain-d3/surface/{z}/{x}/{y}.png"
+    ],
+    "water": 976,
+    "woods": 139,
+    "errors": []
+  },
+  {
+    "mode": "D3",
+    "name": "东北山脊",
+    "camera": [
+      115.036667,
+      30.880833,
+      13.9,
+      55,
+      -117
+    ],
+    "center": [
+      115.036667,
+      30.880833
+    ],
+    "z": 13.9,
+    "pitch": 55.00000000000001,
+    "bearing": -117,
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 217.3417909436542,
+    "bridgeY": 30.39,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 455,
+      "Texture": 284,
+      "Program": 33
+    },
+    "terrainTiles": 18,
+    "relief": [
+      "http://127.0.0.1:5315/geo/terrain-d3/surface/{z}/{x}/{y}.png"
+    ],
+    "water": 97,
+    "woods": 34,
+    "errors": []
+  },
+  {
+    "mode": "D3",
+    "name": "沌口平原",
+    "camera": [
+      114.1796,
+      30.4787,
+      15.85,
+      53,
+      -38
+    ],
+    "center": [
+      114.1796,
+      30.4787
+    ],
+    "z": 15.85,
+    "pitch": 53,
+    "bearing": -37.99999999999999,
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 13.766704234430463,
+    "bridgeY": 30.39,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "gl": {
+      "Buffer": 857,
+      "Texture": 294,
+      "Program": 36
+    },
+    "terrainTiles": 15,
+    "relief": [
+      "http://127.0.0.1:5315/geo/terrain-d3/surface/{z}/{x}/{y}.png"
+    ],
+    "water": 2,
+    "woods": 0,
+    "errors": []
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "browser": "158.0.4370.61",
+  "site": "http://127.0.0.1:5316",
+  "checks": [
+    {
+      "check": "viewport and paused clock",
+      "width": 1440,
+      "height": 900,
+      "cursor": "28815",
+      "controls": [
+        {
+          "x": 1065,
+          "y": 91,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "x": 307,
+          "y": 838.5,
+          "width": 925,
+          "height": 14
+        },
+        {
+          "x": 1137,
+          "y": 340.6875,
+          "width": 78.046875,
+          "height": 33.125
+        }
+      ],
+      "compact": false
+    },
+    {
+      "check": "viewport and paused clock",
+      "width": 1280,
+      "height": 720,
+      "cursor": "28815",
+      "controls": [
+        {
+          "x": 1221,
+          "y": 147,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "x": 275,
+          "y": 658.5,
+          "width": 835,
+          "height": 14
+        },
+        {
+          "x": 1194,
+          "y": 86,
+          "width": 66,
+          "height": 32
+        }
+      ],
+      "compact": true
+    },
+    {
+      "check": "energy matching / empty / reset; two regions; last hour",
+      "matched": "1,472",
+      "restored": "2,000"
+    },
+    {
+      "check": "paired truck class and unknown energy, restore full cohort",
+      "filteredCohort": "合成日期 2026-10-25 · 种子 20261018 · 2,000 辆 · 按计划发车与政策侧区域配对 1,104 趟。基准完成 1,032 / 1,104，政策完成 1,016 / 1,104。",
+      "filteredMs": 3134.7154999999984,
+      "resetMs": 12852.131299999994
+    },
+    {
+      "check": "workspace aggregate reduction matches both activity totals",
+      "cardKg": 99.97868558693881
+    },
+    {
+      "check": "baseline HTTP 503, retry, export, date invalidation",
+      "oldDate": "2026-10-18",
+      "nextDate": "2026-10-25"
+    }
+  ],
+  "errors": []
+}

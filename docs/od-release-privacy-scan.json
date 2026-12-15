@@ -1,0 +1,14 @@
+{
+  "checkedTextFiles": 148,
+  "checkedBytes": 79524844,
+  "potentialMatchedFiles": [],
+  "rawValuesDisclosed": false,
+  "method": "Exact source VIN/full POI field and parseable POI label values; quoted source database ID candidates. No values printed.",
+  "limitations": [
+    "No screenshot OCR",
+    "Does not certify anonymity or test trajectory-chain inference",
+    "Database numeric coincidences require manual review",
+    "Binary source archives are not considered browser outputs"
+  ],
+  "seconds": 122.4736
+}

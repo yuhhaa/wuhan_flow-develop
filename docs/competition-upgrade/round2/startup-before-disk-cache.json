@@ -1,0 +1,512 @@
+{
+  "base": "http://127.0.0.1:5256",
+  "browser": "157.0.4341.60",
+  "viewport": [
+    1440,
+    900
+  ],
+  "fleet": 2000,
+  "started": "2026-11-20T05:55:57.021Z",
+  "runs": [
+    {
+      "repeat": 1,
+      "cache": "cold",
+      "samples": [
+        {
+          "heap": 2120765786,
+          "time": 28860,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.004165600000000267
+        },
+        {
+          "heap": 2632928598,
+          "time": 28879.58499999999,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-07.json.gz",
+              "transfer": 12403336
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-09.json.gz",
+              "transfer": 13950173
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.5230167999999975
+        }
+      ],
+      "shellMs": 8359.0929,
+      "windowMs": 9821.6089,
+      "indexMs": 17851.4163
+    },
+    {
+      "repeat": 1,
+      "cache": "warm",
+      "samples": [
+        {
+          "heap": 1419946407,
+          "time": 28860,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.0015053999999945517
+        },
+        {
+          "heap": 1733158528,
+          "time": 28882.001999999986,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-07.json.gz",
+              "transfer": 12403336
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.237469999999994
+        }
+      ],
+      "shellMs": 365.5040000000008,
+      "windowMs": 1706.5244999999995,
+      "indexMs": 10950.6074
+    },
+    {
+      "repeat": 2,
+      "cache": "cold",
+      "samples": [
+        {
+          "heap": 2110817432,
+          "time": 28860.413999999993,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.002946000000003551
+        },
+        {
+          "heap": 2640696371,
+          "time": 28880.08199999998,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-07.json.gz",
+              "transfer": 12403336
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.5050301000000035
+        }
+      ],
+      "shellMs": 544.712099999997,
+      "windowMs": 1993.1583000000028,
+      "indexMs": 9798.871700000003
+    },
+    {
+      "repeat": 2,
+      "cache": "warm",
+      "samples": [
+        {
+          "heap": 1432466705,
+          "time": 28860,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.0019827000000004775
+        },
+        {
+          "heap": 1748751618,
+          "time": 28882.085999999985,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.2266803999999976
+        }
+      ],
+      "shellMs": 360.86300000000483,
+      "windowMs": 1754.7378000000026,
+      "indexMs": 10997.055200000003
+    },
+    {
+      "repeat": 3,
+      "cache": "cold",
+      "samples": [
+        {
+          "heap": 2106072209,
+          "time": 28860.081,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.00818059999999241
+        },
+        {
+          "heap": 2639665804,
+          "time": 28880.498999999978,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 4017522
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 6082392
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-09.json.gz",
+              "transfer": 13950173
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-07.json.gz",
+              "transfer": 12403336
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.605387799999997
+        }
+      ],
+      "shellMs": 611.1996000000072,
+      "windowMs": 2036.6309000000037,
+      "indexMs": 9980.631399999998
+    },
+    {
+      "repeat": 3,
+      "cache": "warm",
+      "samples": [
+        {
+          "heap": 1423852111,
+          "time": 28860,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 2,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            }
+          ],
+          "workers": 1,
+          "elapsed": 0.0016929999999993014
+        },
+        {
+          "heap": 1738336069,
+          "time": 28881.75099999998,
+          "playing": true,
+          "maps": 1,
+          "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+          "diagnostics": {
+            "immutableResources": 0,
+            "estimatedResourceBytes": 0,
+            "immutableResourceLimit": 10,
+            "immutableResourceByteLimit": 67108864,
+            "decodedIndices": 1,
+            "decodedIndexLimit": 2,
+            "decodedWindows": 3,
+            "decodedWindowLimit": 3
+          },
+          "resources": [
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+              "transfer": 300
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+              "transfer": 50196353
+            },
+            {
+              "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+              "transfer": 13551007
+            }
+          ],
+          "workers": 1,
+          "elapsed": 2.2090671000000004
+        }
+      ],
+      "shellMs": 385.2716000000073,
+      "windowMs": 1793.4496999999974,
+      "indexMs": 11010.117500000008
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

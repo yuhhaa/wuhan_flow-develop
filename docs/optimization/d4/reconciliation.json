@@ -1,0 +1,94 @@
+{
+  "ordinary": {
+    "linked": {
+      "tasks": 1,
+      "pairs": [
+        {
+          "pair": "S1−S0",
+          "common": 1,
+          "accounted": 1,
+          "reductionKg": 0.0,
+          "rate": 0.0
+        },
+        {
+          "pair": "S2−S1",
+          "common": 1,
+          "accounted": 1,
+          "reductionKg": 0.0,
+          "rate": 0.0
+        }
+      ]
+    },
+    "multi-": {
+      "tasks": 4,
+      "pairs": [
+        {
+          "pair": "S1−S0",
+          "common": 4,
+          "accounted": 4,
+          "reductionKg": -5.867071192534269,
+          "rate": -0.199361265569661
+        },
+        {
+          "pair": "S2−S1",
+          "common": 4,
+          "accounted": 4,
+          "reductionKg": 5.926461802601304,
+          "rate": 0.1679054892989541
+        }
+      ]
+    }
+  },
+  "d3": {
+    "linked": {
+      "tasks": 1,
+      "pairs": [
+        {
+          "pair": "S1−S0",
+          "common": 1,
+          "accounted": 1,
+          "reductionKg": 0.0,
+          "rate": 0.0
+        },
+        {
+          "pair": "S2−S1",
+          "common": 1,
+          "accounted": 1,
+          "reductionKg": 0.0,
+          "rate": 0.0
+        }
+      ]
+    },
+    "multi-": {
+      "tasks": 4,
+      "pairs": [
+        {
+          "pair": "S1−S0",
+          "common": 4,
+          "accounted": 4,
+          "reductionKg": -5.867071192534269,
+          "rate": -0.199361265569661
+        },
+        {
+          "pair": "S2−S1",
+          "common": 4,
+          "accounted": 4,
+          "reductionKg": 5.926461802601304,
+          "rate": 0.1679054892989541
+        }
+      ]
+    }
+  },
+  "traffic": {
+    "total": 19379,
+    "common": 18154,
+    "baseCompleted": 18445,
+    "policyCompleted": 18154,
+    "accounted": 10240,
+    "changeKg": 505.35318347401574,
+    "pairedReductionRate": -0.010493878273296068,
+    "roadActivityReductionKg": 99.97868558693881,
+    "workspaceCardKg": 99.97868558693881,
+    "date": "2026-10-25"
+  }
+}

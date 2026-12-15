@@ -1,0 +1,158 @@
+{
+  "fleet": 384,
+  "version": "158.0.4370.33",
+  "heap": {
+    "usedSize": 140113308,
+    "totalSize": 154787840,
+    "embedderHeapUsedSize": 3366944,
+    "backingStorageSize": 9682181
+  },
+  "workers": 1,
+  "snapshotBytes": 418665185,
+  "processed": true,
+  "largestArrays": [
+    {
+      "selfBytes": 686880,
+      "retainers": [
+        {
+          "name": "Array",
+          "edge": "elements",
+          "parents": [
+            {
+              "name": "Object",
+              "edge": "segments"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "selfBytes": 638960,
+      "retainers": [
+        {
+          "name": "Array",
+          "edge": "elements",
+          "parents": [
+            {
+              "name": "Object",
+              "edge": "segments"
+            },
+            {
+              "name": "Object",
+              "edge": "segments"
+            },
+            {
+              "name": "(other)",
+              "edge": "[index]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "selfBytes": 305208,
+      "retainers": [
+        {
+          "name": "Array",
+          "edge": "elements",
+          "parents": [
+            {
+              "name": "Object",
+              "edge": "events"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "synthetic": {
+      "count": 32,
+      "selfBytes": 0
+    },
+    "native": {
+      "count": 253426,
+      "selfBytes": 26745489
+    },
+    "string": {
+      "count": 2334012,
+      "selfBytes": 37065844
+    },
+    "object shape": {
+      "count": 25204,
+      "selfBytes": 1360952
+    },
+    "code": {
+      "count": 107671,
+      "selfBytes": 8010976
+    },
+    "array": {
+      "count": 861662,
+      "selfBytes": 45331876
+    },
+    "number": {
+      "count": 800327,
+      "selfBytes": 9156900
+    },
+    "ArrayBuffer": {
+      "count": 440,
+      "selfBytes": 33336
+    },
+    "Float32Array": {
+      "count": 95,
+      "selfBytes": 5556
+    },
+    "Float64Array": {
+      "count": 76,
+      "selfBytes": 4416
+    },
+    "Uint16Array": {
+      "count": 79,
+      "selfBytes": 4596
+    },
+    "Uint32Array": {
+      "count": 83,
+      "selfBytes": 4836
+    },
+    "Uint8Array": {
+      "count": 150,
+      "selfBytes": 8856
+    },
+    "symbol": {
+      "count": 88,
+      "selfBytes": 544
+    },
+    "concatenated string": {
+      "count": 7280,
+      "selfBytes": 145600
+    },
+    "object": {
+      "count": 1306016,
+      "selfBytes": 27283052
+    },
+    "closure": {
+      "count": 18049,
+      "selfBytes": 532700
+    },
+    "Worker": {
+      "count": 4,
+      "selfBytes": 500
+    },
+    "HTMLCanvasElement": {
+      "count": 8,
+      "selfBytes": 176
+    },
+    "sliced string": {
+      "count": 327,
+      "selfBytes": 6540
+    },
+    "regexp": {
+      "count": 71,
+      "selfBytes": 1704
+    },
+    "bigint": {
+      "count": 1,
+      "selfBytes": 8
+    }
+  }
+}

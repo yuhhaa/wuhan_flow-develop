@@ -1,0 +1,65 @@
+{
+  "four": {
+    "tasks": 4,
+    "ledgerRows": 12,
+    "reductionKg": [
+      -5.867071192534272,
+      5.92646180260131,
+      0.059390610067037386
+    ]
+  },
+  "archive": {
+    "tasks": 192,
+    "ledgerRows": 576,
+    "reductionKg": [
+      -42.808667966349276,
+      20.071502081667404,
+      -22.692622927130856
+    ]
+  },
+  "archive-heavy-wait": {
+    "tasks": 64,
+    "ledgerRows": 192,
+    "reductionKg": [
+      -20.215204317442556,
+      7.731561201739737,
+      -12.904275607970703
+    ]
+  },
+  "empty": {
+    "tasks": 0,
+    "ledgerRows": 0,
+    "reductionKg": [
+      null,
+      null,
+      null
+    ]
+  },
+  "four-high": {
+    "tasks": 4,
+    "ledgerRows": 12,
+    "reductionKg": [
+      -7.04048543104112,
+      7.11175416312156,
+      0.0712687320804406
+    ]
+  },
+  "four-electric": {
+    "tasks": 4,
+    "ledgerRows": 12,
+    "reductionKg": [
+      0,
+      0.051359804303256595,
+      0.051359804303256595
+    ]
+  },
+  "daily": {
+    "total": 19379,
+    "accounted": 10240,
+    "common": 18154,
+    "baseCompleted": 18445,
+    "policyCompleted": 18154,
+    "changeKg": 505.35318347401574,
+    "roadActivityReductionKg": 99.97868558693881
+  }
+}

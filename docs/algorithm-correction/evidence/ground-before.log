@@ -1,0 +1,31 @@
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/od-routing.test.ts (11 tests | 1 failed | 10 skipped) 8ms
+   ❯ candidate OD directed route and controlled aggregate boundary (11)
+     × requires ground access even when a viaduct has no layer tag 7ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/od-routing.test.ts > candidate OD directed route and controlled aggregate boundary > requires ground access even when a viaduct has no layer tag
+AssertionError: expected 'routed' to be 'outside_network' // Object.is equality
+
+Expected: "outside_network"
+Received: "routed"
+
+ ❯ tests/od-routing.test.ts:27:86
+     25|     };
+     26|     const elevatedRoads = roadsFromRoutingNetwork(elevated);
+     27|     expect(createCandidateRouter(elevated, elevatedRoads).route(candid…
+       |                                                                                      ^
+     28|   });
+     29|   it("routes actual directed graph arcs with continuous junctions, nev…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 10 skipped (11)
+   Start at  16:25:08
+   Duration  997ms (transform 53%, import 37%, worker 8%, tests 2%)
+

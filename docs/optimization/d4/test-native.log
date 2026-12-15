@@ -1,0 +1,37 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/d4-comparison.test.ts (2 tests | 1 failed) 39ms
+   × uses unrounded paired totals and keeps missing results out of the rate denominator 10ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/d4-comparison.test.ts > uses unrounded paired totals and keeps missing results out of the rate denominator
+TypeError: Cannot read properties of undefined (reading 'plan')
+ ❯ src/competition/customBatch.ts:156:47
+    154|     tasks: rows.length,
+    155|     completed: [0, 1, 2].map(
+    156|       (i) => rows.filter((r) => r.outcomes[i].plan).length,
+       |                                               ^
+    157|     ),
+    158|     policy: paired(rows, 0, 1),
+ ❯ src/competition/customBatch.ts:156:19
+ ❯ summarize src/competition/customBatch.ts:155:26
+ ❯ group tests/d4-comparison.test.ts:15:37
+ ❯ tests/d4-comparison.test.ts:19:15
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 58 passed (59)
+      Tests  1 failed | 270 passed (271)
+   Start at  13:29:51
+   Duration  20.58s (tests 73%, import 17%, transform 10%, worker 1%)
+
+    Isolate  59 workers spawned · ~444ms startup each (spawn + environment, per file)
+             at least ~1.30s faster with isolate: false — reuses workers across files instead of one per file
+

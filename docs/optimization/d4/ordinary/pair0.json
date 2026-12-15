@@ -1,0 +1,99 @@
+[
+  {
+    "request": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all",
+      "searchVersion": "event-label-v3"
+    },
+    "waitS": 65,
+    "timingEvidence": {
+      "edge": "osm-690674905:0:f",
+      "rule": "demo-green-access",
+      "mode": "occupancy",
+      "plannedEntry": 68335.25602211028,
+      "shiftedEntry": 68400.25602211028,
+      "release": 68400
+    }
+  },
+  {
+    "request": {
+      "pair": 0,
+      "date": "2026-10-18",
+      "departure": 67500,
+      "algorithm": "astar",
+      "objective": "distance",
+      "vehicleClass": "medium",
+      "energy": "fuel",
+      "window": 30,
+      "deadline": 90,
+      "maxDetour": 60,
+      "baseRate": 24,
+      "carbonFactor": 2.65,
+      "idleRate": 0,
+      "speedPenalty": 0.00065,
+      "startHour": 7,
+      "endHour": 19,
+      "applicability": "all",
+      "searchVersion": "event-label-v3",
+      "releaseMarginS": 60,
+      "customPolicy": {
+        "schema": "wuhan-hypothesis-v1",
+        "rules": [
+          {
+            "id": "R1",
+            "enabled": true,
+            "scope": "region",
+            "target": "LT-01",
+            "direction": "both",
+            "from": "2026-10-18",
+            "to": "2026-10-18",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              0
+            ],
+            "start": 420,
+            "end": 1140,
+            "classes": [
+              "light",
+              "medium",
+              "heavy"
+            ],
+            "energies": [
+              "fuel"
+            ],
+            "access": "occupancy"
+          }
+        ]
+      }
+    },
+    "waitS": 125,
+    "timingEvidence": {
+      "edge": "osm-690674905:0:f",
+      "rule": "R1",
+      "mode": "occupancy",
+      "plannedEntry": 68335.25602211028,
+      "shiftedEntry": 68460.25602211028,
+      "release": 68400
+    }
+  }
+]

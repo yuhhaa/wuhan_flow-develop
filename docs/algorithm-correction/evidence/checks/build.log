@@ -1,0 +1,52 @@
+
+> wuhan-flow@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.6 building client environment for production...
+transforming...
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 4152 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.64 kB │ gzip:   0.42 kB
+dist/assets/odPreview.worker-CQ0b0btd.js       15.25 kB
+dist/assets/planner.worker-D_v2R6um.js         30.50 kB
+dist/assets/schedule.worker-BqkL7vUm.js        49.74 kB
+dist/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+dist/assets/Workspace-CgfO5z3k.css              4.63 kB │ gzip:   1.52 kB
+dist/assets/lab-CdGuKsI9.css                    7.76 kB │ gzip:   2.34 kB
+dist/assets/index-CUK6K_mb.css                 50.85 kB │ gzip:  11.98 kB
+dist/assets/maplibre-JR8eJ17e.css              83.02 kB │ gzip:  10.52 kB
+dist/assets/maplibreWorker-OK8DB3cQ.js          0.10 kB │ gzip:   0.11 kB
+dist/assets/chevron-down-DJvURyj4.js            0.13 kB │ gzip:   0.14 kB
+dist/assets/download-C51kFpV_.js                0.23 kB │ gzip:   0.21 kB
+dist/assets/Chart-DcBpN7AV.js                   0.52 kB │ gzip:   0.37 kB
+dist/assets/summary-BpMDe7gs.js                 0.92 kB │ gzip:   0.57 kB
+dist/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+dist/assets/ui-CADPPK__.js                      2.18 kB │ gzip:   1.04 kB
+dist/assets/Results-DTSmnTuZ.js                 3.10 kB │ gzip:   1.24 kB
+dist/assets/WorkspaceRoute-BGaH2JzV.js          3.68 kB │ gzip:   1.96 kB
+dist/assets/style-BZd98KhR.js                   7.84 kB │ gzip:   2.89 kB
+dist/assets/Compare-DeubrPL6.js                10.02 kB │ gzip:   4.52 kB
+dist/assets/index-ahCXt8Ci.js                  17.00 kB │ gzip:   5.12 kB
+dist/assets/index-Bpg4PyAD.js                  19.28 kB │ gzip:   6.80 kB
+dist/assets/assessment-BX5oShH9.js             20.80 kB │ gzip:   8.69 kB
+dist/assets/PlannerPage-ClymjxHe.js            23.65 kB │ gzip:   9.74 kB
+dist/assets/Scenarios-CiGWF6Ae.js              32.21 kB │ gzip:  12.00 kB
+dist/assets/Datasets-DtmTEQcp.js               47.25 kB │ gzip:  17.07 kB
+dist/assets/index-BSqgPWVu.js                 333.82 kB │ gzip: 112.94 kB
+dist/assets/charts-Bx52NxXk.js                536.55 kB │ gzip: 183.76 kB
+dist/assets/Workspace-DBp0am2U.js             945.53 kB │ gzip: 271.00 kB
+dist/assets/maplibre-BdLMioSV.js            1,038.33 kB │ gzip: 282.14 kB
+✓ built in 21.46s

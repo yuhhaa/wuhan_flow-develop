@@ -1,0 +1,64 @@
+{
+  "schema": "od-private-routing-public-audit-v1",
+  "inputArchive": "return_small.zip",
+  "inputScope": "four preview files only; not complete candidate OD export",
+  "inputRows": 800,
+  "statuses": {
+    "quality_rejected": 581,
+    "outside_network": 189,
+    "ambiguous_access": 16,
+    "routed": 14
+  },
+  "reasons": {
+    "candidate_interval_too_short": 381,
+    "near_zero_or_short_displacement": 573,
+    "below_trial_minimum_distance": 573,
+    "below_trial_minimum_duration": 381,
+    "no_ground_access_node_within_tolerance": 189,
+    "multiple_access_nodes_or_layers_unverified": 16,
+    "outside_loaded_network_extent": 14
+  },
+  "successfulRouteCount": 14,
+  "routeTimeConflictCount": 0,
+  "networkVersion": "osm-acquired-city-network-20261019-v1",
+  "restrictionCoverage": "Previously acquired OSM map responses; observed node IDs, access tags and available turn relations only. Incomplete legal-access coverage; no topology inferred from rendered tiles.",
+  "routingVersion": "candidate-node-route-v1",
+  "qualityOptions": {
+    "minimumDistanceM": 300,
+    "minimumDurationSeconds": 60,
+    "maximumDurationSeconds": 129600,
+    "maximumStraightLineSpeedKmh": 100,
+    "maximumSnapDistanceM": 75,
+    "ambiguousSnapToleranceM": 5,
+    "maximumRouteMeters": 80000,
+    "routeTimeToleranceRatio": 1.5,
+    "cacheEntries": 256
+  },
+  "aggregate": {
+    "groupCount": 0,
+    "suppressedGroupCount": 1006,
+    "minimumDistinctContributors": 5,
+    "routedRoadPassages": 1006,
+    "passedMinimumGroupRoadPassages": 0,
+    "suppressedRoadPassages": 1006
+  },
+  "batchMilliseconds": 808.3720000000001,
+  "resumeValidation": {
+    "firstBatchRows": 75,
+    "restoredFinalRows": 800,
+    "allStatusesMatchUninterruptedRun": true,
+    "privateRouteJournalBytesEqual": true,
+    "method": "bounded batch then explicit --resume; same input/network/options fingerprint"
+  },
+  "timingScope": "JSONL parsing, routing and private output; excludes bundling and road/graph loading",
+  "publicationStatus": "blocked_pending_source_authorization_and_disclosure_review",
+  "actualGpsPathVerified": false,
+  "policyRouteStatus": "blocked_unknown_attributes_and_unverified_historical_policy",
+  "privacy": "Only aggregate counts in this report. All candidates, route chains and contributor HMACs remain private. HMAC is not anonymity.",
+  "limitations": [
+    "Only current loaded road graph checked, not reconstructed 2025 traffic",
+    "Ground-level node access <=75 m; parking exit, water barrier and physical accessibility remain unverified",
+    "Turn restrictions only as present in source; no verified HGV dimensions or historical green-zone rules",
+    "All k=5 road/time groups suppressed; zero true-source data published"
+  ]
+}

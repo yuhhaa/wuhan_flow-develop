@@ -1,0 +1,213 @@
+{
+  "rule": "wuhan-planner-carbon-audit-v1",
+  "source": "自定义合成运输实验",
+  "experiment": "8cf9f83912431ff5c591c151833b7867615d40395c07c3db0ccf07599377fd3e",
+  "variant": "参考参数",
+  "model": "competition-finite-plans-v2-event-label-v3",
+  "network": "osm-acquired-city-network-20261019-v1",
+  "provenance": {
+    "spec": {
+      "policy": {
+        "schema": "wuhan-hypothesis-v1",
+        "rules": [
+          {
+            "id": "R1",
+            "enabled": true,
+            "scope": "region",
+            "target": "LT-01",
+            "direction": "both",
+            "from": "2026-10-18",
+            "to": "2026-10-18",
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              0
+            ],
+            "start": 420,
+            "end": 1140,
+            "classes": [
+              "light",
+              "medium",
+              "heavy"
+            ],
+            "energies": [
+              "fuel"
+            ],
+            "access": "occupancy"
+          }
+        ]
+      },
+      "pairs": [
+        0,
+        3
+      ],
+      "classes": [
+        "medium"
+      ],
+      "times": [
+        67500,
+        69000
+      ],
+      "base": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all",
+        "searchVersion": "event-label-v3"
+      }
+    },
+    "policyVersion": "854ebdd99dda540cf727e5c758e42b93a3052bd4fb94d2717af708e80b074a19",
+    "networkSource": "cb6958318bcc3ce17334f0ff8dee9cf4bbbdd1c7cb9ffcc3d81a3f5b4c8739a8",
+    "regionSource": "9d9ec88bf654cb33c776113e88b89d0ea8d300bc74d1e3f26327b7ccb251a7b4"
+  },
+  "classFilter": "unknown",
+  "sourceTasks": 4,
+  "units": {
+    "kg": "kg CO₂",
+    "km": "km",
+    "driveS": "s",
+    "waitS": "s",
+    "fuelL": "L",
+    "electricKwh": "kWh"
+  },
+  "directions": {
+    "reduction": "基准排放减方案排放；正值减少",
+    "activity": "方案减基准",
+    "coverage": "可核算任务 / 筛选后的全部需求",
+    "pairRate": "减少量 / 同批双侧可核算任务基准合计"
+  },
+  "requests": [],
+  "scenarios": [
+    {
+      "scenario": "S0",
+      "demand": 0,
+      "completed": 0,
+      "accounted": 0,
+      "completionRate": null,
+      "coverage": null,
+      "coverageOfCompleted": null,
+      "km": null,
+      "driveS": null,
+      "waitS": null,
+      "fuelL": null,
+      "electricKwh": null,
+      "kg": null
+    },
+    {
+      "scenario": "S1",
+      "demand": 0,
+      "completed": 0,
+      "accounted": 0,
+      "completionRate": null,
+      "coverage": null,
+      "coverageOfCompleted": null,
+      "km": null,
+      "driveS": null,
+      "waitS": null,
+      "fuelL": null,
+      "electricKwh": null,
+      "kg": null
+    },
+    {
+      "scenario": "S2",
+      "demand": 0,
+      "completed": 0,
+      "accounted": 0,
+      "completionRate": null,
+      "coverage": null,
+      "coverageOfCompleted": null,
+      "km": null,
+      "driveS": null,
+      "waitS": null,
+      "fuelL": null,
+      "electricKwh": null,
+      "kg": null
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": "S1−S0",
+      "baseline": "S0",
+      "candidate": "S1",
+      "demand": 0,
+      "common": 0,
+      "accounted": 0,
+      "coverage": null,
+      "coverageOfCommon": null,
+      "baselineKg": null,
+      "candidateKg": null,
+      "reductionKg": null,
+      "reductionRate": null,
+      "rateReason": "无双侧可核算任务",
+      "kmChange": null,
+      "driveChangeS": null,
+      "waitChangeS": null,
+      "distanceKg": null,
+      "speedMixKg": null,
+      "waitKg": null,
+      "attributed": 0
+    },
+    {
+      "pair": "S2−S1",
+      "baseline": "S1",
+      "candidate": "S2",
+      "demand": 0,
+      "common": 0,
+      "accounted": 0,
+      "coverage": null,
+      "coverageOfCommon": null,
+      "baselineKg": null,
+      "candidateKg": null,
+      "reductionKg": null,
+      "reductionRate": null,
+      "rateReason": "无双侧可核算任务",
+      "kmChange": null,
+      "driveChangeS": null,
+      "waitChangeS": null,
+      "distanceKg": null,
+      "speedMixKg": null,
+      "waitKg": null,
+      "attributed": 0
+    },
+    {
+      "pair": "S2−S0",
+      "baseline": "S0",
+      "candidate": "S2",
+      "demand": 0,
+      "common": 0,
+      "accounted": 0,
+      "coverage": null,
+      "coverageOfCommon": null,
+      "baselineKg": null,
+      "candidateKg": null,
+      "reductionKg": null,
+      "reductionRate": null,
+      "rateReason": "无双侧可核算任务",
+      "kmChange": null,
+      "driveChangeS": null,
+      "waitChangeS": null,
+      "distanceKg": null,
+      "speedMixKg": null,
+      "waitKg": null,
+      "attributed": 0
+    }
+  ],
+  "ledger": []
+}

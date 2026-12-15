@@ -1,0 +1,15 @@
+{
+  "verified": {
+    "phase2-2-routing-quality": 1596,
+    "phase2-1-routing-simulation": 1007,
+    "phase2-3/road-network-v2": 40,
+    "phase2-3/od-comparison": 6269,
+    "phase2-4": 2223
+  },
+  "sha256": {
+    "old": "b7016aefc22a3bd950df9d8810a41e1f8c9c977df975e0b013eb69c2fee14d42",
+    "new": "c27585a9dcaa72b08792a92c1a16d54e970dd3b4c454e441361b6cafe53bed76",
+    "od": "254e5fbd795d68e599fbe7d34b47c2ebe74e4cdc2fcdda178632f61454f02bc2",
+    "manifest": "9a78f5907ccc2b46d57ce238280d4844c568380acc09ed85413928ee33c45536"
+  }
+}

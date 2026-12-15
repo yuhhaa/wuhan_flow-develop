@@ -1,0 +1,24 @@
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > clips a through crossing; a grade-separated road needs its exact way and direction 8ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > entry before, during and after; occupancy crossing the switch; exempt energy 1ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > opening weekday owns the night after the effective end date; reports only effective overlaps 4ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > same OD detours, waits at depot, misses deadline or travels unrestricted after editing 12ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > matches exhaustive directed paths and respects a forbidden turn, a disconnected crossing and reversed OD 3ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > checks independent half-open expected decisions for both access types 3ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > reproduces a false re-entry for the original geometry branch 0ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > reproduces the 5-minute grid missing a legal one-minute delay 4ms
+ ✓ tests/algorithm-audit.test.ts > integrates the unfinished distance after a speed switch, including midnight 1ms
+ ✓ tests/algorithm-audit.test.ts > validates opening-day ownership against an explicit multi-day calendar 1ms
+ ✓ tests/algorithm-audit.test.ts > exhibits failure of earliest-label dominance under a no-wait closure 0ms
+ ✓ tests/algorithm-audit.test.ts > preserves a raw polygon restriction from its final opening date to the next morning in event-v1 0ms
+ ✓ tests/algorithm-audit.test.ts > separates non-completion, missing factors and genuine zero emissions 0ms
+ ✓ tests/algorithm-audit.test.ts > matches all three scenarios to an independent integral-time state expansion 2ms
+ ✓ tests/algorithm-audit.test.ts > rejects indistinguishable sparse matches, reverse traversal and gaps 1ms
+
+ Test Files  2 passed (2)
+      Tests  15 passed (15)
+   Start at  10:29:34
+   Duration  1.42s (import 49%, transform 39%, worker 8%, tests 4%)
+

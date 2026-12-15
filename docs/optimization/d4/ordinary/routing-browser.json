@@ -1,0 +1,65 @@
+{
+  "browser": "158.0.4370.61",
+  "checks": [
+    {
+      "id": "local",
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "long-cross-district",
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "wrong-direction-neighbours",
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "disconnected",
+      "status": [
+        "unreachable_static",
+        "unreachable_static",
+        "unreachable_static"
+      ]
+    },
+    {
+      "id": "before-start-occupancy",
+      "status": [
+        "feasible",
+        "proved_infeasible",
+        "candidate_exhausted_unproven"
+      ]
+    },
+    {
+      "id": "yangtze-bridge",
+      "status": [
+        "feasible",
+        "feasible",
+        "feasible"
+      ]
+    },
+    {
+      "id": "swap-undo-seconds-add-return",
+      "originalTaskId": "0:pick:osm-28908192:4:438598:pick:osm-28908192:12:307165/heavy/fuel/33797",
+      "expandedTasks": 2
+    },
+    {
+      "id": "free-snap-to-batch",
+      "tasks": 1,
+      "paired": 1,
+      "matchedMetrics": true,
+      "emptySnap": true
+    }
+  ]
+}

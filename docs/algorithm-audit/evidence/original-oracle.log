@@ -1,0 +1,23 @@
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ✓ tests/algorithm-audit.test.ts > audit reference > matches exhaustive directed paths and respects a forbidden turn, a disconnected crossing and reversed OD 3ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > checks independent half-open expected decisions for both access types 2ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > reproduces a false re-entry for the original geometry branch 0ms
+ ✓ tests/algorithm-audit.test.ts > audit reference > reproduces the 5-minute grid missing a legal one-minute delay 2ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > clips a through crossing; a grade-separated road needs its exact way and direction 5ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > entry before, during and after; occupancy crossing the switch; exempt energy 1ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > opening weekday owns the night after the effective end date; reports only effective overlaps 1ms
+ ✓ tests/custom-policy.test.ts > user hypotheses on directed edges > same OD detours, waits at depot, misses deadline or travels unrestricted after editing 14ms
+ ✓ tests/competition-planner.test.ts > P0 directed graph and independent validation > manual graph has distance 7; algorithms agree; isolated reverse has no route 2ms
+ ✓ tests/competition-planner.test.ts > P0 directed graph and independent validation > A* and Dijkstra match on actual graph for distance and time 478ms
+ ✓ tests/competition-planner.test.ts > P1 entry time and admission > daytime requires a real legal detour for the fixed synthetic OD 438ms
+ ✓ tests/competition-planner.test.ts > P1 entry time and admission > vehicle and missing information, deadline and cross-midnight 36ms
+ ✓ tests/competition-planner.test.ts > 面内终点按到达时刻准入，允许在区外场站延迟发车 1674ms
+ ✓ tests/competition-planner.test.ts > P2 dispatch and estimates > computes feasible options on the same demand, checks factors and stores reproducible evidence 1069ms
+
+ Test Files  3 passed (3)
+      Tests  14 passed (14)
+   Start at  13:22:48
+   Duration  5.62s (tests 61%, import 28%, transform 9%, worker 2%)
+

@@ -1,0 +1,13 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+
+ Test Files  32 passed (32)
+      Tests  180 passed (180)
+   Start at  18:41:23
+   Duration  9.99s (tests 71%, import 18%, transform 11%)
+

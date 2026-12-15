@@ -1,0 +1,2388 @@
+{
+  "run": 1,
+  "version": "158.0.4370.33",
+  "started": "2026-11-23T02:47:09.014Z",
+  "samples": [
+    {
+      "at": 1795402065781,
+      "heap": {
+        "usedSize": 541634348,
+        "totalSize": 706306048,
+        "embedderHeapUsedSize": 4534272,
+        "backingStorageSize": 11049085
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4193,
+        "jsEventListeners": 362
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 101,
+      "pending": 1,
+      "canvases": 2,
+      "clock": "09:00:02",
+      "playing": true,
+      "elapsedMs": 141.14449999999488
+    },
+    {
+      "at": 1795402075735,
+      "heap": {
+        "usedSize": 805076416,
+        "totalSize": 997699584,
+        "embedderHeapUsedSize": 3728576,
+        "backingStorageSize": 73293765
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 412
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:01:41",
+      "playing": true,
+      "elapsedMs": 10073.044699999999
+    },
+    {
+      "at": 1795402085730,
+      "heap": {
+        "usedSize": 872639812,
+        "totalSize": 1023127552,
+        "embedderHeapUsedSize": 5719056,
+        "backingStorageSize": 73300459
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1438
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:03:20",
+      "playing": true,
+      "elapsedMs": 20070.1527
+    },
+    {
+      "at": 1795402095757,
+      "heap": {
+        "usedSize": 925832548,
+        "totalSize": 1052749824,
+        "embedderHeapUsedSize": 7718520,
+        "backingStorageSize": 73305072
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2443
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:05:01",
+      "playing": true,
+      "elapsedMs": 30097.7955
+    },
+    {
+      "at": 1795402105727,
+      "heap": {
+        "usedSize": 960053488,
+        "totalSize": 1086828544,
+        "embedderHeapUsedSize": 9687160,
+        "backingStorageSize": 73305471
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3366
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:06:41",
+      "playing": true,
+      "elapsedMs": 40069.9346
+    },
+    {
+      "at": 1795402115720,
+      "heap": {
+        "usedSize": 1008906864,
+        "totalSize": 1122742272,
+        "embedderHeapUsedSize": 11631400,
+        "backingStorageSize": 73309006
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 4341
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:08:21",
+      "playing": true,
+      "elapsedMs": 50058.59619999999
+    },
+    {
+      "at": 1795402125742,
+      "heap": {
+        "usedSize": 1078805796,
+        "totalSize": 1161801728,
+        "embedderHeapUsedSize": 13643648,
+        "backingStorageSize": 73316640
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 5374
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:10:01",
+      "playing": true,
+      "elapsedMs": 60079.267799999994
+    },
+    {
+      "at": 1795402135736,
+      "heap": {
+        "usedSize": 1136439132,
+        "totalSize": 1216851968,
+        "embedderHeapUsedSize": 15874072,
+        "backingStorageSize": 73320224
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 6412
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:11:41",
+      "playing": true,
+      "elapsedMs": 70078.58840000001
+    },
+    {
+      "at": 1795402145737,
+      "heap": {
+        "usedSize": 1170042140,
+        "totalSize": 1271115776,
+        "embedderHeapUsedSize": 17844720,
+        "backingStorageSize": 73318543
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 7420
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:13:20",
+      "playing": true,
+      "elapsedMs": 80073.5299
+    },
+    {
+      "at": 1795402155729,
+      "heap": {
+        "usedSize": 1221929352,
+        "totalSize": 1324068864,
+        "embedderHeapUsedSize": 19708184,
+        "backingStorageSize": 73321800
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 8412
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:15:00",
+      "playing": true,
+      "elapsedMs": 90071.6374
+    },
+    {
+      "at": 1795402165738,
+      "heap": {
+        "usedSize": 1300729620,
+        "totalSize": 1375449088,
+        "embedderHeapUsedSize": 21820800,
+        "backingStorageSize": 73331467
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 9399
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:16:41",
+      "playing": true,
+      "elapsedMs": 100079.94149999999
+    },
+    {
+      "at": 1795402175739,
+      "heap": {
+        "usedSize": 723573384,
+        "totalSize": 1075425280,
+        "embedderHeapUsedSize": 4134776,
+        "backingStorageSize": 11101276
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 325
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:18:21",
+      "playing": true,
+      "elapsedMs": 110083.7292
+    },
+    {
+      "at": 1795402185730,
+      "heap": {
+        "usedSize": 742112236,
+        "totalSize": 970305536,
+        "embedderHeapUsedSize": 4359800,
+        "backingStorageSize": 11097651
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 590
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:20:00",
+      "playing": true,
+      "elapsedMs": 120070.35879999999
+    },
+    {
+      "at": 1795402195733,
+      "heap": {
+        "usedSize": 811428172,
+        "totalSize": 988655616,
+        "embedderHeapUsedSize": 6258912,
+        "backingStorageSize": 11104130
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1645
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:21:41",
+      "playing": true,
+      "elapsedMs": 130074.4827
+    },
+    {
+      "at": 1795402205734,
+      "heap": {
+        "usedSize": 861228940,
+        "totalSize": 1023258624,
+        "embedderHeapUsedSize": 8274768,
+        "backingStorageSize": 11105648
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2704
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:23:21",
+      "playing": true,
+      "elapsedMs": 140072.66379999998
+    },
+    {
+      "at": 1795402215721,
+      "heap": {
+        "usedSize": 755917588,
+        "totalSize": 998879232,
+        "embedderHeapUsedSize": 4747040,
+        "backingStorageSize": 11101030
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 796
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:25:01",
+      "playing": true,
+      "elapsedMs": 150054.3251
+    },
+    {
+      "at": 1795402225731,
+      "heap": {
+        "usedSize": 822295864,
+        "totalSize": 998879232,
+        "embedderHeapUsedSize": 6651672,
+        "backingStorageSize": 11105471
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1883
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:26:40",
+      "playing": true,
+      "elapsedMs": 160065.5034
+    },
+    {
+      "at": 1795402235763,
+      "heap": {
+        "usedSize": 865265400,
+        "totalSize": 1032171520,
+        "embedderHeapUsedSize": 8865144,
+        "backingStorageSize": 11105929
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2931
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:28:21",
+      "playing": true,
+      "elapsedMs": 170095.1364
+    },
+    {
+      "at": 1795402245755,
+      "heap": {
+        "usedSize": 794808924,
+        "totalSize": 1009364992,
+        "embedderHeapUsedSize": 5503104,
+        "backingStorageSize": 11106477
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1245
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:30:01",
+      "playing": true,
+      "elapsedMs": 180101.4348
+    },
+    {
+      "at": 1795402255744,
+      "heap": {
+        "usedSize": 850446268,
+        "totalSize": 1009364992,
+        "embedderHeapUsedSize": 7447512,
+        "backingStorageSize": 11110650
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2236
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:31:41",
+      "playing": true,
+      "elapsedMs": 190086.47929999998
+    },
+    {
+      "at": 1795402265726,
+      "heap": {
+        "usedSize": 754131028,
+        "totalSize": 1015656448,
+        "embedderHeapUsedSize": 4400144,
+        "backingStorageSize": 11101032
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 576
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:33:20",
+      "playing": true,
+      "elapsedMs": 200061.10379999998
+    },
+    {
+      "at": 1795402275742,
+      "heap": {
+        "usedSize": 816497832,
+        "totalSize": 1015656448,
+        "embedderHeapUsedSize": 6285080,
+        "backingStorageSize": 11105650
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1638
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:35:01",
+      "playing": true,
+      "elapsedMs": 210084.99279999998
+    },
+    {
+      "at": 1795402285738,
+      "heap": {
+        "usedSize": 871081624,
+        "totalSize": 1017753600,
+        "embedderHeapUsedSize": 8496752,
+        "backingStorageSize": 11108182
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2714
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:36:41",
+      "playing": true,
+      "elapsedMs": 220079.1605
+    },
+    {
+      "at": 1795402295731,
+      "heap": {
+        "usedSize": 917838952,
+        "totalSize": 1051570176,
+        "embedderHeapUsedSize": 10330088,
+        "backingStorageSize": 11109600
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3765
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:38:21",
+      "playing": true,
+      "elapsedMs": 230071.848
+    },
+    {
+      "at": 1795402305718,
+      "heap": {
+        "usedSize": 760137364,
+        "totalSize": 1035055104,
+        "embedderHeapUsedSize": 4741336,
+        "backingStorageSize": 11101789
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 785
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:40:00",
+      "playing": true,
+      "elapsedMs": 240052.4805
+    },
+    {
+      "at": 1795402315739,
+      "heap": {
+        "usedSize": 804586912,
+        "totalSize": 1035055104,
+        "embedderHeapUsedSize": 6699168,
+        "backingStorageSize": 11103184
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1801
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:41:41",
+      "playing": true,
+      "elapsedMs": 250074.6887
+    },
+    {
+      "at": 1795402325720,
+      "heap": {
+        "usedSize": 734264848,
+        "totalSize": 1030074368,
+        "embedderHeapUsedSize": 4086624,
+        "backingStorageSize": 11098232
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 375
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:43:21",
+      "playing": true,
+      "elapsedMs": 260056.2978
+    },
+    {
+      "at": 1795402335740,
+      "heap": {
+        "usedSize": 807486656,
+        "totalSize": 1030074368,
+        "embedderHeapUsedSize": 5881976,
+        "backingStorageSize": 11105251
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1448
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:45:01",
+      "playing": true,
+      "elapsedMs": 270086.1816
+    },
+    {
+      "at": 1795402345727,
+      "heap": {
+        "usedSize": 860212816,
+        "totalSize": 1030074368,
+        "embedderHeapUsedSize": 7958136,
+        "backingStorageSize": 11107232
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2503
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:46:41",
+      "playing": true,
+      "elapsedMs": 280067.5346
+    },
+    {
+      "at": 1795402355734,
+      "heap": {
+        "usedSize": 908204072,
+        "totalSize": 1047375872,
+        "embedderHeapUsedSize": 9989472,
+        "backingStorageSize": 11108687
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3564
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:48:21",
+      "playing": true,
+      "elapsedMs": 290070.59249999997
+    },
+    {
+      "at": 1795402365870,
+      "heap": {
+        "usedSize": 718441036,
+        "totalSize": 1051570176,
+        "embedderHeapUsedSize": 4104632,
+        "backingStorageSize": 11096887
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3230
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:50:02",
+      "playing": true,
+      "elapsedMs": 300209.9689
+    },
+    {
+      "at": 1795402375723,
+      "heap": {
+        "usedSize": 776887920,
+        "totalSize": 1051570176,
+        "embedderHeapUsedSize": 5663344,
+        "backingStorageSize": 11100510
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1331
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:51:41",
+      "playing": true,
+      "elapsedMs": 310063.1771
+    },
+    {
+      "at": 1795402385729,
+      "heap": {
+        "usedSize": 855164440,
+        "totalSize": 1051570176,
+        "embedderHeapUsedSize": 7601488,
+        "backingStorageSize": 11109173
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2370
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:53:21",
+      "playing": true,
+      "elapsedMs": 320082.3293
+    },
+    {
+      "at": 1795402395742,
+      "heap": {
+        "usedSize": 766381668,
+        "totalSize": 1025617920,
+        "embedderHeapUsedSize": 4881432,
+        "backingStorageSize": 11101251
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 909
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:55:01",
+      "playing": true,
+      "elapsedMs": 330080.28239999997
+    },
+    {
+      "at": 1795402405730,
+      "heap": {
+        "usedSize": 830021268,
+        "totalSize": 1025617920,
+        "embedderHeapUsedSize": 6845696,
+        "backingStorageSize": 11105762
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1987
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:56:41",
+      "playing": true,
+      "elapsedMs": 340069.78849999997
+    },
+    {
+      "at": 1795402415735,
+      "heap": {
+        "usedSize": 760568268,
+        "totalSize": 1023782912,
+        "embedderHeapUsedSize": 4137104,
+        "backingStorageSize": 11103812
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 510
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 103,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "09:58:21",
+      "playing": true,
+      "elapsedMs": 350075.3195
+    },
+    {
+      "at": 1795402426078,
+      "heap": {
+        "usedSize": 886264172,
+        "totalSize": 1050255360,
+        "embedderHeapUsedSize": 6245728,
+        "backingStorageSize": 11100316
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4191,
+        "jsEventListeners": 1594
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 1,
+      "canvases": 2,
+      "clock": "10:00:05",
+      "playing": true,
+      "elapsedMs": 360424.8059
+    },
+    {
+      "at": 1795402435740,
+      "heap": {
+        "usedSize": 853951112,
+        "totalSize": 1046487040,
+        "embedderHeapUsedSize": 5153160,
+        "backingStorageSize": 106222576
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1149
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:01:42",
+      "playing": true,
+      "elapsedMs": 370084.3549
+    },
+    {
+      "at": 1795402445729,
+      "heap": {
+        "usedSize": 919297664,
+        "totalSize": 1056186368,
+        "embedderHeapUsedSize": 7335592,
+        "backingStorageSize": 106227118
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2247
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:03:21",
+      "playing": true,
+      "elapsedMs": 380067.0146
+    },
+    {
+      "at": 1795402455731,
+      "heap": {
+        "usedSize": 981116352,
+        "totalSize": 1091051520,
+        "embedderHeapUsedSize": 9462176,
+        "backingStorageSize": 106230620
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3370
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:05:01",
+      "playing": true,
+      "elapsedMs": 390068.77989999996
+    },
+    {
+      "at": 1795402465723,
+      "heap": {
+        "usedSize": 1055879752,
+        "totalSize": 1137451008,
+        "embedderHeapUsedSize": 11653688,
+        "backingStorageSize": 106236200
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 4544
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:06:40",
+      "playing": true,
+      "elapsedMs": 400060.3408
+    },
+    {
+      "at": 1795402475736,
+      "heap": {
+        "usedSize": 1103233804,
+        "totalSize": 1197744128,
+        "embedderHeapUsedSize": 13684408,
+        "backingStorageSize": 106236646
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 5629
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:08:21",
+      "playing": true,
+      "elapsedMs": 410067.9835
+    },
+    {
+      "at": 1795402485737,
+      "heap": {
+        "usedSize": 1169904952,
+        "totalSize": 1256726528,
+        "embedderHeapUsedSize": 15756640,
+        "backingStorageSize": 106241654
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 6702
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:10:01",
+      "playing": true,
+      "elapsedMs": 420074.53839999996
+    },
+    {
+      "at": 1795402495738,
+      "heap": {
+        "usedSize": 1216333204,
+        "totalSize": 1312301056,
+        "embedderHeapUsedSize": 17963008,
+        "backingStorageSize": 106242593
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 7719
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:11:41",
+      "playing": true,
+      "elapsedMs": 430075.4339
+    },
+    {
+      "at": 1795402505734,
+      "heap": {
+        "usedSize": 1270407264,
+        "totalSize": 1371807744,
+        "embedderHeapUsedSize": 20005744,
+        "backingStorageSize": 106244996
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 8798
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:13:21",
+      "playing": true,
+      "elapsedMs": 440067.3526
+    },
+    {
+      "at": 1795402515733,
+      "heap": {
+        "usedSize": 1337400432,
+        "totalSize": 1432625152,
+        "embedderHeapUsedSize": 22256216,
+        "backingStorageSize": 106249501
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 9889
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:15:00",
+      "playing": true,
+      "elapsedMs": 450065.674
+    },
+    {
+      "at": 1795402525724,
+      "heap": {
+        "usedSize": 1414099828,
+        "totalSize": 1492656128,
+        "embedderHeapUsedSize": 24181992,
+        "backingStorageSize": 106257026
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 10974
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:16:41",
+      "playing": true,
+      "elapsedMs": 460077.8274
+    },
+    {
+      "at": 1795402535732,
+      "heap": {
+        "usedSize": 716075488,
+        "totalSize": 1170735104,
+        "embedderHeapUsedSize": 4299392,
+        "backingStorageSize": 11101437
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 475
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:18:21",
+      "playing": true,
+      "elapsedMs": 470064.0242
+    },
+    {
+      "at": 1795402545737,
+      "heap": {
+        "usedSize": 751222776,
+        "totalSize": 947912704,
+        "embedderHeapUsedSize": 4757440,
+        "backingStorageSize": 11101392
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 830
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:20:01",
+      "playing": true,
+      "elapsedMs": 480070.4639
+    },
+    {
+      "at": 1795402555729,
+      "heap": {
+        "usedSize": 805341200,
+        "totalSize": 973340672,
+        "embedderHeapUsedSize": 6721904,
+        "backingStorageSize": 11102370
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1965
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:21:41",
+      "playing": true,
+      "elapsedMs": 490062.17220000003
+    },
+    {
+      "at": 1795402565724,
+      "heap": {
+        "usedSize": 872161432,
+        "totalSize": 1006895104,
+        "embedderHeapUsedSize": 9037240,
+        "backingStorageSize": 11106859
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3072
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:23:21",
+      "playing": true,
+      "elapsedMs": 500059.32369999995
+    },
+    {
+      "at": 1795402575725,
+      "heap": {
+        "usedSize": 775276460,
+        "totalSize": 975175680,
+        "embedderHeapUsedSize": 5626248,
+        "backingStorageSize": 11103528
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1309
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:25:01",
+      "playing": true,
+      "elapsedMs": 510057.6326
+    },
+    {
+      "at": 1795402585734,
+      "heap": {
+        "usedSize": 823023220,
+        "totalSize": 991690752,
+        "embedderHeapUsedSize": 7856872,
+        "backingStorageSize": 11102492
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2469
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:26:41",
+      "playing": true,
+      "elapsedMs": 520067.5817
+    },
+    {
+      "at": 1795402595735,
+      "heap": {
+        "usedSize": 728497048,
+        "totalSize": 990117888,
+        "embedderHeapUsedSize": 4786800,
+        "backingStorageSize": 11097053
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 803
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:28:21",
+      "playing": true,
+      "elapsedMs": 530068.1627999999
+    },
+    {
+      "at": 1795402605736,
+      "heap": {
+        "usedSize": 801249272,
+        "totalSize": 990117888,
+        "embedderHeapUsedSize": 6824176,
+        "backingStorageSize": 11102224
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1961
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:30:01",
+      "playing": true,
+      "elapsedMs": 540069.7635
+    },
+    {
+      "at": 1795402615724,
+      "heap": {
+        "usedSize": 874735340,
+        "totalSize": 1015283712,
+        "embedderHeapUsedSize": 9215800,
+        "backingStorageSize": 11106886
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3151
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:31:41",
+      "playing": true,
+      "elapsedMs": 550054.2777
+    },
+    {
+      "at": 1795402625730,
+      "heap": {
+        "usedSize": 781238224,
+        "totalSize": 999292928,
+        "embedderHeapUsedSize": 5622976,
+        "backingStorageSize": 11105185
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1314
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:33:21",
+      "playing": true,
+      "elapsedMs": 560071.6855
+    },
+    {
+      "at": 1795402635742,
+      "heap": {
+        "usedSize": 856721512,
+        "totalSize": 999292928,
+        "embedderHeapUsedSize": 8055792,
+        "backingStorageSize": 11109893
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2521
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:35:01",
+      "playing": true,
+      "elapsedMs": 570071.6851
+    },
+    {
+      "at": 1795402645744,
+      "heap": {
+        "usedSize": 765098124,
+        "totalSize": 1006632960,
+        "embedderHeapUsedSize": 4884632,
+        "backingStorageSize": 11105084
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 892
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:36:41",
+      "playing": true,
+      "elapsedMs": 580078.1011
+    },
+    {
+      "at": 1795402655715,
+      "heap": {
+        "usedSize": 807587024,
+        "totalSize": 1006632960,
+        "embedderHeapUsedSize": 6999240,
+        "backingStorageSize": 11101472
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2094
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:38:21",
+      "playing": true,
+      "elapsedMs": 590049.3515999999
+    },
+    {
+      "at": 1795402666337,
+      "heap": {
+        "usedSize": 878680588,
+        "totalSize": 1028653056,
+        "embedderHeapUsedSize": 9472464,
+        "backingStorageSize": 11106124
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2160
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:40:05",
+      "playing": true,
+      "elapsedMs": 600701.8134
+    },
+    {
+      "at": 1795402675726,
+      "heap": {
+        "usedSize": 766814696,
+        "totalSize": 1015808000,
+        "embedderHeapUsedSize": 5885088,
+        "backingStorageSize": 11099642
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1436
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:41:41",
+      "playing": true,
+      "elapsedMs": 610060.0975
+    },
+    {
+      "at": 1795402685725,
+      "heap": {
+        "usedSize": 857588640,
+        "totalSize": 1015808000,
+        "embedderHeapUsedSize": 8033072,
+        "backingStorageSize": 11108365
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2650
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:43:21",
+      "playing": true,
+      "elapsedMs": 620062.5196
+    },
+    {
+      "at": 1795402695725,
+      "heap": {
+        "usedSize": 757601348,
+        "totalSize": 1020264448,
+        "embedderHeapUsedSize": 4899872,
+        "backingStorageSize": 11103008
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 873
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:45:01",
+      "playing": true,
+      "elapsedMs": 630067.54
+    },
+    {
+      "at": 1795402705732,
+      "heap": {
+        "usedSize": 806816116,
+        "totalSize": 1020264448,
+        "embedderHeapUsedSize": 6951736,
+        "backingStorageSize": 11101521
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2075
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:46:41",
+      "playing": true,
+      "elapsedMs": 640066.0242
+    },
+    {
+      "at": 1795402715735,
+      "heap": {
+        "usedSize": 894997200,
+        "totalSize": 1031798784,
+        "embedderHeapUsedSize": 9411080,
+        "backingStorageSize": 11110197
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 3267
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:48:21",
+      "playing": true,
+      "elapsedMs": 650433.252
+    },
+    {
+      "at": 1795402725722,
+      "heap": {
+        "usedSize": 765724416,
+        "totalSize": 1024983040,
+        "embedderHeapUsedSize": 5892552,
+        "backingStorageSize": 11098898
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1436
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:50:01",
+      "playing": true,
+      "elapsedMs": 660064.9249
+    },
+    {
+      "at": 1795402735727,
+      "heap": {
+        "usedSize": 837656376,
+        "totalSize": 1024983040,
+        "embedderHeapUsedSize": 8215912,
+        "backingStorageSize": 11103096
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2667
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:51:41",
+      "playing": true,
+      "elapsedMs": 670063.4697
+    },
+    {
+      "at": 1795402745715,
+      "heap": {
+        "usedSize": 712451900,
+        "totalSize": 1032847360,
+        "embedderHeapUsedSize": 4145384,
+        "backingStorageSize": 11096740
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 448
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:53:20",
+      "playing": true,
+      "elapsedMs": 680050.5928
+    },
+    {
+      "at": 1795402755715,
+      "heap": {
+        "usedSize": 804200576,
+        "totalSize": 1032847360,
+        "embedderHeapUsedSize": 6233920,
+        "backingStorageSize": 11105508
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1664
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:55:01",
+      "playing": true,
+      "elapsedMs": 690059.1046
+    },
+    {
+      "at": 1795402765709,
+      "heap": {
+        "usedSize": 861635588,
+        "totalSize": 1032847360,
+        "embedderHeapUsedSize": 8572952,
+        "backingStorageSize": 11106124
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2891
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:56:41",
+      "playing": true,
+      "elapsedMs": 700045.9656
+    },
+    {
+      "at": 1795402775733,
+      "heap": {
+        "usedSize": 739351120,
+        "totalSize": 1034682368,
+        "embedderHeapUsedSize": 4851808,
+        "backingStorageSize": 11098225
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 896
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 104,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "10:58:21",
+      "playing": true,
+      "elapsedMs": 710062.6013
+    },
+    {
+      "at": 1795402786063,
+      "heap": {
+        "usedSize": 898686344,
+        "totalSize": 1057837056,
+        "embedderHeapUsedSize": 7255088,
+        "backingStorageSize": 11101609
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4191,
+        "jsEventListeners": 2127
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 1,
+      "canvases": 2,
+      "clock": "11:00:05",
+      "playing": true,
+      "elapsedMs": 720400.5069
+    },
+    {
+      "at": 1795402795719,
+      "heap": {
+        "usedSize": 831410220,
+        "totalSize": 1057697792,
+        "embedderHeapUsedSize": 5503520,
+        "backingStorageSize": 87642619
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1245
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:01:41",
+      "playing": true,
+      "elapsedMs": 730048.571
+    },
+    {
+      "at": 1795402805724,
+      "heap": {
+        "usedSize": 893205296,
+        "totalSize": 1057959936,
+        "embedderHeapUsedSize": 7539408,
+        "backingStorageSize": 87645155
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2421
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:03:21",
+      "playing": true,
+      "elapsedMs": 740056.7011
+    },
+    {
+      "at": 1795402815721,
+      "heap": {
+        "usedSize": 692809640,
+        "totalSize": 1027993600,
+        "embedderHeapUsedSize": 4168064,
+        "backingStorageSize": 11098743
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 436
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:05:01",
+      "playing": true,
+      "elapsedMs": 750052.6913
+    },
+    {
+      "at": 1795402825727,
+      "heap": {
+        "usedSize": 762214740,
+        "totalSize": 1027993600,
+        "embedderHeapUsedSize": 6249792,
+        "backingStorageSize": 11102809
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1592
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:06:41",
+      "playing": true,
+      "elapsedMs": 760058.5277
+    },
+    {
+      "at": 1795402835723,
+      "heap": {
+        "usedSize": 683833228,
+        "totalSize": 997060608,
+        "embedderHeapUsedSize": 3979240,
+        "backingStorageSize": 11096451
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2461
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:08:21",
+      "playing": true,
+      "elapsedMs": 770056.8399
+    },
+    {
+      "at": 1795402845726,
+      "heap": {
+        "usedSize": 762116524,
+        "totalSize": 997060608,
+        "embedderHeapUsedSize": 5861832,
+        "backingStorageSize": 11102053
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1450
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:10:00",
+      "playing": true,
+      "elapsedMs": 780059.1233
+    },
+    {
+      "at": 1795402855725,
+      "heap": {
+        "usedSize": 813003084,
+        "totalSize": 997060608,
+        "embedderHeapUsedSize": 7920112,
+        "backingStorageSize": 11101454
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2610
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:11:41",
+      "playing": true,
+      "elapsedMs": 790058.6949
+    },
+    {
+      "at": 1795402865725,
+      "heap": {
+        "usedSize": 699234084,
+        "totalSize": 1002827776,
+        "embedderHeapUsedSize": 4573896,
+        "backingStorageSize": 11097430
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 696
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:13:21",
+      "playing": true,
+      "elapsedMs": 800057.5394
+    },
+    {
+      "at": 1795402875731,
+      "heap": {
+        "usedSize": 784573276,
+        "totalSize": 1002827776,
+        "embedderHeapUsedSize": 6600288,
+        "backingStorageSize": 11105585
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1839
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:15:01",
+      "playing": true,
+      "elapsedMs": 810063.6966
+    },
+    {
+      "at": 1795402885751,
+      "heap": {
+        "usedSize": 832942028,
+        "totalSize": 1006497792,
+        "embedderHeapUsedSize": 8842328,
+        "backingStorageSize": 11104455
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2996
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:16:41",
+      "playing": true,
+      "elapsedMs": 820083.6186
+    },
+    {
+      "at": 1795402895728,
+      "heap": {
+        "usedSize": 735978456,
+        "totalSize": 1006497792,
+        "embedderHeapUsedSize": 5492960,
+        "backingStorageSize": 11100995
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1174
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:18:21",
+      "playing": true,
+      "elapsedMs": 830059.2877
+    },
+    {
+      "at": 1795402905735,
+      "heap": {
+        "usedSize": 793677140,
+        "totalSize": 1006497792,
+        "embedderHeapUsedSize": 7571408,
+        "backingStorageSize": 11102522
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2338
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:20:01",
+      "playing": true,
+      "elapsedMs": 840067.8366
+    },
+    {
+      "at": 1795402915732,
+      "heap": {
+        "usedSize": 709720916,
+        "totalSize": 1010692096,
+        "embedderHeapUsedSize": 4196936,
+        "backingStorageSize": 11102035
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 501
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:21:41",
+      "playing": true,
+      "elapsedMs": 850073.3879
+    },
+    {
+      "at": 1795402925720,
+      "heap": {
+        "usedSize": 753905808,
+        "totalSize": 1010692096,
+        "embedderHeapUsedSize": 6271840,
+        "backingStorageSize": 11100409
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1658
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:23:21",
+      "playing": true,
+      "elapsedMs": 860059.2479
+    },
+    {
+      "at": 1795402935724,
+      "heap": {
+        "usedSize": 838501620,
+        "totalSize": 1010692096,
+        "embedderHeapUsedSize": 8547216,
+        "backingStorageSize": 11108092
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 2826
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:25:01",
+      "playing": true,
+      "elapsedMs": 870060.3972
+    },
+    {
+      "at": 1795402945727,
+      "heap": {
+        "usedSize": 735981672,
+        "totalSize": 1014362112,
+        "embedderHeapUsedSize": 4947864,
+        "backingStorageSize": 11104319
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 860
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:26:41",
+      "playing": true,
+      "elapsedMs": 880062.5117
+    },
+    {
+      "at": 1795402955742,
+      "heap": {
+        "usedSize": 776347552,
+        "totalSize": 1014362112,
+        "embedderHeapUsedSize": 6998336,
+        "backingStorageSize": 11101661
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 1998
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:28:21",
+      "playing": true,
+      "elapsedMs": 890078.7249
+    },
+    {
+      "at": 1795402966728,
+      "heap": {
+        "usedSize": 707280320,
+        "totalSize": 1011740672,
+        "embedderHeapUsedSize": 4195968,
+        "backingStorageSize": 11101842
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 4182,
+        "jsEventListeners": 443
+      },
+      "compositorLayers": 4,
+      "workers": 1,
+      "fetched": 105,
+      "pending": 0,
+      "canvases": 2,
+      "clock": "11:30:11",
+      "playing": true,
+      "elapsedMs": 901054.1396
+    }
+  ],
+  "startup": [
+    {
+      "kind": "cold",
+      "shell": 732.4716999999998,
+      "firstWindow": 4425.0571,
+      "stats": 21817.941600000002
+    },
+    {
+      "kind": "warm",
+      "shell": 183.09490000000005,
+      "firstWindow": 1239.0519000000022,
+      "stats": 11633.8237
+    }
+  ],
+  "errors": [],
+  "initialGC": {
+    "at": 1795402064334,
+    "heap": {
+      "usedSize": 540172224,
+      "totalSize": 702898176,
+      "embedderHeapUsedSize": 3503208,
+      "backingStorageSize": 11045990
+    },
+    "dom": {
+      "documents": 2,
+      "nodes": 4179,
+      "jsEventListeners": 282
+    },
+    "compositorLayers": 4,
+    "workers": 1,
+    "fetched": 100,
+    "pending": 0,
+    "canvases": 2,
+    "clock": "00:00:00",
+    "playing": false
+  },
+  "initialOS": {
+    "rssSum": 1645764608,
+    "gpu": 1,
+    "processes": 7
+  },
+  "endOS": {
+    "rssSum": 1861165056,
+    "gpu": 1,
+    "processes": 6
+  },
+  "finalGC": {
+    "at": 1795402968627,
+    "heap": {
+      "usedSize": 670809084,
+      "totalSize": 813035520,
+      "embedderHeapUsedSize": 3721416,
+      "backingStorageSize": 11093073
+    },
+    "dom": {
+      "documents": 2,
+      "nodes": 4182,
+      "jsEventListeners": 290
+    },
+    "compositorLayers": 4,
+    "workers": 1,
+    "fetched": 105,
+    "pending": 0,
+    "canvases": 2,
+    "clock": "11:30:18",
+    "playing": true
+  },
+  "largestSampledSites": [
+    {
+      "function": "verify",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 56175524
+    },
+    {
+      "function": "map",
+      "source": "",
+      "bytes": 19402992
+    },
+    {
+      "function": "",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 15729724
+    },
+    {
+      "function": "",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 13633736
+    },
+    {
+      "function": "ur",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 12064024
+    },
+    {
+      "function": "map",
+      "source": "",
+      "bytes": 7864488
+    },
+    {
+      "function": "map",
+      "source": "",
+      "bytes": 4718680
+    },
+    {
+      "function": "",
+      "source": "Workspace-QnUHXd7P.js",
+      "bytes": 3670340
+    },
+    {
+      "function": "assign",
+      "source": "",
+      "bytes": 1572888
+    },
+    {
+      "function": "",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 1572884
+    },
+    {
+      "function": "",
+      "source": "Workspace-QnUHXd7P.js",
+      "bytes": 1048852
+    },
+    {
+      "function": "filter",
+      "source": "",
+      "bytes": 1048624
+    },
+    {
+      "function": "split",
+      "source": "",
+      "bytes": 1048604
+    },
+    {
+      "function": "map",
+      "source": "",
+      "bytes": 602148
+    },
+    {
+      "function": "get",
+      "source": "Workspace-QnUHXd7P.js",
+      "bytes": 524880
+    },
+    {
+      "function": "",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 524328
+    },
+    {
+      "function": "set",
+      "source": "maplibre-BdLMioSV.js",
+      "bytes": 524304
+    },
+    {
+      "function": "re",
+      "source": "index-Yi1QwHpf.js",
+      "bytes": 524300
+    },
+    {
+      "function": "filter",
+      "source": "",
+      "bytes": 524300
+    }
+  ],
+  "away": {
+    "at": 1795402969772,
+    "heap": {
+      "usedSize": 679112076,
+      "totalSize": 826667008,
+      "embedderHeapUsedSize": 5193448,
+      "backingStorageSize": 11145370
+    },
+    "dom": {
+      "documents": 4,
+      "nodes": 4708,
+      "jsEventListeners": 412
+    },
+    "compositorLayers": 4,
+    "workers": 1,
+    "fetched": 108,
+    "pending": 0,
+    "canvases": 1,
+    "playing": false
+  },
+  "back": {
+    "at": 1795402969962,
+    "heap": {
+      "usedSize": 685594536,
+      "totalSize": 828502016,
+      "embedderHeapUsedSize": 8689744,
+      "backingStorageSize": 11182840
+    },
+    "dom": {
+      "documents": 6,
+      "nodes": 8721,
+      "jsEventListeners": 507
+    },
+    "compositorLayers": 4,
+    "workers": 1,
+    "fetched": 109,
+    "pending": 0,
+    "canvases": 2,
+    "clock": "11:30:41",
+    "playing": false
+  },
+  "routingSnapshot": {
+    "nodes": 1037897,
+    "edges": 3464942,
+    "largest": [
+      [
+        "system / JSArrayBufferData",
+        {
+          "nodes": 285,
+          "selfBytes": 10430240
+        }
+      ],
+      [
+        "object",
+        {
+          "nodes": 359503,
+          "selfBytes": 6987728
+        }
+      ],
+      [
+        "native",
+        {
+          "nodes": 66675,
+          "selfBytes": 6763933
+        }
+      ],
+      [
+        "array",
+        {
+          "nodes": 236277,
+          "selfBytes": 6648468
+        }
+      ],
+      [
+        "string",
+        {
+          "nodes": 249667,
+          "selfBytes": 4380408
+        }
+      ],
+      [
+        "code",
+        {
+          "nodes": 52185,
+          "selfBytes": 3515332
+        }
+      ],
+      [
+        "object shape",
+        {
+          "nodes": 12899,
+          "selfBytes": 727808
+        }
+      ],
+      [
+        "number",
+        {
+          "nodes": 46428,
+          "selfBytes": 334044
+        }
+      ],
+      [
+        "\n        (() => {\n        \n        const module = ",
+        {
+          "nodes": 1,
+          "selfBytes": 321164
+        }
+      ],
+      [
+        "closure",
+        {
+          "nodes": 10985,
+          "selfBytes": 319600
+        }
+      ],
+      [
+        "ArrayBuffer",
+        {
+          "nodes": 614,
+          "selfBytes": 55600
+        }
+      ],
+      [
+        "concatenated string",
+        {
+          "nodes": 1562,
+          "selfBytes": 31240
+        }
+      ],
+      [
+        "\n      (() => {\n        \n        const module = {}",
+        {
+          "nodes": 1,
+          "selfBytes": 11048
+        }
+      ],
+      [
+        "sliced string",
+        {
+          "nodes": 304,
+          "selfBytes": 6080
+        }
+      ],
+      [
+        "Float32Array",
+        {
+          "nodes": 83,
+          "selfBytes": 4836
+        }
+      ],
+      [
+        "TypedArray",
+        {
+          "nodes": 40,
+          "selfBytes": 1104
+        }
+      ],
+      [
+        "Worker",
+        {
+          "nodes": 5,
+          "selfBytes": 948
+        }
+      ],
+      [
+        "symbol",
+        {
+          "nodes": 87,
+          "selfBytes": 528
+        }
+      ],
+      [
+        "blink::DedicatedWorkerMessagingProxy",
+        {
+          "nodes": 2,
+          "selfBytes": 496
+        }
+      ],
+      [
+        "regexp",
+        {
+          "nodes": 14,
+          "selfBytes": 336
+        }
+      ],
+      [
+        "ServiceWorkerContainer",
+        {
+          "nodes": 2,
+          "selfBytes": 220
+        }
+      ],
+      [
+        "<link rel=\"modulepreload\" as=\"script\" crossorigin=",
+        {
+          "nodes": 1,
+          "selfBytes": 216
+        }
+      ],
+      [
+        "SharedArrayBuffer",
+        {
+          "nodes": 7,
+          "selfBytes": 180
+        }
+      ],
+      [
+        "HTMLCanvasElement",
+        {
+          "nodes": 8,
+          "selfBytes": 176
+        }
+      ]
+    ]
+  }
+}

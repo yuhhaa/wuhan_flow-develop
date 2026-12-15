@@ -1,0 +1,13 @@
+{
+  "fleet": 384,
+  "version": "158.0.4370.33",
+  "heap": {
+    "usedSize": 139997436,
+    "totalSize": 178905088,
+    "embedderHeapUsedSize": 3450080,
+    "backingStorageSize": 9682126
+  },
+  "workers": 1,
+  "snapshotBytes": 418478231,
+  "processed": false
+}

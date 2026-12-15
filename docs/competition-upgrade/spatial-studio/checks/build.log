@@ -1,0 +1,38 @@
+
+> wuhan-flow@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.6 building client environment for production...
+transforming...
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 4144 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.48 kB │ gzip:   0.38 kB
+dist/assets/odPreview.worker-DJgxDm9S.js       15.03 kB
+dist/assets/planner.worker-1aFH5Vix.js         26.43 kB
+dist/assets/schedule.worker-BeOXvzlW.js        49.31 kB
+dist/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+dist/assets/index-DjolT_Uh.css                143.56 kB │ gzip:  24.95 kB
+dist/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+dist/assets/index-Bvx1vyD9.js                  16.68 kB │ gzip:   4.96 kB
+dist/assets/index-C6q2Jt9V.js                  18.97 kB │ gzip:   6.63 kB
+dist/assets/PlannerPage-C3tN6KwF.js            21.94 kB │ gzip:   9.00 kB
+dist/assets/index-ZSOfTsQF.js               2,969.54 kB │ gzip: 888.54 kB
+
+(!) Some chunks are larger than 1900 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 21.37s

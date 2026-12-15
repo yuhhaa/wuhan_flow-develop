@@ -1,0 +1,53 @@
+{
+  "frozenFiles": {
+    "docs/competition-upgrade/custom-policy/batch.json": "d1c273e6a4af17555ee1115f951749d4e80f1bb004896f340b8803e9ad925dcd",
+    "docs/competition-upgrade/round2/cohort.json": "0aefae8e9b07e686774556840305633e96daaa6d206627923f94ffe2efb11690",
+    "docs/user-terminology/after/comparison.json": "2a7f0339354b6241ddf84096364c34069505ae37947de585454a23193db13a8a"
+  },
+  "taskHash": "1dd1be859cd07b4dc7428f999567b693fbd1a020fc3a8c1336a9cd25e941603e",
+  "archivedTasksCompared": 192,
+  "eventV1TasksCompared": 192,
+  "s2DeparturesChangedFromGrid": 9,
+  "statuses": {
+    "feasible": 561,
+    "candidate_exhausted_unproven": 15
+  },
+  "syntheticOdAccess": {
+    "outside_network": 42,
+    "ambiguous_access": 5
+  },
+  "oracleComparisons": 288,
+  "oracleFeasible": 188,
+  "maxOracleKgDifference": 5.551115123125783e-17,
+  "startupMilliseconds": {
+    "cold": {
+      "shell": {
+        "p50": 732.4716999999998,
+        "p95": 1131.2398000000003
+      },
+      "firstWindow": {
+        "p50": 4425.0571,
+        "p95": 5344.8662
+      },
+      "stats": {
+        "p50": 21443.1793,
+        "p95": 21817.941600000002
+      }
+    },
+    "warm": {
+      "shell": {
+        "p50": 161.42529999999897,
+        "p95": 183.09490000000005
+      },
+      "firstWindow": {
+        "p50": 1239.0519000000022,
+        "p95": 1684.9054999999971
+      },
+      "stats": {
+        "p50": 11710.099900000001,
+        "p95": 11844.078000000001
+      }
+    }
+  },
+  "minimumMinutes": 15.001210103333333
+}

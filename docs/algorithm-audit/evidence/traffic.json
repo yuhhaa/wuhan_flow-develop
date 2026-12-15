@@ -1,0 +1,568 @@
+{
+  "baseline": {
+    "hours": [
+      {
+        "hour": 0,
+        "departedLegs": 347,
+        "movingSegmentsStarting": 13975,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          13.812383507316918,
+          28.944000000127343,
+          44.928000000077894
+        ]
+      },
+      {
+        "hour": 1,
+        "departedLegs": 399,
+        "movingSegmentsStarting": 18071,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.597960603793828,
+          26.567994508245565,
+          44.064000000023654
+        ]
+      },
+      {
+        "hour": 2,
+        "departedLegs": 418,
+        "movingSegmentsStarting": 18129,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.68570314421912,
+          27.328970493934094,
+          44.92799971278509
+        ]
+      },
+      {
+        "hour": 3,
+        "departedLegs": 428,
+        "movingSegmentsStarting": 18230,
+        "zoneCount": 10,
+        "speedKmhP10P50P90": [
+          12.384000023567232,
+          27.137741385011694,
+          45.35999815121226
+        ]
+      },
+      {
+        "hour": 4,
+        "departedLegs": 365,
+        "movingSegmentsStarting": 16528,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.680436400643078,
+          27.07199990698885,
+          43.92000000036655
+        ]
+      },
+      {
+        "hour": 5,
+        "departedLegs": 758,
+        "movingSegmentsStarting": 31939,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.29281612094806,
+          25.878850409838098,
+          41.606640433361456
+        ]
+      },
+      {
+        "hour": 6,
+        "departedLegs": 824,
+        "movingSegmentsStarting": 34401,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.104953132980937,
+          24.96009368686293,
+          40.608000000016695
+        ]
+      },
+      {
+        "hour": 7,
+        "departedLegs": 1178,
+        "movingSegmentsStarting": 47621,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.15030454537299,
+          20.735998378111766,
+          33.28608853098206
+        ]
+      },
+      {
+        "hour": 8,
+        "departedLegs": 1176,
+        "movingSegmentsStarting": 46081,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          9.792003441916279,
+          19.716836068127527,
+          30.960000000016496
+        ]
+      },
+      {
+        "hour": 9,
+        "departedLegs": 1011,
+        "movingSegmentsStarting": 43524,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.087959203074139,
+          22.951562017691693,
+          38.01600198719938
+        ]
+      },
+      {
+        "hour": 10,
+        "departedLegs": 864,
+        "movingSegmentsStarting": 36770,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.67859735111933,
+          24.1920003116985,
+          39.6000000003946
+        ]
+      },
+      {
+        "hour": 11,
+        "departedLegs": 846,
+        "movingSegmentsStarting": 36534,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.148781656219656,
+          25.200000000002476,
+          39.74400000011885
+        ]
+      },
+      {
+        "hour": 12,
+        "departedLegs": 598,
+        "movingSegmentsStarting": 25603,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.520000168800935,
+          24.192000000002576,
+          38.015999882603516
+        ]
+      },
+      {
+        "hour": 13,
+        "departedLegs": 584,
+        "movingSegmentsStarting": 25068,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.33930001069006,
+          23.616000785753933,
+          38.01600000035451
+        ]
+      },
+      {
+        "hour": 14,
+        "departedLegs": 897,
+        "movingSegmentsStarting": 37911,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.520000008169601,
+          24.192000001754305,
+          38.88000000060413
+        ]
+      },
+      {
+        "hour": 15,
+        "departedLegs": 1082,
+        "movingSegmentsStarting": 46259,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.866764624647976,
+          24.585034220483518,
+          39.599990160919006
+        ]
+      },
+      {
+        "hour": 16,
+        "departedLegs": 1003,
+        "movingSegmentsStarting": 41694,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.705287783193324,
+          23.75999999280026,
+          38.16000500495747
+        ]
+      },
+      {
+        "hour": 17,
+        "departedLegs": 1097,
+        "movingSegmentsStarting": 43828,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.301385853013711,
+          21.27174250803535,
+          33.83957887862493
+        ]
+      },
+      {
+        "hour": 18,
+        "departedLegs": 1060,
+        "movingSegmentsStarting": 42926,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.021395238727294,
+          20.160000077579824,
+          31.680073078515647
+        ]
+      },
+      {
+        "hour": 19,
+        "departedLegs": 912,
+        "movingSegmentsStarting": 38613,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.18727044608834,
+          23.616000000092477,
+          39.862063986056846
+        ]
+      },
+      {
+        "hour": 20,
+        "departedLegs": 766,
+        "movingSegmentsStarting": 32787,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.440655163116181,
+          26.32986286011614,
+          43.20000000004691
+        ]
+      },
+      {
+        "hour": 21,
+        "departedLegs": 829,
+        "movingSegmentsStarting": 35911,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.312000099022931,
+          25.92000000003507,
+          41.67238533690142
+        ]
+      },
+      {
+        "hour": 22,
+        "departedLegs": 513,
+        "movingSegmentsStarting": 23441,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.765153104917987,
+          27.324738914569583,
+          44.58306557660581
+        ]
+      },
+      {
+        "hour": 23,
+        "departedLegs": 490,
+        "movingSegmentsStarting": 16901,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.921555597635397,
+          27.6570497602156,
+          45.36000000023191
+        ]
+      }
+    ],
+    "distinctDirectedRoadLabels": 2898,
+    "movingSegmentRegionHits": {
+      "LS-02": 88616,
+      "SD-02": 62332,
+      "SD-01": 12830,
+      "LT-03": 1244,
+      "LT-02": 29396,
+      "LS-05": 16242,
+      "LS-04": 14030,
+      "LT-01": 25914,
+      "LS-08": 4411,
+      "LS-03": 1400,
+      "LS-07": 1760
+    },
+    "departedLegs": 18445
+  },
+  "policy": {
+    "hours": [
+      {
+        "hour": 0,
+        "departedLegs": 347,
+        "movingSegmentsStarting": 13975,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          13.812383507316918,
+          28.944000000127343,
+          44.928000000077894
+        ]
+      },
+      {
+        "hour": 1,
+        "departedLegs": 399,
+        "movingSegmentsStarting": 18071,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.597960603793828,
+          26.567994508245565,
+          44.064000000023654
+        ]
+      },
+      {
+        "hour": 2,
+        "departedLegs": 418,
+        "movingSegmentsStarting": 18129,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.68570314421912,
+          27.328970493934094,
+          44.92799971278509
+        ]
+      },
+      {
+        "hour": 3,
+        "departedLegs": 428,
+        "movingSegmentsStarting": 18230,
+        "zoneCount": 10,
+        "speedKmhP10P50P90": [
+          12.384000023567232,
+          27.137741385011694,
+          45.35999815121226
+        ]
+      },
+      {
+        "hour": 4,
+        "departedLegs": 365,
+        "movingSegmentsStarting": 16528,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.680436400643078,
+          27.07199990698885,
+          43.92000000036655
+        ]
+      },
+      {
+        "hour": 5,
+        "departedLegs": 758,
+        "movingSegmentsStarting": 31939,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.29281612094806,
+          25.878850409838098,
+          41.606640433361456
+        ]
+      },
+      {
+        "hour": 6,
+        "departedLegs": 815,
+        "movingSegmentsStarting": 33867,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.212822573440764,
+          25.056000000001752,
+          40.608000412390176
+        ]
+      },
+      {
+        "hour": 7,
+        "departedLegs": 1131,
+        "movingSegmentsStarting": 45173,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.283816526061822,
+          20.736000000099803,
+          33.69600000006084
+        ]
+      },
+      {
+        "hour": 8,
+        "departedLegs": 1144,
+        "movingSegmentsStarting": 45329,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          9.825764835086254,
+          19.825829842323174,
+          31.103998992078363
+        ]
+      },
+      {
+        "hour": 9,
+        "departedLegs": 982,
+        "movingSegmentsStarting": 42045,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.230531723516275,
+          23.040000000087154,
+          38.15999985162052
+        ]
+      },
+      {
+        "hour": 10,
+        "departedLegs": 833,
+        "movingSegmentsStarting": 35297,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.836049617742674,
+          24.460256231053883,
+          39.807723241616735
+        ]
+      },
+      {
+        "hour": 11,
+        "departedLegs": 822,
+        "movingSegmentsStarting": 35299,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.319996445849137,
+          25.200000000040895,
+          39.89674347515925
+        ]
+      },
+      {
+        "hour": 12,
+        "departedLegs": 588,
+        "movingSegmentsStarting": 25288,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.577801816916999,
+          24.342719497123497,
+          38.25222614048048
+        ]
+      },
+      {
+        "hour": 13,
+        "departedLegs": 568,
+        "movingSegmentsStarting": 24276,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.348249384693084,
+          23.722172414504335,
+          38.15999995740176
+        ]
+      },
+      {
+        "hour": 14,
+        "departedLegs": 864,
+        "movingSegmentsStarting": 36514,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.66399781478226,
+          24.240345559219627,
+          39.31561180195901
+        ]
+      },
+      {
+        "hour": 15,
+        "departedLegs": 1047,
+        "movingSegmentsStarting": 44664,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.980253764906376,
+          24.76800008094493,
+          39.74397809259938
+        ]
+      },
+      {
+        "hour": 16,
+        "departedLegs": 978,
+        "movingSegmentsStarting": 40742,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.800119883451176,
+          23.895445759077532,
+          38.83294257052644
+        ]
+      },
+      {
+        "hour": 17,
+        "departedLegs": 1072,
+        "movingSegmentsStarting": 42543,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.43600185465317,
+          21.323313028121493,
+          34.316809360723695
+        ]
+      },
+      {
+        "hour": 18,
+        "departedLegs": 1057,
+        "movingSegmentsStarting": 43798,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          10.079999950149952,
+          20.30400166254408,
+          31.96800000000936
+        ]
+      },
+      {
+        "hour": 19,
+        "departedLegs": 944,
+        "movingSegmentsStarting": 39976,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          11.175435532454122,
+          23.616000000021803,
+          39.74399799207825
+        ]
+      },
+      {
+        "hour": 20,
+        "departedLegs": 762,
+        "movingSegmentsStarting": 32578,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.470752081741194,
+          26.35197917451932,
+          43.20000000007006
+        ]
+      },
+      {
+        "hour": 21,
+        "departedLegs": 829,
+        "movingSegmentsStarting": 35911,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.312000099022931,
+          25.92000000003507,
+          41.67238533690142
+        ]
+      },
+      {
+        "hour": 22,
+        "departedLegs": 513,
+        "movingSegmentsStarting": 23441,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.765153104917987,
+          27.324738914569583,
+          44.58306557660581
+        ]
+      },
+      {
+        "hour": 23,
+        "departedLegs": 490,
+        "movingSegmentsStarting": 16901,
+        "zoneCount": 11,
+        "speedKmhP10P50P90": [
+          12.921555597635397,
+          27.6570497602156,
+          45.36000000023191
+        ]
+      }
+    ],
+    "distinctDirectedRoadLabels": 3075,
+    "movingSegmentRegionHits": {
+      "LS-02": 88616,
+      "SD-02": 61928,
+      "SD-01": 11381,
+      "LT-03": 1006,
+      "LT-02": 28727,
+      "LS-05": 16242,
+      "LS-04": 14019,
+      "LT-01": 14569,
+      "LS-08": 4411,
+      "LS-03": 1400,
+      "LS-07": 1760
+    },
+    "departedLegs": 18154
+  }
+}

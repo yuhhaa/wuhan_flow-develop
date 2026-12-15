@@ -1,0 +1,578 @@
+{
+  "mode": "soak",
+  "url": "http://127.0.0.1:5293",
+  "started": "2026-11-22T05:21:13.304Z",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "memoryGiB": 27.809436798095703,
+  "browser": "158.0.4370.33",
+  "rows": [
+    {
+      "width": 1440,
+      "height": 900,
+      "run": 1,
+      "cache": "cold",
+      "shellMs": 1026.9849000000002,
+      "windowMs": 2620.0691,
+      "statsMs": 10816.145199999999,
+      "playingMs": 11048.483199999999,
+      "external": [
+        {
+          "host": "tiles.openfreemap.org",
+          "durationMs": 769.7000000476837
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "samples": [
+    {
+      "elapsedS": 0.000007899999998699058,
+      "workers": 1,
+      "heap": 1762278404,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:00:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 10.0106781,
+      "workers": 1,
+      "heap": 1095129254,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:01:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 20.010747499999997,
+      "workers": 1,
+      "heap": 1194206760,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:03:20",
+      "playing": true
+    },
+    {
+      "elapsedS": 30.0033402,
+      "workers": 1,
+      "heap": 1248480304,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:05:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 40.0019749,
+      "workers": 1,
+      "heap": 1366089690,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:06:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 50.002085199999996,
+      "workers": 1,
+      "heap": 1435123416,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:08:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 60.002634099999995,
+      "workers": 1,
+      "heap": 1525728121,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:10:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 70.0069299,
+      "workers": 1,
+      "heap": 1626755859,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:11:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 80.0094561,
+      "workers": 1,
+      "heap": 1706549351,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:13:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 90.012253,
+      "workers": 1,
+      "heap": 1798875849,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:15:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 100.00750190000001,
+      "workers": 1,
+      "heap": 1893923678,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:16:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 110.0042778,
+      "workers": 1,
+      "heap": 1982997308,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:18:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 120.00220749999998,
+      "workers": 1,
+      "heap": 756967051,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:20:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 130.0079576,
+      "workers": 1,
+      "heap": 858857990,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:21:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 140.0123261,
+      "workers": 1,
+      "heap": 936151994,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:23:20",
+      "playing": true
+    },
+    {
+      "elapsedS": 150.00680400000002,
+      "workers": 1,
+      "heap": 1030929826,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:25:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 160.00170989999998,
+      "workers": 1,
+      "heap": 1118453271,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:26:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 170.0142492,
+      "workers": 1,
+      "heap": 1184867901,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:28:20",
+      "playing": true
+    },
+    {
+      "elapsedS": 180.00299909999998,
+      "workers": 1,
+      "heap": 1273953538,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:30:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 190.0017296,
+      "workers": 1,
+      "heap": 1366526271,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:31:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 200.0103753,
+      "workers": 1,
+      "heap": 793931020,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:33:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 210.00445910000002,
+      "workers": 1,
+      "heap": 887186430,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:35:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 220.0000013,
+      "workers": 1,
+      "heap": 988714583,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:36:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 230.0064369,
+      "workers": 1,
+      "heap": 1064680623,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:38:20",
+      "playing": true
+    },
+    {
+      "elapsedS": 240.0110865,
+      "workers": 1,
+      "heap": 1169829542,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:40:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 250.0089432,
+      "workers": 1,
+      "heap": 1228177459,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:41:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 260.0065548,
+      "workers": 1,
+      "heap": 1328931604,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:43:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 270.0025931,
+      "workers": 1,
+      "heap": 1420720036,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:45:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 280.0053729,
+      "workers": 1,
+      "heap": 795156056,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:46:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 290.0148756,
+      "workers": 1,
+      "heap": 884603430,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:48:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 300.00237599999997,
+      "workers": 1,
+      "heap": 987181032,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:50:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 310.01703369999996,
+      "workers": 1,
+      "heap": 1096940779,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:51:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 320.00291960000004,
+      "workers": 1,
+      "heap": 1185977664,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:53:20",
+      "playing": true
+    },
+    {
+      "elapsedS": 330.01227289999997,
+      "workers": 1,
+      "heap": 1294364201,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:55:00",
+      "playing": true
+    },
+    {
+      "elapsedS": 340.0131632,
+      "workers": 1,
+      "heap": 1373995478,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:56:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 350.0066532,
+      "workers": 1,
+      "heap": 791803685,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:58:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 360.0121616,
+      "workers": 1,
+      "heap": 974114875,
+      "canvases": 2,
+      "maps": 1,
+      "time": "09:59:59",
+      "playing": true
+    },
+    {
+      "elapsedS": 370.0151435,
+      "workers": 1,
+      "heap": 1255261483,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:01:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 380.01210599999996,
+      "workers": 1,
+      "heap": 1354325026,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:03:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 390.0070805,
+      "workers": 1,
+      "heap": 1459400737,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:05:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 400.014731,
+      "workers": 1,
+      "heap": 1553342227,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:06:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 410.006841,
+      "workers": 1,
+      "heap": 785184156,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:08:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 420.010543,
+      "workers": 1,
+      "heap": 877372178,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:10:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 430.01122680000003,
+      "workers": 1,
+      "heap": 967428500,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:11:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 440.0086021,
+      "workers": 1,
+      "heap": 1070645290,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:13:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 450.01389750000004,
+      "workers": 1,
+      "heap": 1177418463,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:15:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 460.0041149,
+      "workers": 1,
+      "heap": 1247670795,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:16:41",
+      "playing": true
+    },
+    {
+      "elapsedS": 470.0024972,
+      "workers": 1,
+      "heap": 1347819316,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:18:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 480.0037079,
+      "workers": 1,
+      "heap": 1431399158,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:20:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 490.0028423,
+      "workers": 1,
+      "heap": 1523524668,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:21:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 500.00643959999996,
+      "workers": 1,
+      "heap": 1618810360,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:23:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 510.0062917,
+      "workers": 1,
+      "heap": 778985649,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:25:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 520.0020894,
+      "workers": 1,
+      "heap": 868884452,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:26:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 530.0013166,
+      "workers": 1,
+      "heap": 958324189,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:28:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 540.014975,
+      "workers": 1,
+      "heap": 1085916975,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:30:01",
+      "playing": true
+    },
+    {
+      "elapsedS": 550.0169113000001,
+      "workers": 1,
+      "heap": 1169345344,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:31:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 560.0049909,
+      "workers": 1,
+      "heap": 1238952845,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:33:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 570.0032560000001,
+      "workers": 1,
+      "heap": 1300894287,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:35:00",
+      "playing": true
+    },
+    {
+      "elapsedS": 580.0110807000001,
+      "workers": 1,
+      "heap": 1378976911,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:36:40",
+      "playing": true
+    },
+    {
+      "elapsedS": 590.0133512,
+      "workers": 1,
+      "heap": 1431781178,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:38:21",
+      "playing": true
+    },
+    {
+      "elapsedS": 600.0034462,
+      "workers": 1,
+      "heap": 1522120040,
+      "canvases": 2,
+      "maps": 1,
+      "time": "10:40:01",
+      "playing": true
+    }
+  ]
+}

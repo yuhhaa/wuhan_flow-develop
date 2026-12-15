@@ -1,0 +1,9 @@
+test_index_contract_and_query (test_gps.InputContract.test_index_contract_and_query) ... ok
+test_mapping_gzip_units_and_speed_mask (test_gps.InputContract.test_mapping_gzip_units_and_speed_mask) ... ok
+test_publish_guard (test_gps.InputContract.test_publish_guard) ... ok
+test_no_pair_across_bad_stop_or_unknown_movement (test_review.ReviewTests.test_no_pair_across_bad_stop_or_unknown_movement) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 14.510s
+
+OK

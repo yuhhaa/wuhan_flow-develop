@@ -1,0 +1,134 @@
+[
+  {
+    "view": "top",
+    "mode": "A",
+    "buildingFragments": 44,
+    "waterGreenFragments": 12,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "top",
+    "mode": "B",
+    "buildingFragments": 44,
+    "waterGreenFragments": 12,
+    "meanChannelDifference": [
+      7.728685950413223,
+      5.756597107438017,
+      3.295938016528926
+    ]
+  },
+  {
+    "view": "top",
+    "mode": "C",
+    "buildingFragments": 44,
+    "waterGreenFragments": 12,
+    "meanChannelDifference": [
+      11.538958677685951,
+      8.740076446280991,
+      5.265413223140496
+    ]
+  },
+  {
+    "view": "top",
+    "mode": "A-return",
+    "buildingFragments": 44,
+    "waterGreenFragments": 12,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "street",
+    "mode": "A",
+    "buildingFragments": 46,
+    "waterGreenFragments": 11,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "street",
+    "mode": "B",
+    "buildingFragments": 46,
+    "waterGreenFragments": 11,
+    "meanChannelDifference": [
+      6.4700185950413225,
+      3.773809917355372,
+      2.643495867768595
+    ]
+  },
+  {
+    "view": "street",
+    "mode": "C",
+    "buildingFragments": 46,
+    "waterGreenFragments": 11,
+    "meanChannelDifference": [
+      9.865814049586778,
+      7.046638429752067,
+      4.682828512396695
+    ]
+  },
+  {
+    "view": "street",
+    "mode": "A-return",
+    "buildingFragments": 46,
+    "waterGreenFragments": 11,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "reverse",
+    "mode": "A",
+    "buildingFragments": 48,
+    "waterGreenFragments": 13,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "view": "reverse",
+    "mode": "B",
+    "buildingFragments": 48,
+    "waterGreenFragments": 13,
+    "meanChannelDifference": [
+      6.821555785123967,
+      4.285237603305785,
+      2.6540413223140495
+    ]
+  },
+  {
+    "view": "reverse",
+    "mode": "C",
+    "buildingFragments": 48,
+    "waterGreenFragments": 13,
+    "meanChannelDifference": [
+      9.6585826446281,
+      6.660047520661157,
+      4.054613636363636
+    ]
+  },
+  {
+    "view": "reverse",
+    "mode": "A-return",
+    "buildingFragments": 48,
+    "waterGreenFragments": 13,
+    "meanChannelDifference": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

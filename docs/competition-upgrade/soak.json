@@ -1,0 +1,94 @@
+{
+  "started": "2026-11-19T10:21:22.778Z",
+  "samples": [
+    {
+      "seconds": 0.006350000000000364,
+      "workers": 1,
+      "maps": 1,
+      "heap": 605378036,
+      "replay": 28860.499,
+      "running": true
+    },
+    {
+      "seconds": 60.01209849999999,
+      "workers": 1,
+      "maps": 1,
+      "heap": 369199951,
+      "replay": 29461.95199999195,
+      "running": true
+    },
+    {
+      "seconds": 120.008216,
+      "workers": 1,
+      "maps": 1,
+      "heap": 417474990,
+      "replay": 30062.07099998442,
+      "running": true
+    },
+    {
+      "seconds": 180.0115338,
+      "workers": 1,
+      "maps": 1,
+      "heap": 857875469,
+      "replay": 30662.107999976182,
+      "running": true
+    },
+    {
+      "seconds": 240.0074679,
+      "workers": 1,
+      "maps": 1,
+      "heap": 705016410,
+      "replay": 31262.060999967758,
+      "running": true
+    },
+    {
+      "seconds": 300.01018960000005,
+      "workers": 1,
+      "maps": 1,
+      "heap": 653303486,
+      "replay": 31862.096999959358,
+      "running": true
+    },
+    {
+      "seconds": 360.0076465,
+      "workers": 1,
+      "maps": 1,
+      "heap": 533847410,
+      "replay": 32462.049999951,
+      "running": true
+    },
+    {
+      "seconds": 420.0088937,
+      "workers": 1,
+      "maps": 1,
+      "heap": 537841026,
+      "replay": 33062.08599994817,
+      "running": true
+    },
+    {
+      "seconds": 480.0075907,
+      "workers": 1,
+      "maps": 1,
+      "heap": 370276079,
+      "replay": 33662.039999949964,
+      "running": true
+    },
+    {
+      "seconds": 540.0103449,
+      "workers": 1,
+      "maps": 1,
+      "heap": 792806971,
+      "replay": 34262.07599995285,
+      "running": true
+    },
+    {
+      "seconds": 600.0037970000001,
+      "workers": 1,
+      "maps": 1,
+      "heap": 613364947,
+      "replay": 34862.02899995551,
+      "running": true
+    }
+  ],
+  "errors": []
+}

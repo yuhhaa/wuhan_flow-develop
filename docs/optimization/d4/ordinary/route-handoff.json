@@ -1,0 +1,16 @@
+{
+  "site": "http://127.0.0.1:5316",
+  "browser": "158.0.4370.61",
+  "vehicles": "1,472",
+  "selectedFuels": [
+    "false",
+    "true",
+    "true"
+  ],
+  "paused": "28800",
+  "restoredScenario": "S2",
+  "presentationAndAttribution": true,
+  "dimensionToggles": 2,
+  "restoredReadingMatches": true,
+  "errors": []
+}

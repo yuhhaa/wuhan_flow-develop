@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "from2D": {
+    "mesh": null,
+    "pitch": 0,
+    "water": true
+  },
+  "from3D": {
+    "mesh": "audit-dem",
+    "pitch": 45,
+    "water": true
+  },
+  "returned": {
+    "mesh": null,
+    "pitch": 0,
+    "water": false
+  },
+  "hiddenOnPlanner": true
+}

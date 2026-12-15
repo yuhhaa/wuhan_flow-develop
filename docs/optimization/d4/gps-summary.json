@@ -1,0 +1,15 @@
+{
+  "browser": "158.0.4370.61",
+  "checks": [
+    "file mapping, validation, preview, activation, observed source, anonymous IDs, no looping",
+    "original observed points and original time/speed table",
+    "play, pause and time slider seek",
+    "local real-data compression summary and honest no-OD conclusion",
+    "refresh requires reimport; no precise observation persistence",
+    "second real vehicle sample: no head inside actual sampling gap; resumes at next observation",
+    "switch back to synthetic replay clears observed layer and panel"
+  ],
+  "errors": 0,
+  "external": 0,
+  "posts": 3
+}

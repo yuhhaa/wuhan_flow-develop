@@ -1,0 +1,834 @@
+{
+  "version": "158.0.4370.61",
+  "shots": [
+    {
+      "mode": "A",
+      "view": "top",
+      "file": "A-top.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 16.67,
+      "pitch": 0,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 44,
+        "hash": "25572f82f15e48eb04cc92a73f17e92b31914ef706e322ff5ae560f4106545a3"
+      },
+      "waterGreen": {
+        "count": 12,
+        "hash": "357f5160ed48e775471a19ecbf14c6d6dc9f78b5f0a8baa6205cc5db9c208ede"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 335,
+        "Texture": 83,
+        "Program": 19
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "B",
+      "view": "top",
+      "file": "B-top.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 16.67,
+      "pitch": 0,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 44,
+        "hash": "25572f82f15e48eb04cc92a73f17e92b31914ef706e322ff5ae560f4106545a3"
+      },
+      "waterGreen": {
+        "count": 12,
+        "hash": "357f5160ed48e775471a19ecbf14c6d6dc9f78b5f0a8baa6205cc5db9c208ede"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 295,
+        "Texture": 71,
+        "Program": 19
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "C",
+      "view": "top",
+      "file": "C-top.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 16.67,
+      "pitch": 0,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 44,
+        "hash": "25572f82f15e48eb04cc92a73f17e92b31914ef706e322ff5ae560f4106545a3"
+      },
+      "waterGreen": {
+        "count": 12,
+        "hash": "357f5160ed48e775471a19ecbf14c6d6dc9f78b5f0a8baa6205cc5db9c208ede"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.45,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.8,
+          [
+            -0.541675220419702,
+            0.6427876096865393,
+            -0.5416752204197017
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 295,
+        "Texture": 71,
+        "Program": 19
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "A-return",
+      "view": "top",
+      "file": "A-return-top.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 16.67,
+      "pitch": 0,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 44,
+        "hash": "25572f82f15e48eb04cc92a73f17e92b31914ef706e322ff5ae560f4106545a3"
+      },
+      "waterGreen": {
+        "count": 12,
+        "hash": "357f5160ed48e775471a19ecbf14c6d6dc9f78b5f0a8baa6205cc5db9c208ede"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 295,
+        "Texture": 71,
+        "Program": 19
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "A",
+      "view": "street",
+      "file": "A-street.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 46,
+        "hash": "04e805d1b541ccfea1a1867768e8f746171160f45f7c3072b92f02773f7bc47c"
+      },
+      "waterGreen": {
+        "count": 11,
+        "hash": "29b4cb6ee5f388d30e04464ceff413c1510fa36e3ce6d3d5b806cc1e66ed16ff"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 470,
+        "Texture": 147,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "B",
+      "view": "street",
+      "file": "B-street.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 46,
+        "hash": "04e805d1b541ccfea1a1867768e8f746171160f45f7c3072b92f02773f7bc47c"
+      },
+      "waterGreen": {
+        "count": 11,
+        "hash": "29b4cb6ee5f388d30e04464ceff413c1510fa36e3ce6d3d5b806cc1e66ed16ff"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 417,
+        "Texture": 135,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "C",
+      "view": "street",
+      "file": "C-street.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 46,
+        "hash": "04e805d1b541ccfea1a1867768e8f746171160f45f7c3072b92f02773f7bc47c"
+      },
+      "waterGreen": {
+        "count": 11,
+        "hash": "29b4cb6ee5f388d30e04464ceff413c1510fa36e3ce6d3d5b806cc1e66ed16ff"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.45,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.8,
+          [
+            -0.541675220419702,
+            0.6427876096865393,
+            -0.5416752204197017
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 417,
+        "Texture": 135,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "A-return",
+      "view": "street",
+      "file": "A-return-street.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": 20,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 46,
+        "hash": "04e805d1b541ccfea1a1867768e8f746171160f45f7c3072b92f02773f7bc47c"
+      },
+      "waterGreen": {
+        "count": 11,
+        "hash": "29b4cb6ee5f388d30e04464ceff413c1510fa36e3ce6d3d5b806cc1e66ed16ff"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 417,
+        "Texture": 135,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "A",
+      "view": "reverse",
+      "file": "A-reverse.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": -160,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 48,
+        "hash": "64ce0fb5659a5cf660f770b5a164e8ef8b21d66dab5fa5edd476b0ef339f7e85"
+      },
+      "waterGreen": {
+        "count": 13,
+        "hash": "2cb6566c1fc40b3a82c9a33141706b3301ad77384e0b22a6274a714ea411abf6"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 517,
+        "Texture": 155,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "B",
+      "view": "reverse",
+      "file": "B-reverse.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": -160,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 48,
+        "hash": "64ce0fb5659a5cf660f770b5a164e8ef8b21d66dab5fa5edd476b0ef339f7e85"
+      },
+      "waterGreen": {
+        "count": 13,
+        "hash": "2cb6566c1fc40b3a82c9a33141706b3301ad77384e0b22a6274a714ea411abf6"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 504,
+        "Texture": 147,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "C",
+      "view": "reverse",
+      "file": "C-reverse.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": -160,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 48,
+        "hash": "64ce0fb5659a5cf660f770b5a164e8ef8b21d66dab5fa5edd476b0ef339f7e85"
+      },
+      "waterGreen": {
+        "count": 13,
+        "hash": "2cb6566c1fc40b3a82c9a33141706b3301ad77384e0b22a6274a714ea411abf6"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.45,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.8,
+          [
+            -0.541675220419702,
+            0.6427876096865393,
+            -0.5416752204197017
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 504,
+        "Texture": 147,
+        "Program": 22
+      },
+      "canvases": 1
+    },
+    {
+      "mode": "A-return",
+      "view": "reverse",
+      "file": "A-return-reverse.png",
+      "center": [
+        114.27754,
+        30.55687
+      ],
+      "zoom": 17.2,
+      "pitch": 45,
+      "bearing": -160,
+      "clock": "28800",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "buildings": {
+        "count": 48,
+        "hash": "64ce0fb5659a5cf660f770b5a164e8ef8b21d66dab5fa5edd476b0ef339f7e85"
+      },
+      "waterGreen": {
+        "count": 13,
+        "hash": "2cb6566c1fc40b3a82c9a33141706b3301ad77384e0b22a6274a714ea411abf6"
+      },
+      "terrain": null,
+      "relief": "nature-relief",
+      "heads": 1,
+      "positions": "6bb52e8634fce41313c4786fad9b20a5d368a798a3b76dbfd875b7a4c0466c03",
+      "route": null,
+      "light": {
+        "anchor": "viewport",
+        "color": "#dae8ff",
+        "intensity": 0.5,
+        "position": [
+          1.5,
+          130,
+          50
+        ]
+      },
+      "lights": [
+        [
+          "AmbientLight",
+          1.9,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          "DirectionalLight",
+          2.4,
+          [
+            -0.7,
+            1,
+            0.45
+          ]
+        ]
+      ],
+      "scene": "75b12fa1-1bb4-4423-b4be-3e4559802514",
+      "resources": {
+        "Buffer": 504,
+        "Texture": 147,
+        "Program": 22
+      },
+      "canvases": 1
+    }
+  ],
+  "errors": []
+}

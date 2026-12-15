@@ -1,0 +1,29 @@
+{
+  "date": "2026-09-22T07:07:16.883Z",
+  "os": "win32 10.0.26200",
+  "cpu": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+  "memoryGiB": 28,
+  "browser": "153.0.4234.48",
+  "renderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "deviceScaleFactor": 1,
+  "checks": [
+    "播放：回放时间与中央地图像素发生变化",
+    "暂停：时间及地图像素冻结",
+    "键盘与拖动事件定位游标",
+    "代表比例变化不改变完整统计",
+    "区域、能源与运行模式交集查询同步统计",
+    "本地指令预览、应用、摘要与撤销",
+    "1920×1080 工作台、设置、演示布局、数据中心截图与遮挡检查",
+    "1440×900 工作台、设置、演示布局、数据中心截图与遮挡检查",
+    "1366×768 工作台、设置、演示布局、数据中心截图与遮挡检查",
+    "无道路覆盖选区显示空态，不填充虚构数据",
+    "合成包通过；自称 approved 的真实包被拒绝",
+    "真实源不回退演示；URL不能提升发布配置",
+    "辅助页面交互及模型未计算状态"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "observedRafFps3Seconds": 120.28521924563509,
+  "active": "1粒子最多代表5模拟车次，余量另计 · 活动粒子 1018",
+  "limits": "Not 10-minute pressure test; RAF rate is not end-to-end GPU frame timing; 5000 concurrent/100000 vertex target not certified"
+}

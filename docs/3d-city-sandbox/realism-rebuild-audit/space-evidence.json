@@ -1,0 +1,60 @@
+{
+  "hankou": {
+    "published_ways": {
+      "ways": 2778,
+      "layer": 334,
+      "bridge": 286,
+      "lanes": 294,
+      "surface": 109
+    },
+    "shared_ground_nodes": 3660,
+    "nearest_ground_centerline_median_m": 15.53,
+    "building_count": 2725,
+    "footprint_share_pct": 5.49,
+    "snapshot_way_evidence": {
+      "pedestrian_way": 1081,
+      "service_way": 545,
+      "sidewalk_way": 101,
+      "parking_way": 51
+    }
+  },
+  "moshan": {
+    "published_ways": {
+      "ways": 3260,
+      "lanes": 189,
+      "surface": 78,
+      "layer": 229,
+      "bridge": 181,
+      "width": 1
+    },
+    "shared_ground_nodes": 3679,
+    "nearest_ground_centerline_median_m": 7.35,
+    "building_count": 3553,
+    "footprint_share_pct": 3.48,
+    "snapshot_way_evidence": {
+      "pedestrian_way": 1472,
+      "service_way": 1993,
+      "sidewalk_way": 88,
+      "parking_way": 170,
+      "area_highway_way": 1
+    }
+  },
+  "outer": {
+    "published_ways": {
+      "ways": 231,
+      "lanes": 42,
+      "surface": 15,
+      "layer": 38,
+      "bridge": 38
+    },
+    "shared_ground_nodes": 259,
+    "nearest_ground_centerline_median_m": 2200.35,
+    "building_count": 5809,
+    "footprint_share_pct": 1.77,
+    "snapshot_way_evidence": {
+      "pedestrian_way": 171,
+      "service_way": 614,
+      "parking_way": 53
+    }
+  }
+}

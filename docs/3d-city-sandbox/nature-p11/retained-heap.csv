@@ -1,0 +1,7 @@
+﻿variant,stage,renderer_private_MiB,gpu_private_MiB,main_used_MiB,main_capacity_MiB,worker_used_MiB,Buffer,Texture,Program
+P1,before,1408.72,267.66,288.28,423.64,539.97,780,516,15
+P1,after,1042.8,267.5,81.59,86.12,539.97,780,516,15
+N,before,1694.5,424.96,525.31,607.71,544.55,1514,533,30
+N,after,1117.46,424.91,84.78,90.37,544.55,1514,533,30
+M2,before,1756.79,322.32,579.11,657.39,543.45,553,135,30
+M2,after,1066.56,322.27,80.64,85.62,543.45,553,135,30

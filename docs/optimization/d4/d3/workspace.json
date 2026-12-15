@@ -1,0 +1,70 @@
+{
+  "browser": "158.0.4370.61",
+  "site": "http://127.0.0.1:5317",
+  "checks": [
+    {
+      "check": "viewport and paused clock",
+      "width": 1440,
+      "height": 900,
+      "cursor": "28816",
+      "controls": [
+        {
+          "x": 1065,
+          "y": 91,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "x": 307,
+          "y": 838.5,
+          "width": 925,
+          "height": 14
+        },
+        {
+          "x": 1137,
+          "y": 340.6875,
+          "width": 78.046875,
+          "height": 33.125
+        }
+      ],
+      "compact": false
+    },
+    {
+      "check": "viewport and paused clock",
+      "width": 1280,
+      "height": 720,
+      "cursor": "28816",
+      "controls": [
+        {
+          "x": 1221,
+          "y": 147,
+          "width": 38,
+          "height": 38
+        },
+        {
+          "x": 275,
+          "y": 658.5,
+          "width": 835,
+          "height": 14
+        },
+        {
+          "x": 1194,
+          "y": 86,
+          "width": 66,
+          "height": 32
+        }
+      ],
+      "compact": true
+    },
+    {
+      "check": "energy matching / empty / reset; two regions; last hour",
+      "matched": "1,472",
+      "restored": "2,000"
+    },
+    {
+      "check": "D3 business date handoff",
+      "nextDate": "2026-10-25"
+    }
+  ],
+  "errors": []
+}

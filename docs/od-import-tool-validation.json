@@ -1,0 +1,31 @@
+{
+  "checkedAtUtc": "2026-10-20T16:47:16.798221+00:00",
+  "command": "python tools/od_candidates/validate.py",
+  "testsRun": 33,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "syntheticInputsOnly": true,
+  "sourceArchiveNotUsedByUnitTests": true,
+  "covered": [
+    "ZIP traversal, symlinks, duplicate members and inflate budgets",
+    "nested gzip/UTF8 and coverage CSV separation",
+    "coordinate/time/basic flag gates",
+    "candidate unknown attributes and source raw-check semantics",
+    "identity field stripping and private keyed distinct-vehicle groups",
+    "guarded outputs and no default exact-point export",
+    "cancel/restart and input/threshold/key cache invalidation",
+    "exact VIN/POI scanner without disclosure, chunk boundaries and raw-archive exclusion"
+  ],
+  "toolSha256": {
+    "__init__.py": "78bd9602bab40a7a66bbad088518f89c2a14f815bd629957257358547d6ada0d",
+    "audit.py": "de18f999cbed60581df9c5e6c41a2592a2695cd019fdd4797141419c580cbcd1",
+    "privacy_scan.py": "d16d7601f34120797676ea618d8897e1ca267ee1349872c980a5a41a7e8f457d",
+    "validate.py": "2e0f5630c2ff2b2ad014a0a62a41b6a33d411e593de1f62f5e071f7fa05ec698"
+  },
+  "limits": [
+    "Not a routing test",
+    "Not an authorization or anonymity certificate",
+    "No production database access"
+  ]
+}

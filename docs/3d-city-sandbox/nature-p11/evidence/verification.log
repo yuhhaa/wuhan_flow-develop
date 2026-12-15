@@ -1,0 +1,83 @@
+$ npm run typecheck
+exit 0
+> wuhan-flow@0.1.0 typecheck
+> tsc --noEmit
+
+$ npm run lint
+exit 0
+> wuhan-flow@0.1.0 lint
+> eslint .
+
+$ npm test
+exit 0
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+
+ Test Files  56 passed (56)
+      Tests  266 passed (266)
+   Start at  12:45:52
+   Duration  17.27s (tests 71%, transform 15%, import 13%)
+
+    Isolate  56 workers spawned · ~404ms startup each (spawn + environment, per file)
+             at least ~1.10s faster with isolate: false — reuses workers across files instead of one per file
+
+$ node scripts/nature/memory/build.mjs --context
+exit 0
+vite v7.3.6 building client environment for production...
+transforming...
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 4182 modules transformed.
+rendering chunks...
+computing gzip size...
+../tmp/nature-p11-context-build/index.html                                 0.64 kB │ gzip:   0.42 kB
+../tmp/nature-p11-context-build/assets/odPreview.worker-CQ0b0btd.js       15.25 kB
+../tmp/nature-p11-context-build/assets/activity.worker-C38Rjafd.js        20.49 kB
+../tmp/nature-p11-context-build/assets/planner.worker-Bur3d8c9.js         39.81 kB
+../tmp/nature-p11-context-build/assets/schedule.worker-R0op_l4N.js        50.21 kB
+../tmp/nature-p11-context-build/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+../tmp/nature-p11-context-build/assets/Workspace-DdL5ISLt.css              6.02 kB │ gzip:   1.87 kB
+../tmp/nature-p11-context-build/assets/lab-CdUcpaVW.css                    8.11 kB │ gzip:   2.42 kB
+../tmp/nature-p11-context-build/assets/index-CowsZS0_.css                 51.44 kB │ gzip:  12.09 kB
+../tmp/nature-p11-context-build/assets/maplibre-JR8eJ17e.css              83.02 kB │ gzip:  10.52 kB
+../tmp/nature-p11-context-build/assets/maplibreWorker-l7iZwShV.js          0.10 kB │ gzip:   0.11 kB
+../tmp/nature-p11-context-build/assets/chevron-down-DfzxtcZu.js            0.13 kB │ gzip:   0.14 kB
+../tmp/nature-p11-context-build/assets/download-Bpp9zNFU.js                0.26 kB │ gzip:   0.22 kB
+../tmp/nature-p11-context-build/assets/Chart-m5sNz-dE.js                   0.56 kB │ gzip:   0.38 kB
+../tmp/nature-p11-context-build/assets/summary-BpMDe7gs.js                 0.92 kB │ gzip:   0.57 kB
+../tmp/nature-p11-context-build/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+../tmp/nature-p11-context-build/assets/ui-BGRwDCit.js                      2.18 kB │ gzip:   1.04 kB
+../tmp/nature-p11-context-build/assets/Results-CSuwuGis.js                 3.10 kB │ gzip:   1.24 kB
+../tmp/nature-p11-context-build/assets/WorkspaceRoute-CUoSkxC6.js          3.68 kB │ gzip:   1.96 kB
+../tmp/nature-p11-context-build/assets/style-DlG1-ddZ.js                   7.87 kB │ gzip:   2.90 kB
+../tmp/nature-p11-context-build/assets/Compare-CbCPf4wL.js                10.06 kB │ gzip:   4.54 kB
+../tmp/nature-p11-context-build/assets/index-DedZCLdj.js                  16.94 kB │ gzip:   5.09 kB
+../tmp/nature-p11-context-build/assets/index-DFIVR3dT.js                  19.22 kB │ gzip:   6.76 kB
+../tmp/nature-p11-context-build/assets/assessment-DqrHhK7c.js             23.67 kB │ gzip:   9.87 kB
+../tmp/nature-p11-context-build/assets/PlannerPage-bQiRWE0s.js            28.38 kB │ gzip:  11.30 kB
+../tmp/nature-p11-context-build/assets/Scenarios-CZ2_0yiu.js              33.61 kB │ gzip:  12.52 kB
+../tmp/nature-p11-context-build/assets/Datasets-wG7MH2kT.js               48.15 kB │ gzip:  17.29 kB
+../tmp/nature-p11-context-build/assets/index-BPc5_cMD.js                 339.55 kB │ gzip: 115.00 kB
+../tmp/nature-p11-context-build/assets/charts-Bx52NxXk.js                536.55 kB │ gzip: 183.76 kB
+../tmp/nature-p11-context-build/assets/cityLayer-DLB1wH43.js             607.02 kB │ gzip: 155.68 kB
+../tmp/nature-p11-context-build/assets/Workspace-DrP2z_D6.js             980.68 kB │ gzip: 284.62 kB
+../tmp/nature-p11-context-build/assets/maplibre-DCyyX-h2.js            1,038.33 kB │ gzip: 282.15 kB
+✓ built in 18.25s
+
+$ python -X utf8 web/scripts/nature/memory/fingerprints.py check
+exit 0
+

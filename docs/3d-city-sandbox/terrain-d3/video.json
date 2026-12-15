@@ -1,0 +1,41 @@
+{
+  "file": "东湖山水漫游.mp4",
+  "format": "video/mp4;codecs=avc1.42001E",
+  "elapsedMs": 14159.199999999255,
+  "capturedFrames": 56,
+  "decoded": {
+    "width": 1440,
+    "height": 900,
+    "duration": 13.8539
+  },
+  "cameras": [
+    {
+      "center": [
+        114.41219999999998,
+        30.55199999999995
+      ],
+      "zoom": 14.8,
+      "pitch": 58.00000000000001,
+      "bearing": 8
+    },
+    {
+      "center": [
+        114.42100000000005,
+        30.558999999999997
+      ],
+      "zoom": 14.2,
+      "pitch": 54,
+      "bearing": 35
+    },
+    {
+      "center": [
+        114.428,
+        30.559999999999988
+      ],
+      "zoom": 13.6,
+      "pitch": 56,
+      "bearing": 62
+    }
+  ],
+  "errors": []
+}

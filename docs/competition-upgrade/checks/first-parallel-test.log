@@ -1,0 +1,50 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/od-routing.test.ts (10 tests | 1 failed) 5164ms
+   ❯ candidate OD directed route and controlled aggregate boundary (10)
+     × creates two reproducible public synthetic validation dates on loaded Wuhan topology 5126ms
+stdout | tests/regional-fleet.test.ts > regional fleets retain verified node connectivity, unique identity, original paths and independent phases
+{"vehicles":208,"segments":21376,"excluded":[],"generationMs":3037.191500000001}
+
+ ❯ tests/regional-fleet.test.ts (2 tests | 1 failed) 18995ms
+   × regional fleets retain verified node connectivity, unique identity, original paths and independent phases 5456ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/od-routing.test.ts > candidate OD directed route and controlled aggregate boundary > creates two reproducible public synthetic validation dates on loaded Wuhan topology
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/od-routing.test.ts:95:3
+     93|     expect(() => aggregateRoutedOd([...trips, router.route(candidate()…
+     94|   });
+     95|   it("creates two reproducible public synthetic validation dates on lo…
+       |   ^
+     96|     const realNetwork: RoutingNetwork = JSON.parse(readFileSync("publi…
+     97|     const realRoads: Roads = JSON.parse(readFileSync("public/geo/cityw…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  tests/regional-fleet.test.ts > regional fleets retain verified node connectivity, unique identity, original paths and independent phases
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/regional-fleet.test.ts:40:1
+     38|   restrictions: [base, ...areas.map(a => a.network)].flatMap(n => n.re…
+     39| };
+     40| it("regional fleets retain verified node connectivity, unique identity…
+       | ^
+     41|   const schedule = regionalSchedule(base, roads, areas);
+     42|   // Current checked-in sources support 48 core + 120 regional + 40 br…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  2 failed | 30 passed (32)
+      Tests  2 failed | 177 passed (179)
+   Start at  18:28:50
+   Duration  20.99s (tests 63%, transform 25%, import 12%)
+

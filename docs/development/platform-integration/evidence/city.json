@@ -1,0 +1,1293 @@
+{
+  "browser": "158.0.4370.61",
+  "errors": [],
+  "network": [],
+  "foreign": [],
+  "consoleLog": [],
+  "districts": [
+    {
+      "name": "江岸区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.303046,
+        30.605251000000024
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 45,
+      "represented": 29,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1748,
+        "Texture": 463,
+        "Program": 38
+      },
+      "renderer": {
+        "geometries": 5,
+        "textures": 0
+      },
+      "heap": 403335829,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 716,
+      "real": 0,
+      "height": 17.380557459451072,
+      "districtTags": [
+        "江岸区",
+        "江汉区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "江汉区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.27373899999998,
+        30.602806
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 54,
+      "represented": 102,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2220,
+        "Texture": 542,
+        "Program": 38
+      },
+      "renderer": {
+        "geometries": 5,
+        "textures": 0
+      },
+      "heap": 430366622,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 935,
+      "real": 0,
+      "height": 9.443783708758604,
+      "districtTags": [
+        "江岸区",
+        "江汉区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "硚口区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.209206,
+        30.59536900000002
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 65,
+      "represented": 104,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1682,
+        "Texture": 442,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 3,
+        "textures": 0
+      },
+      "heap": 464042093,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 922,
+      "real": 0,
+      "height": 13.204667320212327,
+      "districtTags": [
+        "硚口区",
+        "江汉区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "汉阳区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.24205400000005,
+        30.546357999999984
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 42,
+      "represented": 109,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2475,
+        "Texture": 587,
+        "Program": 38
+      },
+      "renderer": {
+        "geometries": 5,
+        "textures": 0
+      },
+      "heap": 521798786,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 495,
+      "real": 0,
+      "height": 5.749921336392276,
+      "districtTags": [
+        "汉阳区",
+        "硚口区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "武昌区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.31319200000007,
+        30.551887000000008
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 28,
+      "represented": 73,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2826,
+        "Texture": 625,
+        "Program": 38
+      },
+      "renderer": {
+        "geometries": 13,
+        "textures": 0
+      },
+      "heap": 561439020,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 277,
+      "real": 0,
+      "height": 14.233762645868701,
+      "districtTags": [
+        "武昌区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "洪山区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.39941299999998,
+        30.49009199999999
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 14,
+      "represented": 26,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2620,
+        "Texture": 547,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 639179967,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 208,
+      "real": 8,
+      "height": 12.225051450501198,
+      "districtTags": [
+        "洪山区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "青山区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.40436299999999,
+        30.63133400000001
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 26,
+      "represented": 66,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2120,
+        "Texture": 487,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 684843995,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 228,
+      "real": 0,
+      "height": 10.312590417993382,
+      "districtTags": [
+        "洪山区",
+        "青山区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "东西湖区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.14040999999997,
+        30.625339999999994
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 32,
+      "represented": 69,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2035,
+        "Texture": 509,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 712668328,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 353,
+      "real": 71,
+      "height": 10.444213765991787,
+      "districtTags": [
+        "硚口区",
+        "东西湖区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "汉南区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.07338500000003,
+        30.318109000000007
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 0,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1841,
+        "Texture": 387,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 574792582,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 85,
+      "real": 139,
+      "height": 9.101443711124661,
+      "districtTags": [
+        "汉南区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "蔡甸区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.035079,
+        30.578401999999997
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 0,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1935,
+        "Texture": 409,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 327357171,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 667,
+      "real": 884,
+      "height": 14.27583510435171,
+      "districtTags": [
+        "蔡甸区",
+        "东西湖区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "新洲区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.56453199999999,
+        30.650491999999986
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 0,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2258,
+        "Texture": 458,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 369225508,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 701,
+      "real": 0,
+      "height": 16.022978055884547,
+      "districtTags": [
+        "新洲区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "江夏区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.32250399999998,
+        30.361072000000007
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 14,
+      "represented": 37,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2024,
+        "Texture": 520,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 404316732,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 287,
+      "real": 0,
+      "height": 8.640053524579924,
+      "districtTags": [
+        "江夏区"
+      ],
+      "natureLayers": 7
+    },
+    {
+      "name": "黄陂区",
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.37529399999994,
+        30.875577000000007
+      ],
+      "zoom": 15,
+      "pitch": 53,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 14,
+      "represented": 39,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2074,
+        "Texture": 505,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 450821145,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 362,
+      "real": 168,
+      "height": 15.138160853681253,
+      "districtTags": [
+        "黄陂区"
+      ],
+      "natureLayers": 7
+    }
+  ],
+  "sites": {
+    "Hankou": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.292,
+        30.586
+      ],
+      "zoom": 14.35,
+      "pitch": 54,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 104,
+      "represented": 227,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1707,
+        "Texture": 450,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 4,
+        "textures": 0
+      },
+      "heap": 379174360,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 2079,
+      "real": 0,
+      "height": 14.544737608621704,
+      "districtTags": [
+        "武昌区",
+        "江汉区",
+        "硚口区",
+        "江岸区"
+      ],
+      "natureLayers": 7
+    },
+    "东湖磨山": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 58.00000000000001,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 77,
+      "represented": 111,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2269,
+        "Texture": 474,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 499431983,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 108,
+      "real": 17,
+      "height": 68.69607115552267,
+      "districtTags": [
+        "洪山区",
+        "武昌区"
+      ],
+      "natureLayers": 7
+    },
+    "木兰山外延": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.37999999999988,
+        31.069000000000017
+      ],
+      "zoom": 13.2,
+      "pitch": 60,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 0,
+      "represented": 0,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2012,
+        "Texture": 522,
+        "Program": 37
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 546572682,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 601,
+      "real": 115,
+      "height": 220.7255453532954,
+      "districtTags": [
+        "黄陂区"
+      ],
+      "natureLayers": 7
+    },
+    "两江桥头": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.28399999999999,
+        30.552000000000007
+      ],
+      "zoom": 15.15,
+      "pitch": 58.00000000000001,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 50,
+      "represented": 116,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2499,
+        "Texture": 552,
+        "Program": 38
+      },
+      "renderer": {
+        "geometries": 23,
+        "textures": 0
+      },
+      "heap": 606721189,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 720,
+      "real": 0,
+      "height": 0,
+      "districtTags": [
+        "武昌区",
+        "汉阳区",
+        "江汉区",
+        "硚口区",
+        "江岸区"
+      ],
+      "natureLayers": 7
+    },
+    "Dunkou": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.17959999999994,
+        30.478700000000018
+      ],
+      "zoom": 16.02,
+      "pitch": 54,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 2,
+      "represented": 24,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 2031,
+        "Texture": 441,
+        "Program": 41
+      },
+      "renderer": {
+        "geometries": 12,
+        "textures": 1
+      },
+      "heap": 642718431,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 55,
+      "real": 63,
+      "height": 13.766704234418624,
+      "districtTags": [
+        "汉南区"
+      ],
+      "natureLayers": 7
+    },
+    "near": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.2931,
+        30.5828
+      ],
+      "zoom": 17.7,
+      "pitch": 55.00000000000001,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 1,
+      "represented": 20,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1716,
+        "Texture": 423,
+        "Program": 43
+      },
+      "renderer": {
+        "geometries": 29,
+        "textures": 0
+      },
+      "heap": 331426145,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ],
+      "sim": 0,
+      "real": 0,
+      "height": 17.539718968766913,
+      "districtTags": [],
+      "natureLayers": 7
+    },
+    "overview": {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.32,
+        30.61
+      ],
+      "zoom": 8.9,
+      "pitch": 28,
+      "playing": false,
+      "clock": 32400,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 377,
+      "represented": 2000,
+      "three": true,
+      "gl": {
+        "Buffer": 2582,
+        "Texture": 387,
+        "Program": 42
+      },
+      "renderer": {
+        "geometries": 8,
+        "textures": 0
+      },
+      "heap": 583050252,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "wuhan-lod1-first"
+      ],
+      "sim": 42658,
+      "real": 17195,
+      "height": null,
+      "districtTags": [
+        "江夏区",
+        "汉南区",
+        "武昌区",
+        "蔡甸区",
+        "洪山区",
+        "汉阳区",
+        "新洲区",
+        "青山区",
+        "硚口区",
+        "江汉区"
+      ],
+      "natureLayers": 7
+    }
+  },
+  "resources": {
+    "citywide-road-glow.geojson": 1,
+    "labels.geojson": 1,
+    "water.geojson": 1,
+    "green.geojson": 1,
+    "citywide-roads.geojson": 1,
+    "buildings.geojson": 4,
+    "regions.geojson": 1,
+    "city-v1/land": 756,
+    "city-v1/road": 710,
+    "city-v1/real": 716,
+    "city-v1/sim": 709,
+    "nature": 906,
+    "terrain-d3/surface": 150,
+    "terrain-d3/roads": 34,
+    "terrain-d3/dem": 341,
+    "/geo/city-sandbox/woodland.glb": 4,
+    "/geo/city-sandbox/tower.glb": 3,
+    "/geo/city-sandbox/customs.glb": 3,
+    "/geo/city-sandbox/bridge.glb": 3,
+    "lod1": 493,
+    "city-sandbox": 6,
+    "/geo/city-sandbox/bridge-detail.glb": 2,
+    "/geo/industrial-d1/factories.glb": 1,
+    "/geo/landform-r1/detail/outer.glb": 1,
+    "industrial-d2": 2,
+    "/geo/city-sandbox/districts/48003-12844-roof.glb": 1,
+    "/geo/city-sandbox/districts/48003-12844-faces.glb": 1,
+    "/geo/city-sandbox/districts/48002-12844-roof.glb": 1,
+    "/geo/city-sandbox/districts/48002-12844-faces.glb": 1,
+    "/geo/city-sandbox/districts/48003-12845-roof.glb": 1,
+    "/geo/city-sandbox/districts/48003-12845-faces.glb": 1,
+    "/geo/city-sandbox/districts/48002-12845-roof.glb": 1,
+    "/geo/city-sandbox/districts/48002-12845-faces.glb": 1,
+    "/geo/city-sandbox/districts/48004-12845-roof.glb": 1,
+    "/geo/city-sandbox/districts/48001-12844-roof.glb": 1,
+    "/geo/city-sandbox/districts/48002-12843-roof.glb": 1,
+    "/geo/city-sandbox/districts/48003-12846-roof.glb": 1
+  },
+  "switches": [
+    {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32427.66900000005,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 18,
+      "represented": 11,
+      "three": false,
+      "gl": {
+        "Buffer": 307,
+        "Texture": 96,
+        "Program": 40
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 1048659951,
+      "mounted": []
+    },
+    {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 58.00000000000001,
+      "playing": false,
+      "clock": 32427.66900000005,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 75,
+      "represented": 109,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1496,
+        "Texture": 373,
+        "Program": 40
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 306726916,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ]
+    },
+    {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32427.66900000005,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 18,
+      "represented": 11,
+      "three": false,
+      "gl": {
+        "Buffer": 299,
+        "Texture": 90,
+        "Program": 40
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 315960314,
+      "mounted": []
+    },
+    {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 58.00000000000001,
+      "playing": false,
+      "clock": 32427.66900000005,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 75,
+      "represented": 109,
+      "terrain": "terrain-d3-dem",
+      "three": true,
+      "gl": {
+        "Buffer": 1496,
+        "Texture": 373,
+        "Program": 40
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 404101063,
+      "mounted": [
+        "city-v1-land",
+        "city-v1-road",
+        "city-v1-real",
+        "city-v1-sim",
+        "nature-relief",
+        "nature-vector",
+        "terrain-d3-dem",
+        "wuhan-lod1-first"
+      ]
+    },
+    {
+      "sameMap": true,
+      "canvases": 1,
+      "position": [
+        114.41160000000002,
+        30.55310000000003
+      ],
+      "zoom": 14.68,
+      "pitch": 0,
+      "playing": false,
+      "clock": 32427.66900000005,
+      "region": [],
+      "vehicles": 2000,
+      "particles": 18,
+      "represented": 11,
+      "three": false,
+      "gl": {
+        "Buffer": 246,
+        "Texture": 84,
+        "Program": 40
+      },
+      "renderer": {
+        "geometries": 0,
+        "textures": 0
+      },
+      "heap": 413470676,
+      "mounted": []
+    }
+  ],
+  "interactive": 1848.616,
+  "initial": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.30277139160717,
+      30.566070806922355
+    ],
+    "zoom": 11.213726667082591,
+    "pitch": 0,
+    "playing": false,
+    "clock": 32400,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 377,
+    "represented": 1834,
+    "three": false,
+    "gl": {
+      "Buffer": 123,
+      "Texture": 65,
+      "Program": 10
+    },
+    "heap": 377732469,
+    "mounted": []
+  },
+  "running": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.4116,
+      30.5531
+    ],
+    "zoom": 14.68,
+    "pitch": 58.00000000000001,
+    "playing": true,
+    "clock": 32411.33400000002,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 77,
+    "represented": 111,
+    "terrain": "terrain-d3-dem",
+    "three": true,
+    "gl": {
+      "Buffer": 2511,
+      "Texture": 521,
+      "Program": 42
+    },
+    "renderer": {
+      "geometries": 8,
+      "textures": 0
+    },
+    "heap": 1026408931,
+    "mounted": [
+      "city-v1-land",
+      "city-v1-road",
+      "city-v1-real",
+      "city-v1-sim",
+      "nature-relief",
+      "nature-vector",
+      "wuhan-lod1-first",
+      "terrain-d3-dem"
+    ],
+    "sim": 142,
+    "real": 18,
+    "height": 68.69607115552267,
+    "districtTags": [
+      "洪山区",
+      "武昌区"
+    ],
+    "natureLayers": 7
+  },
+  "routeMap": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.4116,
+      30.5531
+    ],
+    "zoom": 14.68,
+    "pitch": 58.00000000000001,
+    "playing": true,
+    "clock": 32420.58500000004,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 36,
+    "represented": 20,
+    "terrain": "terrain-d3-dem",
+    "three": true,
+    "gl": {
+      "Buffer": 1866,
+      "Texture": 394,
+      "Program": 42
+    },
+    "renderer": {
+      "geometries": 8,
+      "textures": 0
+    },
+    "heap": 1011883719,
+    "mounted": [
+      "city-v1-land",
+      "city-v1-road",
+      "city-v1-real",
+      "city-v1-sim",
+      "nature-relief",
+      "nature-vector",
+      "wuhan-lod1-first",
+      "terrain-d3-dem"
+    ]
+  },
+  "back": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.4116,
+      30.5531
+    ],
+    "zoom": 14.68,
+    "pitch": 58.00000000000001,
+    "playing": true,
+    "clock": 32427.42000000005,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 75,
+    "represented": 109,
+    "terrain": "terrain-d3-dem",
+    "three": true,
+    "gl": {
+      "Buffer": 2058,
+      "Texture": 432,
+      "Program": 42
+    },
+    "renderer": {
+      "geometries": 8,
+      "textures": 0
+    },
+    "heap": 1037130088,
+    "mounted": [
+      "city-v1-land",
+      "city-v1-road",
+      "city-v1-real",
+      "city-v1-sim",
+      "nature-relief",
+      "nature-vector",
+      "wuhan-lod1-first",
+      "terrain-d3-dem"
+    ]
+  },
+  "passed": true
+}

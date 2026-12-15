@@ -1,0 +1,8 @@
+test_index_contract_and_query (__main__.InputContract.test_index_contract_and_query) ... ok
+test_mapping_gzip_units_and_speed_mask (__main__.InputContract.test_mapping_gzip_units_and_speed_mask) ... ok
+test_publish_guard (__main__.InputContract.test_publish_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 7.412s
+
+OK

@@ -1,0 +1,426 @@
+{
+  "results": [
+    {
+      "request": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all",
+        "customPolicy": {
+          "schema": "wuhan-hypothesis-v1",
+          "rules": [
+            {
+              "id": "R1",
+              "enabled": true,
+              "scope": "region",
+              "target": "LT-01",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "occupancy"
+            },
+            {
+              "id": "R2",
+              "enabled": true,
+              "scope": "way",
+              "target": "osm-27402443",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "entry"
+            }
+          ]
+        }
+      },
+      "policy": "0015a4890e7573985887933c2e5367aa8d6ab6eaff50be4fec0418dc99bd0fb3",
+      "network": "osm-acquired-city-network-20261019-v1",
+      "model": "competition-finite-plans-v2-custom-time-v1",
+      "outcomes": [
+        {
+          "name": "S0",
+          "reasons": [],
+          "plan": {
+            "edges": "6b2de257d9ee850bed67043a2b5b5c4b778c6aa1e9c97c638851ec0755a64f5e",
+            "geometry": "b45a7bfb2a084db5a2707e14c31052de2aef1ab158b4bc1a0377296f3e788a30",
+            "clock": "0508cc4dcf9da75f459f9f4b20f72a678b79fba0de72bae8e8367aa80ee1ded2",
+            "depart": 32400,
+            "arrive": 33853.413906045374,
+            "waitS": 0,
+            "driveS": 1453.4139060453745,
+            "energy": 3.255020918586505,
+            "waitEnergy": 0,
+            "kg": 8.625805434254238,
+            "distanceKm": 13.170975225240284
+          }
+        },
+        {
+          "name": "S1",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 33257.3s",
+            "R1: osm-690674905:0:f @ 33160.0s",
+            "R1: osm-690674905:0:f @ 33235.3s"
+          ],
+          "plan": {
+            "edges": "0e750ae07837eb4d2a81d3d6dc9d51492ae5cbd594c1debad7d25f4af0ed881e",
+            "geometry": "0fceb813b9304a70d74675671b24660303d66c4653de7e0e083b16789f08e73b",
+            "clock": "052df89522ccc3bbab51d540c63502b9170249263aade4dd41688cc651246294",
+            "depart": 32400,
+            "arrive": 34205.26272563119,
+            "waitS": 0,
+            "driveS": 1805.2627256311898,
+            "energy": 4.213412371673932,
+            "waitEnergy": 0,
+            "kg": 11.165542784935917,
+            "distanceKm": 16.661700692146333
+          }
+        },
+        {
+          "name": "S2",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 33257.3s",
+            "R1: osm-690674905:0:f @ 33160.0s",
+            "R1: osm-690674905:0:f @ 33235.3s",
+            "R1: osm-690674905:0:f @ 33557.3s"
+          ],
+          "plan": {
+            "edges": "ed38af2091817d22840db18f71420f792cada23aa0fb563ed2131b3b8e22d273",
+            "geometry": "f2c1d8645bebbec685a33a834ff660746357476d755d07fed577bfc74d92fd67",
+            "clock": "1c075132cc8ca9a68ebcb92dfee211e2e0096f60efcf8e76d9034102142b4833",
+            "depart": 32400,
+            "arrive": 34342.126280107586,
+            "waitS": 0,
+            "driveS": 1942.1262801075864,
+            "energy": 4.177077029183108,
+            "waitEnergy": 0,
+            "kg": 11.069254127335237,
+            "distanceKm": 16.802758404493208
+          }
+        }
+      ]
+    },
+    {
+      "request": {
+        "pair": 3,
+        "date": "2026-10-18",
+        "departure": 67500,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 90,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all",
+        "customPolicy": {
+          "schema": "wuhan-hypothesis-v1",
+          "rules": [
+            {
+              "id": "R1",
+              "enabled": true,
+              "scope": "region",
+              "target": "LT-01",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "occupancy"
+            },
+            {
+              "id": "R2",
+              "enabled": true,
+              "scope": "way",
+              "target": "osm-27402443",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "entry"
+            }
+          ]
+        }
+      },
+      "policy": "0015a4890e7573985887933c2e5367aa8d6ab6eaff50be4fec0418dc99bd0fb3",
+      "network": "osm-acquired-city-network-20261019-v1",
+      "model": "competition-finite-plans-v2-custom-time-v1",
+      "outcomes": [
+        {
+          "name": "S0",
+          "reasons": [],
+          "plan": {
+            "edges": "8ac19ec7c601aaea35d6fe0e4f6844eed908f3f124f355656883e5a39e7f6b7f",
+            "geometry": "b9bd5575ee41e42075d0ab3936c83f51abe2da5f1a383ad5ebd4e93ddf6f4454",
+            "clock": "5976c548b099e33015dc92822c310fb7548dcae292c86b94bf02ba94609e279d",
+            "depart": 67500,
+            "arrive": 68472.22383606805,
+            "waitS": 0,
+            "driveS": 972.2238360680494,
+            "energy": 2.297685428185257,
+            "waitEnergy": 0,
+            "kg": 6.088866384690931,
+            "distanceKm": 9.467429164024216
+          }
+        },
+        {
+          "name": "S1",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 68357.3s",
+            "R1: osm-690674905:0:f @ 68260.0s",
+            "R1: osm-690674905:0:f @ 68335.3s"
+          ],
+          "plan": {
+            "edges": "09188759af3a4fbf76350333e6cdf6c928a583c4c4410413d5dd5dba7baf8dfb",
+            "geometry": "bd065b88aa0ad44423481d1bab1725015ead70979dcc9558c758a2b69ce16edd",
+            "clock": "8c3b632bfe59fb03475f935e54409cc225ed44547d124e85a6642f193513e564",
+            "depart": 67500,
+            "arrive": 68774.97380791629,
+            "waitS": 0,
+            "driveS": 1274.9738079162926,
+            "energy": 3.6934312148702824,
+            "waitEnergy": 0,
+            "kg": 9.787592719406248,
+            "distanceKm": 14.583998592997721
+          }
+        },
+        {
+          "name": "S2",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 68357.3s",
+            "R1: osm-690674905:0:f @ 68260.0s",
+            "R1: osm-690674905:0:f @ 68335.3s"
+          ],
+          "plan": {
+            "edges": "32b660f06dc7a98e796aa30559d35daf76d687a703a0f7af0e387dbc8496ec75",
+            "geometry": "328b5e67445df8f366bb5949f375c6ca32a1d1331877ba3feb204b7b2d13a7f0",
+            "clock": "87afdeb070e9be78cfdb9768653a3368c5287f9467a2fe1354769139f772ac1c",
+            "depart": 67800,
+            "arrive": 68750.16500399105,
+            "waitS": 300,
+            "driveS": 950.1650039910455,
+            "energy": 2.292082540443084,
+            "waitEnergy": 0,
+            "kg": 6.074018732174172,
+            "distanceKm": 9.478127858618947
+          }
+        }
+      ]
+    },
+    {
+      "request": {
+        "pair": 0,
+        "date": "2026-10-18",
+        "departure": 32400,
+        "algorithm": "astar",
+        "objective": "distance",
+        "vehicleClass": "medium",
+        "energy": "fuel",
+        "window": 30,
+        "deadline": 1,
+        "maxDetour": 60,
+        "baseRate": 24,
+        "carbonFactor": 2.65,
+        "idleRate": 0,
+        "speedPenalty": 0.00065,
+        "startHour": 7,
+        "endHour": 19,
+        "applicability": "all",
+        "customPolicy": {
+          "schema": "wuhan-hypothesis-v1",
+          "rules": [
+            {
+              "id": "R1",
+              "enabled": true,
+              "scope": "region",
+              "target": "LT-01",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "occupancy"
+            },
+            {
+              "id": "R2",
+              "enabled": true,
+              "scope": "way",
+              "target": "osm-27402443",
+              "direction": "both",
+              "from": "2026-10-18",
+              "to": "2026-10-18",
+              "weekdays": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                0
+              ],
+              "start": 420,
+              "end": 1140,
+              "classes": [
+                "light",
+                "medium",
+                "heavy"
+              ],
+              "energies": [
+                "fuel"
+              ],
+              "access": "entry"
+            }
+          ]
+        }
+      },
+      "policy": "0015a4890e7573985887933c2e5367aa8d6ab6eaff50be4fec0418dc99bd0fb3",
+      "network": "osm-acquired-city-network-20261019-v1",
+      "model": "competition-finite-plans-v2-custom-time-v1",
+      "outcomes": [
+        {
+          "name": "S0",
+          "reasons": [
+            "超出用户设定到达时限"
+          ],
+          "plan": null
+        },
+        {
+          "name": "S1",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 33257.3s",
+            "R1: osm-690674905:0:f @ 33160.0s",
+            "R1: osm-690674905:0:f @ 33235.3s",
+            "超出用户设定到达时限"
+          ],
+          "plan": null
+        },
+        {
+          "name": "S2",
+          "reasons": [
+            "R1: osm-690674905:0:f @ 33257.3s",
+            "R1: osm-690674905:0:f @ 33160.0s",
+            "R1: osm-690674905:0:f @ 33235.3s",
+            "超出用户设定到达时限"
+          ],
+          "plan": null
+        }
+      ]
+    }
+  ],
+  "batch": "78a2a13705b582908f9b33abfe3de1334c2f53ac6e0f6f8d83e8b757699b3fe9",
+  "browser": "158.0.4370.33",
+  "at": "2026-11-22T11:28:25.103Z",
+  "sizes": [
+    "1920×1080",
+    "1440×900",
+    "1366×768"
+  ],
+  "errors": []
+}

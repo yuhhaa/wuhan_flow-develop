@@ -1,0 +1,53 @@
+{
+  "actual": {
+    "center": [
+      115.03666699999997,
+      30.880832999999996
+    ],
+    "terrain": {
+      "source": "terrain-d3-dem",
+      "exaggeration": 1
+    },
+    "height": 209.95262257551198,
+    "canvas": 1
+  },
+  "hardware": {
+    "devices": [
+      {
+        "vendorId": 4098,
+        "deviceId": 6400,
+        "subSysId": 940840874,
+        "revision": 204,
+        "vendorString": "",
+        "deviceString": "AMD Radeon 780M Graphics",
+        "driverVendor": "AMD",
+        "driverVersion": "32.0.13032.11"
+      },
+      {
+        "vendorId": 5140,
+        "deviceId": 140,
+        "subSysId": 0,
+        "revision": 0,
+        "vendorString": "",
+        "deviceString": "Microsoft Basic Render Driver",
+        "driverVendor": "",
+        "driverVersion": "10.0.26100.10248"
+      }
+    ],
+    "glRenderer": "ANGLE (AMD, AMD Radeon 780M Graphics (0x00001900) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.13032.11)",
+    "glVendor": "Google Inc. (AMD)"
+  },
+  "d2Reachable": false,
+  "browser": "158.0.4370.61",
+  "requestsByPort": [
+    "5315"
+  ],
+  "before": "0",
+  "after": "1",
+  "decoded": [
+    1440,
+    900,
+    13.8539
+  ],
+  "errors": []
+}

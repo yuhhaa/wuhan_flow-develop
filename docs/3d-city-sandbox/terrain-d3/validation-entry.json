@@ -1,0 +1,52 @@
+[
+  {
+    "script": "entry",
+    "args": [],
+    "start": "2026-12-11T04:49:17.271Z",
+    "end": "2026-12-11T04:49:55.041Z",
+    "status": 1,
+    "output": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\npage.waitForFunction: Timeout 30000ms exceeded.\r\n    at D:\\school\\前端2\\web\\scripts\\terrain-d3\\entry.mjs:13:10 {\r\n  log: [],\r\n  name: 'TimeoutError'\r\n}\r\n\r\nNode.js v24.16.0\r\n"
+  },
+  {
+    "script": "gallery",
+    "args": [],
+    "start": "2026-12-11T04:49:55.043Z",
+    "end": "2026-12-11T04:50:25.086Z",
+    "status": 0,
+    "output": ""
+  },
+  {
+    "script": "video",
+    "args": [],
+    "start": "2026-12-11T04:50:25.087Z",
+    "end": "2026-12-11T04:50:52.093Z",
+    "status": 0,
+    "output": ""
+  },
+  {
+    "script": "field-check",
+    "args": [],
+    "start": "2026-12-11T04:50:52.094Z",
+    "end": "2026-12-11T04:51:20.190Z",
+    "status": 0,
+    "output": ""
+  },
+  {
+    "script": "continuity",
+    "args": [
+      "D3"
+    ],
+    "start": "2026-12-11T04:51:20.191Z",
+    "end": "2026-12-11T04:51:57.271Z",
+    "status": 0,
+    "output": ""
+  },
+  {
+    "script": "paired",
+    "args": [],
+    "start": "2026-12-11T04:51:57.272Z",
+    "end": "2026-12-11T04:56:12.911Z",
+    "status": 0,
+    "output": "0 M2 [ 'city', 'street' ] 1443.1682999999998\n0 D2 [ 'city', 'street' ] 1459.3095999999969\n0 D3 [ 'city', 'street' ] 1670.354299999999\n1 D3 [ 'street', 'city' ] 1607.843399999998\n1 M2 [ 'street', 'city' ] 1393.5365999999922\n1 D2 [ 'street', 'city' ] 1501.9811999999947\n2 D2 [ 'street' ] 1457.7592000000004\n2 D3 [ 'street' ] 1427.0320000000065\n2 M2 [ 'street' ] 1596.1800999999978\n3 D3-off [ 'city', 'street' ] 1624.6898999999976\n3 D3-noSim [ 'city', 'street' ] 1582.607799999998\n"
+  }
+]

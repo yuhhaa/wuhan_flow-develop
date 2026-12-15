@@ -1,0 +1,58 @@
+{
+  "at": "2026-11-21T10:27:16.724Z",
+  "origin": "http://127.0.0.1:5268",
+  "browser": "158.0.4370.33",
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        "导航、分母、敏感性、评估刷新",
+        "三线同图、点击真实线条、回放推进、刷新恢复 S2、导出对照原始记录",
+        "工作台叠加刷新、回放配对加载、基准与政策口径、独立评估入口",
+        "不可行任务、自选两端、Dijkstra 最短时间、原有环境/交通、GPS、对比及车流播放"
+      ],
+      "shots": [
+        "1440-assessment.png",
+        "1440-routes.png",
+        "1440-workspace-pending.png",
+        "1440-workspace-accounting.png"
+      ],
+      "replayDifferenceKg": -176.421369288817
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "checks": [
+        "导航、分母、敏感性、评估刷新",
+        "三线同图、点击真实线条、回放推进、刷新恢复 S2、导出对照原始记录",
+        "工作台叠加刷新、回放配对加载、基准与政策口径、独立评估入口"
+      ],
+      "shots": [
+        "1366-assessment.png",
+        "1366-routes.png",
+        "1366-workspace-pending.png",
+        "1366-workspace-accounting.png"
+      ],
+      "replayDifferenceKg": -176.421369288817
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "checks": [
+        "导航、分母、敏感性、评估刷新",
+        "三线同图、点击真实线条、回放推进、刷新恢复 S2、导出对照原始记录",
+        "工作台叠加刷新、回放配对加载、基准与政策口径、独立评估入口"
+      ],
+      "shots": [
+        "1920-assessment.png",
+        "1920-routes.png",
+        "1920-workspace-pending.png",
+        "1920-workspace-accounting.png"
+      ],
+      "replayDifferenceKg": -176.421369288817
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

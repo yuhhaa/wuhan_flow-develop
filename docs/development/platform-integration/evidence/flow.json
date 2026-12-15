@@ -1,0 +1,194 @@
+{
+  "version": "158.0.4370.61",
+  "errors": [],
+  "network": [],
+  "foreign": [],
+  "consoleLog": [],
+  "interactive": 1993.5509000000002,
+  "before": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.30277139160717,
+      30.566070806922355
+    ],
+    "zoom": 11.213726667082591,
+    "pitch": 0,
+    "playing": false,
+    "clock": 0,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 1820,
+    "three": false,
+    "gl": {
+      "Buffer": 256,
+      "Texture": 81,
+      "Program": 11
+    },
+    "heap": 199458834,
+    "mounted": []
+  },
+  "vehicle": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.23323419999997,
+      30.513495800000044
+    ],
+    "zoom": 15,
+    "pitch": 0,
+    "playing": false,
+    "clock": 0,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 60,
+    "three": false,
+    "gl": {
+      "Buffer": 569,
+      "Texture": 227,
+      "Program": 13
+    },
+    "heap": 171184677,
+    "mounted": []
+  },
+  "moving": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.23323419999997,
+      30.513495800000044
+    ],
+    "zoom": 15,
+    "pitch": 0,
+    "playing": true,
+    "clock": 6.584,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 60,
+    "three": false,
+    "gl": {
+      "Buffer": 563,
+      "Texture": 203,
+      "Program": 13
+    },
+    "heap": 194593346,
+    "mounted": []
+  },
+  "strict": true,
+  "s1": "0054d1efdceff3898a2a352282b2a40628609629876d95ea380ec3f40a226a9e",
+  "planning": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.26150604999998,
+      30.56788292381941
+    ],
+    "zoom": 12.140380467590179,
+    "pitch": 0,
+    "playing": true,
+    "clock": 21.002000000000006,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 600,
+    "three": false,
+    "gl": {
+      "Buffer": 815,
+      "Texture": 356,
+      "Program": 15
+    },
+    "heap": 228318926,
+    "mounted": []
+  },
+  "mapEdge": "264",
+  "export": "WF-2.4-a6bfffc8a042.json",
+  "back": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.26150604999998,
+      30.56788292381941
+    ],
+    "zoom": 12.140380467590179,
+    "pitch": 0,
+    "playing": true,
+    "clock": 51.25399999999998,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 0,
+    "represented": 600,
+    "three": false,
+    "gl": {
+      "Buffer": 1005,
+      "Texture": 444,
+      "Program": 15
+    },
+    "heap": 250014170,
+    "mounted": []
+  },
+  "structures": [
+    {
+      "label": "桥",
+      "way": 795695385,
+      "layer": "1"
+    },
+    {
+      "label": "隧道",
+      "way": 795695362,
+      "layer": "-1"
+    }
+  ],
+  "combined": {
+    "sameMap": true,
+    "canvases": 1,
+    "position": [
+      114.06372460479429,
+      30.66386897452483
+    ],
+    "zoom": 11.86272241276161,
+    "pitch": 45,
+    "playing": true,
+    "clock": 83.34100000000014,
+    "region": [],
+    "vehicles": 2000,
+    "particles": 1,
+    "represented": 200,
+    "three": true,
+    "gl": {
+      "Buffer": 508,
+      "Texture": 184,
+      "Program": 21
+    },
+    "renderer": {
+      "geometries": 0,
+      "textures": 0
+    },
+    "heap": 302107556,
+    "mounted": [
+      "city-v1-land",
+      "city-v1-road",
+      "city-v1-real",
+      "city-v1-sim",
+      "nature-relief",
+      "nature-vector",
+      "wuhan-lod1-first"
+    ]
+  },
+  "layers": {
+    "wf-current": 229,
+    "city-v1-road-surface": 2254,
+    "nature-water": 129,
+    "nature-park": 84,
+    "nature-wood": 40,
+    "nature-green": 66
+  },
+  "gpsPanel": true,
+  "aiStatus": 200,
+  "assessment": "节能减排评估",
+  "compare": "对比分析",
+  "legacy": true,
+  "passed": true
+}

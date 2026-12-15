@@ -1,0 +1,129 @@
+{
+  "visiblePilotIds": [
+    "relation/12662151#675102158",
+    "relation/18020883#675321041",
+    "way/1314164137#whole",
+    "way/675102152#whole",
+    "way/675102153#whole",
+    "way/675102155#whole",
+    "way/675102156#whole",
+    "way/675137415#whole",
+    "way/675321023#whole",
+    "way/675321025#whole",
+    "way/675321027#whole",
+    "way/675321028#whole",
+    "way/675321030#whole",
+    "way/675321032#whole",
+    "way/675321038#whole",
+    "way/675321040#whole",
+    "way/675321055#whole",
+    "way/675321056#whole",
+    "way/675321057#whole",
+    "way/675321058#whole",
+    "way/675321059#whole",
+    "way/675321076#whole",
+    "way/675321082#whole",
+    "way/707988018#whole",
+    "way/707988019#whole",
+    "way/707988020#whole",
+    "way/707988021#whole",
+    "way/707988022#whole",
+    "way/707988023#whole",
+    "way/707988024#whole",
+    "way/707988025#whole",
+    "way/707988026#whole"
+  ],
+  "failureRollback": true,
+  "dimensionSwitch": true,
+  "leaveSiteRestoresA": true,
+  "liveSwitches": [
+    {
+      "value": "B",
+      "before": {
+        "clock": "28807",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.27660759183244,
+              30.55780500584157
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "clock": "28807",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.27660759183244,
+              30.55780500584157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "value": "C",
+      "before": {
+        "clock": "28814",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.27647110842213,
+              30.557782721262143
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "clock": "28814",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.27647110842213,
+              30.557782721262143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "value": "A",
+      "before": {
+        "clock": "28820",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.2763350830606,
+              30.55775930189368
+            ]
+          ]
+        ]
+      },
+      "after": {
+        "clock": "28820",
+        "vehicles": [
+          [
+            "SYN-DAY-1712",
+            [
+              114.2763350830606,
+              30.55775930189368
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "playback": [
+    28807,
+    28814,
+    28820
+  ],
+  "routePoints": 275,
+  "errors": []
+}

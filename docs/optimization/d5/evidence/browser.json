@@ -1,0 +1,39 @@
+{
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "timings": [
+    {
+      "port": 5316,
+      "navigationToComparisonMs": 893.9022
+    },
+    {
+      "port": 5318,
+      "navigationToComparisonMs": 884.2592
+    },
+    {
+      "port": 5318,
+      "navigationToComparisonMs": 872.3449
+    },
+    {
+      "port": 5316,
+      "navigationToComparisonMs": 857.8516999999997
+    },
+    {
+      "port": 5316,
+      "navigationToComparisonMs": 881.8445000000002
+    },
+    {
+      "port": 5318,
+      "navigationToComparisonMs": 860.5806000000002
+    }
+  ],
+  "checks": [
+    "archive and sensitivity, four newly solved tasks, rendered signs, factor drilldown, empty filter, recalculation, navigation and delayed real worker reply",
+    "2026-10-25 public synthetic pair, both activity and trip ledgers downloaded"
+  ],
+  "errors": []
+}

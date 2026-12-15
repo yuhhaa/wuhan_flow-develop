@@ -1,0 +1,15 @@
+{
+  "segments": 18000,
+  "vehicles": 2400,
+  "passages": 16564,
+  "trajectoryVertices": 136278,
+  "aggregateParticlesFullHour": 11837,
+  "aggregateWeightSum": 16564,
+  "currentBucketParticles": 1021,
+  "currentBucketVertices": 7679,
+  "activeParticles": 1018,
+  "playbackSecond": 1320,
+  "weight": 5,
+  "roadVertices": 3142,
+  "buildingFootprints": 548
+}
