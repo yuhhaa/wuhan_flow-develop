@@ -1,0 +1,1397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.0 (2942784 spike-08.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="299716716" visible="true" version="9" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5456594" lon="114.2871880"/>
+ <node id="299844941" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5470257" lon="114.2875166"/>
+ <node id="299844942" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5485202" lon="114.2876226"/>
+ <node id="299844943" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5500621" lon="114.2881644"/>
+ <node id="299844944" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5506326" lon="114.2884527"/>
+ <node id="299844945" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5516859" lon="114.2891005"/>
+ <node id="299844946" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5531602" lon="114.2899514"/>
+ <node id="299844947" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5538779" lon="114.2905596"/>
+ <node id="299844948" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5554278" lon="114.2916325"/>
+ <node id="299844949" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5571601" lon="114.2928475"/>
+ <node id="299844950" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5580793" lon="114.2935100"/>
+ <node id="299844951" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5585944" lon="114.2938185"/>
+ <node id="299844952" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5597666" lon="114.2948028"/>
+ <node id="299844953" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5601985" lon="114.2951220"/>
+ <node id="299844954" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5605403" lon="114.2953688"/>
+ <node id="299844955" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5609722" lon="114.2957577"/>
+ <node id="299844956" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5617113" lon="114.2964712"/>
+ <node id="299844957" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5629099" lon="114.2979169"/>
+ <node id="299844958" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5641224" lon="114.2990434"/>
+ <node id="299844959" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5653211" lon="114.3001901"/>
+ <node id="299844960" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5660520" lon="114.3009116"/>
+ <node id="299844961" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5667917" lon="114.3014192"/>
+ <node id="299844962" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5681819" lon="114.3023090"/>
+ <node id="299844963" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5684955" lon="114.3025698"/>
+ <node id="299844964" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5695347" lon="114.3032250"/>
+ <node id="299844965" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5704804" lon="114.3039036"/>
+ <node id="299844966" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5714642" lon="114.3045272"/>
+ <node id="299844967" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5746130" lon="114.3063873"/>
+ <node id="299844968" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5770609" lon="114.3075956"/>
+ <node id="299844969" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5787974" lon="114.3086296"/>
+ <node id="299844970" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5791265" lon="114.3089314"/>
+ <node id="299844971" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5794544" lon="114.3092519"/>
+ <node id="299844972" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5800744" lon="114.3098406"/>
+ <node id="299844973" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5803607" lon="114.3100619"/>
+ <node id="299844974" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5805974" lon="114.3102242"/>
+ <node id="299844975" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5808410" lon="114.3103999"/>
+ <node id="299844976" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5820429" lon="114.3112931"/>
+ <node id="299844977" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5830266" lon="114.3120387"/>
+ <node id="299844978" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5835300" lon="114.3124022"/>
+ <node id="299844979" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5851301" lon="114.3135595"/>
+ <node id="299844980" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5860076" lon="114.3141147"/>
+ <node id="299844981" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5862939" lon="114.3144098"/>
+ <node id="299844982" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5866610" lon="114.3147772"/>
+ <node id="299844983" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5886606" lon="114.3162981"/>
+ <node id="299844984" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5892528" lon="114.3166186"/>
+ <node id="299844985" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5894549" lon="114.3167433"/>
+ <node id="299844986" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5907017" lon="114.3175507"/>
+ <node id="299844987" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5922279" lon="114.3184358"/>
+ <node id="299844988" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5938718" lon="114.3188448"/>
+ <node id="299844989" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5947145" lon="114.3194202"/>
+ <node id="299844990" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5956357" lon="114.3201041"/>
+ <node id="299844991" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5973073" lon="114.3214103"/>
+ <node id="299844992" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5976155" lon="114.3217229"/>
+ <node id="299844993" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5980472" lon="114.3222029"/>
+ <node id="299844994" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6010924" lon="114.3248275"/>
+ <node id="299844995" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6024141" lon="114.3258789"/>
+ <node id="299844996" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6030674" lon="114.3264167"/>
+ <node id="299844997" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6037912" lon="114.3270832"/>
+ <node id="299844998" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6050713" lon="114.3282460"/>
+ <node id="299844999" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6062278" lon="114.3292156"/>
+ <node id="299845000" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6069677" lon="114.3298097"/>
+ <node id="299845001" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6075818" lon="114.3303300"/>
+ <node id="299845002" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6080389" lon="114.3307511"/>
+ <node id="299845003" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6086714" lon="114.3313010"/>
+ <node id="299845004" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6109291" lon="114.3334065"/>
+ <node id="299845005" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6116920" lon="114.3341428"/>
+ <node id="299845006" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6124238" lon="114.3349340"/>
+ <node id="299845007" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6132063" lon="114.3357468"/>
+ <node id="299845008" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6146098" lon="114.3372944"/>
+ <node id="299845009" visible="true" version="5" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6166088" lon="114.3393221"/>
+ <node id="299845010" visible="true" version="13" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6193510" lon="114.3422377"/>
+ <node id="299845011" visible="true" version="11" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6264140" lon="114.3261444"/>
+ <node id="299845022" visible="true" version="9" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6137904" lon="114.3174326"/>
+ <node id="299845033" visible="true" version="6" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6092370" lon="114.3145587"/>
+ <node id="299845034" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6081232" lon="114.3138197"/>
+ <node id="299845035" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6069677" lon="114.3128742"/>
+ <node id="299845036" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6056276" lon="114.3116981"/>
+ <node id="299845037" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6030651" lon="114.3098956"/>
+ <node id="299845038" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6025041" lon="114.3094987"/>
+ <node id="299845039" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6020378" lon="114.3092144"/>
+ <node id="299845040" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6010681" lon="114.3086323"/>
+ <node id="299845041" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6007819" lon="114.3084258"/>
+ <node id="299845043" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6002924" lon="114.3080717"/>
+ <node id="299845045" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5994867" lon="114.3074280"/>
+ <node id="299845047" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5979375" lon="114.3063444"/>
+ <node id="299845048" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5972022" lon="114.3058428"/>
+ <node id="299845050" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5967578" lon="114.3056014"/>
+ <node id="299845056" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5963884" lon="114.3053547"/>
+ <node id="299845060" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5956011" lon="114.3048960"/>
+ <node id="299845061" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5946429" lon="114.3042871"/>
+ <node id="299845064" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5932899" lon="114.3034288"/>
+ <node id="299845066" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5925280" lon="114.3029085"/>
+ <node id="299845067" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5922556" lon="114.3026429"/>
+ <node id="299845068" visible="true" version="6" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5920789" lon="114.3025504"/>
+ <node id="299845069" visible="true" version="8" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5912189" lon="114.3020958"/>
+ <node id="299845074" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5902468" lon="114.3012133"/>
+ <node id="299845075" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5896373" lon="114.3007439"/>
+ <node id="299845076" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5890993" lon="114.3003979"/>
+ <node id="299845078" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5879587" lon="114.2996979"/>
+ <node id="299845080" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5871609" lon="114.2992070"/>
+ <node id="299845084" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5857674" lon="114.2983755"/>
+ <node id="299845089" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5855296" lon="114.2982039"/>
+ <node id="299845097" visible="true" version="7" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5837401" lon="114.2973000"/>
+ <node id="299845099" visible="true" version="8" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5833406" lon="114.2970170"/>
+ <node id="299845100" visible="true" version="7" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5827368" lon="114.2965315"/>
+ <node id="299845101" visible="true" version="7" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5818397" lon="114.2959777"/>
+ <node id="299845102" visible="true" version="7" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5810984" lon="114.2955203"/>
+ <node id="299845103" visible="true" version="8" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5802221" lon="114.2949691"/>
+ <node id="299845104" visible="true" version="8" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5793654" lon="114.2944635"/>
+ <node id="299845107" visible="true" version="7" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5786195" lon="114.2940800"/>
+ <node id="299845108" visible="true" version="7" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5781589" lon="114.2937621"/>
+ <node id="299845109" visible="true" version="7" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5772987" lon="114.2932110"/>
+ <node id="299845112" visible="true" version="6" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5769165" lon="114.2928703"/>
+ <node id="299845113" visible="true" version="6" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5767387" lon="114.2927375"/>
+ <node id="299845114" visible="true" version="6" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5764662" lon="114.2924640"/>
+ <node id="299845115" visible="true" version="6" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5756095" lon="114.2920428"/>
+ <node id="299845116" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5753612" lon="114.2918001"/>
+ <node id="299845117" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5751880" lon="114.2917424"/>
+ <node id="299845118" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5744733" lon="114.2912945"/>
+ <node id="299845119" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5741303" lon="114.2911376"/>
+ <node id="299845120" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5740091" lon="114.2910598"/>
+ <node id="299845121" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5731258" lon="114.2904067"/>
+ <node id="299845122" visible="true" version="6" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5730346" lon="114.2903155"/>
+ <node id="299845123" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5723383" lon="114.2899052"/>
+ <node id="299845124" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5722587" lon="114.2898113"/>
+ <node id="299845125" visible="true" version="6" changeset="150018622" timestamp="2024-04-15T05:51:46Z" user="CokeLSD" uid="19200054" lat="30.5719481" lon="114.2896624"/>
+ <node id="299845126" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5710092" lon="114.2891112"/>
+ <node id="299845127" visible="true" version="6" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5708615" lon="114.2890194"/>
+ <node id="299845128" visible="true" version="6" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5699908" lon="114.2883589"/>
+ <node id="299845129" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5698950" lon="114.2882341"/>
+ <node id="299845130" visible="true" version="5" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5689435" lon="114.2872242"/>
+ <node id="299845131" visible="true" version="6" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5686340" lon="114.2867950"/>
+ <node id="299845132" visible="true" version="9" changeset="120264468" timestamp="2022-04-27T15:07:25Z" user="blkatbyhh" uid="14128740" lat="30.5682264" lon="114.2862184"/>
+ <node id="1270137402" visible="true" version="5" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5783574" lon="114.2939445"/>
+ <node id="4136207964" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5699585" lon="114.3035200"/>
+ <node id="6867102947" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5533434" lon="114.2900889"/>
+ <node id="6867102965" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5534613" lon="114.2902114"/>
+ <node id="7820089697" visible="true" version="4" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6140985" lon="114.3176727"/>
+ <node id="7820089706" visible="true" version="4" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6144817" lon="114.3179610"/>
+ <node id="7820089707" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6143299" lon="114.3181723"/>
+ <node id="7820089708" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142491" lon="114.3180931"/>
+ <node id="7820089709" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142474" lon="114.3180502"/>
+ <node id="7820089710" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6141585" lon="114.3177438"/>
+ <node id="7874371810" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6145486" lon="114.3179168"/>
+ <node id="8189310658" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5488309" lon="114.2875823"/>
+ <node id="8189310659" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5478123" lon="114.2876494"/>
+ <node id="8189310660" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5476436" lon="114.2876105"/>
+ <node id="8189310661" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5473572" lon="114.2875810"/>
+ <node id="8189310662" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5467058" lon="114.2874737"/>
+ <node id="8189310663" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5464598" lon="114.2874268"/>
+ <node id="8189310664" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5459793" lon="114.2872900"/>
+ <node id="8189310665" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5483539" lon="114.2876641"/>
+ <node id="8189310666" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5482615" lon="114.2876829"/>
+ <node id="8189310667" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5481218" lon="114.2876910"/>
+ <node id="8189310668" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5479612" lon="114.2876843"/>
+ <node id="8189310669" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5492121" lon="114.2876923"/>
+ <node id="8189310670" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5498762" lon="114.2880705"/>
+ <node id="8189310671" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5496902" lon="114.2879820"/>
+ <node id="8189310672" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5493206" lon="114.2877714"/>
+ <node id="8189310673" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5491127" lon="114.2876413"/>
+ <node id="8189310674" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5489476" lon="114.2875998"/>
+ <node id="8189310675" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5486900" lon="114.2875877"/>
+ <node id="8189310676" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5507666" lon="114.2885680"/>
+ <node id="8189310677" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5509745" lon="114.2885338"/>
+ <node id="8189310678" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5508636" lon="114.2885157"/>
+ <node id="8189310679" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5508197" lon="114.2885359"/>
+ <node id="8189310680" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5507441" lon="114.2885647"/>
+ <node id="8189310681" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5507245" lon="114.2885486"/>
+ <node id="8189310682" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5506967" lon="114.2885171"/>
+ <node id="8189310683" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5503081" lon="114.2882837"/>
+ <node id="8189310684" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5509069" lon="114.2885184"/>
+ <node id="8189310685" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5514792" lon="114.2889664"/>
+ <node id="8189310686" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5512921" lon="114.2887880"/>
+ <node id="8189310687" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5510680" lon="114.2885882"/>
+ <node id="8189310688" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5519770" lon="114.2892466"/>
+ <node id="8189310689" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5530796" lon="114.2898012"/>
+ <node id="8189310690" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5530496" lon="114.2898525"/>
+ <node id="8189310691" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5529635" lon="114.2896825"/>
+ <node id="8189310692" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5528795" lon="114.2897616"/>
+ <node id="8189310693" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5533878" lon="114.2901350"/>
+ <node id="8189310694" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5535384" lon="114.2902243"/>
+ <node id="8189310696" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5533355" lon="114.2900855"/>
+ <node id="8189310697" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5534052" lon="114.2901531"/>
+ <node id="8189310698" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5530484" lon="114.2898468"/>
+ <node id="8189310699" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5530796" lon="114.2898069"/>
+ <node id="8189310700" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5529575" lon="114.2896805"/>
+ <node id="8189310701" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5528882" lon="114.2897623"/>
+ <node id="8189310702" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5528004" lon="114.2896973"/>
+ <node id="8189310703" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5526243" lon="114.2895799"/>
+ <node id="8189310704" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5524378" lon="114.2894787"/>
+ <node id="8189310705" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5532728" lon="114.2900480"/>
+ <node id="8189310706" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5535846" lon="114.2902512"/>
+ <node id="8189310707" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5537555" lon="114.2904630"/>
+ <node id="8189310708" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5536585" lon="114.2903356"/>
+ <node id="8189310709" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5544900" lon="114.2910451"/>
+ <node id="8189310710" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5540870" lon="114.2906602"/>
+ <node id="8189310711" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5543330" lon="114.2909083"/>
+ <node id="8189310712" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5542129" lon="114.2907581"/>
+ <node id="8189310713" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5548388" lon="114.2912462"/>
+ <node id="8189310714" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5547603" lon="114.2912087"/>
+ <node id="8189310715" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5546101" lon="114.2911296"/>
+ <node id="8189310716" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5549612" lon="114.2912938"/>
+ <node id="8189349317" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5551102" lon="114.2914165"/>
+ <node id="8189409514" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5516327" lon="114.2890659"/>
+ <node id="8189409515" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5515744" lon="114.2890281"/>
+ <node id="8189409516" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5470127" lon="114.2875149"/>
+ <node id="8189425939" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5469926" lon="114.2875122"/>
+ <node id="8189450603" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5478388" lon="114.2779452"/>
+ <node id="8189450604" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5463605" lon="114.2845166"/>
+ <node id="8189450606" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5470812" lon="114.2814749"/>
+ <node id="8189483943" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5572144" lon="114.2928904"/>
+ <node id="8189483944" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5573980" lon="114.2930058"/>
+ <node id="8189483945" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5594894" lon="114.2945601"/>
+ <node id="8189483946" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5592480" lon="114.2943536"/>
+ <node id="8189483947" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5590794" lon="114.2942114"/>
+ <node id="8189483948" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5588034" lon="114.2939646"/>
+ <node id="8189483949" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5583715" lon="114.2936937"/>
+ <node id="8189483950" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5577560" lon="114.2932445"/>
+ <node id="8189483951" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5576994" lon="114.2932244"/>
+ <node id="8189483952" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5575654" lon="114.2931613"/>
+ <node id="8189483953" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5574996" lon="114.2931090"/>
+ <node id="8189483954" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5578103" lon="114.2932820"/>
+ <node id="8189483955" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5573645" lon="114.2929655"/>
+ <node id="8189483956" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5569742" lon="114.2926584"/>
+ <node id="8189483957" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5569384" lon="114.2926437"/>
+ <node id="8189483958" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5568125" lon="114.2926477"/>
+ <node id="8189483959" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5567640" lon="114.2926289"/>
+ <node id="8189483960" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5570896" lon="114.2927657"/>
+ <node id="8189483961" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5570146" lon="114.2927013"/>
+ <node id="8189483962" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5566854" lon="114.2925297"/>
+ <node id="8189483963" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5563159" lon="114.2922896"/>
+ <node id="8189483964" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5558378" lon="114.2919771"/>
+ <node id="8189483965" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5560122" lon="114.2921032"/>
+ <node id="8189483966" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5556715" lon="114.2918082"/>
+ <node id="8189548051" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5566035" lon="114.2924597"/>
+ <node id="8189548065" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5565736" lon="114.2924343"/>
+ <node id="8189548067" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5550312" lon="114.2913515"/>
+ <node id="8189548097" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5529829" lon="114.2897000"/>
+ <node id="8189548098" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5529728" lon="114.2896920"/>
+ <node id="8189564323" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5522354" lon="114.2893714"/>
+ <node id="8189564324" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5522183" lon="114.2893643"/>
+ <node id="8189564329" visible="true" version="3" changeset="187694729" timestamp="2026-08-19T14:44:13Z" user="OldManCelli" uid="251140" lat="30.5511234" lon="114.2886380"/>
+ <node id="8189564345" visible="true" version="3" changeset="187694729" timestamp="2026-08-19T14:44:13Z" user="OldManCelli" uid="251140" lat="30.5511913" lon="114.2886910"/>
+ <node id="8189564348" visible="true" version="3" changeset="187694729" timestamp="2026-08-19T14:44:13Z" user="OldManCelli" uid="251140" lat="30.5511668" lon="114.2886758"/>
+ <node id="8189564351" visible="true" version="3" changeset="187694729" timestamp="2026-08-19T14:44:13Z" user="OldManCelli" uid="251140" lat="30.5511468" lon="114.2886526"/>
+ <node id="8189719163" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931231" lon="114.3188110"/>
+ <node id="8189719164" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930539" lon="114.3188019"/>
+ <node id="8189719165" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5932077" lon="114.3187064"/>
+ <node id="8189719166" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931387" lon="114.3186571"/>
+ <node id="8189719167" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931511" lon="114.3186380"/>
+ <node id="8189719168" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930544" lon="114.3186101"/>
+ <node id="8189719169" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930663" lon="114.3186219"/>
+ <node id="8189719170" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931826" lon="114.3186547"/>
+ <node id="8189719171" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931658" lon="114.3186282"/>
+ <node id="8189719172" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930406" lon="114.3186255"/>
+ <node id="8189719173" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930475" lon="114.3186071"/>
+ <node id="8189719174" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930692" lon="114.3186346"/>
+ <node id="8189719175" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931197" lon="114.3188153"/>
+ <node id="8189719176" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930192" lon="114.3186463"/>
+ <node id="8189719177" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5929915" lon="114.3186557"/>
+ <node id="8189719178" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5930568" lon="114.3188059"/>
+ <node id="8189719179" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931930" lon="114.3186899"/>
+ <node id="8189719180" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5931757" lon="114.3186249"/>
+ <node id="8189719181" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5932288" lon="114.3187134"/>
+ <node id="8189719182" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5944305" lon="114.3192673"/>
+ <node id="8189719183" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5941765" lon="114.3190741"/>
+ <node id="8189719184" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5939884" lon="114.3189172"/>
+ <node id="8189719185" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5937517" lon="114.3187979"/>
+ <node id="8189719186" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5934400" lon="114.3187550"/>
+ <node id="8189719187" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5927681" lon="114.3185833"/>
+ <node id="8189719188" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5916276" lon="114.3181649"/>
+ <node id="8189719189" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5913343" lon="114.3179879"/>
+ <node id="8189719190" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5899120" lon="114.3170303"/>
+ <node id="8189719191" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5882912" lon="114.3159896"/>
+ <node id="8189719192" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5870074" lon="114.3151340"/>
+ <node id="8189719193" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5880095" lon="114.3158019"/>
+ <node id="8189719194" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5876839" lon="114.3155953"/>
+ <node id="8189719195" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5871344" lon="114.3152493"/>
+ <node id="8189719196" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5857051" lon="114.3139002"/>
+ <node id="8189719197" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5845529" lon="114.3131572"/>
+ <node id="8189719198" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5841661" lon="114.3129198"/>
+ <node id="8189719199" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5833071" lon="114.3122359"/>
+ <node id="8189719200" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5837274" lon="114.3125752"/>
+ <node id="8189719201" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5824724" lon="114.3116069"/>
+ <node id="8189719202" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5814783" lon="114.3108612"/>
+ <node id="8189719203" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5797349" lon="114.3094866"/>
+ <node id="8189719204" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5792558" lon="114.3090682"/>
+ <node id="8189719205" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5789521" lon="114.3087503"/>
+ <node id="8189719206" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5784903" lon="114.3084338"/>
+ <node id="8189719207" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5782316" lon="114.3082809"/>
+ <node id="8189719208" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5775758" lon="114.3078786"/>
+ <node id="8189719209" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5765770" lon="114.3073167"/>
+ <node id="8189719210" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5756348" lon="114.3068714"/>
+ <node id="8189719211" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5761001" lon="114.3071061"/>
+ <node id="8189719212" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5752642" lon="114.3067065"/>
+ <node id="8189719213" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5734846" lon="114.3057080"/>
+ <node id="8189719214" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735475" lon="114.3057580"/>
+ <node id="8189719215" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735605" lon="114.3057188"/>
+ <node id="8189719216" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735111" lon="114.3056742"/>
+ <node id="8189726817" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5742856" lon="114.3061707"/>
+ <node id="8189726818" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5740876" lon="114.3060413"/>
+ <node id="8189726819" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5737897" lon="114.3059058"/>
+ <node id="8189726820" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5739814" lon="114.3059984"/>
+ <node id="8189726821" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735461" lon="114.3057503"/>
+ <node id="8189726822" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735611" lon="114.3057134"/>
+ <node id="8189726823" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5735074" lon="114.3056752"/>
+ <node id="8189726824" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5734924" lon="114.3057074"/>
+ <node id="8189726825" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5733960" lon="114.3056899"/>
+ <node id="8189726826" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5727159" lon="114.3052856"/>
+ <node id="8189726827" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5727346" lon="114.3052326"/>
+ <node id="8189726828" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5726905" lon="114.3051957"/>
+ <node id="8189726829" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5726483" lon="114.3052440"/>
+ <node id="8189726830" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5727118" lon="114.3052775"/>
+ <node id="8189726831" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5727332" lon="114.3052246"/>
+ <node id="8189726832" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5726827" lon="114.3051964"/>
+ <node id="8189726833" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5726552" lon="114.3052460"/>
+ <node id="8189726834" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5727909" lon="114.3053386"/>
+ <node id="8189726835" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5730218" lon="114.3054968"/>
+ <node id="8189726836" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5724826" lon="114.3051240"/>
+ <node id="8189726837" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5720912" lon="114.3049845"/>
+ <node id="8189726838" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5723602" lon="114.3050717"/>
+ <node id="8189726839" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5718077" lon="114.3046425"/>
+ <node id="8189726840" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5718089" lon="114.3048430"/>
+ <node id="8189726841" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5718210" lon="114.3046680"/>
+ <node id="8189726842" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5717875" lon="114.3046291"/>
+ <node id="8189726843" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5716663" lon="114.3045942"/>
+ <node id="8189726844" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5713383" lon="114.3044011"/>
+ <node id="8189726845" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5712413" lon="114.3042684"/>
+ <node id="8189726846" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5712021" lon="114.3042375"/>
+ <node id="8189726847" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5711386" lon="114.3042214"/>
+ <node id="8189726848" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5710497" lon="114.3042107"/>
+ <node id="8189726849" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5708661" lon="114.3041825"/>
+ <node id="8189726850" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5696860" lon="114.3033215"/>
+ <node id="8189726851" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5693384" lon="114.3030976"/>
+ <node id="8189726852" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5685232" lon="114.3025947"/>
+ <node id="8189726853" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5691398" lon="114.3029728"/>
+ <node id="8189726854" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5687888" lon="114.3027435"/>
+ <node id="8189726855" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5684008" lon="114.3024518"/>
+ <node id="8189726856" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5683338" lon="114.3024243"/>
+ <node id="8189726857" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5682183" lon="114.3023533"/>
+ <node id="8189726858" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5671947" lon="114.3016116"/>
+ <node id="8189726859" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5669314" lon="114.3013870"/>
+ <node id="8189726860" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5672512" lon="114.3017182"/>
+ <node id="8189726861" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5672270" lon="114.3016908"/>
+ <node id="8189726862" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5668153" lon="114.3014131"/>
+ <node id="8189726863" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5681156" lon="114.3022285"/>
+ <node id="8189726864" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5678176" lon="114.3020032"/>
+ <node id="8189726865" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5673338" lon="114.3017578"/>
+ <node id="8189726866" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5675428" lon="114.3018731"/>
+ <node id="8189726867" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5671617" lon="114.3015794"/>
+ <node id="8189726868" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5669539" lon="114.3014024"/>
+ <node id="8189726869" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5669008" lon="114.3013836"/>
+ <node id="8189726870" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5663927" lon="114.3011557"/>
+ <node id="8189726871" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5657922" lon="114.3007185"/>
+ <node id="8189726872" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5655289" lon="114.3004516"/>
+ <node id="8189726873" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5650220" lon="114.2998736"/>
+ <node id="8189726874" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5647033" lon="114.2995705"/>
+ <node id="8189726875" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5645647" lon="114.2994162"/>
+ <node id="8189726876" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5643453" lon="114.2992258"/>
+ <node id="8189726877" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5635427" lon="114.2985579"/>
+ <node id="8189726878" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5624249" lon="114.2974180"/>
+ <node id="8189726879" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5620692" lon="114.2969781"/>
+ <node id="8189726880" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5613440" lon="114.2960796"/>
+ <node id="8189732478" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6005048" lon="114.3082112"/>
+ <node id="8189732480" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5950770" lon="114.3045822"/>
+ <node id="8189732483" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5942181" lon="114.3039867"/>
+ <node id="8189732485" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5929921" lon="114.3032652"/>
+ <node id="8189732487" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5928836" lon="114.3032008"/>
+ <node id="8189732488" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5926827" lon="114.3030533"/>
+ <node id="8189732489" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5923479" lon="114.3027100"/>
+ <node id="8189732490" visible="true" version="3" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5917234" lon="114.3023560"/>
+ <node id="8189732493" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5905123" lon="114.3014225"/>
+ <node id="8189732494" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5862292" lon="114.2986464"/>
+ <node id="8189732495" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5844374" lon="114.2976969"/>
+ <node id="8189732497" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5830958" lon="114.2968199"/>
+ <node id="8189732498" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5822322" lon="114.2961654"/>
+ <node id="8189732499" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5813028" lon="114.2956451"/>
+ <node id="8189732500" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5804565" lon="114.2951180"/>
+ <node id="8189732501" visible="true" version="5" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5800062" lon="114.2948525"/>
+ <node id="8189732502" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5797741" lon="114.2947197"/>
+ <node id="8189732504" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5787534" lon="114.2941430"/>
+ <node id="8189732507" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5782720" lon="114.2938641"/>
+ <node id="8189732509" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5777778" lon="114.2936080"/>
+ <node id="8189732511" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5776254" lon="114.2934912"/>
+ <node id="8189732512" visible="true" version="4" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5774696" lon="114.2933665"/>
+ <node id="8189732513" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5747100" lon="114.2914206"/>
+ <node id="8189732514" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5739803" lon="114.2910075"/>
+ <node id="8189732516" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5734208" lon="114.2905767"/>
+ <node id="8189753618" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5738457" lon="114.2908975"/>
+ <node id="8189753619" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5736021" lon="114.2907246"/>
+ <node id="8189753620" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5735495" lon="114.2907232"/>
+ <node id="8189753621" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5734110" lon="114.2906454"/>
+ <node id="8189753622" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5732106" lon="114.2904785"/>
+ <node id="8189753623" visible="true" version="3" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5691201" lon="114.2874925"/>
+ <node id="8189753624" visible="true" version="2" changeset="120264468" timestamp="2022-04-27T15:07:25Z" user="blkatbyhh" uid="14128740" lat="30.5685347" lon="114.2866771"/>
+ <node id="8189753625" visible="true" version="3" changeset="120264468" timestamp="2022-04-27T15:07:25Z" user="blkatbyhh" uid="14128740" lat="30.5683847" lon="114.2864880"/>
+ <node id="8189788617" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5783944" lon="114.2939626"/>
+ <node id="8189788624" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5785185" lon="114.2940270"/>
+ <node id="8189788627" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5778748" lon="114.2936669"/>
+ <node id="8189788638" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5780619" lon="114.2937152"/>
+ <node id="8189788641" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5771994" lon="114.2931037"/>
+ <node id="8189788642" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5770169" lon="114.2929696"/>
+ <node id="8189788659" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5773749" lon="114.2933021"/>
+ <node id="8189788672" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5728852" lon="114.2902843"/>
+ <node id="8189788683" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5729645" lon="114.2903277"/>
+ <node id="8189788686" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5713096" lon="114.2892408"/>
+ <node id="8189837212" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5803150" lon="114.3100266"/>
+ <node id="8189847719" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5806418" lon="114.3102563"/>
+ <node id="8189847722" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5806238" lon="114.3102432"/>
+ <node id="8189847725" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5803342" lon="114.3100414"/>
+ <node id="8189847728" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5896605" lon="114.3168697"/>
+ <node id="8189847763" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5898065" lon="114.3169604"/>
+ <node id="8189847766" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6012159" lon="114.3087369"/>
+ <node id="8189847781" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6014583" lon="114.3088898"/>
+ <node id="8189847784" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5981964" lon="114.3065648"/>
+ <node id="8189847794" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5988633" lon="114.3069962"/>
+ <node id="8189847797" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5985216" lon="114.3067682"/>
+ <node id="8189847801" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5914729" lon="114.3022004"/>
+ <node id="8189847824" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5913297" lon="114.3021360"/>
+ <node id="8189867887" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5824920" lon="114.2963840"/>
+ <node id="8189867888" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5816572" lon="114.2958757"/>
+ <node id="8189867891" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5809253" lon="114.2954130"/>
+ <node id="8189867897" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5823592" lon="114.2963035"/>
+ <node id="8189867904" visible="true" version="3" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5814852" lon="114.2957725"/>
+ <node id="8189867907" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5806528" lon="114.2952240"/>
+ <node id="8189867914" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5800940" lon="114.2948994"/>
+ <node id="8189869466" visible="true" version="3" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5771209" lon="114.2930460"/>
+ <node id="8189918775" visible="true" version="1" changeset="95209179" timestamp="2020-12-03T08:42:59Z" user="Zealandia2" uid="11187753" lat="30.5676092" lon="114.2853471"/>
+ <node id="8189936746" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5703976" lon="114.2886722"/>
+ <node id="8189983533" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5667714" lon="114.3014185"/>
+ <node id="8189983534" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5648950" lon="114.2998092"/>
+ <node id="8189983535" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5649735" lon="114.2998347"/>
+ <node id="8189983536" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5648517" lon="114.2997757"/>
+ <node id="8189983537" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5648038" lon="114.2997153"/>
+ <node id="8189983538" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5718048" lon="114.3048303"/>
+ <node id="8190020149" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6188339" lon="114.3416637"/>
+ <node id="8190020150" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6180768" lon="114.3408604"/>
+ <node id="8190020151" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6175159" lon="114.3402542"/>
+ <node id="8190020152" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6170647" lon="114.3397808"/>
+ <node id="8190020153" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6161610" lon="114.3388541"/>
+ <node id="8190020154" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6157720" lon="114.3384571"/>
+ <node id="8190020155" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6154004" lon="114.3380964"/>
+ <node id="8190020156" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6150368" lon="114.3377410"/>
+ <node id="8190020157" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6140881" lon="114.3366989"/>
+ <node id="8190020159" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6135826" lon="114.3361384"/>
+ <node id="8190020160" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6128116" lon="114.3353310"/>
+ <node id="8190020161" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6120521" lon="114.3345371"/>
+ <node id="8190020162" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6114035" lon="114.3338907"/>
+ <node id="8190020163" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6108794" lon="114.3332751"/>
+ <node id="8190020164" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6108079" lon="114.3331973"/>
+ <node id="8190020166" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6103744" lon="114.3328976"/>
+ <node id="8190020168" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6103265" lon="114.3327266"/>
+ <node id="8190020170" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6100796" lon="114.3326756"/>
+ <node id="8190020171" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6099572" lon="114.3325844"/>
+ <node id="8190020172" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6097772" lon="114.3323873"/>
+ <node id="8190020175" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6095902" lon="114.3321110"/>
+ <node id="8190020176" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6094655" lon="114.3319716"/>
+ <node id="8190020178" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6083586" lon="114.3310314"/>
+ <node id="8190020179" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6072194" lon="114.3300068"/>
+ <node id="8190020180" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6066803" lon="114.3295549"/>
+ <node id="8190020181" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6059220" lon="114.3289903"/>
+ <node id="8190020182" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6056045" lon="114.3287261"/>
+ <node id="8190020183" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6047365" lon="114.3279469"/>
+ <node id="8190020184" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6041778" lon="114.3274386"/>
+ <node id="8190020185" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6033537" lon="114.3266742"/>
+ <node id="8190020186" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6027165" lon="114.3261190"/>
+ <node id="8190020187" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6020643" lon="114.3256134"/>
+ <node id="8190020188" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6015749" lon="114.3252432"/>
+ <node id="8190020189" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6005648" lon="114.3243957"/>
+ <node id="8190020190" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6001701" lon="114.3240470"/>
+ <node id="8190020191" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5995698" lon="114.3235642"/>
+ <node id="8190020192" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5991242" lon="114.3231806"/>
+ <node id="8190020193" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5985990" lon="114.3227327"/>
+ <node id="8190020194" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5968744" lon="114.3210603"/>
+ <node id="8190020195" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5963203" lon="114.3206499"/>
+ <node id="8190020196" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5949292" lon="114.3195341"/>
+ <node id="8190020197" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5950701" lon="114.3196508"/>
+ <node id="8190020198" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5948900" lon="114.3194939"/>
+ <node id="8190020199" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5948415" lon="114.3194684"/>
+ <node id="8190020200" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5952825" lon="114.3198198"/>
+ <node id="8190024950" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6132894" lon="114.3170840"/>
+ <node id="8190024960" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6124088" lon="114.3165193"/>
+ <node id="8190024961" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6119944" lon="114.3162210"/>
+ <node id="8190024962" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6118098" lon="114.3161505"/>
+ <node id="8190024966" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6114854" lon="114.3161103"/>
+ <node id="8190024967" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6110503" lon="114.3158770"/>
+ <node id="8190024982" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.6091354" lon="114.3144313"/>
+ <node id="8190024983" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6086657" lon="114.3141121"/>
+ <node id="8190024984" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6089052" lon="114.3142294"/>
+ <node id="8190024985" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6088007" lon="114.3141603"/>
+ <node id="8190024986" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6085537" lon="114.3140799"/>
+ <node id="8190024987" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6084556" lon="114.3140396"/>
+ <node id="8190024988" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.6075934" lon="114.3134831"/>
+ <node id="8190024989" visible="true" version="4" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6074156" lon="114.3133570"/>
+ <node id="8190024990" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6072263" lon="114.3132283"/>
+ <node id="8190024991" visible="true" version="4" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6074825" lon="114.3133919"/>
+ <node id="8190024992" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6071871" lon="114.3131304"/>
+ <node id="8190024993" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6078473" lon="114.3136333"/>
+ <node id="8190024994" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6060293" lon="114.3120575"/>
+ <node id="8190024995" visible="true" version="2" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.6066585" lon="114.3126181"/>
+ <node id="8190024996" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6052583" lon="114.3113816"/>
+ <node id="8190024997" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6047550" lon="114.3110141"/>
+ <node id="8190024998" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6036884" lon="114.3102577"/>
+ <node id="8190415474" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6072632" lon="114.3133168"/>
+ <node id="8190415489" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6073798" lon="114.3133503"/>
+ <node id="8190424911" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6226913" lon="114.3346269"/>
+ <node id="8190435633" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5974179" lon="114.3214976"/>
+ <node id="8190435656" visible="true" version="3" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5975054" lon="114.3215897"/>
+ <node id="8190435657" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6066961" lon="114.3295697"/>
+ <node id="8190435700" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6067182" lon="114.3295879"/>
+ <node id="8190435703" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6090950" lon="114.3315581"/>
+ <node id="8190435722" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6091655" lon="114.3316125"/>
+ <node id="9520829253" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5534302" lon="114.2901791"/>
+ <node id="9688233589" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5624715" lon="114.2833251"/>
+ <node id="9688299956" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5665960" lon="114.2845809"/>
+ <node id="9688299957" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5665729" lon="114.2847177"/>
+ <node id="9688299958" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5664874" lon="114.2850503"/>
+ <node id="9688299959" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5664274" lon="114.2852086"/>
+ <node id="9688299960" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5663488" lon="114.2853695"/>
+ <node id="9688299961" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5661618" lon="114.2855519"/>
+ <node id="9688299962" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5659158" lon="114.2853561"/>
+ <node id="9688299963" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5656722" lon="114.2852783"/>
+ <node id="9688299964" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5654112" lon="114.2852139"/>
+ <node id="9688299965" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5650324" lon="114.2851415"/>
+ <node id="9688299966" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5645705" lon="114.2849135"/>
+ <node id="9688299967" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5637114" lon="114.2842805"/>
+ <node id="9688299968" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5617344" lon="114.2827570"/>
+ <node id="9688299969" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5612632" lon="114.2824137"/>
+ <node id="9688299970" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5607921" lon="114.2821133"/>
+ <node id="9688299971" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5602839" lon="114.2817378"/>
+ <node id="9688299972" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5598405" lon="114.2815983"/>
+ <node id="9688299973" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5597111" lon="114.2814910"/>
+ <node id="9688299974" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5594617" lon="114.2813945"/>
+ <node id="9688299975" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5591106" lon="114.2811692"/>
+ <node id="9688299976" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5587780" lon="114.2809546"/>
+ <node id="9688299977" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5584085" lon="114.2807186"/>
+ <node id="9688299978" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5580482" lon="114.2803860"/>
+ <node id="9688299979" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5578449" lon="114.2803860"/>
+ <node id="9688299980" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5574015" lon="114.2799783"/>
+ <node id="9688299981" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5569580" lon="114.2797959"/>
+ <node id="9688299982" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5555167" lon="114.2789912"/>
+ <node id="9688299983" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5540385" lon="114.2781758"/>
+ <node id="9688299984" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740" lat="30.5525510" lon="114.2773068"/>
+ <node id="9688299985" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5483220" lon="114.2756742"/>
+ <node id="9690031333" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5666017" lon="114.2844240"/>
+ <node id="9698041449" visible="true" version="1" changeset="120264468" timestamp="2022-04-27T15:07:25Z" user="blkatbyhh" uid="14128740" lat="30.5682079" lon="114.2858454"/>
+ <node id="9698041492" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5647460" lon="114.2850208"/>
+ <node id="9698041493" visible="true" version="1" changeset="120264468" timestamp="2022-04-27T15:07:25Z" user="blkatbyhh" uid="14128740" lat="30.5662518" lon="114.2855895"/>
+ <node id="9698041494" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5663015" lon="114.2855318"/>
+ <node id="9698041495" visible="true" version="2" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5665290" lon="114.2848894"/>
+ <node id="9708556244" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5682969" lon="114.2863807"/>
+ <node id="9708556287" visible="true" version="2" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5761914" lon="114.2923030"/>
+ <node id="9708556288" visible="true" version="2" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5758196" lon="114.2921448"/>
+ <node id="9708556289" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5753635" lon="114.2917170"/>
+ <node id="9708556290" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5752735" lon="114.2916834"/>
+ <node id="9708556293" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5728729" lon="114.2901948"/>
+ <node id="9708556294" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5724665" lon="114.2899548"/>
+ <node id="9708556297" visible="true" version="2" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5710797" lon="114.2890911"/>
+ <node id="9708556299" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740" lat="30.5710347" lon="114.2890683"/>
+ <node id="11258899168" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6054873" lon="114.3286235"/>
+ <node id="11872599399" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6062892" lon="114.3185842"/>
+ <node id="11872599400" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6059755" lon="114.3183068"/>
+ <node id="11872599401" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6059183" lon="114.3183941"/>
+ <node id="11872599402" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6062320" lon="114.3186714"/>
+ <node id="11872599403" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6041201" lon="114.3219424"/>
+ <node id="11872599404" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6038065" lon="114.3216650"/>
+ <node id="11872599405" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6037493" lon="114.3217523"/>
+ <node id="11872599406" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967" lat="30.6040630" lon="114.3220296"/>
+ <node id="13762424816" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5655267" lon="114.2852327"/>
+ <node id="13762424817" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5659874" lon="114.2853829"/>
+ <node id="13762424818" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5660567" lon="114.2854406"/>
+ <node id="13762424819" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5662195" lon="114.2855827"/>
+ <node id="13762424820" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5662697" lon="114.2855841"/>
+ <node id="13762424821" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5662859" lon="114.2855673"/>
+ <node id="13762424822" visible="true" version="1" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738" lat="30.5663165" lon="114.2854553"/>
+ <node id="13872516442" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5918030" lon="114.3182695"/>
+ <node id="13900234236" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6118097" lon="114.3342608"/>
+ <node id="13900234237" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6101707" lon="114.3326998"/>
+ <node id="13900234238" visible="true" version="2" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6100346" lon="114.3326501"/>
+ <node id="13903346622" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5867164" lon="114.2989227"/>
+ <node id="13903346623" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5853125" lon="114.2980912"/>
+ <node id="13903346624" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5840472" lon="114.2974743"/>
+ <node id="13903346625" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5840402" lon="114.2974770"/>
+ <node id="13903347025" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6259662" lon="114.3258011"/>
+ <node id="13903347538" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5909326" lon="114.3019107"/>
+ <node id="13903347547" visible="true" version="2" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5875396" lon="114.2994457"/>
+ <node id="13903347968" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6124492" lon="114.3165381"/>
+ <node id="13903347969" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6124757" lon="114.3165368"/>
+ <node id="13903347970" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6125738" lon="114.3164952"/>
+ <node id="13903347971" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6126142" lon="114.3164912"/>
+ <node id="13903347973" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6094979" lon="114.3148483"/>
+ <node id="13903347974" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6093697" lon="114.3147276"/>
+ <node id="13903347975" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6090350" lon="114.3143354"/>
+ <node id="13903347976" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6089733" lon="114.3142851"/>
+ <node id="13903348001" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6072898" lon="114.3133409"/>
+ <node id="13903348002" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6072436" lon="114.3132752"/>
+ <node id="13903348003" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6071040" lon="114.3130110"/>
+ <node id="13903348314" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6042263" lon="114.3106198"/>
+ <node id="13903348315" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6022594" lon="114.3093324"/>
+ <node id="13903348316" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6002047" lon="114.3080342"/>
+ <node id="13903348317" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6000085" lon="114.3079779"/>
+ <node id="13903348318" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6001008" lon="114.3080100"/>
+ <node id="13903348319" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5999323" lon="114.3079296"/>
+ <node id="13903348320" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5998330" lon="114.3078223"/>
+ <node id="13903348321" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5995860" lon="114.3075272"/>
+ <node id="13903348322" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5996968" lon="114.3076614"/>
+ <node id="13903348323" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5987294" lon="114.3068942"/>
+ <node id="13903348324" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5983785" lon="114.3066850"/>
+ <node id="13903348325" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5976420" lon="114.3061244"/>
+ <node id="13903348326" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5970579" lon="114.3057650"/>
+ <node id="13903348327" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5961529" lon="114.3052152"/>
+ <node id="13903348328" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5934354" lon="114.3035173"/>
+ <node id="13903348329" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5936293" lon="114.3035871"/>
+ <node id="13903348330" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5938695" lon="114.3037319"/>
+ <node id="13903348331" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5910619" lon="114.3020153"/>
+ <node id="13903348332" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5906463" lon="114.3015647"/>
+ <node id="13903348333" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5908344" lon="114.3018155"/>
+ <node id="13903348334" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5885798" lon="114.3000653"/>
+ <node id="13903348403" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6168321" lon="114.3194030"/>
+ <node id="13903348471" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6150230" lon="114.3182668"/>
+ <node id="13903348472" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6145890" lon="114.3179074"/>
+ <node id="13903348473" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6143149" lon="114.3181749"/>
+ <node id="13903348474" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6143963" lon="114.3181133"/>
+ <node id="13903348475" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6143767" lon="114.3181481"/>
+ <node id="13903348476" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142693" lon="114.3181635"/>
+ <node id="13903348477" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142532" lon="114.3181300"/>
+ <node id="13903348478" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142416" lon="114.3178745"/>
+ <node id="13903348479" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6135595" lon="114.3172851"/>
+ <node id="13903348480" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6139404" lon="114.3175440"/>
+ <node id="13903348481" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142468" lon="114.3178980"/>
+ <node id="13903348482" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142255" lon="114.3178470"/>
+ <node id="13903348483" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6143599" lon="114.3181615"/>
+ <node id="13903348484" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6142584" lon="114.3181521"/>
+ <node id="13903348485" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6126800" lon="114.3165126"/>
+ <node id="13903348486" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6125150" lon="114.3165247"/>
+ <node id="13903348487" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6129224" lon="114.3166843"/>
+ <node id="13903348488" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6116124" lon="114.3161264"/>
+ <node id="13903348489" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6119183" lon="114.3161794"/>
+ <node id="13903348490" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6112096" lon="114.3159950"/>
+ <node id="13903348491" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6113527" lon="114.3160728"/>
+ <node id="13903348492" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6117267" lon="114.3161318"/>
+ <node id="13903348493" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6106348" lon="114.3156141"/>
+ <node id="13903348494" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6099699" lon="114.3151689"/>
+ <node id="13903348516" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.5847607" lon="114.2978525"/>
+ <node id="13903348518" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6176377" lon="114.3198802"/>
+ <node id="13903348536" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6216639" lon="114.3225717"/>
+ <node id="13903348537" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6204774" lon="114.3216759"/>
+ <node id="13903348538" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6191294" lon="114.3207264"/>
+ <node id="13903348539" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6161841" lon="114.3190192"/>
+ <node id="13903348540" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6152423" lon="114.3184358"/>
+ <node id="13903348541" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6148568" lon="114.3181072"/>
+ <node id="13903348542" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6147910" lon="114.3180388"/>
+ <node id="13903348543" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6147172" lon="114.3179664"/>
+ <node id="13903348544" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738" lat="30.6146410" lon="114.3179181"/>
+ <node id="13905034032" visible="true" version="1" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5795040" lon="114.2945614"/>
+ <node id="13905034033" visible="true" version="2" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5790271" lon="114.2942731"/>
+ <node id="13905034034" visible="true" version="1" changeset="183554348" timestamp="2026-06-02T16:16:49Z" user="Higashimado" uid="23239738" lat="30.5754363" lon="114.2919221"/>
+ <node id="13906002948" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5828742" lon="114.2966388"/>
+ <node id="13906002949" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5823922" lon="114.2963235"/>
+ <node id="13906003357" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5825832" lon="114.2964376"/>
+ <node id="13906003358" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5783228" lon="114.2939110"/>
+ <node id="13906003359" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5785566" lon="114.2940579"/>
+ <node id="13906003360" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5784839" lon="114.2939968"/>
+ <node id="13906003361" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5792500" lon="114.2943898"/>
+ <node id="13906003387" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5823673" lon="114.2962231"/>
+ <node id="13906003388" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5778206" lon="114.2936401"/>
+ <node id="13906003389" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738" lat="30.5779614" lon="114.2936978"/>
+ <way id="27317521" visible="true" version="53" changeset="184318210" timestamp="2026-06-19T14:15:12Z" user="Maps Man" uid="10216874">
+  <nd ref="299845011"/>
+  <nd ref="8190424911"/>
+  <nd ref="299845010"/>
+  <nd ref="8190020149"/>
+  <nd ref="8190020150"/>
+  <nd ref="8190020151"/>
+  <nd ref="8190020152"/>
+  <nd ref="299845009"/>
+  <nd ref="8190020153"/>
+  <nd ref="8190020154"/>
+  <nd ref="8190020155"/>
+  <nd ref="8190020156"/>
+  <nd ref="299845008"/>
+  <nd ref="8190020157"/>
+  <nd ref="8190020159"/>
+  <nd ref="299845007"/>
+  <nd ref="8190020160"/>
+  <nd ref="299845006"/>
+  <nd ref="8190020161"/>
+  <nd ref="13900234236"/>
+  <nd ref="299845005"/>
+  <nd ref="8190020162"/>
+  <nd ref="299845004"/>
+  <nd ref="8190020163"/>
+  <nd ref="8190020164"/>
+  <nd ref="8190020166"/>
+  <nd ref="8190020168"/>
+  <nd ref="13900234237"/>
+  <nd ref="8190020170"/>
+  <nd ref="13900234238"/>
+  <nd ref="8190020171"/>
+  <nd ref="8190020172"/>
+  <nd ref="8190020175"/>
+  <nd ref="8190020176"/>
+  <nd ref="8190435722"/>
+  <nd ref="8190435703"/>
+  <nd ref="299845003"/>
+  <nd ref="8190020178"/>
+  <nd ref="299845002"/>
+  <nd ref="299845001"/>
+  <nd ref="8190020179"/>
+  <nd ref="299845000"/>
+  <nd ref="8190435700"/>
+  <nd ref="8190435657"/>
+  <nd ref="8190020180"/>
+  <nd ref="299844999"/>
+  <nd ref="8190020181"/>
+  <nd ref="8190020182"/>
+  <nd ref="11258899168"/>
+  <nd ref="299844998"/>
+  <nd ref="8190020183"/>
+  <nd ref="8190020184"/>
+  <nd ref="299844997"/>
+  <nd ref="8190020185"/>
+  <nd ref="299844996"/>
+  <nd ref="8190020186"/>
+  <nd ref="299844995"/>
+  <nd ref="8190020187"/>
+  <nd ref="8190020188"/>
+  <nd ref="299844994"/>
+  <nd ref="8190020189"/>
+  <nd ref="8190020190"/>
+  <nd ref="8190020191"/>
+  <nd ref="8190020192"/>
+  <nd ref="8190020193"/>
+  <nd ref="299844993"/>
+  <nd ref="299844992"/>
+  <nd ref="8190435656"/>
+  <nd ref="8190435633"/>
+  <nd ref="299844991"/>
+  <nd ref="8190020194"/>
+  <nd ref="8190020195"/>
+  <nd ref="299844990"/>
+  <nd ref="8190020200"/>
+  <nd ref="8190020197"/>
+  <nd ref="8190020196"/>
+  <nd ref="8190020198"/>
+  <nd ref="8190020199"/>
+  <nd ref="299844989"/>
+  <nd ref="8189719182"/>
+  <nd ref="8189719183"/>
+  <nd ref="8189719184"/>
+  <nd ref="299844988"/>
+  <nd ref="8189719185"/>
+  <nd ref="8189719186"/>
+  <nd ref="8189719181"/>
+  <nd ref="8189719165"/>
+  <nd ref="8189719179"/>
+  <nd ref="8189719170"/>
+  <nd ref="8189719180"/>
+  <nd ref="8189719171"/>
+  <nd ref="8189719167"/>
+  <nd ref="8189719166"/>
+  <nd ref="8189719163"/>
+  <nd ref="8189719175"/>
+  <nd ref="8189719178"/>
+  <nd ref="8189719164"/>
+  <nd ref="8189719174"/>
+  <nd ref="8189719169"/>
+  <nd ref="8189719168"/>
+  <nd ref="8189719173"/>
+  <nd ref="8189719172"/>
+  <nd ref="8189719176"/>
+  <nd ref="8189719177"/>
+  <nd ref="8189719187"/>
+  <nd ref="299844987"/>
+  <nd ref="13872516442"/>
+  <nd ref="8189719188"/>
+  <nd ref="8189719189"/>
+  <nd ref="299844986"/>
+  <nd ref="8189719190"/>
+  <nd ref="8189847763"/>
+  <nd ref="8189847728"/>
+  <nd ref="299844985"/>
+  <nd ref="299844984"/>
+  <nd ref="299844983"/>
+  <nd ref="8189719191"/>
+  <nd ref="8189719193"/>
+  <nd ref="8189719194"/>
+  <nd ref="8189719195"/>
+  <nd ref="8189719192"/>
+  <nd ref="299844982"/>
+  <nd ref="299844981"/>
+  <nd ref="299844980"/>
+  <nd ref="8189719196"/>
+  <nd ref="299844979"/>
+  <nd ref="8189719197"/>
+  <nd ref="8189719198"/>
+  <nd ref="8189719200"/>
+  <nd ref="299844978"/>
+  <nd ref="8189719199"/>
+  <nd ref="299844977"/>
+  <nd ref="8189719201"/>
+  <nd ref="299844976"/>
+  <nd ref="8189719202"/>
+  <nd ref="299844975"/>
+  <nd ref="8189847719"/>
+  <nd ref="8189847722"/>
+  <nd ref="299844974"/>
+  <nd ref="299844973"/>
+  <nd ref="8189847725"/>
+  <nd ref="8189837212"/>
+  <nd ref="299844972"/>
+  <nd ref="8189719203"/>
+  <nd ref="299844971"/>
+  <nd ref="8189719204"/>
+  <nd ref="299844970"/>
+  <nd ref="8189719205"/>
+  <nd ref="299844969"/>
+  <nd ref="8189719206"/>
+  <nd ref="8189719207"/>
+  <nd ref="8189719208"/>
+  <nd ref="299844968"/>
+  <nd ref="8189719209"/>
+  <nd ref="8189719211"/>
+  <nd ref="8189719210"/>
+  <nd ref="8189719212"/>
+  <nd ref="299844967"/>
+  <nd ref="8189726817"/>
+  <nd ref="8189726818"/>
+  <nd ref="8189726820"/>
+  <nd ref="8189726819"/>
+  <nd ref="8189719214"/>
+  <nd ref="8189726821"/>
+  <nd ref="8189719215"/>
+  <nd ref="8189726822"/>
+  <nd ref="8189719216"/>
+  <nd ref="8189726823"/>
+  <nd ref="8189726824"/>
+  <nd ref="8189719213"/>
+  <nd ref="8189726825"/>
+  <nd ref="8189726835"/>
+  <nd ref="8189726834"/>
+  <nd ref="8189726826"/>
+  <nd ref="8189726830"/>
+  <nd ref="8189726827"/>
+  <nd ref="8189726831"/>
+  <nd ref="8189726828"/>
+  <nd ref="8189726832"/>
+  <nd ref="8189726833"/>
+  <nd ref="8189726829"/>
+  <nd ref="8189726836"/>
+  <nd ref="8189726838"/>
+  <nd ref="8189726837"/>
+  <nd ref="8189726840"/>
+  <nd ref="8189983538"/>
+  <nd ref="8189726841"/>
+  <nd ref="8189726839"/>
+  <nd ref="8189726842"/>
+  <nd ref="8189726843"/>
+  <nd ref="299844966"/>
+  <nd ref="8189726844"/>
+  <nd ref="8189726845"/>
+  <nd ref="8189726846"/>
+  <nd ref="8189726847"/>
+  <nd ref="8189726848"/>
+  <nd ref="8189726849"/>
+  <nd ref="299844965"/>
+  <nd ref="4136207964"/>
+  <nd ref="8189726850"/>
+  <nd ref="299844964"/>
+  <nd ref="8189726851"/>
+  <nd ref="8189726853"/>
+  <nd ref="8189726854"/>
+  <nd ref="8189726852"/>
+  <nd ref="299844963"/>
+  <nd ref="8189726855"/>
+  <nd ref="8189726856"/>
+  <nd ref="8189726857"/>
+  <nd ref="299844962"/>
+  <nd ref="8189726863"/>
+  <nd ref="8189726864"/>
+  <nd ref="8189726866"/>
+  <nd ref="8189726865"/>
+  <nd ref="8189726860"/>
+  <nd ref="8189726861"/>
+  <nd ref="8189726858"/>
+  <nd ref="8189726867"/>
+  <nd ref="8189726868"/>
+  <nd ref="8189726859"/>
+  <nd ref="8189726869"/>
+  <nd ref="8189726862"/>
+  <nd ref="299844961"/>
+  <nd ref="8189983533"/>
+  <nd ref="8189726870"/>
+  <nd ref="299844960"/>
+  <nd ref="8189726871"/>
+  <nd ref="8189726872"/>
+  <nd ref="299844959"/>
+  <nd ref="8189726873"/>
+  <nd ref="8189983535"/>
+  <nd ref="8189983534"/>
+  <nd ref="8189983536"/>
+  <nd ref="8189983537"/>
+  <nd ref="8189726874"/>
+  <nd ref="8189726875"/>
+  <nd ref="8189726876"/>
+  <nd ref="299844958"/>
+  <nd ref="8189726877"/>
+  <nd ref="299844957"/>
+  <nd ref="8189726878"/>
+  <nd ref="8189726879"/>
+  <nd ref="299844956"/>
+  <nd ref="8189726880"/>
+  <nd ref="299844955"/>
+  <nd ref="299844954"/>
+  <nd ref="299844953"/>
+  <nd ref="299844952"/>
+  <nd ref="8189483945"/>
+  <nd ref="8189483946"/>
+  <nd ref="8189483947"/>
+  <nd ref="8189483948"/>
+  <nd ref="299844951"/>
+  <nd ref="8189483949"/>
+  <nd ref="299844950"/>
+  <nd ref="8189483954"/>
+  <nd ref="8189483950"/>
+  <nd ref="8189483951"/>
+  <nd ref="8189483952"/>
+  <nd ref="8189483953"/>
+  <nd ref="8189483944"/>
+  <nd ref="8189483955"/>
+  <nd ref="8189483943"/>
+  <nd ref="299844949"/>
+  <nd ref="8189483960"/>
+  <nd ref="8189483961"/>
+  <nd ref="8189483956"/>
+  <nd ref="8189483957"/>
+  <nd ref="8189483958"/>
+  <nd ref="8189483959"/>
+  <nd ref="8189483962"/>
+  <nd ref="8189548051"/>
+  <nd ref="8189548065"/>
+  <nd ref="8189483963"/>
+  <nd ref="8189483965"/>
+  <nd ref="8189483964"/>
+  <nd ref="8189483966"/>
+  <nd ref="299844948"/>
+  <nd ref="8189349317"/>
+  <nd ref="8189548067"/>
+  <nd ref="8189310716"/>
+  <nd ref="8189310713"/>
+  <nd ref="8189310714"/>
+  <nd ref="8189310715"/>
+  <nd ref="8189310709"/>
+  <nd ref="8189310711"/>
+  <nd ref="8189310712"/>
+  <nd ref="8189310710"/>
+  <nd ref="299844947"/>
+  <nd ref="8189310707"/>
+  <nd ref="8189310708"/>
+  <nd ref="8189310706"/>
+  <nd ref="8189310694"/>
+  <nd ref="6867102965"/>
+  <nd ref="9520829253"/>
+  <nd ref="8189310697"/>
+  <nd ref="8189310693"/>
+  <nd ref="6867102947"/>
+  <nd ref="8189310696"/>
+  <nd ref="8189310705"/>
+  <nd ref="299844946"/>
+  <nd ref="8189310690"/>
+  <nd ref="8189310698"/>
+  <nd ref="8189310699"/>
+  <nd ref="8189310689"/>
+  <nd ref="8189548097"/>
+  <nd ref="8189548098"/>
+  <nd ref="8189310691"/>
+  <nd ref="8189310700"/>
+  <nd ref="8189310701"/>
+  <nd ref="8189310692"/>
+  <nd ref="8189310702"/>
+  <nd ref="8189310703"/>
+  <nd ref="8189310704"/>
+  <nd ref="8189564323"/>
+  <nd ref="8189564324"/>
+  <nd ref="8189310688"/>
+  <nd ref="299844945"/>
+  <nd ref="8189409514"/>
+  <nd ref="8189409515"/>
+  <nd ref="8189310685"/>
+  <nd ref="8189310686"/>
+  <nd ref="8189564345"/>
+  <nd ref="8189564348"/>
+  <nd ref="8189564351"/>
+  <nd ref="8189564329"/>
+  <nd ref="8189310687"/>
+  <nd ref="8189310677"/>
+  <nd ref="8189310684"/>
+  <nd ref="8189310678"/>
+  <nd ref="8189310679"/>
+  <nd ref="8189310676"/>
+  <nd ref="8189310680"/>
+  <nd ref="8189310681"/>
+  <nd ref="8189310682"/>
+  <nd ref="299844944"/>
+  <nd ref="8189310683"/>
+  <nd ref="299844943"/>
+  <nd ref="8189310670"/>
+  <nd ref="8189310671"/>
+  <nd ref="8189310672"/>
+  <nd ref="8189310669"/>
+  <nd ref="8189310673"/>
+  <nd ref="8189310674"/>
+  <nd ref="8189310658"/>
+  <nd ref="8189310675"/>
+  <nd ref="299844942"/>
+  <nd ref="8189310665"/>
+  <nd ref="8189310666"/>
+  <nd ref="8189310667"/>
+  <nd ref="8189310668"/>
+  <nd ref="8189310659"/>
+  <nd ref="8189310660"/>
+  <nd ref="8189310661"/>
+  <nd ref="299844941"/>
+  <nd ref="8189409516"/>
+  <nd ref="8189425939"/>
+  <nd ref="8189310662"/>
+  <nd ref="8189310663"/>
+  <nd ref="8189310664"/>
+  <nd ref="299716716"/>
+  <nd ref="8189450604"/>
+  <nd ref="8189450606"/>
+  <nd ref="8189450603"/>
+  <nd ref="9688299985"/>
+ </way>
+ <way id="1054240023" visible="true" version="1" changeset="120098196" timestamp="2022-04-23T16:54:20Z" user="blkatbyhh" uid="14128740">
+  <nd ref="9688299985"/>
+  <nd ref="9688299984"/>
+  <nd ref="9688299983"/>
+  <nd ref="9688299982"/>
+  <nd ref="9688299981"/>
+  <nd ref="9688299980"/>
+  <nd ref="9688299979"/>
+  <nd ref="9688299978"/>
+  <nd ref="9688299977"/>
+  <nd ref="9688299976"/>
+  <nd ref="9688299975"/>
+  <nd ref="9688299974"/>
+  <nd ref="9688299973"/>
+  <nd ref="9688299972"/>
+  <nd ref="9688299971"/>
+  <nd ref="9688299970"/>
+  <nd ref="9688299969"/>
+  <nd ref="9688299968"/>
+  <nd ref="9688233589"/>
+ </way>
+ <way id="1054472439" visible="true" version="3" changeset="181829887" timestamp="2026-04-26T04:45:40Z" user="Higashimado" uid="23239738">
+  <nd ref="9688233589"/>
+  <nd ref="9688299967"/>
+  <nd ref="9688299966"/>
+  <nd ref="9698041492"/>
+  <nd ref="9688299965"/>
+  <nd ref="9688299964"/>
+  <nd ref="13762424816"/>
+  <nd ref="9688299963"/>
+  <nd ref="9688299962"/>
+  <nd ref="13762424817"/>
+  <nd ref="13762424818"/>
+  <nd ref="9688299961"/>
+  <nd ref="13762424819"/>
+  <nd ref="9698041493"/>
+  <nd ref="13762424820"/>
+  <nd ref="13762424821"/>
+  <nd ref="9698041494"/>
+  <nd ref="13762424822"/>
+  <nd ref="9688299960"/>
+  <nd ref="9688299959"/>
+  <nd ref="9688299958"/>
+  <nd ref="9698041495"/>
+  <nd ref="9688299957"/>
+  <nd ref="9688299956"/>
+  <nd ref="9690031333"/>
+ </way>
+ <way id="1056563079" visible="true" version="4" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738">
+  <nd ref="9708556299"/>
+  <nd ref="9708556297"/>
+  <nd ref="8189788686"/>
+  <nd ref="299845125"/>
+  <nd ref="299845124"/>
+  <nd ref="299845123"/>
+  <nd ref="9708556294"/>
+  <nd ref="9708556293"/>
+  <nd ref="8189788672"/>
+  <nd ref="8189788683"/>
+  <nd ref="299845122"/>
+  <nd ref="299845121"/>
+  <nd ref="8189753622"/>
+  <nd ref="8189732516"/>
+  <nd ref="8189753621"/>
+  <nd ref="8189753620"/>
+  <nd ref="8189753619"/>
+  <nd ref="8189753618"/>
+  <nd ref="8189732514"/>
+  <nd ref="299845120"/>
+  <nd ref="299845119"/>
+  <nd ref="299845118"/>
+  <nd ref="8189732513"/>
+  <nd ref="299845117"/>
+  <nd ref="9708556290"/>
+  <nd ref="9708556289"/>
+  <nd ref="299845116"/>
+  <nd ref="13905034034"/>
+  <nd ref="299845115"/>
+  <nd ref="9708556288"/>
+  <nd ref="9708556287"/>
+  <nd ref="299845114"/>
+  <nd ref="299845113"/>
+  <nd ref="299845112"/>
+  <nd ref="8189788642"/>
+  <nd ref="8189869466"/>
+  <nd ref="8189788641"/>
+  <nd ref="299845109"/>
+  <nd ref="8189788659"/>
+  <nd ref="8189732512"/>
+  <nd ref="8189732511"/>
+  <nd ref="8189732509"/>
+  <nd ref="13906003388"/>
+  <nd ref="8189788627"/>
+  <nd ref="13906003389"/>
+  <nd ref="8189788638"/>
+  <nd ref="299845108"/>
+  <nd ref="8189732507"/>
+  <nd ref="13906003358"/>
+  <nd ref="1270137402"/>
+  <nd ref="8189788617"/>
+  <nd ref="13906003360"/>
+  <nd ref="8189788624"/>
+  <nd ref="13906003359"/>
+  <nd ref="299845107"/>
+  <nd ref="8189732504"/>
+  <nd ref="13905034033"/>
+  <nd ref="13906003361"/>
+  <nd ref="299845104"/>
+  <nd ref="13905034032"/>
+  <nd ref="8189732502"/>
+  <nd ref="8189732501"/>
+  <nd ref="8189867914"/>
+  <nd ref="299845103"/>
+  <nd ref="8189732500"/>
+  <nd ref="8189867907"/>
+  <nd ref="8189867891"/>
+  <nd ref="299845102"/>
+  <nd ref="8189732499"/>
+  <nd ref="8189867904"/>
+  <nd ref="8189867888"/>
+  <nd ref="299845101"/>
+  <nd ref="8189732498"/>
+  <nd ref="13906003387"/>
+  <nd ref="8189867897"/>
+  <nd ref="13906002949"/>
+  <nd ref="8189867887"/>
+  <nd ref="13906003357"/>
+  <nd ref="299845100"/>
+  <nd ref="13906002948"/>
+  <nd ref="8189732497"/>
+  <nd ref="299845099"/>
+ </way>
+ <way id="1056563081" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740">
+  <nd ref="9690031333"/>
+  <nd ref="8189918775"/>
+  <nd ref="9698041449"/>
+ </way>
+ <way id="1056563083" visible="true" version="1" changeset="120444965" timestamp="2022-05-02T06:16:48Z" user="blkatbyhh" uid="14128740">
+  <nd ref="9698041449"/>
+  <nd ref="299845132"/>
+  <nd ref="9708556244"/>
+  <nd ref="8189753625"/>
+  <nd ref="8189753624"/>
+  <nd ref="299845131"/>
+  <nd ref="299845130"/>
+  <nd ref="8189753623"/>
+  <nd ref="299845129"/>
+  <nd ref="299845128"/>
+  <nd ref="8189936746"/>
+  <nd ref="299845127"/>
+  <nd ref="299845126"/>
+  <nd ref="9708556299"/>
+ </way>
+ <way id="1278892027" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967">
+  <nd ref="11872599399"/>
+  <nd ref="11872599400"/>
+  <nd ref="11872599401"/>
+  <nd ref="11872599402"/>
+  <nd ref="11872599399"/>
+  <tag k="bridge:support" v="pylon"/>
+ </way>
+ <way id="1278892028" visible="true" version="1" changeset="150768184" timestamp="2024-05-01T20:36:22Z" user="XD346" uid="4892967">
+  <nd ref="11872599403"/>
+  <nd ref="11872599404"/>
+  <nd ref="11872599405"/>
+  <nd ref="11872599406"/>
+  <nd ref="11872599403"/>
+  <tag k="bridge:support" v="pylon"/>
+ </way>
+ <way id="1525361133" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738">
+  <nd ref="299845080"/>
+  <nd ref="13903347547"/>
+  <nd ref="299845078"/>
+  <nd ref="13903348334"/>
+  <nd ref="299845076"/>
+  <nd ref="299845075"/>
+  <nd ref="299845074"/>
+  <nd ref="8189732493"/>
+  <nd ref="13903348332"/>
+  <nd ref="13903348333"/>
+  <nd ref="13903347538"/>
+  <nd ref="13903348331"/>
+  <nd ref="299845069"/>
+  <nd ref="8189847824"/>
+  <nd ref="8189847801"/>
+  <nd ref="8189732490"/>
+  <nd ref="299845068"/>
+  <nd ref="299845067"/>
+  <nd ref="8189732489"/>
+ </way>
+ <way id="1525361138" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738">
+  <nd ref="8189732489"/>
+  <nd ref="299845066"/>
+  <nd ref="8189732488"/>
+  <nd ref="8189732487"/>
+  <nd ref="8189732485"/>
+  <nd ref="299845064"/>
+  <nd ref="13903348328"/>
+  <nd ref="13903348329"/>
+  <nd ref="13903348330"/>
+  <nd ref="8189732483"/>
+  <nd ref="299845061"/>
+  <nd ref="8189732480"/>
+  <nd ref="299845060"/>
+  <nd ref="13903348327"/>
+  <nd ref="299845056"/>
+ </way>
+ <way id="1525361186" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738">
+  <nd ref="299845056"/>
+  <nd ref="299845050"/>
+  <nd ref="13903348326"/>
+  <nd ref="299845048"/>
+  <nd ref="13903348325"/>
+  <nd ref="299845047"/>
+  <nd ref="8189847784"/>
+  <nd ref="13903348324"/>
+  <nd ref="8189847797"/>
+  <nd ref="13903348323"/>
+  <nd ref="8189847794"/>
+  <nd ref="299845045"/>
+  <nd ref="13903348321"/>
+  <nd ref="13903348322"/>
+  <nd ref="13903348320"/>
+  <nd ref="13903348319"/>
+  <nd ref="13903348317"/>
+  <nd ref="13903348318"/>
+  <nd ref="13903348316"/>
+  <nd ref="299845043"/>
+  <nd ref="8189732478"/>
+  <nd ref="299845041"/>
+  <nd ref="299845040"/>
+  <nd ref="8189847766"/>
+  <nd ref="8189847781"/>
+  <nd ref="299845039"/>
+  <nd ref="13903348315"/>
+  <nd ref="299845038"/>
+  <nd ref="299845037"/>
+  <nd ref="8190024998"/>
+  <nd ref="13903348314"/>
+  <nd ref="8190024997"/>
+  <nd ref="8190024996"/>
+  <nd ref="299845036"/>
+  <nd ref="8190024994"/>
+  <nd ref="8190024995"/>
+  <nd ref="299845035"/>
+  <nd ref="13903348003"/>
+  <nd ref="8190024992"/>
+  <nd ref="8190024990"/>
+  <nd ref="13903348002"/>
+  <nd ref="8190415474"/>
+  <nd ref="13903348001"/>
+  <nd ref="8190415489"/>
+  <nd ref="8190024989"/>
+  <nd ref="8190024991"/>
+  <nd ref="8190024988"/>
+  <nd ref="8190024993"/>
+  <nd ref="299845034"/>
+  <nd ref="8190024987"/>
+  <nd ref="8190024986"/>
+  <nd ref="8190024983"/>
+  <nd ref="8190024985"/>
+ </way>
+ <way id="1525361225" visible="true" version="1" changeset="183525477" timestamp="2026-06-02T03:20:06Z" user="Higashimado" uid="23239738">
+  <nd ref="8190024985"/>
+  <nd ref="8190024984"/>
+  <nd ref="13903347976"/>
+  <nd ref="13903347975"/>
+  <nd ref="8190024982"/>
+  <nd ref="299845033"/>
+  <nd ref="13903347974"/>
+  <nd ref="13903347973"/>
+  <nd ref="13903348494"/>
+  <nd ref="13903348493"/>
+  <nd ref="8190024967"/>
+  <nd ref="13903348490"/>
+  <nd ref="13903348491"/>
+  <nd ref="8190024966"/>
+  <nd ref="13903348488"/>
+  <nd ref="13903348492"/>
+  <nd ref="8190024962"/>
+  <nd ref="13903348489"/>
+  <nd ref="8190024961"/>
+  <nd ref="8190024960"/>
+  <nd ref="13903347968"/>
+  <nd ref="13903347969"/>
+  <nd ref="13903348486"/>
+  <nd ref="13903347970"/>
+  <nd ref="13903347971"/>
+  <nd ref="13903348485"/>
+  <nd ref="13903348487"/>
+  <nd ref="8190024950"/>
+  <nd ref="13903348479"/>
+  <nd ref="299845022"/>
+  <nd ref="13903348480"/>
+  <nd ref="7820089697"/>
+  <nd ref="7820089710"/>
+  <nd ref="13903348482"/>
+  <nd ref="13903348478"/>
+  <nd ref="13903348481"/>
+  <nd ref="7820089709"/>
+  <nd ref="7820089708"/>
+  <nd ref="13903348477"/>
+  <nd ref="13903348484"/>
+  <nd ref="13903348476"/>
+  <nd ref="13903348473"/>
+  <nd ref="7820089707"/>
+  <nd ref="13903348483"/>
+  <nd ref="13903348475"/>
+  <nd ref="13903348474"/>
+  <nd ref="7820089706"/>
+  <nd ref="7874371810"/>
+  <nd ref="13903348472"/>
+  <nd ref="13903348544"/>
+  <nd ref="13903348543"/>
+  <nd ref="13903348542"/>
+  <nd ref="13903348541"/>
+  <nd ref="13903348471"/>
+  <nd ref="13903348540"/>
+  <nd ref="13903348539"/>
+  <nd ref="13903348403"/>
+  <nd ref="13903348518"/>
+  <nd ref="13903348538"/>
+  <nd ref="13903348537"/>
+  <nd ref="13903348536"/>
+  <nd ref="13903347025"/>
+  <nd ref="299845011"/>
+ </way>
+ <way id="1525636628" visible="true" version="1" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738">
+  <nd ref="299845099"/>
+  <nd ref="299845097"/>
+  <nd ref="13903346625"/>
+  <nd ref="13903346624"/>
+  <nd ref="8189732495"/>
+  <nd ref="13903348516"/>
+  <nd ref="13903346623"/>
+  <nd ref="299845089"/>
+  <nd ref="299845084"/>
+  <nd ref="8189732494"/>
+  <nd ref="13903346622"/>
+  <nd ref="299845080"/>
+ </way>
+ <relation id="14069780" visible="true" version="11" changeset="183568111" timestamp="2026-06-03T00:19:11Z" user="Higashimado" uid="23239738">
+  <member type="way" ref="27317521" role="outer"/>
+  <member type="way" ref="1525361225" role="outer"/>
+  <member type="way" ref="1525361186" role="outer"/>
+  <member type="way" ref="1525361138" role="outer"/>
+  <member type="way" ref="1525361133" role="outer"/>
+  <member type="way" ref="1525636628" role="outer"/>
+  <member type="way" ref="1056563079" role="outer"/>
+  <member type="way" ref="1056563083" role="outer"/>
+  <member type="way" ref="1056563081" role="outer"/>
+  <member type="way" ref="1054472439" role="outer"/>
+  <member type="way" ref="1054240023" role="outer"/>
+  <member type="way" ref="1278892027" role="inner"/>
+  <member type="way" ref="1278892028" role="inner"/>
+  <tag k="natural" v="water"/>
+  <tag k="source_ref" v="Aerial Yahoo"/>
+  <tag k="type" v="multipolygon"/>
+  <tag k="water" v="river"/>
+ </relation>
+</osm>
