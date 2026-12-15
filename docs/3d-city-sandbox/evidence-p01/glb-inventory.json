@@ -1,0 +1,1419 @@
+{
+  "location": "web/public/geo/city-sandbox",
+  "assets": 235,
+  "bytes": 9331744,
+  "textures": 0,
+  "images": 0,
+  "files": [
+    {
+      "path": "bridge-detail.glb",
+      "size": 148428,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "bridge.glb",
+      "size": 57044,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "customs-detail.glb",
+      "size": 93332,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "customs.glb",
+      "size": 59908,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12831-faces.glb",
+      "size": 36952,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12831-roof.glb",
+      "size": 11548,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12832-faces.glb",
+      "size": 59420,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12832-roof.glb",
+      "size": 31684,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12834-faces.glb",
+      "size": 13752,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47992-12834-roof.glb",
+      "size": 9760,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12831-faces.glb",
+      "size": 25408,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12831-roof.glb",
+      "size": 14052,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12832-faces.glb",
+      "size": 194468,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12832-roof.glb",
+      "size": 23668,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12834-faces.glb",
+      "size": 35704,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12834-roof.glb",
+      "size": 20060,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12835-faces.glb",
+      "size": 21456,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47993-12835-roof.glb",
+      "size": 8536,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12831-faces.glb",
+      "size": 16148,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12831-roof.glb",
+      "size": 5972,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12832-faces.glb",
+      "size": 22336,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12832-roof.glb",
+      "size": 34184,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12833-faces.glb",
+      "size": 11048,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12833-roof.glb",
+      "size": 20268,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12834-faces.glb",
+      "size": 8864,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12834-roof.glb",
+      "size": 6064,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12835-faces.glb",
+      "size": 5428,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47994-12835-roof.glb",
+      "size": 4960,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12831-faces.glb",
+      "size": 13076,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12831-roof.glb",
+      "size": 7272,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12832-faces.glb",
+      "size": 67552,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12832-roof.glb",
+      "size": 26952,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12833-faces.glb",
+      "size": 21572,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12833-roof.glb",
+      "size": 9412,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12834-faces.glb",
+      "size": 46052,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47995-12834-roof.glb",
+      "size": 33216,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47996-12833-faces.glb",
+      "size": 32116,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47996-12833-roof.glb",
+      "size": 23464,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47996-12834-faces.glb",
+      "size": 20928,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47996-12834-roof.glb",
+      "size": 14740,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47997-12834-faces.glb",
+      "size": 16112,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47997-12834-roof.glb",
+      "size": 38228,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47997-12835-faces.glb",
+      "size": 10616,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47997-12835-roof.glb",
+      "size": 10240,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12842-faces.glb",
+      "size": 35596,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12842-roof.glb",
+      "size": 10276,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12843-faces.glb",
+      "size": 43416,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12843-roof.glb",
+      "size": 14492,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12846-faces.glb",
+      "size": 51276,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12846-roof.glb",
+      "size": 31576,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12847-faces.glb",
+      "size": 18612,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12847-roof.glb",
+      "size": 10380,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12848-faces.glb",
+      "size": 24208,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12848-roof.glb",
+      "size": 11792,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12849-faces.glb",
+      "size": 13756,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47998-12849-roof.glb",
+      "size": 9704,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12842-faces.glb",
+      "size": 9596,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12842-roof.glb",
+      "size": 4972,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12843-faces.glb",
+      "size": 43712,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12843-roof.glb",
+      "size": 12828,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12844-faces.glb",
+      "size": 13808,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12844-roof.glb",
+      "size": 7568,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12845-faces.glb",
+      "size": 18660,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12845-roof.glb",
+      "size": 9008,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12846-faces.glb",
+      "size": 26984,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12846-roof.glb",
+      "size": 9020,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12847-faces.glb",
+      "size": 6368,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12847-roof.glb",
+      "size": 5000,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12848-faces.glb",
+      "size": 20432,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12848-roof.glb",
+      "size": 19652,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12850-faces.glb",
+      "size": 20792,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/47999-12850-roof.glb",
+      "size": 6588,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12843-faces.glb",
+      "size": 98476,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12843-roof.glb",
+      "size": 24680,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12844-faces.glb",
+      "size": 81260,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12844-roof.glb",
+      "size": 35216,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12845-faces.glb",
+      "size": 43312,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12845-roof.glb",
+      "size": 18932,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12846-faces.glb",
+      "size": 23636,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12846-roof.glb",
+      "size": 6260,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12847-faces.glb",
+      "size": 27916,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12847-roof.glb",
+      "size": 20092,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12848-faces.glb",
+      "size": 9612,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12848-roof.glb",
+      "size": 7212,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12849-faces.glb",
+      "size": 11260,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12849-roof.glb",
+      "size": 7692,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12850-faces.glb",
+      "size": 5756,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48000-12850-roof.glb",
+      "size": 5616,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12829-faces.glb",
+      "size": 18280,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12829-roof.glb",
+      "size": 10888,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12831-faces.glb",
+      "size": 6052,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12831-roof.glb",
+      "size": 4968,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12841-faces.glb",
+      "size": 285204,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12841-roof.glb",
+      "size": 9160,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12842-faces.glb",
+      "size": 60464,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12842-roof.glb",
+      "size": 48512,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12843-faces.glb",
+      "size": 71816,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12843-roof.glb",
+      "size": 41728,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12844-faces.glb",
+      "size": 93604,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12844-roof.glb",
+      "size": 51292,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12845-faces.glb",
+      "size": 116004,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12845-roof.glb",
+      "size": 55540,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12846-faces.glb",
+      "size": 34052,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12846-roof.glb",
+      "size": 12260,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12847-faces.glb",
+      "size": 39772,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12847-roof.glb",
+      "size": 13464,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12848-faces.glb",
+      "size": 9596,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12848-roof.glb",
+      "size": 6008,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12849-faces.glb",
+      "size": 76496,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48001-12849-roof.glb",
+      "size": 9940,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12827-faces.glb",
+      "size": 24884,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12827-roof.glb",
+      "size": 16416,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12829-faces.glb",
+      "size": 82720,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12829-roof.glb",
+      "size": 33092,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12830-faces.glb",
+      "size": 10632,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12830-roof.glb",
+      "size": 7608,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12831-faces.glb",
+      "size": 70776,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12831-roof.glb",
+      "size": 23232,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12842-faces.glb",
+      "size": 44452,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12842-roof.glb",
+      "size": 22468,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12843-faces.glb",
+      "size": 111964,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12843-roof.glb",
+      "size": 45404,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12844-faces.glb",
+      "size": 173684,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12844-roof.glb",
+      "size": 76216,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12845-faces.glb",
+      "size": 47992,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12845-roof.glb",
+      "size": 20916,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12846-faces.glb",
+      "size": 33640,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12846-roof.glb",
+      "size": 26372,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12847-faces.glb",
+      "size": 47040,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12847-roof.glb",
+      "size": 17412,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12848-faces.glb",
+      "size": 14084,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12848-roof.glb",
+      "size": 8900,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12849-faces.glb",
+      "size": 18332,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12849-roof.glb",
+      "size": 9592,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12850-faces.glb",
+      "size": 12524,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48002-12850-roof.glb",
+      "size": 12000,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12827-faces.glb",
+      "size": 8556,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12827-roof.glb",
+      "size": 4968,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12828-faces.glb",
+      "size": 18336,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12828-roof.glb",
+      "size": 4976,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12829-faces.glb",
+      "size": 132692,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12829-roof.glb",
+      "size": 36976,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12830-faces.glb",
+      "size": 76184,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12830-roof.glb",
+      "size": 40452,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12831-faces.glb",
+      "size": 22020,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12831-roof.glb",
+      "size": 13004,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12843-faces.glb",
+      "size": 6260,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12843-roof.glb",
+      "size": 4968,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12844-faces.glb",
+      "size": 78668,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12844-roof.glb",
+      "size": 39412,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12845-faces.glb",
+      "size": 192976,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12845-roof.glb",
+      "size": 65092,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12846-faces.glb",
+      "size": 183196,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12846-roof.glb",
+      "size": 70644,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12847-faces.glb",
+      "size": 142124,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12847-roof.glb",
+      "size": 57196,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12848-faces.glb",
+      "size": 29948,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12848-roof.glb",
+      "size": 20032,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12849-faces.glb",
+      "size": 11156,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12849-roof.glb",
+      "size": 6732,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12850-faces.glb",
+      "size": 102892,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48003-12850-roof.glb",
+      "size": 16648,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12827-faces.glb",
+      "size": 17712,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12827-roof.glb",
+      "size": 15968,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12828-faces.glb",
+      "size": 6684,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12828-roof.glb",
+      "size": 3900,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12829-faces.glb",
+      "size": 47976,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12829-roof.glb",
+      "size": 46988,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12830-faces.glb",
+      "size": 17600,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12830-roof.glb",
+      "size": 14700,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12845-faces.glb",
+      "size": 40120,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12845-roof.glb",
+      "size": 25944,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12846-faces.glb",
+      "size": 71456,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12846-roof.glb",
+      "size": 41900,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12847-faces.glb",
+      "size": 168124,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12847-roof.glb",
+      "size": 63244,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12848-faces.glb",
+      "size": 70188,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12848-roof.glb",
+      "size": 37680,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12849-faces.glb",
+      "size": 27084,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12849-roof.glb",
+      "size": 13848,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12850-faces.glb",
+      "size": 6052,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48004-12850-roof.glb",
+      "size": 2708,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12827-faces.glb",
+      "size": 43504,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12827-roof.glb",
+      "size": 3456,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12828-faces.glb",
+      "size": 60324,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12828-roof.glb",
+      "size": 57548,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12829-faces.glb",
+      "size": 64916,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12829-roof.glb",
+      "size": 58796,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12830-faces.glb",
+      "size": 69252,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12830-roof.glb",
+      "size": 22696,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12831-faces.glb",
+      "size": 42616,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12831-roof.glb",
+      "size": 20280,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12847-faces.glb",
+      "size": 120,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12847-roof.glb",
+      "size": 52772,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12848-faces.glb",
+      "size": 101664,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12848-roof.glb",
+      "size": 47472,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12849-faces.glb",
+      "size": 46468,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12849-roof.glb",
+      "size": 18152,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12850-faces.glb",
+      "size": 50180,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12850-roof.glb",
+      "size": 15740,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12851-faces.glb",
+      "size": 26824,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48005-12851-roof.glb",
+      "size": 10312,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12827-faces.glb",
+      "size": 12456,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12827-roof.glb",
+      "size": 6400,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12828-faces.glb",
+      "size": 25768,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12828-roof.glb",
+      "size": 32896,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12829-faces.glb",
+      "size": 6364,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12829-roof.glb",
+      "size": 20408,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12849-faces.glb",
+      "size": 10116,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12849-roof.glb",
+      "size": 5560,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12850-faces.glb",
+      "size": 79252,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12850-roof.glb",
+      "size": 31764,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12851-faces.glb",
+      "size": 56508,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48006-12851-roof.glb",
+      "size": 18808,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48007-12827-faces.glb",
+      "size": 11360,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48007-12827-roof.glb",
+      "size": 4964,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48007-12829-faces.glb",
+      "size": 7776,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48007-12829-roof.glb",
+      "size": 8360,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12841-faces.glb",
+      "size": 14292,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12841-roof.glb",
+      "size": 9524,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12842-faces.glb",
+      "size": 40796,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12842-roof.glb",
+      "size": 24844,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12843-faces.glb",
+      "size": 8036,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48009-12843-roof.glb",
+      "size": 5524,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12841-faces.glb",
+      "size": 76440,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12841-roof.glb",
+      "size": 31196,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12842-faces.glb",
+      "size": 114352,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12842-roof.glb",
+      "size": 65584,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12843-faces.glb",
+      "size": 55172,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48010-12843-roof.glb",
+      "size": 19652,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48011-12842-faces.glb",
+      "size": 26080,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "districts/48011-12842-roof.glb",
+      "size": 14356,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "tower-detail.glb",
+      "size": 163024,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "tower.glb",
+      "size": 24380,
+      "images": 0,
+      "textures": 0
+    },
+    {
+      "path": "woodland.glb",
+      "size": 944204,
+      "images": 0,
+      "textures": 0
+    }
+  ]
+}

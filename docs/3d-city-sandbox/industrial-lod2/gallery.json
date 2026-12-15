@@ -1,0 +1,474 @@
+[
+  {
+    "key": "top",
+    "mode": "LOD1",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 16.95,
+    "pitch": 0,
+    "bearing": 14,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      0.65,
+      0.65
+    ],
+    "gl": {
+      "Buffer": 236,
+      "Texture": 36,
+      "Program": 17
+    },
+    "marks": {
+      "request": 14144.69999999553,
+      "downloaded": 14211.69999999553,
+      "parsed": 14220.09999999404,
+      "uploadStart": 14223.79999999702,
+      "drawSubmitted": 14246.5,
+      "released": 14394.39999999851
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "top",
+    "mode": "LOD2",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 16.95,
+    "pitch": 0,
+    "bearing": 14,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [
+      "way/615187815",
+      "way/615187816",
+      "way/615187822"
+    ],
+    "shell": [
+      0,
+      0
+    ],
+    "gl": {
+      "Buffer": 248,
+      "Texture": 37,
+      "Program": 18
+    },
+    "marks": {
+      "released": 14394.39999999851,
+      "request": 15008.39999999851,
+      "downloaded": 15018.39999999851,
+      "parsed": 15021.5,
+      "uploadStart": 15030.79999999702,
+      "drawSubmitted": 15037.19999999553
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "oblique",
+    "mode": "LOD1",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": -65,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      0.65,
+      0.65
+    ],
+    "gl": {
+      "Buffer": 331,
+      "Texture": 66,
+      "Program": 17
+    },
+    "marks": {
+      "request": 15008.39999999851,
+      "downloaded": 15018.39999999851,
+      "parsed": 15021.5,
+      "uploadStart": 15030.79999999702,
+      "drawSubmitted": 15037.19999999553,
+      "released": 21799.89999999851
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "oblique",
+    "mode": "LOD2",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": -65,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [
+      "way/615187815",
+      "way/615187816",
+      "way/615187822"
+    ],
+    "shell": [
+      0,
+      0
+    ],
+    "gl": {
+      "Buffer": 343,
+      "Texture": 67,
+      "Program": 18
+    },
+    "marks": {
+      "released": 21799.89999999851,
+      "request": 22383.29999999702,
+      "downloaded": 22393.5,
+      "parsed": 22395.69999999553,
+      "uploadStart": 22398.09999999404,
+      "drawSubmitted": 22404.89999999851
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 22383.59999999404,
+        "response": 22384.79999999702,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "reverse",
+    "mode": "LOD1",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": 114.99999999999999,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      0.65,
+      0.65
+    ],
+    "gl": {
+      "Buffer": 338,
+      "Texture": 68,
+      "Program": 17
+    },
+    "marks": {
+      "request": 22383.29999999702,
+      "downloaded": 22393.5,
+      "parsed": 22395.69999999553,
+      "uploadStart": 22398.09999999404,
+      "drawSubmitted": 22404.89999999851,
+      "released": 29183.5
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 22383.59999999404,
+        "response": 22384.79999999702,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "reverse",
+    "mode": "LOD2",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": 114.99999999999999,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [
+      "way/615187815",
+      "way/615187816",
+      "way/615187822"
+    ],
+    "shell": [
+      0,
+      0
+    ],
+    "gl": {
+      "Buffer": 350,
+      "Texture": 69,
+      "Program": 18
+    },
+    "marks": {
+      "released": 29183.5,
+      "request": 29759,
+      "downloaded": 29770.29999999702,
+      "parsed": 29773.09999999404,
+      "uploadStart": 29782.09999999404,
+      "drawSubmitted": 29788.59999999404
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 22383.59999999404,
+        "response": 22384.79999999702,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 29759.19999999553,
+        "response": 29760.5,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "close",
+    "mode": "LOD1",
+    "center": [
+      114.18022,
+      30.47891
+    ],
+    "zoom": 18.35,
+    "pitch": 60,
+    "bearing": -150,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      0.65,
+      0.65
+    ],
+    "gl": {
+      "Buffer": 289,
+      "Texture": 68,
+      "Program": 17
+    },
+    "marks": {
+      "request": 29759,
+      "downloaded": 29770.29999999702,
+      "parsed": 29773.09999999404,
+      "uploadStart": 29782.09999999404,
+      "drawSubmitted": 29788.59999999404,
+      "released": 36843.39999999851
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 22383.59999999404,
+        "response": 22384.79999999702,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 29759.19999999553,
+        "response": 29760.5,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  {
+    "key": "close",
+    "mode": "LOD2",
+    "center": [
+      114.18022,
+      30.47891
+    ],
+    "zoom": 18.35,
+    "pitch": 60,
+    "bearing": -150,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [
+      "way/615187815",
+      "way/615187816",
+      "way/615187822"
+    ],
+    "shell": [
+      0,
+      0
+    ],
+    "gl": {
+      "Buffer": 297,
+      "Texture": 69,
+      "Program": 18
+    },
+    "marks": {
+      "released": 36843.39999999851,
+      "request": 37434.19999999553,
+      "downloaded": 37445.29999999702,
+      "parsed": 37448.69999999553,
+      "uploadStart": 37457.29999999702,
+      "drawSubmitted": 37463.59999999404
+    },
+    "requests": [
+      {
+        "start": 14145,
+        "response": 14147.89999999851,
+        "transfer": 143051,
+        "encoded": 142751
+      },
+      {
+        "start": 15008.69999999553,
+        "response": 15010.39999999851,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 22383.59999999404,
+        "response": 22384.79999999702,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 29759.19999999553,
+        "response": 29760.5,
+        "transfer": 0,
+        "encoded": 142751
+      },
+      {
+        "start": 37434.5,
+        "response": 37435.69999999553,
+        "transfer": 0,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  }
+]

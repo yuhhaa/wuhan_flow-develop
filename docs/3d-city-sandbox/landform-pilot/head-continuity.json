@@ -1,0 +1,110 @@
+[
+  {
+    "site": "hankou",
+    "view": 0,
+    "baseline": 244,
+    "candidate": 244,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 0,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  },
+  {
+    "site": "hankou",
+    "view": 1,
+    "baseline": 28,
+    "candidate": 28,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 0,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  },
+  {
+    "site": "hankou",
+    "view": 2,
+    "baseline": 0,
+    "candidate": 0,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 0,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  },
+  {
+    "site": "moshan",
+    "view": 0,
+    "baseline": 136,
+    "candidate": 136,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 5,
+    "different_z": 3,
+    "max_z_delta_m": 10.422737498034845,
+    "order_equal": true
+  },
+  {
+    "site": "moshan",
+    "view": 1,
+    "baseline": 24,
+    "candidate": 24,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 11,
+    "different_z": 5,
+    "max_z_delta_m": 10.962734581316376,
+    "order_equal": true
+  },
+  {
+    "site": "moshan",
+    "view": 2,
+    "baseline": 11,
+    "candidate": 11,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 7,
+    "different_z": 1,
+    "max_z_delta_m": 6.850993829796753,
+    "order_equal": true
+  },
+  {
+    "site": "outer",
+    "view": 0,
+    "baseline": 259,
+    "candidate": 259,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 5,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  },
+  {
+    "site": "outer",
+    "view": 1,
+    "baseline": 0,
+    "candidate": 0,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 0,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  },
+  {
+    "site": "outer",
+    "view": 2,
+    "baseline": 4,
+    "candidate": 4,
+    "missing": 0,
+    "differing_xy": 0,
+    "different_dimension": 0,
+    "different_z": 0,
+    "max_z_delta_m": 0,
+    "order_equal": true
+  }
+]

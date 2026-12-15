@@ -1,0 +1,41 @@
+{
+  "file": "武汉街区漫游.mp4",
+  "format": "video/mp4;codecs=avc1.42001E",
+  "elapsedMs": 12474.30000000447,
+  "capturedFrames": 95,
+  "decoded": {
+    "width": 1440,
+    "height": 900,
+    "duration": 12.419
+  },
+  "cameras": [
+    {
+      "center": [
+        114.29899999999998,
+        30.585000000000008
+      ],
+      "zoom": 13,
+      "pitch": 45,
+      "bearing": 8
+    },
+    {
+      "center": [
+        114.303,
+        30.605000000000004
+      ],
+      "zoom": 14.4,
+      "pitch": 51.99999999999999,
+      "bearing": 35
+    },
+    {
+      "center": [
+        114.30304999999998,
+        30.605249999999998
+      ],
+      "zoom": 16.4,
+      "pitch": 60,
+      "bearing": 62
+    }
+  ],
+  "errors": []
+}

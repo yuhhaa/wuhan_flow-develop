@@ -1,0 +1,25 @@
+{
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "startup": [
+    {
+      "playableMs": 2508.2316,
+      "statsMs": 8473.435399999998,
+      "glbRequests": 0
+    },
+    {
+      "playableMs": 1474.0791000000008,
+      "statsMs": 7064.527399999999,
+      "glbRequests": 0
+    },
+    {
+      "playableMs": 1339.3773999999976,
+      "statsMs": 6895.686399999999,
+      "glbRequests": 0
+    }
+  ],
+  "cycles": []
+}

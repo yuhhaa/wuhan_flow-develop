@@ -1,0 +1,1370 @@
+{
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "fleet": 2000,
+  "rows": [
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 0,
+      "button": 1530.7999999970198,
+      "clickToMove": 114.89999999850988,
+      "visible": 11566.699999999255,
+      "statistics": 7146.79999999702,
+      "firstMove": 2134.099999997765,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 272.5779999999995,
+      "districtReady": 286.6913999999997
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 0,
+      "button": 1535.2999999970198,
+      "clickToMove": 106.5,
+      "visible": 11498.699999999255,
+      "statistics": 7033.099999997765,
+      "firstMove": 2038.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 361.3870999999999,
+      "districtReady": 376.89140000000043
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 1,
+      "button": 1561.6000000014901,
+      "clickToMove": 119.10000000149012,
+      "visible": 11629.60000000149,
+      "statistics": 7475.300000000745,
+      "firstMove": 2187.10000000149,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 336.3194000000003,
+      "districtReady": 352.386599999998
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 1,
+      "button": 1482.9000000022352,
+      "clickToMove": 115.69999999925494,
+      "visible": 11417,
+      "statistics": 7107.800000000745,
+      "firstMove": 1967.6000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 270.5020000000004,
+      "districtReady": 284.31520000000455
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 2,
+      "button": 1485.800000000745,
+      "clickToMove": 113.5,
+      "visible": 11381.400000002235,
+      "statistics": 7042.400000002235,
+      "firstMove": 1941,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 265.95010000000184,
+      "districtReady": 276.88530000000173
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 2,
+      "button": 1367.199999999255,
+      "clickToMove": 106.69999999925494,
+      "visible": 11331.89999999851,
+      "statistics": 6496.699999999255,
+      "firstMove": 1869.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 333.47189999998955,
+      "districtReady": 350.58980000000156
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 3,
+      "button": 1411.5999999977648,
+      "clickToMove": 107.5,
+      "visible": 11317.39999999851,
+      "statistics": 6823.099999997765,
+      "firstMove": 1863.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 339.20890000001236,
+      "districtReady": 352.95890000001236
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 3,
+      "button": 1377.199999999255,
+      "clickToMove": 106.60000000149012,
+      "visible": 11319.599999997765,
+      "statistics": 6871.300000000745,
+      "firstMove": 1865.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 247.33640000000014,
+      "districtReady": 279.8335999999981
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 4,
+      "button": 1401.800000000745,
+      "clickToMove": 127.80000000074506,
+      "visible": 11295.39999999851,
+      "statistics": 6869.599999997765,
+      "firstMove": 1864.300000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 301.9585999999981,
+      "districtReady": 329.95320000000356
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 4,
+      "button": 1422.0999999977648,
+      "clickToMove": 106.69999999925494,
+      "visible": 11325.199999999255,
+      "statistics": 6831.5,
+      "firstMove": 1873.3999999985099,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 334.1972999999998,
+      "districtReady": 347.94310000000405
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 5,
+      "button": 1361.300000000745,
+      "clickToMove": 117.20000000298023,
+      "visible": 11331,
+      "statistics": 6875.800000000745,
+      "firstMove": 1898.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 288.78609999999753,
+      "districtReady": 328.96650000000955
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 5,
+      "button": 1378.199999999255,
+      "clickToMove": 120,
+      "visible": 11353.5,
+      "statistics": 6899.89999999851,
+      "firstMove": 1907.300000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 270.0677999999898,
+      "districtReady": 288.0087999999814
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 6,
+      "button": 1395,
+      "clickToMove": 105.69999999925494,
+      "visible": 11377.800000000745,
+      "statistics": 6891.5,
+      "firstMove": 1921.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 290.8438000000024,
+      "districtReady": 301.86819999999716
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 6,
+      "button": 1434.5,
+      "clickToMove": 107.30000000074506,
+      "visible": 11382.5,
+      "statistics": 6901.60000000149,
+      "firstMove": 1940,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 322.66130000000703,
+      "districtReady": 340.6453000000038
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 7,
+      "button": 1422.9000000022352,
+      "clickToMove": 111.19999999925494,
+      "visible": 11439.900000002235,
+      "statistics": 6939.60000000149,
+      "firstMove": 1972.6000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 304.2437000000209,
+      "districtReady": 342.3213000000105
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 7,
+      "button": 1410.6000000014901,
+      "clickToMove": 111.89999999850988,
+      "visible": 11375.900000002235,
+      "statistics": 6966.60000000149,
+      "firstMove": 1924.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 254.1238000000012,
+      "districtReady": 284.12570000000414
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 8,
+      "button": 1511.7000000029802,
+      "clickToMove": 107.89999999850988,
+      "visible": 11389.800000000745,
+      "statistics": 7052.800000000745,
+      "firstMove": 1934,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 262.3852000000188,
+      "districtReady": 277.99360000001616
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 8,
+      "button": 1416.5999999977648,
+      "clickToMove": 129,
+      "visible": 11464.89999999851,
+      "statistics": 6976.5,
+      "firstMove": 2022.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 347.77739999999176,
+      "districtReady": 366.19289999999455
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 9,
+      "button": 1482.699999999255,
+      "clickToMove": 107.09999999776483,
+      "visible": 11521.300000000745,
+      "statistics": 7308.800000000745,
+      "firstMove": 2054.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 332.4878000000026,
+      "districtReady": 347.035200000013
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 9,
+      "button": 1417.1000000014901,
+      "clickToMove": 110.10000000149012,
+      "visible": 11433.70000000298,
+      "statistics": 6949.400000002235,
+      "firstMove": 1984.4000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 293.722299999994,
+      "districtReady": 303.11449999999604
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 10,
+      "button": 1474.800000000745,
+      "clickToMove": 114.69999999925494,
+      "visible": 11428.5,
+      "statistics": 6967.70000000298,
+      "firstMove": 1968.9000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 248.04409999999916,
+      "districtReady": 285.2410000000091
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 10,
+      "button": 1457.2999999970198,
+      "clickToMove": 107.80000000074506,
+      "visible": 11364.89999999851,
+      "statistics": 7118.39999999851,
+      "firstMove": 1918.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 315.84109999996144,
+      "districtReady": 330.5254999999888
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 11,
+      "button": 1503.800000000745,
+      "clickToMove": 104.5,
+      "visible": 11459.900000002235,
+      "statistics": 6960.10000000149,
+      "firstMove": 2004,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 330.1746999999741,
+      "districtReady": 349.0761000000057
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 11,
+      "button": 1584.199999999255,
+      "clickToMove": 115.5,
+      "visible": 11589,
+      "statistics": 7190.5,
+      "firstMove": 2141.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 270.02599999995437,
+      "districtReady": 287.9853000000003
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 12,
+      "button": 1447.199999999255,
+      "clickToMove": 106.30000000074506,
+      "visible": 11365.300000000745,
+      "statistics": 6881.699999999255,
+      "firstMove": 1901.8999999985099,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 281.1416999999783,
+      "districtReady": 294.1479999999865
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 12,
+      "button": 1367.5999999977648,
+      "clickToMove": 109.39999999850988,
+      "visible": 11334.199999999255,
+      "statistics": 6847.099999997765,
+      "firstMove": 1878.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 320.43819999997504,
+      "districtReady": 333.781100000022
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 13,
+      "button": 1377.8999999985099,
+      "clickToMove": 104.5,
+      "visible": 11346,
+      "statistics": 6848.199999999255,
+      "firstMove": 1894.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 318.6484000000055,
+      "districtReady": 337.5929999999935
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 13,
+      "button": 1420.5,
+      "clickToMove": 111.89999999850988,
+      "visible": 11383.79999999702,
+      "statistics": 6878.199999999255,
+      "firstMove": 1932.2999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 272.93820000003325,
+      "districtReady": 290.87920000002487
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 14,
+      "button": 1370,
+      "clickToMove": 109.19999999925494,
+      "visible": 11348.39999999851,
+      "statistics": 6841.599999997765,
+      "firstMove": 1889.5999999977648,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 283.92399999999907,
+      "districtReady": 298.3424000000232
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 14,
+      "button": 1375.300000000745,
+      "clickToMove": 114.70000000298023,
+      "visible": 11390,
+      "statistics": 6912.900000002235,
+      "firstMove": 1920.7000000029802,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 328.02760000003036,
+      "districtReady": 341.2070999999996
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 15,
+      "button": 1368.300000000745,
+      "clickToMove": 111,
+      "visible": 11379,
+      "statistics": 6900.89999999851,
+      "firstMove": 1917.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 314.554599999974,
+      "districtReady": 333.6023999999743
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 15,
+      "button": 1333.7999999970198,
+      "clickToMove": 106.79999999701977,
+      "visible": 11313.39999999851,
+      "statistics": 6842.199999999255,
+      "firstMove": 1862.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 278.47279999998864,
+      "districtReady": 290.51540000003297
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 16,
+      "button": 1426.7000000029802,
+      "clickToMove": 105.80000000074506,
+      "visible": 11386.5,
+      "statistics": 6915.900000002235,
+      "firstMove": 1916.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 263.8218000000343,
+      "districtReady": 281.118300000031
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 16,
+      "button": 1339.6000000014901,
+      "clickToMove": 114.19999999925494,
+      "visible": 11329.5,
+      "statistics": 6808.39999999851,
+      "firstMove": 1864,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 341.2004999999772,
+      "districtReady": 352.5285000000149
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 17,
+      "button": 1396.9000000022352,
+      "clickToMove": 110.30000000074506,
+      "visible": 11376.10000000149,
+      "statistics": 6879.400000002235,
+      "firstMove": 1920.9000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 305.09840000001714,
+      "districtReady": 343.88000000000466
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 17,
+      "button": 1359,
+      "clickToMove": 113.39999999850988,
+      "visible": 11325.800000000745,
+      "statistics": 6842.800000000745,
+      "firstMove": 1870.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 279.63199999998324,
+      "districtReady": 299.053899999999
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 18,
+      "button": 1362.3999999985099,
+      "clickToMove": 113.60000000149012,
+      "visible": 11346.199999999255,
+      "statistics": 6850,
+      "firstMove": 1882,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 250.5565999999526,
+      "districtReady": 284.3564999999944
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 18,
+      "button": 1404.300000000745,
+      "clickToMove": 111.5,
+      "visible": 11385.5,
+      "statistics": 6882.099999997765,
+      "firstMove": 1919.8999999985099,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 322.5200000000186,
+      "districtReady": 338.60879999998724
+    },
+    {
+      "variant": "B",
+      "mode": "new-process",
+      "i": 19,
+      "button": 1345.1000000014901,
+      "clickToMove": 107,
+      "visible": 11327,
+      "statistics": 6815.699999999255,
+      "firstMove": 1863.1000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 325.98470000003,
+      "districtReady": 335.15460000000894
+    },
+    {
+      "variant": "A",
+      "mode": "new-process",
+      "i": 19,
+      "button": 1329.3999999985099,
+      "clickToMove": 112.20000000298023,
+      "visible": 11316.199999999255,
+      "statistics": 6829.699999999255,
+      "firstMove": 1858,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 274.87510000000475,
+      "districtReady": 291.0788000000175
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 0,
+      "button": 1393.8999999985099,
+      "clickToMove": 105,
+      "visible": 11369.89999999851,
+      "statistics": 6890.39999999851,
+      "firstMove": 1913.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 263.7878999999957,
+      "districtReady": 278.10349999996834
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 0,
+      "button": 639.1000000014901,
+      "clickToMove": 111.80000000074506,
+      "visible": 10647.20000000298,
+      "statistics": 5999.10000000149,
+      "firstMove": 1179.2000000029802,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 224.0323999999673,
+      "districtReady": 239.44370000000345
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 1,
+      "button": 619.9000000022352,
+      "clickToMove": 107.59999999776483,
+      "visible": 10629.300000000745,
+      "statistics": 5989.199999999255,
+      "firstMove": 1171.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 196.73259999998845,
+      "districtReady": 222.2373999999836
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 1,
+      "button": 626.6000000014901,
+      "clickToMove": 105.5,
+      "visible": 10659.10000000149,
+      "statistics": 5767,
+      "firstMove": 1173.300000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 188.69579999998678,
+      "districtReady": 219.41869999992196
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 2,
+      "button": 637.8999999985099,
+      "clickToMove": 106.30000000074506,
+      "visible": 10639.89999999851,
+      "statistics": 5873.89999999851,
+      "firstMove": 1174.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 194.88690000004135,
+      "districtReady": 225.8888000000734
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 2,
+      "button": 653.5999999977648,
+      "clickToMove": 109.59999999776483,
+      "visible": 10681.89999999851,
+      "statistics": 6001.89999999851,
+      "firstMove": 1203.2999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 208.99820000003092,
+      "districtReady": 224.23300000000745
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 3,
+      "button": 642.0999999977648,
+      "clickToMove": 113.30000000074506,
+      "visible": 10647,
+      "statistics": 5924.099999997765,
+      "firstMove": 1182,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 202.0860999999568,
+      "districtReady": 232.95279999997
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 3,
+      "button": 653.8999999985099,
+      "clickToMove": 105.90000000223517,
+      "visible": 10653.699999999255,
+      "statistics": 5921.099999997765,
+      "firstMove": 1187,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 194.17839999997523,
+      "districtReady": 220.02569999999832
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 4,
+      "button": 620.8999999985099,
+      "clickToMove": 104.90000000223517,
+      "visible": 10645,
+      "statistics": 5971.5,
+      "firstMove": 1167.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 184.52460000000428,
+      "districtReady": 226.953199999989
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 4,
+      "button": 601.5,
+      "clickToMove": 104,
+      "visible": 10616.39999999851,
+      "statistics": 5880.199999999255,
+      "firstMove": 1166.0999999977648,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 195.923000000068,
+      "districtReady": 224.6301000000676
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 5,
+      "button": 621.9000000022352,
+      "clickToMove": 104.70000000298023,
+      "visible": 10636,
+      "statistics": 5836.20000000298,
+      "firstMove": 1177.7000000029802,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 201.22460000007413,
+      "districtReady": 230.2840000001015
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 5,
+      "button": 717,
+      "clickToMove": 108.80000000074506,
+      "visible": 10713.199999999255,
+      "statistics": 6088.79999999702,
+      "firstMove": 1242,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 186.81570000003558,
+      "districtReady": 230.7054000000935
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 6,
+      "button": 595.1999999992549,
+      "clickToMove": 106.90000000223517,
+      "visible": 10645.400000002235,
+      "statistics": 5879.699999999255,
+      "firstMove": 1176.9000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 192.9262999999337,
+      "districtReady": 217.45169999997597
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 6,
+      "button": 609.8999999985099,
+      "clickToMove": 105.79999999701977,
+      "visible": 10645.099999997765,
+      "statistics": 5923.39999999851,
+      "firstMove": 1177.7999999970198,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 198.41619999997783,
+      "districtReady": 226.83069999993313
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 7,
+      "button": 635.4000000022352,
+      "clickToMove": 103.69999999925494,
+      "visible": 10665.10000000149,
+      "statistics": 5883.60000000149,
+      "firstMove": 1178.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 199.88439999998081,
+      "districtReady": 223.57609999994747
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 7,
+      "button": 629.8999999985099,
+      "clickToMove": 110.30000000074506,
+      "visible": 10660.300000000745,
+      "statistics": 5863,
+      "firstMove": 1192.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 186.9501000000164,
+      "districtReady": 230.78390000003856
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 8,
+      "button": 657.3999999985099,
+      "clickToMove": 107.90000000223517,
+      "visible": 10659.699999999255,
+      "statistics": 5867.800000000745,
+      "firstMove": 1202.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 197.18489999999292,
+      "districtReady": 219.89590000000317
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 8,
+      "button": 662.6999999992549,
+      "clickToMove": 105.20000000298023,
+      "visible": 10682.5,
+      "statistics": 6016.699999999255,
+      "firstMove": 1220.9000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 208.61060000001453,
+      "districtReady": 225.24529999995138
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 9,
+      "button": 595.8999999985099,
+      "clickToMove": 104.80000000074506,
+      "visible": 10634.699999999255,
+      "statistics": 5861.199999999255,
+      "firstMove": 1178.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 193.05180000001565,
+      "districtReady": 221.97510000003967
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 9,
+      "button": 626.5,
+      "clickToMove": 105.89999999850988,
+      "visible": 10633.89999999851,
+      "statistics": 5880.599999997765,
+      "firstMove": 1174.3999999985099,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 189.9936999999918,
+      "districtReady": 221.141500000027
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 10,
+      "button": 624.9000000022352,
+      "clickToMove": 109.80000000074506,
+      "visible": 10642.400000002235,
+      "statistics": 5845.60000000149,
+      "firstMove": 1180.1000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 192.4159000000218,
+      "districtReady": 220.57539999997243
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 10,
+      "button": 602.4000000022352,
+      "clickToMove": 103.29999999701977,
+      "visible": 10606.60000000149,
+      "statistics": 5872.5,
+      "firstMove": 1165.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 214.77060000004712,
+      "districtReady": 233.43969999998808
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 11,
+      "button": 637.5999999977648,
+      "clickToMove": 106.90000000223517,
+      "visible": 10626.5,
+      "statistics": 5832.300000000745,
+      "firstMove": 1174,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 225.8312000000151,
+      "districtReady": 241.4817000000039
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 11,
+      "button": 680,
+      "clickToMove": 108.5,
+      "visible": 10664.099999997765,
+      "statistics": 6042.800000000745,
+      "firstMove": 1196.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 207.33719999995083,
+      "districtReady": 226.4161000000313
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 12,
+      "button": 678.8999999985099,
+      "clickToMove": 107.19999999925494,
+      "visible": 10639.60000000149,
+      "statistics": 6081,
+      "firstMove": 1192.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 210.4721000000136,
+      "districtReady": 233.61739999998827
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 12,
+      "button": 674.6999999992549,
+      "clickToMove": 109.10000000149012,
+      "visible": 10725.800000000745,
+      "statistics": 6991,
+      "firstMove": 1254.1000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 251.1149999999907,
+      "districtReady": 263.71429999999236
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 13,
+      "button": 702.3000000007451,
+      "clickToMove": 113.70000000298023,
+      "visible": 10679.599999997765,
+      "statistics": 6240.199999999255,
+      "firstMove": 1234.300000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 219.2441000000108,
+      "districtReady": 232.37619999994058
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 13,
+      "button": 657.6999999992549,
+      "clickToMove": 108.09999999776483,
+      "visible": 10646.60000000149,
+      "statistics": 5971.199999999255,
+      "firstMove": 1187.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 236.08230000000913,
+      "districtReady": 251.8819000000367
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 14,
+      "button": 635.5,
+      "clickToMove": 103.60000000149012,
+      "visible": 10659.60000000149,
+      "statistics": 6141.900000002235,
+      "firstMove": 1182.6000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 224.25219999998808,
+      "districtReady": 236.38160000008065
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 14,
+      "button": 630.8000000007451,
+      "clickToMove": 107.60000000149012,
+      "visible": 10719.199999999255,
+      "statistics": 6007.199999999255,
+      "firstMove": 1246.6000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 207.35369999997783,
+      "districtReady": 219.10409999999683
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 15,
+      "button": 663.5,
+      "clickToMove": 106.89999999850988,
+      "visible": 10665.199999999255,
+      "statistics": 5967.39999999851,
+      "firstMove": 1199.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 200.77150000003166,
+      "districtReady": 221.65800000005402
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 15,
+      "button": 629.2000000029802,
+      "clickToMove": 106,
+      "visible": 10638.900000002235,
+      "statistics": 5970.5,
+      "firstMove": 1173.1000000014901,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 191.83050000004005,
+      "districtReady": 224.858099999954
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 16,
+      "button": 617.1000000014901,
+      "clickToMove": 105.39999999850988,
+      "visible": 10660.800000000745,
+      "statistics": 5956.10000000149,
+      "firstMove": 1184.8999999985099,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 196.25440000009257,
+      "districtReady": 223.41070000000764
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 16,
+      "button": 628.8000000007451,
+      "clickToMove": 111.79999999701977,
+      "visible": 10609.699999999255,
+      "statistics": 5850.900000002235,
+      "firstMove": 1174.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 208.98929999989923,
+      "districtReady": 220.8244999999879
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 17,
+      "button": 671.4000000022352,
+      "clickToMove": 106.19999999925494,
+      "visible": 10638.5,
+      "statistics": 5885.5,
+      "firstMove": 1164.800000000745,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 220.39849999989383,
+      "districtReady": 238.25129999988712
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 17,
+      "button": 631.8000000007451,
+      "clickToMove": 105.90000000223517,
+      "visible": 10653.60000000149,
+      "statistics": 6003.800000000745,
+      "firstMove": 1194.9000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 187.99650000000838,
+      "districtReady": 221.20939999993425
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 18,
+      "button": 584.5,
+      "clickToMove": 106.5,
+      "visible": 10636.800000000745,
+      "statistics": 5888.400000002235,
+      "firstMove": 1168.4000000022352,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 187.60130000009667,
+      "districtReady": 225.76410000002943
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 18,
+      "button": 624.6000000014901,
+      "clickToMove": 110.29999999701977,
+      "visible": 10632.199999999255,
+      "statistics": 5863.60000000149,
+      "firstMove": 1187.699999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 207.25059999991208,
+      "districtReady": 235.53779999993276
+    },
+    {
+      "variant": "B",
+      "mode": "new-context",
+      "i": 19,
+      "button": 651.5999999977648,
+      "clickToMove": 117.5,
+      "visible": 10670.89999999851,
+      "statistics": 5888.599999997765,
+      "firstMove": 1199.199999999255,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 208.8972000000067,
+      "districtReady": 225.93979999993462
+    },
+    {
+      "variant": "A",
+      "mode": "new-context",
+      "i": 19,
+      "button": 636.3999999985099,
+      "clickToMove": 111.69999999925494,
+      "visible": 10633.199999999255,
+      "statistics": 5976.199999999255,
+      "firstMove": 1180.5,
+      "workers": [
+        "maplibre-gl-worker-Bn3N37MR.js",
+        "activity.worker-C38Rjafd.js"
+      ],
+      "initialGLBs": 0,
+      "firstThreeFrame": 185.01580000005197,
+      "districtReady": 221.7033999999985
+    }
+  ]
+}

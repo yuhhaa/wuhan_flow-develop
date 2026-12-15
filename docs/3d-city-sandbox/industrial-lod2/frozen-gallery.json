@@ -1,0 +1,126 @@
+[
+  {
+    "key": "top",
+    "mode": "frozen",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 16.95,
+    "pitch": 0,
+    "bearing": 14,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      null,
+      null
+    ],
+    "gl": {
+      "Buffer": 220,
+      "Texture": 36,
+      "Program": 17
+    },
+    "marks": {},
+    "requests": [],
+    "canvases": 1
+  },
+  {
+    "key": "oblique",
+    "mode": "frozen",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": -65,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      null,
+      null
+    ],
+    "gl": {
+      "Buffer": 315,
+      "Texture": 66,
+      "Program": 17
+    },
+    "marks": {},
+    "requests": [],
+    "canvases": 1
+  },
+  {
+    "key": "reverse",
+    "mode": "frozen",
+    "center": [
+      114.1807,
+      30.47747
+    ],
+    "zoom": 17.05,
+    "pitch": 45,
+    "bearing": 114.99999999999999,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      null,
+      null
+    ],
+    "gl": {
+      "Buffer": 322,
+      "Texture": 68,
+      "Program": 17
+    },
+    "marks": {},
+    "requests": [],
+    "canvases": 1
+  },
+  {
+    "key": "close",
+    "mode": "frozen",
+    "center": [
+      114.18022,
+      30.47891
+    ],
+    "zoom": 18.35,
+    "pitch": 60,
+    "bearing": -150,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [],
+    "shell": [
+      null,
+      null
+    ],
+    "gl": {
+      "Buffer": 273,
+      "Texture": 68,
+      "Program": 17
+    },
+    "marks": {},
+    "requests": [],
+    "canvases": 1
+  }
+]

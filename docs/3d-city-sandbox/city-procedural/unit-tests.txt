@@ -1,0 +1,12 @@
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+
+ Test Files  58 passed (58)
+      Tests  268 passed (268)
+   Start at  23:54:27
+   Duration  18.26s (tests 82%, import 13%, transform 4%, worker 1%)
+
+    Isolate  58 workers spawned · ~149ms startup each (spawn + environment, per file)
+             at least ~2.01s faster with isolate: false — reuses workers across files instead of one per file
+

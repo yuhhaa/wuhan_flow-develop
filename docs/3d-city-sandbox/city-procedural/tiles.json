@@ -1,0 +1,26 @@
+{
+  "land": {
+    "features": 9642,
+    "parts": 0,
+    "tiles": 1560,
+    "bytes": 2225905
+  },
+  "road": {
+    "features": 71596,
+    "parts": 0,
+    "tiles": 2720,
+    "bytes": 10440318
+  },
+  "real": {
+    "features": 19921,
+    "parts": 0,
+    "tiles": 1032,
+    "bytes": 2905092
+  },
+  "sim": {
+    "features": 42664,
+    "parts": 42664,
+    "tiles": 1440,
+    "bytes": 7714544
+  }
+}

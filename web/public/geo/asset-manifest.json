@@ -1,0 +1,27 @@
+{
+  "source": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "retrieved": "2026-09-22",
+  "bbox": [
+    114.282,
+    30.574,
+    114.312,
+    30.598
+  ],
+  "roads": 419,
+  "buildings": 548,
+  "water": 4,
+  "regions": 14,
+  "vertices": 3142,
+  "heightSources": {
+    "示意高度 18m": 529,
+    "OSM height": 6,
+    "OSM levels × 3m": 13
+  },
+  "river": {
+    "relation": 14069780,
+    "outerRings": 1,
+    "innerRings": 2,
+    "vertices": 670
+  }
+}

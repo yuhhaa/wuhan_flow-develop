@@ -1,0 +1,299 @@
+{
+  "changes": [
+    {
+      "file": "web/public/geo/city-sandbox/blocks.geojson",
+      "before": "831ff24b5de5c80c971726b6d289af639562678b257f022ed54ef544ed4b200c",
+      "after": "95d02ade2e9de975ccffcc6e60b72d03f5f7da6fb8fc27412aa7568c16ba321f"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/47998-12846-faces.glb",
+      "before": "2b647ea20b9dbde37d1732c0263f4696aeb2da8d2960999739f7a491712be4bd",
+      "after": "8ada3549603b42bd666a9a0e520cb69abf134d4ae6c4128bb9d79f6cba2fe35d"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/47998-12846-roof.glb",
+      "before": "d16d154abe3927bac8bb90004e3e4cc7ca2ddd53158c1b663b8dcd731ab0a461",
+      "after": "fbdd8f0d523905942aae83348756af934d20b39c2747b08f8a51622fb69f4058"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/48002-12831-faces.glb",
+      "before": "e903e26ec821ab8ff9319040843831b09cc0d785cd485355c338af9ce896a759",
+      "after": "c832bdb0ca48be89f630770d1bd34f08c6499bda56083b18d9abb2dc3dacccc1"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/48002-12831-roof.glb",
+      "before": "1603f9fc971cef28ac5968357ac7c43a10035b92df683de95070af0761ae996f",
+      "after": "ea4fbb1adf007f98c2b9af3dda619b73e5eda972727e5dbb288fbfc292b09fdb"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/48002-12844-faces.glb",
+      "before": "63f316578c115449f49ee096c0ae083587d85878c277a94dadb5a7db3aae38e8",
+      "after": "0047ff47aa080239fc5c554a3fd2ff75dc6cc30c91ac55e2cb046f642ee31d8d"
+    },
+    {
+      "file": "web/public/geo/city-sandbox/districts/48002-12844-roof.glb",
+      "before": "e2664f0821a670bf41a75cc4a34b06f4d0db8ad8a362846bb83e7d20c8aebe8a",
+      "after": "8676446e147dbf621aac0212da9782a9d15def295d4a702cc31827951629553c"
+    },
+    {
+      "file": "web/scripts/city-sandbox/generate.mjs",
+      "before": "f4c3cd7119a052263bab3d1319f27f594dd43bfc246a712d53d5d6f9ecad7132",
+      "after": "d42bd22d55a809ff6a19998b494bd500902d3973700902ed5a3972c81b46c81c"
+    },
+    {
+      "file": "web/src/analytics/Analysis.tsx",
+      "before": "40e44ce278e76f3c93261b3d543a5c9fc28b2ccea7cc66e768a01700cc4c3c4b",
+      "after": "2258fdd135211f35962d6a01e519c14c59b5ed651d2514c5a52269e79794e9c5"
+    },
+    {
+      "file": "web/src/contracts/index.ts",
+      "before": "a79cf48f0da18b382afbe7bdc37535692f2db0c771028e11caf0eda5396fa644",
+      "after": "0ed6354e339b1fcc4891ced36f555b33a2f514fa29ea433089404e4b32c54ede"
+    },
+    {
+      "file": "web/src/datasets/configuration.ts",
+      "before": "5de782805359fcaa75f5cd973032c0a3803f5c2e550c274e1643807f1efa6cfe",
+      "after": "789c924476085ac05b33b495f6c4a1fbac93b3811296fcdcb16d328396e21d4c"
+    },
+    {
+      "file": "web/src/demo/DemoOdDataProvider.ts",
+      "before": "9459d686a775bf4480781138a90e1ebbc82ab005c185660fdf53550728518d4c",
+      "after": "addfafd039c5c0e2c5966c658d7bd6bbe2b6c5b2d0c0d629b1a3406a02aada52"
+    },
+    {
+      "file": "web/src/filters/RegionSelector.tsx",
+      "before": "98ffe15fb9455b210fb11a73db2c752c185a8e66e91e4f7f109b5e30fc8a057e",
+      "after": "f93ceb91dabf112c761ac06417a9f2d4a57b3ca9fb0e01418fecca4bf226f359"
+    },
+    {
+      "file": "web/src/map/CorridorFocus.ts",
+      "before": "27f4e4d1c270b01d1ea3e4522c2ddfb45b2504a6ce81d1325058c8087acfa2a7",
+      "after": "3fb666b35409208637eba6b341fb8b84d80a00f9909d32d0ebf4780b8be72004"
+    },
+    {
+      "file": "web/src/map/TrafficMap.tsx",
+      "before": "188fa704f43556ae766b24ca69d5f8a3e47756652475142b221fa12e56a89406",
+      "after": "a5fa4ab2759c6c52d588be79ec72e40c3abcce7a4979e68002bd0e379d05c9ab"
+    },
+    {
+      "file": "web/src/map/sandbox/districts.json",
+      "before": "8c952f863c2e3ae42cb130b446cb69abb62a323b52870940846e653fe42d88c5",
+      "after": "e8dbd7e9df46dde6638665904cc0e9c7700f1b21ffd48bff62895a61de9f0c94"
+    },
+    {
+      "file": "web/src/map/sandbox/useCitySandbox.ts",
+      "before": "44d1705b3df7b25c30c646bd9e09761cbb589f0c1d9c328a7035134cac3492bf",
+      "after": "f19fa8dc91f80e364233f547111ccc814d7946c920ec17b81ff62781173c3c10"
+    },
+    {
+      "file": "web/src/simulation/prebuiltReplay.ts",
+      "before": "ffc7995b655861360e9fe98334e3fe22f00649d5bd164bcb8305f7a6e0cd5290",
+      "after": "508b8fe8ac9dcded234f8918f55b01bc1560251c19f6a686251a5f4464f7cc38"
+    },
+    {
+      "file": "web/src/stores/app.ts",
+      "before": "ac0439d29f0cb48f54fe5ad9c2457782f412751a9625ddae6529164a2086e406",
+      "after": "d5c2f24c865fb46f81e68db9c04a5d8ac99dc14956bb6a383c336f5ebabeef55"
+    },
+    {
+      "file": "web/tests/city-sandbox.test.ts",
+      "before": "85e2eebae395a0a4e91c5092dc3e2826b5b2567255cdbca9c43b320573d15ef2",
+      "after": "4a8a4a9c66041921f2ad9b16e717497ce98b5ec003110d8d62c55dc3f4d96380"
+    },
+    {
+      "file": "web/tests/prebuilt-replay.test.ts",
+      "before": "7316024f576f0d226cd7879d202432e1335f26c80fed04d84bb9e6c843779338",
+      "after": "9ab6f20cf7f54087aabb824ccf97e83ebc2c5497769bff96cd6cc3b2bfa4b5ab"
+    },
+    {
+      "file": "web/src/simulation/activity.worker.ts",
+      "before": null,
+      "after": "95a2664fe076533e82e106d5c581ed4a26e99c88a75b0013f8f3d21293feb1ac"
+    },
+    {
+      "file": "web/src/simulation/activityClient.ts",
+      "before": null,
+      "after": "d5e7d0cdb3543784e1fbe86f2e10012cb4698c7d2579e91be653dec62229b82e"
+    },
+    {
+      "file": "web/src/simulation/activityProtocol.ts",
+      "before": null,
+      "after": "c74afdc192e2695e80399c40be5c4d7b5f024eb1dbb625fc33d0865f62d1604e"
+    },
+    {
+      "file": "web/scripts/city-sandbox/p0-osm-review.json",
+      "before": null,
+      "after": "85f8796230828d4800c2aca0aab9319b12c31e667c544aa1889e51a8039a0143"
+    },
+    {
+      "file": "web/tests/activity-client.test.ts",
+      "before": null,
+      "after": "15ae950de5cd0329e107f3548fa1acef00b528773910a6bd537fa55cd78e1ccc"
+    },
+    {
+      "file": "web/scripts/phase3-p0-benchmark.mjs",
+      "before": null,
+      "after": "62da7ddbd6b7fddc8699ee75af7a68a1ecfeacf8073759d5ce52038e33920d1f"
+    },
+    {
+      "file": "web/scripts/phase3-p0-functional.mjs",
+      "before": null,
+      "after": "7f8e88412ffaf406773389810915d775fe80ffa5e60e398fdd22c69a2a02738d"
+    },
+    {
+      "file": "web/scripts/phase3-p0-geometry.mjs",
+      "before": null,
+      "after": "6370c329d5c8c6ea94a2d1d5ff85b3e6b6e95b6bf8bc3a1670ef816ad2b6fff8"
+    },
+    {
+      "file": "web/scripts/phase3-p0-memory.mjs",
+      "before": null,
+      "after": "be048bd0de7daa7ae5d764f6234dfdf8e3402525e8846265cb32ec2e9db133e4"
+    },
+    {
+      "file": "web/scripts/phase3-p0-server.mjs",
+      "before": null,
+      "after": "6fade62bac871ce594a995606b0acdd82e4e7d229d09f89e881130aff1b10480"
+    },
+    {
+      "file": "web/scripts/phase3-p0-summary.mjs",
+      "before": null,
+      "after": "32141f2edffb140c9ed1a11423738de6ffaff4fb50eb84457e3fc173d6e5a917"
+    }
+  ],
+  "backupEntries": 455,
+  "productionEntryA": "65183aad7396b5823930e7d7739c7e7bee7af69e7009c06c68e9cc5d4da352da",
+  "productionEntryB": "44cce46eb5620aff04270995e3de6fc76b3e338b679e9daca94de2a531f93921",
+  "samePublicTraffic": [
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/manifest.json",
+      "transportSHA256": "780ab48ae5ebf1996721bf39a92c5743009516e8b50ea39836e779625156b8a2",
+      "decodedSHA256": "780ab48ae5ebf1996721bf39a92c5743009516e8b50ea39836e779625156b8a2"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+      "transportSHA256": "a3a70dbbfc5fa837b85e617412bacee49ac3317b8a97984f4ae935231d96fd5d",
+      "decodedSHA256": "36cb54e1ce877be0f1fafecf3bbbef6a655011f6312cd4d23287e558be33d280"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+      "transportSHA256": "0a706c8fb9d8db5aad5b534fb98e6f4cad8cd891f498bda58768151dc62037c7",
+      "decodedSHA256": "169d1fc9f7511f62dfd1093977b40bdacfa419228e7edd9a4fb9d477f09c0fba"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-01.json.gz",
+      "transportSHA256": "68d108fb891116d62be66b49c79e76c21597b3b3bd87af0133571f2c42c77f88",
+      "decodedSHA256": "78500998749621e3656437cb0589593ed1fc4b7641ba7f28755e573da7179428"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-02.json.gz",
+      "transportSHA256": "33c9003ef6fc6a2c6038d027089e4d3adbc67b189a4d995afcbdc68f78dd8f82",
+      "decodedSHA256": "b0bdde0f9855529252a6cf4a254af8178046f2d6ba9a69479e8b5249abf01502"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-03.json.gz",
+      "transportSHA256": "971f3e8b78d28e472de106ca1b1f95cd80913913401c959f20ded327dbcdee2f",
+      "decodedSHA256": "85a89d92e731ef4181e37b9f96373ee428343ef4f7fd46ab46d1ff791f01a893"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-04.json.gz",
+      "transportSHA256": "00d2e4b720cd723f9c093e1f7a43d57196c12f58b57abd4cfe854770d3bbf759",
+      "decodedSHA256": "94cb61ea51c921b6928df8f4be3df4ea449d5181897e13220a9fcac1f80a7f94"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-05.json.gz",
+      "transportSHA256": "0c64ef06c8c6590ab51ed6d182f85326ed3838cba07330d58732137dd2901b3c",
+      "decodedSHA256": "bc472060ba1fcc0fb622f4f06181820b6386e24a76c248b6a6c0c1d3f110bc40"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-06.json.gz",
+      "transportSHA256": "ac2f6c9ecc4560432537cfd7f5640e45ebfc6a0e87fa2e7a75e625f693af92d4",
+      "decodedSHA256": "d54e866930a5a8aa41011eaa2274bf6585bf51fa30c762c70c93f01395f2c5d9"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-07.json.gz",
+      "transportSHA256": "768c20e5b4b135e64fcba5756479113b67c18de2d4c27bb92965f92d2a2d715d",
+      "decodedSHA256": "f38d88c56b35372a5b115d25f05f02a1d21e5d2f77c512f23bdbd418d2d65511"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-08.json.gz",
+      "transportSHA256": "79eec340d55dd667eebf0f24cbe135cc069c14c61a6621f4cb866453eaf3135f",
+      "decodedSHA256": "23b97a841b18b032093957c2e7e017a659c2f667d17153de72cb8514cf9e7623"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-09.json.gz",
+      "transportSHA256": "b4f08cac389ac0d6b3c51c1b9b6846cc27867bce94b7bda8406a20cab7366fa9",
+      "decodedSHA256": "af32a7da4a61ba80ae9acf143d94cff3ad1ce55ab32375d081d1d6a64f56e026"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-10.json.gz",
+      "transportSHA256": "5d92ad8359ee9f31f2f0d035825d86909db074a22c87f090a85a77e792891fce",
+      "decodedSHA256": "ebc7b10f1aae320c017e6cee29e2a1eab6e299ff087f5cbecd81038a130389cc"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-11.json.gz",
+      "transportSHA256": "7c3b731c5060b45304a888cea09bc27ce466c69c95f150cd507e101729ec6f8d",
+      "decodedSHA256": "dbfbddd7fae7e4e11f9654d0db9dd206bfaa6289f111e1a0a6d1b10ca4149767"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-12.json.gz",
+      "transportSHA256": "314e786d1f932c0825b95f732556897fc53f4ce50c751760b22722a56d9b01e1",
+      "decodedSHA256": "76031b05a72935fab2f65e8f5417afca90731d23e2440b23788d39433d7cefb4"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-13.json.gz",
+      "transportSHA256": "dbec8d36718c94d6ed529ab3616f086502ed90a55c7da8efc4c49c72a1a76310",
+      "decodedSHA256": "d3f44b56a8030803f9b6c4fefc7107e04a6180804b30c60bb15a3563ec061205"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-14.json.gz",
+      "transportSHA256": "52426ec7b828dbc39e6137992a1580cb2a08bb7c993d6bf9a4135513bf17b15f",
+      "decodedSHA256": "60d9019ed3f2faace5551c84a305fb21969bb634f1456b61683a6dcfa5a10a47"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-15.json.gz",
+      "transportSHA256": "5e2d2d1c05d8196646c06f9b8686357adb93f2497a5857fe0c53dd1212002991",
+      "decodedSHA256": "bc43d6546daaeddf8150cebf37e204925237c67f184a1629994e522045c0700b"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-16.json.gz",
+      "transportSHA256": "7a1840606fee3f9bd3827c0b9cc77bc304f8a3a60b22b10646c984ef7997a1b0",
+      "decodedSHA256": "d694b3d0d1af6a04e2deed9e8a3058d964c1843955184f7702c953f41c5f04a4"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-17.json.gz",
+      "transportSHA256": "93a725c97fce95dd1acb6f3ff2fb74044b3f0ccfb84b4210ca6e8a74aa411763",
+      "decodedSHA256": "33e1f18f9e40ade23a2132fe96b4a3f8ea0de63fc7428703d020da66876630ee"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-18.json.gz",
+      "transportSHA256": "d5b318030357d8a3aa921166ca9fadf207c000e414e4de6cf3f6c57e121d3dcd",
+      "decodedSHA256": "2af6c66bf7a32fbe322a9aaf4b0c5a233466f39e1074f8f2c3596d2030745e85"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-19.json.gz",
+      "transportSHA256": "ef89d6bf450d1da90213c2713b1bbc9f72d7aafebf713bcd3879c28dcb446a3a",
+      "decodedSHA256": "68bae7eb00a88c6ff61c307d9e4e397a6d0548306de6c02ef6706588d7855095"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-20.json.gz",
+      "transportSHA256": "2186e6270aef501670d693a770b309a80ffe106a0c10e1b97791724f3523f1eb",
+      "decodedSHA256": "3cce2da85dd44352fbc26174f8f5b0367339491eb5fd5ec7df2a44af8bd20892"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-21.json.gz",
+      "transportSHA256": "9cfdf586fb2457f32a1649f30b4f24d17dcc70f413005453936eba29a8d3a707",
+      "decodedSHA256": "799eee5bc7abf58a2a3144cb4ef48cae964e49bec8592d11e760caa1fd187bf5"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-22.json.gz",
+      "transportSHA256": "ede4c32730527edc02adabec2b7b148756e0502c3022a9ec7fd835ecbb1d979e",
+      "decodedSHA256": "1526281a55850e9c43945c5723e48188566b8ce536a523bb6b724b2242b52ef9"
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-23.json.gz",
+      "transportSHA256": "e86b5b0d7d16854d62a592689aa06237c5137728009531986c1c75768833293c",
+      "decodedSHA256": "674acce8a005f58386d5cb82df0994d66b697bd7c0d73219724727b5a0cfcea7"
+    }
+  ]
+}

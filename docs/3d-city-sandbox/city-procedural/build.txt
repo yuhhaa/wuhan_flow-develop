@@ -1,0 +1,38 @@
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 4197 modules transformed.
+rendering chunks...
+computing gzip size...
+../tmp/city-procedural-build/index.html                                 0.73 kB │ gzip:   0.47 kB
+../tmp/city-procedural-build/assets/odPreview.worker-CQ0b0btd.js       15.25 kB
+../tmp/city-procedural-build/assets/activity.worker-C38Rjafd.js        20.49 kB
+../tmp/city-procedural-build/assets/planner.worker-Bur3d8c9.js         39.81 kB
+../tmp/city-procedural-build/assets/schedule.worker-R0op_l4N.js        50.21 kB
+../tmp/city-procedural-build/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+../tmp/city-procedural-build/assets/Workspace-DdL5ISLt.css              6.02 kB │ gzip:   1.87 kB
+../tmp/city-procedural-build/assets/lab-CdUcpaVW.css                    8.11 kB │ gzip:   2.42 kB
+../tmp/city-procedural-build/assets/index-CowsZS0_.css                 51.44 kB │ gzip:  12.09 kB
+../tmp/city-procedural-build/assets/maplibre-JR8eJ17e.css              83.02 kB │ gzip:  10.52 kB
+../tmp/city-procedural-build/assets/maplibreWorker-l7iZwShV.js          0.10 kB │ gzip:   0.11 kB
+../tmp/city-procedural-build/assets/chevron-down-C8rzDtNh.js            0.13 kB │ gzip:   0.14 kB
+../tmp/city-procedural-build/assets/download-Bpp9zNFU.js                0.26 kB │ gzip:   0.22 kB
+../tmp/city-procedural-build/assets/Chart-BlpIGsr4.js                   0.56 kB │ gzip:   0.39 kB
+../tmp/city-procedural-build/assets/summary-BpMDe7gs.js                 0.92 kB │ gzip:   0.57 kB
+../tmp/city-procedural-build/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+../tmp/city-procedural-build/assets/ui-Yj8h5i_l.js                      2.18 kB │ gzip:   1.04 kB
+../tmp/city-procedural-build/assets/Results-BLpM7tHe.js                 3.10 kB │ gzip:   1.24 kB
+../tmp/city-procedural-build/assets/WorkspaceRoute-7dLKLFXa.js          3.68 kB │ gzip:   1.96 kB
+../tmp/city-procedural-build/assets/style-DR-Dg08E.js                   7.87 kB │ gzip:   2.90 kB
+../tmp/city-procedural-build/assets/Compare-Bdj6KhYl.js                10.06 kB │ gzip:   4.54 kB
+../tmp/city-procedural-build/assets/index-BNDtLwUD.js                  16.94 kB │ gzip:   5.09 kB
+../tmp/city-procedural-build/assets/index-DvL6wlyU.js                  19.22 kB │ gzip:   6.76 kB
+../tmp/city-procedural-build/assets/assessment-BCaRq9zC.js             23.67 kB │ gzip:   9.87 kB
+../tmp/city-procedural-build/assets/PlannerPage-CYCppF13.js            28.38 kB │ gzip:  11.30 kB
+../tmp/city-procedural-build/assets/Scenarios-CClvkT0w.js              33.61 kB │ gzip:  12.53 kB
+../tmp/city-procedural-build/assets/Datasets-DXJPeS5N.js               48.15 kB │ gzip:  17.30 kB
+../tmp/city-procedural-build/assets/index-BNLdP7Kh.js                 339.55 kB │ gzip: 115.00 kB
+../tmp/city-procedural-build/assets/charts-Bx52NxXk.js                536.55 kB │ gzip: 183.76 kB
+../tmp/city-procedural-build/assets/cityLayer-BHxOYrlX.js             611.41 kB │ gzip: 157.66 kB
+../tmp/city-procedural-build/assets/Workspace-D90xOuMk.js             998.84 kB │ gzip: 291.41 kB
+../tmp/city-procedural-build/assets/maplibre-DCyyX-h2.js            1,038.33 kB │ gzip: 282.15 kB
+✓ built in 16.28s

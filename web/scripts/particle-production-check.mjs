@@ -1,0 +1,12 @@
+import {chromium,expect} from '@playwright/test';import fs from 'node:fs';import {fileURLToPath} from 'node:url';import crypto from 'node:crypto';
+const out=fileURLToPath(new URL('../../docs/screenshots/particle-controls',import.meta.url));
+const browser=await chromium.launch({channel:'msedge',headless:true,args:['--enable-webgl','--ignore-gpu-blocklist','--use-angle=d3d11']});
+const report={errors:[]};
+try {const page=await browser.newPage({viewport:{width:1440,height:900}});page.on('pageerror',e=>report.errors.push(e.message));
+ await page.goto('http://127.0.0.1:5181/workspace?dataset=demo_wuhan_v1');await expect(page.locator('.map-status')).toContainText('在线地理底图',{timeout:30000});await page.waitForTimeout(1000);await page.screenshot({path:out+'/production-default.png'});expect(await page.locator('.map-canvas').getAttribute('data-camera')).toBeNull();
+ await page.getByRole('button',{name:'街区细览',exact:true}).click();await page.waitForTimeout(1200);await page.screenshot({path:out+'/production-detail.png'});
+ await page.getByRole('button',{name:'视角',exact:true}).click();await page.getByLabel('水平旋转',{exact:true}).focus();await page.keyboard.press('Home');for(let i=0;i<2;i++)await page.keyboard.press('ArrowRight');await expect(page.getByLabel('水平旋转',{exact:true})).toHaveValue('2');await page.getByRole('button',{name:'回正北',exact:true}).click();await expect(page.getByLabel('水平旋转',{exact:true})).toHaveValue('0');
+ await page.getByRole('button',{name:'关闭地图控件',exact:true}).click();await page.getByRole('button',{name:'隐藏碳减排卡片',exact:true}).click();await expect(page.locator('.carbon-overlay')).toHaveCount(0);await page.getByRole('button',{name:'碳减排卡片',exact:true}).click();await expect(page.locator('.carbon-card')).toBeVisible();
+ report.runtime=await page.evaluate(async()=>({url:location.href,serviceWorkers:(await navigator.serviceWorker.getRegistrations()).length,caches:await caches.keys(),assets:[...document.scripts].map(s=>s.src).filter(Boolean),hardwareConcurrency:navigator.hardwareConcurrency}));
+ const asset=report.runtime.assets.find(s=>s.includes('/assets/index-'));report.buildSha256=crypto.createHash('sha256').update(fs.readFileSync(fileURLToPath(new URL('../dist'+new URL(asset).pathname,import.meta.url)))).digest('hex');expect(report.errors).toEqual([]);console.log(JSON.stringify(report));
+}finally{fs.writeFileSync(out+'/production-report.json',JSON.stringify(report,null,2));await browser.close();}

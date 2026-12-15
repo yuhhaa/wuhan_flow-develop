@@ -1,0 +1,92 @@
+{
+  "source": "https://api.openstreetmap.org/api/0.6/",
+  "license": "ODbL-1.0",
+  "reviewed": "2026-12-08",
+  "ways": {
+    "177629408": {
+      "version": 3,
+      "timestamp": "2023-11-01T04:50:18Z",
+      "tags": {
+        "highway": "tertiary",
+        "oneway": "yes"
+      },
+      "nodeCount": 11,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "5c3e53b2cb431c40f3d7a74f235feeaf6b6b31bf1c33f8b211085b017ffcc8b2"
+    },
+    "177788428": {
+      "version": 25,
+      "timestamp": "2026-12-06T03:44:49Z",
+      "tags": {
+        "highway": "secondary",
+        "oneway": "yes"
+      },
+      "nodeCount": 18,
+      "publishedCoordinatesMatch": false,
+      "geometrySha256": "44e82fe6516464eed92d58c0e740de790c81f5765490f92250aad3a93dfef542"
+    },
+    "614353287": {
+      "version": 2,
+      "timestamp": "2020-01-24T23:14:43Z",
+      "tags": {
+        "building": "yes",
+        "layer": "1"
+      },
+      "nodeCount": 17,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "f2af683a12e5222fd191b872b1e26af0fe4d32282d2d63f63d6782325033aa90"
+    },
+    "621914990": {
+      "version": 3,
+      "timestamp": "2025-11-13T01:42:25Z",
+      "tags": {
+        "highway": "living_street"
+      },
+      "nodeCount": 3,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "7dac3f0e10118297c8855e61a5ba4ccf950d7985b2cd99508647131f02b50366"
+    },
+    "683637442": {
+      "version": 1,
+      "timestamp": "2019-04-14T05:07:28Z",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeCount": 5,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "0477514fb409e1913331146e84425884da94c50da60890394f0da50ae9ea81f3"
+    },
+    "690674909": {
+      "version": 10,
+      "timestamp": "2026-11-11T15:42:31Z",
+      "tags": {
+        "highway": "secondary",
+        "oneway": "yes"
+      },
+      "nodeCount": 19,
+      "publishedCoordinatesMatch": false,
+      "geometrySha256": "4a60ec1194dc6978e13a34f6ba6040da890773bce0417b9ae588487d87c8411b"
+    },
+    "1313911146": {
+      "version": 2,
+      "timestamp": "2025-11-13T01:42:25Z",
+      "tags": {
+        "building": "yes"
+      },
+      "nodeCount": 8,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "0cac6f56aa2c7d0e4a370f581b7d2d6b112402a09e55bf7119a28771ded15ca2"
+    },
+    "1490035692": {
+      "version": 1,
+      "timestamp": "2026-03-18T04:36:51Z",
+      "tags": {
+        "building": "yes",
+        "layer": "1"
+      },
+      "nodeCount": 9,
+      "publishedCoordinatesMatch": true,
+      "geometrySha256": "8d6807367bf99600ac29ee78a7b0c3d6d5fdb9c47b9a4e1e8e96d3737315dca1"
+    }
+  }
+}

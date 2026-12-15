@@ -1,0 +1,38 @@
+#root select.wf-native-value {display:none!important}
+#root button.wf-field-menu[data-glass-host] {
+  box-sizing:border-box;display:inline-flex;position:relative;align-items:center;justify-content:center;
+  min-width:0;max-width:100%;height:42px;min-height:36px;padding:0 15px;
+  border:1px solid #27241a1a;border-radius:999px;background:rgba(255,255,255,.62);
+  color:var(--native-ink);font:550 14px/1.3 var(--native-font);vertical-align:middle;box-shadow:none;
+  text-align:start;cursor:pointer;white-space:nowrap
+}
+#root button.wf-field-menu[data-glass-ready]:not(:disabled) {background:transparent!important;border-color:transparent}
+#root button.wf-field-menu:disabled {opacity:.52;cursor:not-allowed}
+#root button.wf-field-menu[data-glass-host]>span:last-child {display:flex;gap:8px;align-items:center;justify-content:space-between;width:100%;min-width:0;white-space:nowrap}
+#root button.wf-field-menu[data-glass-host]>span:last-child>span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;display:block}
+#root button.wf-field-menu[data-glass-host] svg {opacity:.6;flex:none;width:16px;height:16px}
+#root :is(.form-grid,.panel,.wf-dispatch,.taskFilters,.policy-fields,.field-label) button.wf-field-menu {width:100%}
+#root :is(.timeline,.map-tools,.lab-controls) button.wf-field-menu {height:36px;padding-inline:10px;width:auto}
+#root .timeline button.wf-field-menu {max-width:112px}
+#root .wf-dispatch button.wf-field-menu {height:38px}
+.wf-field-options[data-glass-popup] {font:500 15px/1.35 var(--native-font);color:#1b1b1d;z-index:1500;max-width:min(350px,calc(100vw - 20px));min-width:min(195px,calc(100vw - 20px))}
+.wf-field-options [data-glass-list] {max-height:min(58dvh,360px);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin}
+.wf-field-options [role=menuitem] {display:flex;align-items:center;justify-content:space-between;min-height:40px;height:auto;flex-shrink:0;padding:8px 14px;gap:10px}
+.wf-field-options [role=menuitem] span {min-width:0;white-space:normal;overflow-wrap:anywhere}
+.wf-field-options [role=menuitem] small {display:block;font-size:11px;color:#715129}
+.wf-field-options [role=menuitem] svg {flex:none;color:#965900}
+.wf-field-options [role=menuitem][data-highlighted] {background:#edbe632e}
+/* Centre the original morph, clamping only the part beyond the viewport. */
+.wf-field-options[data-side=bottom] {
+ translate:0 clamp(calc(10px - var(--wf-center)), -50%, calc(100dvh - var(--wf-center) - 100% - 10px)) !important;
+}
+#root main.workspace .speed-controls button.wf-field-menu {width:85px;min-width:75px;padding:0 9px}
+#root .speed-controls button.wf-field-menu [aria-hidden=true]:not(svg):not(canvas),#root .speed-controls button.wf-field-menu [data-glass-char] {display:inline-block}
+#root .speed-controls button.wf-field-menu .sr-only {display:block}
+.wf-area-options[data-glass-popup] {width:min(320px,calc(100vw - 20px))}
+.wf-area-options .wf-area-search {display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:1;padding:10px 14px;background:var(--native-canvas);border-radius:18px}
+.wf-area-options input {min-width:0;flex:1;background:transparent;color:inherit;border:0;font-size:14px}
+.wf-area-options small {font-size:11px;color:#625e58;white-space:normal}
+.wf-area-options h4,.wf-area-options p {margin:6px 14px;color:#84520c;font-size:13px}
+.wf-field-options[data-side=top] { translate:0 clamp(calc(100% + 10px - var(--wf-center)),50%,calc(100dvh - var(--wf-center) - 10px)) !important; }
+@media(max-width:900px){#root .page.studio-planner .demand-rail {padding-inline:18px}}

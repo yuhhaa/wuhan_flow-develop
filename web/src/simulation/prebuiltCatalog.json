@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "manifests": [
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-384/independent-windows-v1/manifest.json",
+      "sha256": "f8fdb76c7644b29aca2c6a788ffe0d458d90e5aee9d98444ddc03690d82c7e4b",
+      "input": {
+        "fleet": 384,
+        "seed": 20261018,
+        "policyStart": 7,
+        "policyEnd": 19,
+        "restriction": "occupancy"
+      }
+    },
+    {
+      "url": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/manifest.json",
+      "sha256": "780ab48ae5ebf1996721bf39a92c5743009516e8b50ea39836e779625156b8a2",
+      "input": {
+        "fleet": 2000,
+        "seed": 20261018,
+        "policyStart": 7,
+        "policyEnd": 19,
+        "restriction": "occupancy"
+      }
+    }
+  ]
+}

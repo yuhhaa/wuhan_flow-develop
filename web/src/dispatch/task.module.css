@@ -1,0 +1,51 @@
+.task {
+  display: grid;
+  gap: 8px;
+  line-height: 1.6;
+  color: #d5e3ef;
+  font-size: 13px;
+  padding: 8px 0 12px;
+}
+.task p {
+  margin: 0;
+}
+.task button,
+.task a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 7px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+}
+.task button {
+  background: #19394a;
+  border: 1px solid #34675f;
+  color: #8ae3cf;
+}
+.task a {
+  background: #80dfca;
+  color: #092331;
+}
+.pin {
+  pointer-events: none;
+  color: white;
+  background: #0c3542;
+  border: 1px solid #76dbc7;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-weight: 650;
+  box-shadow: 0 3px 10px #0a243844;
+}
+.pin::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #7ae4cf;
+  box-shadow: 0 0 0 3px #12333c;
+}

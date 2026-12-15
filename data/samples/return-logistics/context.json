@@ -1,0 +1,40 @@
+{
+  "source_type": "synthetic",
+  "version": "WF-TEAM-1.0",
+  "baseline": "516745d50ce272edc1d2b8d6311c3e136c3ca194",
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "crs": "WGS84 longitude,latitude",
+  "depot": "A",
+  "corridor": "武汉模拟园区 A 至卸货站 B",
+  "stops": {
+    "A": [114.14, 30.59],
+    "B": [114.245, 30.58],
+    "C": [114.22, 30.583],
+    "D": [114.18, 30.594]
+  },
+  "stopNames": {
+    "A": "模拟园区",
+    "B": "卸货站",
+    "C": "返程取货点",
+    "D": "配送点"
+  },
+  "directedMeters": {
+    "AB": 12000,
+    "BA": 12000,
+    "AC": 9000,
+    "BC": 3000,
+    "CD": 5000,
+    "DA": 7000
+  },
+  "orderSet": ["O01", "O02"],
+  "network": "mock-road-1",
+  "limits": {
+    "extraM": 4000,
+    "carbonKg": 25,
+    "costCny": 100,
+    "completion": 1,
+    "punctuality": 1
+  },
+  "units": "s since local midnight, m, kg, m³, L, CNY, kgCO2e"
+}

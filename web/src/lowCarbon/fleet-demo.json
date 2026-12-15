@@ -1,0 +1,1651 @@
+{
+  "AttributionResult": [
+    {
+      "source_type": "synthetic",
+      "id": "ATT01",
+      "baseline": "BASE",
+      "target": "COOP",
+      "method": "paired-difference-v1",
+      "loadedDeltaKg": 0,
+      "emptyDeltaKg": -10.8,
+      "waitDeltaKg": -0.03,
+      "totalDeltaKg": -10.83,
+      "detourIncludedKg": 1.8,
+      "quality": "assumption"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "ATT02",
+      "baseline": "BASE",
+      "target": "POLICY",
+      "method": "paired-difference-v1",
+      "loadedDeltaKg": 0,
+      "emptyDeltaKg": 0,
+      "waitDeltaKg": 0.15,
+      "totalDeltaKg": 0.15,
+      "detourIncludedKg": 0,
+      "quality": "assumption"
+    }
+  ],
+  "CarbonResult": [
+    {
+      "source_type": "synthetic",
+      "id": "C-BASE",
+      "scenario": "BASE",
+      "routeIds": [
+        "BASE-V01",
+        "BASE-V02"
+      ],
+      "loadedM": 17000,
+      "emptyM": 28000,
+      "detourM": 0,
+      "totalM": 45000,
+      "waitS": 60,
+      "dieselL": 9.86,
+      "electricKWh": 0,
+      "driveKg": 29.55,
+      "waitKg": 0.03,
+      "kgCO2e": 29.58,
+      "factorIds": [
+        "DEMO-D"
+      ],
+      "boundary": "DEMO-WTW-road-v1",
+      "quality": "assumption"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "C-POLICY",
+      "scenario": "POLICY",
+      "routeIds": [
+        "POLICY-V01",
+        "POLICY-V02"
+      ],
+      "loadedM": 17000,
+      "emptyM": 28000,
+      "detourM": 0,
+      "totalM": 45000,
+      "waitS": 360,
+      "dieselL": 9.91,
+      "electricKWh": 0,
+      "driveKg": 29.55,
+      "waitKg": 0.18,
+      "kgCO2e": 29.73,
+      "factorIds": [
+        "DEMO-D"
+      ],
+      "boundary": "DEMO-WTW-road-v1",
+      "quality": "assumption"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "C-COOP",
+      "scenario": "COOP",
+      "routeIds": [
+        "COOP-V01"
+      ],
+      "loadedM": 17000,
+      "emptyM": 10000,
+      "detourM": 3000,
+      "totalM": 27000,
+      "waitS": 0,
+      "dieselL": 6.25,
+      "electricKWh": 0,
+      "driveKg": 18.75,
+      "waitKg": 0.0,
+      "kgCO2e": 18.75,
+      "factorIds": [
+        "DEMO-D"
+      ],
+      "boundary": "DEMO-WTW-road-v1",
+      "quality": "assumption"
+    }
+  ],
+  "context": {
+    "source_type": "synthetic",
+    "version": "WF-TEAM-1.0",
+    "baseline": "516745d50ce272edc1d2b8d6311c3e136c3ca194",
+    "date": "2026-12-14",
+    "timezone": "Asia/Shanghai",
+    "crs": "WGS84 longitude,latitude",
+    "depot": "A",
+    "corridor": "武汉模拟园区 A 至卸货站 B",
+    "stops": {
+      "A": [
+        114.14,
+        30.59
+      ],
+      "B": [
+        114.245,
+        30.58
+      ],
+      "C": [
+        114.22,
+        30.583
+      ],
+      "D": [
+        114.18,
+        30.594
+      ]
+    },
+    "stopNames": {
+      "A": "模拟园区",
+      "B": "卸货站",
+      "C": "返程取货点",
+      "D": "配送点"
+    },
+    "directedMeters": {
+      "AB": 12000,
+      "BA": 12000,
+      "AC": 9000,
+      "BC": 3000,
+      "CD": 5000,
+      "DA": 7000
+    },
+    "orderSet": [
+      "O01",
+      "O02"
+    ],
+    "network": "mock-road-1",
+    "limits": {
+      "extraM": 4000,
+      "carbonKg": 25,
+      "costCny": 100,
+      "completion": 1,
+      "punctuality": 1
+    },
+    "units": "s since local midnight, m, kg, m³, L, CNY, kgCO2e"
+  },
+  "Factor": [
+    {
+      "source_type": "synthetic",
+      "id": "DEMO-D",
+      "energy": "diesel",
+      "unit": "kgCO2e/L",
+      "value": 3,
+      "source": "假设因子，仅用于 Mock 算术，非官方值",
+      "boundary": "DEMO-WTW-road-v1",
+      "quality": "assumption",
+      "year": 2026,
+      "region": "模拟武汉"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "DEMO-E",
+      "energy": "electric",
+      "unit": "kgCO2e/kWh",
+      "value": null,
+      "source": "未核实，禁止按零处理",
+      "boundary": "DEMO-WTW-road-v1",
+      "quality": "unknown",
+      "year": 2026,
+      "region": "模拟武汉"
+    }
+  ],
+  "MatchResult": [
+    {
+      "source_type": "synthetic",
+      "id": "M01",
+      "vehicleId": "V01",
+      "orderId": "O01",
+      "before": "BASE-V01",
+      "after": "COOP-V01",
+      "status": "yes",
+      "reason": "FIT",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": "BASE-V02"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M03",
+      "vehicleId": "V01",
+      "orderId": "O03",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "EXCESS_KG",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M04",
+      "vehicleId": "V01",
+      "orderId": "O04",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "EXCESS_M3",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M05",
+      "vehicleId": "V01",
+      "orderId": "O05",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "PICKUP_LATE",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M06",
+      "vehicleId": "V01",
+      "orderId": "O06",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "POLICY",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "denied",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M07",
+      "vehicleId": "V01",
+      "orderId": "O07",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "EXTRA_DISTANCE",
+      "extraM": 4500,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M08",
+      "vehicleId": "V01",
+      "orderId": "O08",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "conditional",
+      "reason": "WAIT_300",
+      "extraM": 3000,
+      "waitS": 300,
+      "arrivalC": 30660,
+      "arrivalD": 31680,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M09",
+      "vehicleId": "V01",
+      "orderId": "O09",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "unknown",
+      "reason": "ACCESS_UNKNOWN",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "unknown",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M10",
+      "vehicleId": "V01",
+      "orderId": "O10",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "CLASS",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M11",
+      "vehicleId": "V01",
+      "orderId": "O11",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "DELIVERY_LATE",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "M12",
+      "vehicleId": "V01",
+      "orderId": "O12",
+      "before": "BASE-V01",
+      "after": null,
+      "status": "no",
+      "reason": "ENERGY",
+      "extraM": 3000,
+      "waitS": 0,
+      "arrivalC": 30660,
+      "arrivalD": 31380,
+      "access": "mock_ok",
+      "replaces": null
+    }
+  ],
+  "Order": [
+    {
+      "source_type": "synthetic",
+      "id": "O01",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O02",
+      "pickup": "A",
+      "delivery": "B",
+      "weightKg": 1800,
+      "volumeM3": 8,
+      "earliestPickup": 28200,
+      "latestPickup": 28800,
+      "earliestDelivery": 29700,
+      "latestDelivery": 30300,
+      "pickupServiceS": 0,
+      "dropServiceS": 300,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O03",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 3100,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O04",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 17,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O05",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30300,
+      "latestPickup": 30659,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O06",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O07",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O08",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30960,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O09",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O10",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "heavy",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O11",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 31379,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "diesel"
+    },
+    {
+      "source_type": "synthetic",
+      "id": "O12",
+      "pickup": "C",
+      "delivery": "D",
+      "weightKg": 1200,
+      "volumeM3": 6,
+      "earliestPickup": 30660,
+      "latestPickup": 31200,
+      "earliestDelivery": 31000,
+      "latestDelivery": 32040,
+      "pickupServiceS": 120,
+      "dropServiceS": 120,
+      "requiredClass": "medium",
+      "requiredEnergy": "electric"
+    }
+  ],
+  "ParetoCandidate": [
+    {
+      "source_type": "synthetic",
+      "id": "P1",
+      "scenario": "BASE",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 90.6,
+      "kgCO2e": 29.58,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": false,
+      "frontier": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P2",
+      "scenario": "POLICY",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 93.6,
+      "kgCO2e": 29.73,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": false,
+      "frontier": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P3",
+      "scenario": "COOP",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 99,
+      "kgCO2e": 18.75,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": true,
+      "frontier": true
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P4",
+      "scenario": null,
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 94,
+      "kgCO2e": 24,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": true,
+      "frontier": true
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P5",
+      "scenario": null,
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 100,
+      "kgCO2e": 25,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": true,
+      "frontier": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P6",
+      "scenario": null,
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 74,
+      "kgCO2e": 16,
+      "completion": 0.5,
+      "punctuality": 1,
+      "access": "mock_ok",
+      "budgetFeasible": false,
+      "frontier": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P7",
+      "scenario": null,
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 93,
+      "kgCO2e": 22,
+      "completion": 1,
+      "punctuality": 1,
+      "access": "unknown",
+      "budgetFeasible": false,
+      "frontier": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "P8",
+      "scenario": null,
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "costCny": 89,
+      "kgCO2e": 19,
+      "completion": 1,
+      "punctuality": 0.5,
+      "access": "mock_ok",
+      "budgetFeasible": false,
+      "frontier": false
+    }
+  ],
+  "RoadCarbonAggregate": [
+    {
+      "source_type": "synthetic",
+      "id": "BASE-AB",
+      "scenario": "BASE",
+      "network": "mock-road-1",
+      "roadId": "AB",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "BASE-V01-1"
+      ],
+      "lengthM": 12000,
+      "kgCO2e": 9.0,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-BA",
+      "scenario": "BASE",
+      "network": "mock-road-1",
+      "roadId": "BA",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "BASE-V01-2"
+      ],
+      "lengthM": 12000,
+      "kgCO2e": 7.2,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-AC",
+      "scenario": "BASE",
+      "network": "mock-road-1",
+      "roadId": "AC",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "BASE-V02-1"
+      ],
+      "lengthM": 9000,
+      "kgCO2e": 5.4,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-CD",
+      "scenario": "BASE",
+      "network": "mock-road-1",
+      "roadId": "CD",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "BASE-V02-3"
+      ],
+      "lengthM": 5000,
+      "kgCO2e": 3.75,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-DA",
+      "scenario": "BASE",
+      "network": "mock-road-1",
+      "roadId": "DA",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "BASE-V02-4"
+      ],
+      "lengthM": 7000,
+      "kgCO2e": 4.2,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-AB",
+      "scenario": "POLICY",
+      "network": "mock-road-1",
+      "roadId": "AB",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "POLICY-V01-1"
+      ],
+      "lengthM": 12000,
+      "kgCO2e": 9.0,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-BA",
+      "scenario": "POLICY",
+      "network": "mock-road-1",
+      "roadId": "BA",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "POLICY-V01-2"
+      ],
+      "lengthM": 12000,
+      "kgCO2e": 7.2,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-AC",
+      "scenario": "POLICY",
+      "network": "mock-road-1",
+      "roadId": "AC",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "POLICY-V02-1"
+      ],
+      "lengthM": 9000,
+      "kgCO2e": 5.4,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-CD",
+      "scenario": "POLICY",
+      "network": "mock-road-1",
+      "roadId": "CD",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "POLICY-V02-3"
+      ],
+      "lengthM": 5000,
+      "kgCO2e": 3.75,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-DA",
+      "scenario": "POLICY",
+      "network": "mock-road-1",
+      "roadId": "DA",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V02"
+      ],
+      "activityIds": [
+        "POLICY-V02-4"
+      ],
+      "lengthM": 7000,
+      "kgCO2e": 4.2,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-AB",
+      "scenario": "COOP",
+      "network": "mock-road-1",
+      "roadId": "AB",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "COOP-V01-1"
+      ],
+      "lengthM": 12000,
+      "kgCO2e": 9.0,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-BC",
+      "scenario": "COOP",
+      "network": "mock-road-1",
+      "roadId": "BC",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "COOP-V01-2"
+      ],
+      "lengthM": 3000,
+      "kgCO2e": 1.8,
+      "kgPerKm": 0.6,
+      "detourM": 3000
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-CD",
+      "scenario": "COOP",
+      "network": "mock-road-1",
+      "roadId": "CD",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 1,
+      "emptyVehicles": 0,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "COOP-V01-3"
+      ],
+      "lengthM": 5000,
+      "kgCO2e": 3.75,
+      "kgPerKm": 0.75,
+      "detourM": 0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-DA",
+      "scenario": "COOP",
+      "network": "mock-road-1",
+      "roadId": "DA",
+      "startS": 28800,
+      "endS": 36000,
+      "passes": 1,
+      "loadedVehicles": 0,
+      "emptyVehicles": 1,
+      "vehicles": [
+        "V01"
+      ],
+      "activityIds": [
+        "COOP-V01-4"
+      ],
+      "lengthM": 7000,
+      "kgCO2e": 4.2,
+      "kgPerKm": 0.6,
+      "detourM": 0
+    }
+  ],
+  "RouteResult": [
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V01",
+      "scenario": "BASE",
+      "vehicleId": "V01",
+      "network": "mock-road-1",
+      "stops": [
+        "A",
+        "B",
+        "A"
+      ],
+      "activities": [
+        "BASE-V01-1",
+        "BASE-V01-2"
+      ],
+      "departureS": 28800,
+      "arrivalS": 31500,
+      "driveS": 2400,
+      "waitS": 0,
+      "serviceS": 300,
+      "meters": 24000,
+      "access": "mock_ok",
+      "verifiedReal": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V02",
+      "scenario": "BASE",
+      "vehicleId": "V02",
+      "network": "mock-road-1",
+      "stops": [
+        "A",
+        "C",
+        "D",
+        "A"
+      ],
+      "activities": [
+        "BASE-V02-1",
+        "BASE-V02-2",
+        "BASE-V02-3",
+        "BASE-V02-4"
+      ],
+      "departureS": 29700,
+      "arrivalS": 32340,
+      "driveS": 2340,
+      "waitS": 60,
+      "serviceS": 240,
+      "meters": 21000,
+      "access": "mock_ok",
+      "verifiedReal": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V01",
+      "scenario": "POLICY",
+      "vehicleId": "V01",
+      "network": "mock-road-1",
+      "stops": [
+        "A",
+        "B",
+        "A"
+      ],
+      "activities": [
+        "POLICY-V01-1",
+        "POLICY-V01-2"
+      ],
+      "departureS": 28800,
+      "arrivalS": 31500,
+      "driveS": 2400,
+      "waitS": 0,
+      "serviceS": 300,
+      "meters": 24000,
+      "access": "mock_ok",
+      "verifiedReal": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V02",
+      "scenario": "POLICY",
+      "vehicleId": "V02",
+      "network": "mock-road-1",
+      "stops": [
+        "A",
+        "C",
+        "D",
+        "A"
+      ],
+      "activities": [
+        "POLICY-V02-1",
+        "POLICY-V02-2",
+        "POLICY-V02-3",
+        "POLICY-V02-4"
+      ],
+      "departureS": 29700,
+      "arrivalS": 32640,
+      "driveS": 2340,
+      "waitS": 360,
+      "serviceS": 240,
+      "meters": 21000,
+      "access": "mock_ok",
+      "verifiedReal": false
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-V01",
+      "scenario": "COOP",
+      "vehicleId": "V01",
+      "network": "mock-road-1",
+      "stops": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "A"
+      ],
+      "activities": [
+        "COOP-V01-1",
+        "COOP-V01-2",
+        "COOP-V01-3",
+        "COOP-V01-4"
+      ],
+      "departureS": 28800,
+      "arrivalS": 32340,
+      "driveS": 3000,
+      "waitS": 0,
+      "serviceS": 540,
+      "meters": 27000,
+      "access": "mock_ok",
+      "verifiedReal": false
+    }
+  ],
+  "ScenarioResult": [
+    {
+      "source_type": "synthetic",
+      "id": "BASE",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "completedIds": [
+        "O01",
+        "O02"
+      ],
+      "onTimeIds": [
+        "O01",
+        "O02"
+      ],
+      "routeIds": [
+        "BASE-V01",
+        "BASE-V02"
+      ],
+      "carbonId": "C-BASE",
+      "kgCO2e": 29.58,
+      "costCny": 90.6,
+      "completion": 1,
+      "punctuality": 1,
+      "savedTask": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "completedIds": [
+        "O01",
+        "O02"
+      ],
+      "onTimeIds": [
+        "O01",
+        "O02"
+      ],
+      "routeIds": [
+        "POLICY-V01",
+        "POLICY-V02"
+      ],
+      "carbonId": "C-POLICY",
+      "kgCO2e": 29.73,
+      "costCny": 93.6,
+      "completion": 1,
+      "punctuality": 1,
+      "savedTask": null
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP",
+      "orderIds": [
+        "O01",
+        "O02"
+      ],
+      "completedIds": [
+        "O01",
+        "O02"
+      ],
+      "onTimeIds": [
+        "O01",
+        "O02"
+      ],
+      "routeIds": [
+        "COOP-V01"
+      ],
+      "carbonId": "C-COOP",
+      "kgCO2e": 18.75,
+      "costCny": 99.0,
+      "completion": 1,
+      "punctuality": 1,
+      "savedTask": "BASE-V02"
+    }
+  ],
+  "TransportActivity": [
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V01-1",
+      "scenario": "BASE",
+      "routeId": "BASE-V01",
+      "vehicleId": "V01",
+      "orderId": "O02",
+      "start": "A",
+      "end": "B",
+      "roadId": "AB",
+      "enterS": 28800,
+      "leaveS": 30000,
+      "meters": 12000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1800,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 3.0,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 9.0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V01-2",
+      "scenario": "BASE",
+      "routeId": "BASE-V01",
+      "vehicleId": "V01",
+      "orderId": null,
+      "start": "B",
+      "end": "A",
+      "roadId": "BA",
+      "enterS": 30300,
+      "leaveS": 31500,
+      "meters": 12000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 2.4,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 7.2
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V02-1",
+      "scenario": "BASE",
+      "routeId": "BASE-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "A",
+      "end": "C",
+      "roadId": "AC",
+      "enterS": 29700,
+      "leaveS": 30600,
+      "meters": 9000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 1.8,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 5.4
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V02-2",
+      "scenario": "BASE",
+      "routeId": "BASE-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "C",
+      "end": "C",
+      "roadId": null,
+      "enterS": 30600,
+      "leaveS": 30660,
+      "meters": 0,
+      "state": "wait",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.6,
+      "rateUnit": "L/h",
+      "usage": 0.01,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 0.03
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V02-3",
+      "scenario": "BASE",
+      "routeId": "BASE-V02",
+      "vehicleId": "V02",
+      "orderId": "O01",
+      "start": "C",
+      "end": "D",
+      "roadId": "CD",
+      "enterS": 30780,
+      "leaveS": 31380,
+      "meters": 5000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1200,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 1.25,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 3.75
+    },
+    {
+      "source_type": "synthetic",
+      "id": "BASE-V02-4",
+      "scenario": "BASE",
+      "routeId": "BASE-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "D",
+      "end": "A",
+      "roadId": "DA",
+      "enterS": 31500,
+      "leaveS": 32340,
+      "meters": 7000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 1.4,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 4.2
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V01-1",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V01",
+      "vehicleId": "V01",
+      "orderId": "O02",
+      "start": "A",
+      "end": "B",
+      "roadId": "AB",
+      "enterS": 28800,
+      "leaveS": 30000,
+      "meters": 12000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1800,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 3.0,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 9.0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V01-2",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V01",
+      "vehicleId": "V01",
+      "orderId": null,
+      "start": "B",
+      "end": "A",
+      "roadId": "BA",
+      "enterS": 30300,
+      "leaveS": 31500,
+      "meters": 12000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 2.4,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 7.2
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V02-1",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "A",
+      "end": "C",
+      "roadId": "AC",
+      "enterS": 29700,
+      "leaveS": 30600,
+      "meters": 9000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 1.8,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 5.4
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V02-2",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "C",
+      "end": "C",
+      "roadId": null,
+      "enterS": 30600,
+      "leaveS": 30960,
+      "meters": 0,
+      "state": "wait",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.6,
+      "rateUnit": "L/h",
+      "usage": 0.06,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 0.18
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V02-3",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V02",
+      "vehicleId": "V02",
+      "orderId": "O01",
+      "start": "C",
+      "end": "D",
+      "roadId": "CD",
+      "enterS": 31080,
+      "leaveS": 31680,
+      "meters": 5000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1200,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 1.25,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 3.75
+    },
+    {
+      "source_type": "synthetic",
+      "id": "POLICY-V02-4",
+      "scenario": "POLICY",
+      "routeId": "POLICY-V02",
+      "vehicleId": "V02",
+      "orderId": null,
+      "start": "D",
+      "end": "A",
+      "roadId": "DA",
+      "enterS": 31800,
+      "leaveS": 32640,
+      "meters": 7000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 1.4,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 4.2
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-V01-1",
+      "scenario": "COOP",
+      "routeId": "COOP-V01",
+      "vehicleId": "V01",
+      "orderId": "O02",
+      "start": "A",
+      "end": "B",
+      "roadId": "AB",
+      "enterS": 28800,
+      "leaveS": 30000,
+      "meters": 12000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1800,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 3.0,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 9.0
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-V01-2",
+      "scenario": "COOP",
+      "routeId": "COOP-V01",
+      "vehicleId": "V01",
+      "orderId": null,
+      "start": "B",
+      "end": "C",
+      "roadId": "BC",
+      "enterS": 30300,
+      "leaveS": 30660,
+      "meters": 3000,
+      "state": "empty",
+      "detourM": 3000,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 0.6,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 1.8
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-V01-3",
+      "scenario": "COOP",
+      "routeId": "COOP-V01",
+      "vehicleId": "V01",
+      "orderId": "O01",
+      "start": "C",
+      "end": "D",
+      "roadId": "CD",
+      "enterS": 30780,
+      "leaveS": 31380,
+      "meters": 5000,
+      "state": "loaded",
+      "detourM": 0,
+      "loadKg": 1200,
+      "energy": "diesel",
+      "rate": 0.25,
+      "rateUnit": "L/km",
+      "usage": 1.25,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 3.75
+    },
+    {
+      "source_type": "synthetic",
+      "id": "COOP-V01-4",
+      "scenario": "COOP",
+      "routeId": "COOP-V01",
+      "vehicleId": "V01",
+      "orderId": null,
+      "start": "D",
+      "end": "A",
+      "roadId": "DA",
+      "enterS": 31500,
+      "leaveS": 32340,
+      "meters": 7000,
+      "state": "empty",
+      "detourM": 0,
+      "loadKg": 0,
+      "energy": "diesel",
+      "rate": 0.2,
+      "rateUnit": "L/km",
+      "usage": 1.4,
+      "unit": "L",
+      "factorId": "DEMO-D",
+      "kgCO2e": 4.2
+    }
+  ],
+  "Vehicle": [
+    {
+      "source_type": "synthetic",
+      "id": "V01",
+      "vehicleClass": "medium",
+      "energy": "diesel",
+      "capacityKg": 3000,
+      "capacityM3": 16,
+      "freeKg": 3000,
+      "freeM3": 16,
+      "availableAt": 30300,
+      "origin": "B",
+      "depot": "A",
+      "maxExtraM": 4000
+    },
+    {
+      "source_type": "synthetic",
+      "id": "V02",
+      "vehicleClass": "medium",
+      "energy": "diesel",
+      "capacityKg": 2500,
+      "capacityM3": 14,
+      "freeKg": 2500,
+      "freeM3": 14,
+      "availableAt": 29700,
+      "origin": "A",
+      "depot": "A",
+      "maxExtraM": 4000
+    },
+    {
+      "source_type": "synthetic",
+      "id": "V03",
+      "vehicleClass": "light",
+      "energy": "electric",
+      "capacityKg": 900,
+      "capacityM3": 6,
+      "freeKg": 900,
+      "freeM3": 6,
+      "availableAt": 29700,
+      "origin": "A",
+      "depot": "A",
+      "maxExtraM": 4000
+    },
+    {
+      "source_type": "synthetic",
+      "id": "V04",
+      "vehicleClass": "heavy",
+      "energy": "diesel",
+      "capacityKg": 8000,
+      "capacityM3": 36,
+      "freeKg": 8000,
+      "freeM3": 36,
+      "availableAt": 29700,
+      "origin": "A",
+      "depot": "A",
+      "maxExtraM": 4000
+    }
+  ]
+}

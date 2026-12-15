@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Wuhan Flow</title>
+  <circle cx="32" cy="15" r="9" fill="#E9AE46"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 33Q12 29 16 14Q32 47 48 14Q52 29 59 33M16 12V42M48 12V42M5 36H59" stroke="#191B20" stroke-width="4.2"/>
+    <path d="M8 50C23 39 36 60 56 46" stroke="#B4791F" stroke-width="4.8"/>
+    <path d="M16 57C25 54 33 61 44 57" stroke="#191B20" stroke-width="3.4"/>
+  </g>
+</svg>

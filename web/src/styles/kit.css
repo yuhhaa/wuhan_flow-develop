@@ -1,0 +1,47 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@source "../vendor/liquid-glass";
+@source "../app/GlassTools.tsx";
+@custom-variant dark (&:where(.dark, .dark *));
+.flow-sheet {
+  --text:#132b45;
+  color-scheme:light;
+  background-color:#edf7ffed;
+  color:#132b45;
+  width:min(430px,94vw);
+  max-height:94dvh;
+  overflow-y:auto!important;
+  z-index:10000;
+  padding:24px;
+  gap:16px;
+}
+.flow-sheet :where(button,input) {font:inherit}
+.flow-sheet button:not([class]) {background:transparent;color:inherit}
+.flow-sheet .flow-links {display:grid;grid-template-columns:1fr 1fr;padding:10px;gap:6px}
+.flow-sheet .flow-links button {color:#143450;background:#ffffff96;border:1px solid #c6dce9;border-radius:14px;padding:10px}
+.flow-sheet .flow-links button:is(:hover,[aria-current]) {background:#08696c;color:white}
+#root .topbar .header-actions .flow-tools {display:inline-flex;color:white;background:#227477;gap:5px;white-space:nowrap}
+@media(max-width:760px){#root .topbar .header-actions .flow-tools {font-size:0;gap:0;padding:5px;min-width:30px}}
+.flow-sheet.flow-sheet {padding:8px}
+.flow-body {
+  display:flex;flex-direction:column;gap:15px;
+  padding:20px;border-radius:30px;background:#f3f9fffa;color:#112842;
+  --text:#112842;--line:transparent;
+}
+.flow-body :is(h2,h3) {margin:0;color:#112842}
+.flow-body input {background:transparent;border:0;box-shadow:none;min-height:0}
+.flow-body input:not(.text-transparent) {color:#112842}
+.flow-body input::placeholder {color:#51667b}
+.flow-body [role=tablist],.flow-body [data-reel-intro],.flow-body .select-none.inline-flex {align-self:center}
+.flow-body [data-glass-pick] {color:#112842;background:#dce9f4}
+.flow-body [role=spinbutton] {padding:0;border:none}
+.flow-body [data-glass-tone=dark] {color:#12304a}
+.flow-body button[aria-label="导出记录"] {color:white}
+.flow-sheet .flow-tabs button {background:transparent;border:0;flex:1;color:#27435a}
+#root .topbar nav a[data-glass-host] {padding-inline:clamp(4px,.65vw,12px);gap:5px;min-width:0}
+#root .topbar nav a[data-glass-host].active {background-color:#24686f}
+@media(max-width:560px){
+  #root .topbar nav a[data-glass-host] {padding:0 4px;gap:0;min-width:35px}
+}
+#root .topbar nav a[data-glass-host] {overflow:clip}
+#root .topbar nav {align-items:center} #root .topbar nav a[data-glass-host] {height:min(36px,100%)}

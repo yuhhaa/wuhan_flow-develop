@@ -1,0 +1,30 @@
+.lod1-controls {
+  pointer-events: auto;
+  width: fit-content;
+  max-width: 240px;
+  background: #102136ed;
+  border: 1px solid #3d5368;
+  border-radius: 5px;
+  margin-top: 6px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+.lod1-controls summary {
+  cursor: pointer;
+}
+.lod1-controls label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 5px;
+}
+.lod1-controls select {
+  max-width: 145px;
+  min-height: 26px;
+}
+.lod1-controls small {
+  display: block;
+  margin: 7px 0 2px;
+  color: #b5c9d7;
+}

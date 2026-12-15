@@ -1,0 +1,58 @@
+[
+  {
+    "source_type": "synthetic",
+    "id": "V01",
+    "vehicleClass": "medium",
+    "energy": "diesel",
+    "capacityKg": 3000,
+    "capacityM3": 16,
+    "freeKg": 3000,
+    "freeM3": 16,
+    "availableAt": 30300,
+    "origin": "B",
+    "depot": "A",
+    "maxExtraM": 4000
+  },
+  {
+    "source_type": "synthetic",
+    "id": "V02",
+    "vehicleClass": "medium",
+    "energy": "diesel",
+    "capacityKg": 2500,
+    "capacityM3": 14,
+    "freeKg": 2500,
+    "freeM3": 14,
+    "availableAt": 29700,
+    "origin": "A",
+    "depot": "A",
+    "maxExtraM": 4000
+  },
+  {
+    "source_type": "synthetic",
+    "id": "V03",
+    "vehicleClass": "light",
+    "energy": "electric",
+    "capacityKg": 900,
+    "capacityM3": 6,
+    "freeKg": 900,
+    "freeM3": 6,
+    "availableAt": 29700,
+    "origin": "A",
+    "depot": "A",
+    "maxExtraM": 4000
+  },
+  {
+    "source_type": "synthetic",
+    "id": "V04",
+    "vehicleClass": "heavy",
+    "energy": "diesel",
+    "capacityKg": 8000,
+    "capacityM3": 36,
+    "freeKg": 8000,
+    "freeM3": 36,
+    "availableAt": 29700,
+    "origin": "A",
+    "depot": "A",
+    "maxExtraM": 4000
+  }
+]

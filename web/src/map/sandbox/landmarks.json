@@ -1,0 +1,134 @@
+[
+  {
+    "key": "tower",
+    "name": "黄鹤楼",
+    "anchor": [
+      114.2970471,
+      30.54707765
+    ],
+    "zoom": 18.4,
+    "url": "/geo/city-sandbox/tower.glb",
+    "version": 2,
+    "lod": "远景体量 / 近景建筑表达",
+    "detailUrl": "/geo/city-sandbox/tower-detail.glb",
+    "detailBytes": 163024,
+    "detailBbox": [
+      [
+        -20.234621047973633,
+        -1.2170602431744071e-15,
+        -19.87613868713379
+      ],
+      [
+        20.234621047973633,
+        51.39999923110008,
+        19.876102447509766
+      ]
+    ],
+    "datum": "主楼基座相对 0 m，周边林地起伏为示意",
+    "orientation": "底层按 OSM 轮廓，两主角点定屋檐方向",
+    "axes": "glTF metres: +X east, +Y up, +Z south",
+    "bbox": [
+      [
+        -20.234621047973633,
+        -1.2170602431744071e-15,
+        -19.87613868713379
+      ],
+      [
+        20.234621047973633,
+        51.400001525878906,
+        19.876102447509766
+      ]
+    ],
+    "source": "https://www.openstreetmap.org/way/81641900",
+    "license": "OSM derived geometry: ODbL-1.0; original schematic meshes created for WUHAN FLOW",
+    "bytes": 24380
+  },
+  {
+    "key": "customs",
+    "name": "江汉关大楼",
+    "anchor": [
+      114.29200130000001,
+      30.57857815
+    ],
+    "zoom": 18.3,
+    "url": "/geo/city-sandbox/customs.glb",
+    "version": 2,
+    "lod": "远景体量 / 近景建筑表达",
+    "detailUrl": "/geo/city-sandbox/customs-detail.glb",
+    "detailBytes": 93332,
+    "detailBbox": [
+      [
+        -26.307662434875965,
+        -1.5350275177277253e-15,
+        -25.28636660054326
+      ],
+      [
+        26.30951216816902,
+        45.849998474121094,
+        25.288001850247383
+      ]
+    ],
+    "datum": "建筑基座相对 0 m；总高按 45.85 m 参考值示意",
+    "orientation": "保留 U 形院落，钟楼置北侧长立面中段",
+    "axes": "glTF metres: +X east, +Y up, +Z south",
+    "bbox": [
+      [
+        -26.1059627532959,
+        -1.5350275177277253e-15,
+        -25.068960189819336
+      ],
+      [
+        26.1059627532959,
+        45.849998474121094,
+        25.06890106201172
+      ]
+    ],
+    "source": "https://www.openstreetmap.org/way/128400530",
+    "license": "OSM derived geometry: ODbL-1.0; original schematic meshes created for WUHAN FLOW",
+    "bytes": 59908
+  },
+  {
+    "key": "bridge",
+    "name": "武汉长江大桥",
+    "anchor": [
+      114.283,
+      30.552
+    ],
+    "zoom": 16.5,
+    "url": "/geo/city-sandbox/bridge.glb",
+    "version": 2,
+    "lod": "远景体量 / 近景建筑表达",
+    "detailUrl": "/geo/city-sandbox/bridge-detail.glb",
+    "detailBytes": 148428,
+    "detailBbox": [
+      [
+        -812.510902132839,
+        -24,
+        -531.351806640625
+      ],
+      [
+        1174.9501123055816,
+        1.4757201634347457,
+        535.5476684570312
+      ]
+    ],
+    "datum": "桥面为相对零面；桥墩平面来自 OSM，桁架、轨面和净空为示意",
+    "orientation": "保留两向全部原始折点与端点",
+    "axes": "glTF metres: +X east, +Y up, +Z south",
+    "bbox": [
+      [
+        -812.4652709960938,
+        -2.119999885559082,
+        -531.351806640625
+      ],
+      [
+        1174.8001708984375,
+        0.7799999713897705,
+        535.5476684570312
+      ]
+    ],
+    "source": "https://www.openstreetmap.org/way/28908192 https://www.openstreetmap.org/way/455183575",
+    "license": "OSM derived geometry: ODbL-1.0; original schematic meshes created for WUHAN FLOW",
+    "bytes": 57044
+  }
+]

@@ -1,0 +1,174 @@
+/* Map surfaces share the Native palette. Keep categorical data legends independent. */
+#root main.workspace {
+ --text:var(--native-ink);--muted:var(--native-ink-2);--line:var(--native-hairline);
+ --accent:var(--native-tint);--panel:var(--native-canvas);--float:white;--bg:var(--native-well);
+ --wf-night:var(--native-canvas);--wf-ocean:var(--native-well);--wf-coast:white;
+ --wf-edge:var(--native-hairline);--wf-cloud:var(--native-ink);--wf-haze:var(--native-ink-2);
+ --wf-mint:var(--native-tint);--wf-float:var(--native-shadow);--wf-glass:var(--native-glass);
+ color:var(--native-ink);background:var(--native-canvas);color-scheme:light;font-family:var(--native-font);
+}
+#root main.workspace :is(.map-canvas,.maplibregl-map) {background:var(--native-canvas)}
+#root main.workspace :is(.panel,.map-tools,.map-control-popover,.map-legend,.timeline,.carbon-card,.region-menu,.gesture-hint,.map-tabs,.wf-desk,.wf-results,.wf-instructions,.wf-pocket,.map-error) {
+ background:rgba(255,255,255,.88);backdrop-filter:var(--native-blur);
+ border:.5px solid var(--native-rim);border-radius:var(--native-panel);
+ box-shadow:var(--native-shadow);color:var(--native-ink);text-shadow:none;
+ scrollbar-color:var(--native-hairline) transparent;color-scheme:light;
+}
+#root main.workspace :is(.map-tools,.map-tabs,.gesture-hint,.wf-pocket) {border-radius:var(--native-full);padding:4px}
+#root main.workspace :is(.panel-title,.control-section,.analysis-footer,.selection-title,.metrics,.carbon-card header) {background:none;border-color:var(--native-hairline)}
+#root main.workspace :is(.panel-title,.map-heading,.analysis,.carbon-card,.timeline,.map-legend,.filters,.map-control-popover) :is(h1,h2,h3,h4,strong,b,label,summary,dt,dd) {color:var(--native-ink);text-shadow:none}
+#root main.workspace :is(.panel-title,.map-heading,.analysis,.carbon-card,.timeline,.map-legend,.filters,.map-control-popover) :is(p,small,.timeline-meta,.timeline-ticks,.carbon-source,.carbon-mode,.muted,.hint) {color:var(--native-ink-2);text-shadow:none}
+#root main.workspace :is(.map-heading,.map-heading>span,.map-status,.map-attribution,.map-attribution a,.map-legend>small) {color:#424348;text-shadow:0 1px 3px white}
+#root main.workspace .map-heading h1 {font-weight:600;letter-spacing:-.03em;text-shadow:0 1px 4px white}
+#root main.workspace :is(.map-tabs,.tabs,.chips,.speed-controls) {background:var(--native-well);border:0;border-radius:18px;padding:4px;gap:4px}
+#root main.workspace :is(.map-tools,.map-tabs,.panel,.timeline,.map-control-popover,.carbon-card) :is(button,select,input:not([type=range],[type=checkbox],[type=radio])) {
+ color:var(--native-ink);background:var(--native-well);border:0;border-radius:18px;box-shadow:none;color-scheme:light;accent-color:var(--native-tint)
+}
+#root main.workspace :is(.panel,.timeline,.map-tools,.map-tabs) button:is(.active,.selected,[aria-pressed=true],[aria-selected=true]),#root main.workspace .chips button.selected {
+ background:white;color:#925b0a;box-shadow:0 1px 3px #0001;font-weight:600
+}
+#root main.workspace .map-tools button {border-radius:50%;background:transparent;color:var(--native-ink);border:0}
+#root main.workspace :is(.map-tools,.panel,.timeline,.map-tabs) button:hover:enabled {background:#fff4dd;color:#854e07}
+#root main.workspace :is(.map-tools,.panel,.timeline,.map-tabs) button:disabled {opacity:.55}
+#root main.workspace :is(.timeline button.play-button,.panel button.primary,.wf-desk button.primary) {background:var(--native-glow);color:var(--native-ink);border:0;border-radius:999px;box-shadow:none}
+#root main.workspace .timeline {border-radius:var(--native-hero-panel)}
+#root main.workspace .replay-time strong {font-weight:500;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#root main.workspace .timeline-track input[type=range] {background-image:linear-gradient(var(--native-tint),var(--native-tint));accent-color:var(--native-tint)}
+#root main.workspace .timeline-track input::-webkit-slider-thumb {background:white;border:2px solid var(--native-tint);box-shadow:0 1px 5px #0002}
+#root main.workspace .timeline-track input::-webkit-slider-runnable-track {background:#6663}
+#root main.workspace :is(.metrics .primary-metric,.analysis .primary-metric,.carbon-card .carbon-source) {background:var(--native-well);color:var(--native-ink);border:0;border-radius:18px}
+#root main.workspace :is(.analysis,.filters,.carbon-card,.map-control-popover) a {color:#86520a}
+#root main.workspace .wf-map-key .wf-car-key:before {background:#a5630c;box-shadow:none}
+#root main.workspace :is(.panel-title svg,.carbon-card header svg,.timeline .replay-time span i) {color:var(--native-tint)}
+#root main.workspace :is(.wf-desk,.wf-results,.wf-instructions) {background:rgba(255,255,255,.94)}
+#root main.workspace :is(.map-attribution,.map-status) {background:var(--native-glass);border-radius:8px;padding:2px 6px}
+#root main.workspace .map-tools :focus-visible {outline:2px solid var(--native-tint)}
+@media(prefers-reduced-transparency:reduce){#root main.workspace :is(.panel,.map-tools,.map-legend,.timeline,.carbon-card){background:white}}
+#root main.workspace :is(.filters .section-title,.replay-time>span,.analysis .metrics span,.analysis .metrics small,.analysis .primary-metric span,.analysis .selection-title small,.analysis .analysis-footer,.panel .micro,.map-legend .wf-map-key) {color:#515158}
+#root main.workspace .filters .section-title {color:var(--native-ink);font-weight:600}
+#root main.workspace .gesture-hint button {background:var(--native-well);color:var(--native-ink);border-radius:50%;border:0}
+#root main.workspace :is(.filters,.analysis) hr {border:0;border-top:1px solid var(--native-hairline)}
+#root main.workspace .wf-map-key .wf-car-key.batch-position:before {background:#138675}
+#root main.workspace .panel .chips button:not(.selected) {background:transparent;color:#56565c}
+#root main.workspace .panel .chips button.selected {box-shadow:inset 0 0 0 1px #b4791f40}
+#root main.workspace :is(.map-tools,.timeline,.panel) button:focus-visible {outline:2px solid var(--native-tint);outline-offset:1px}
+#root main.workspace :is(.map-empty,.map-status button,.analysis-toggle,.map-status [role=status]) {color:var(--native-ink);background:var(--native-glass);backdrop-filter:var(--native-blur);border:0;border-radius:999px;box-shadow:var(--native-shadow)}
+#root main.workspace .timeline-track #wf-trend stop {stop-color:var(--native-glow)}
+#root main.workspace .timeline-track svg [stroke="#56e8e2"] {stroke:var(--native-tint)}
+/* Native controls: keep row labels and trailing controls inside the rounded surface. */
+#root header.topbar.wf-unified .header-actions > button:is(:hover,.selected,[aria-expanded=true]) {
+  color:var(--native-ink);background:var(--native-well);border-color:transparent;
+}
+#root header.topbar.wf-unified .header-actions > button:is(.selected,[aria-expanded=true]) {
+  background:#fff1d6!important;color:#855308;box-shadow:inset 0 0 0 1px #b4791f38;
+}
+#root main.workspace .panel.drawer {
+  max-width:calc(100% - 24px);
+  overflow:hidden;
+}
+#root main.workspace .drawer-scroll {
+  padding:0 18px 28px;scrollbar-color:var(--native-hairline) transparent;
+  scroll-padding-block:16px;overscroll-behavior:contain;
+}
+#root main.workspace :is(.panel,.map-control-popover) :is(.field-label,.color-field,.range-field>span,.section-title,.drawer-scroll summary,.drawer-scroll h3) {
+  color:var(--native-ink);font-size:13px;line-height:1.5;overflow-wrap:anywhere;
+}
+#root main.workspace :is(.panel,.map-control-popover) .range-field {margin:16px 0;min-width:0}
+#root main.workspace :is(.panel,.map-control-popover) .range-field>span {gap:12px;align-items:baseline;margin-bottom:3px}
+#root main.workspace :is(.panel,.map-control-popover) .range-field b {color:#855308;font-size:13px;flex:none;font-variant-numeric:tabular-nums}
+#root main.workspace :is(.panel,.map-control-popover) .range-field input[type=range] {
+ display:block;width:100%;min-width:0;min-height:26px;margin:0;padding:0;accent-color:var(--native-tint);
+ background:transparent;cursor:pointer;
+}
+#root main.workspace :is(.panel,.map-control-popover) .range-field:has(input:disabled) :is(span,b) {color:var(--native-ink-2)}
+#root main.workspace :is(.panel,.map-control-popover) .range-field input:disabled {cursor:not-allowed}
+#root main.workspace :is(.panel,.map-control-popover) button.toggle-row {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:9px 13px;min-height:46px;height:auto;margin-block:8px;
+  text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:13px;line-height:1.45;
+  background:var(--native-well);border-radius:16px;color:var(--native-ink);
+}
+#root main.workspace :is(.panel,.map-control-popover) button.toggle-row:hover {background:#e6e6e2}
+#root main.workspace button.toggle-row .switch {
+  width:40px;height:24px;flex:0 0 40px;padding:2px;border-radius:999px;
+  background:#b4b4b9;transition:background-color .16s;
+}
+#root main.workspace button.toggle-row .switch:before {
+  width:20px;height:20px;background:white;margin:0;box-shadow:0 1px 4px #11111338;
+  transition:transform .16s;
+}
+#root main.workspace button.toggle-row[aria-checked=true] .switch {background:var(--native-tint)}
+#root main.workspace button.toggle-row[aria-checked=true] .switch:before {transform:translateX(16px)}
+#root main.workspace .drawer-scroll :is(select,textarea,.field-label input) {max-width:100%;min-width:0}
+#root main.workspace .drawer-scroll select {width:100%;padding:8px 14px;min-height:38px;text-overflow:ellipsis}
+#root main.workspace .drawer-scroll :is(:is(.glow-settings,.control-section)>button:not(.toggle-row),button.wide) {
+  padding:9px 15px;margin:0 0 6px;max-width:100%;white-space:normal;line-height:1.45;
+  background:#fff1d6;color:#794a04;font-weight:500;
+}
+#root main.workspace .drawer-scroll .segmented {display:flex;gap:4px;background:var(--native-well);padding:4px;border-radius:20px}
+#root main.workspace .drawer-scroll .segmented button {flex:1;min-width:0;white-space:normal;height:auto;padding:8px}
+#root main.workspace .drawer-scroll .glow-settings {background:transparent;border:0;border-bottom:1px solid var(--native-hairline);border-radius:0;padding:14px 0}
+#root main.workspace .drawer-scroll .glow-settings>summary {font-size:15px;font-weight:600;color:var(--native-ink)}
+#root main.workspace .drawer-scroll .color-field input[type=color] {width:44px;min-height:32px;padding:4px;border-radius:10px}
+#root main.workspace .drawer-scroll :is(button,select,input,summary):focus-visible {outline:2px solid var(--native-tint);outline-offset:2px}
+@media(max-width:600px){
+ #root main.workspace .panel.drawer {right:12px;left:auto;width:calc(100% - 24px)}
+}
+@media(prefers-reduced-motion:reduce){
+ #root main.workspace button.toggle-row .switch,#root main.workspace button.toggle-row .switch:before {transition:none}
+}
+#root main.workspace .drawer-scroll :is(.control-section,details) {border-color:var(--native-hairline)}
+#root main.workspace .drawer-scroll > details:not(.glow-settings) {padding:16px 0;margin-bottom:12px}
+#root main.workspace :is(.drawer-scroll,.map-control-popover) :is(.demo-switch small,.section-title small,.field-label small) {color:var(--native-ink-2)}
+#root main.workspace .map-heading .city-datum {background:var(--native-glass);color:var(--native-ink);border-radius:12px}
+#root main.workspace .map-control-popover {max-width:calc(100% - 24px);padding:16px}
+#root main.workspace .map-control-popover :is(select,.field-label) {min-width:0;max-width:100%}
+#root main.workspace .map-control-popover button {color:var(--native-ink);background:var(--native-well);border:0;border-radius:16px}
+#root main.workspace .map-control-popover button:is(.active,[aria-pressed=true]) {background:#fff1d6;color:#794a04}
+@media(forced-colors:none){
+ #root main.workspace :is(.panel,.map-control-popover) .range-field input[type=range] {
+   appearance:none;height:28px;
+   background:linear-gradient(to right,var(--native-tint) var(--range-fill),var(--native-hairline) var(--range-fill)) center / 100% 5px no-repeat;
+ }
+ #root main.workspace .range-field input[type=range]::-webkit-slider-thumb {
+   appearance:none;width:19px;height:19px;border:1px solid #d5c7b0;border-radius:50%;background:white;box-shadow:0 1px 4px #11111338;
+ }
+ #root main.workspace .range-field input[type=range]::-moz-range-thumb {
+   width:18px;height:18px;border:1px solid #d5c7b0;border-radius:50%;background:white;box-shadow:0 1px 4px #11111338;
+ }
+ #root main.workspace .range-field input:disabled {opacity:.55}
+}
+/* End Native controls */
+#root main.workspace .range-field input[type=range] {border:0;box-shadow:none;border-radius:0}
+#root main.workspace .filters .filter-summary {
+  background:var(--native-well);
+  border:0;
+  border-radius:18px;
+  color:var(--native-ink);
+  padding:16px;
+  margin:16px 0 8px;
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+#root main.workspace .filters .filter-summary .eyebrow {
+  color:var(--native-ink);
+  font:600 14px/1.5 var(--native-font);
+  letter-spacing:0;
+}
+#root main.workspace .filters .filter-summary p {
+  color:#515158;
+  font-size:13px;
+  line-height:1.7;
+  margin:6px 0 14px;
+}
+#root main.workspace .filters .filter-summary button {
+  background:var(--native-glass);
+  color:#794a04;
+  border-radius:var(--native-full);
+  min-height:40px;
+  padding:9px 14px;
+  font-size:13px;
+  font-weight:500;
+  white-space:normal;
+}
+#root main.workspace .filters .filter-summary button:hover {background:#fff1d6}

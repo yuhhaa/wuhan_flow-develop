@@ -1,0 +1,614 @@
+{
+  "changes": [
+    {
+      "file": "web/src/simulation/resourceCache.ts",
+      "before": "37dd33e8a79fad55364efb9854ccaf967bda4d26abd7090a6229c26db589dad2",
+      "after": "ea6783459fd20cad2cfad2dd296d978624a1c128a84926144295d21dfce1d8a5",
+      "backup": "private\\phase3-p01-before\\web\\src\\simulation\\resourceCache.ts"
+    },
+    {
+      "file": "web/src/simulation/activityClient.ts",
+      "before": "d5e7d0cdb3543784e1fbe86f2e10012cb4698c7d2579e91be653dec62229b82e",
+      "after": "8d648b4660890350cc5f989cbf11e70d22ab41a0b66f84b8cf11f89536b1c84d",
+      "backup": "private\\phase3-p01-before\\web\\src\\simulation\\activityClient.ts"
+    },
+    {
+      "file": "web/src/simulation/activity.worker.ts",
+      "before": "95a2664fe076533e82e106d5c581ed4a26e99c88a75b0013f8f3d21293feb1ac",
+      "after": "a5bed5844afd62400590efa8d60b0d428cf733c3cd8ac237c249301162b42e5f",
+      "backup": "private\\phase3-p01-before\\web\\src\\simulation\\activity.worker.ts"
+    },
+    {
+      "file": "web/src/simulation/prebuiltReplay.ts",
+      "before": "508b8fe8ac9dcded234f8918f55b01bc1560251c19f6a686251a5f4464f7cc38",
+      "after": "bd152ebf4de7a049d8eb1873907ba01da010fbc973828d11aa3ee66e9b7e239b",
+      "backup": "private\\phase3-p01-before\\web\\src\\simulation\\prebuiltReplay.ts"
+    },
+    {
+      "file": "web/src/datasets/configuration.ts",
+      "before": "789c924476085ac05b33b495f6c4a1fbac93b3811296fcdcb16d328396e21d4c",
+      "after": "eebaee29f4abe1fcb66462a45653d16a9f1d287063119058f90a2382b92b9926",
+      "backup": "private\\phase3-p01-before\\web\\src\\datasets\\configuration.ts"
+    },
+    {
+      "file": "web/src/timeline/Timeline.tsx",
+      "before": "d9de67fce6137df100a51eb8e7a77f97c463b62a23a2c5394e8709f0f39df649",
+      "after": "43e9a566d062fecf4ec15ed6ccce68d32908a0cec0c790962fb2580d99a47e3c",
+      "backup": "private\\phase3-p01-before\\web\\src\\timeline\\Timeline.tsx"
+    },
+    {
+      "file": "web/tests/demo-resource-cache.test.ts",
+      "before": "d06be6c507e6d5e40c4de9248ef50e51ff72842fe2eb5d6be9a858b7273be197",
+      "after": "715076ec5957d77766216524102bef0c229ce0b6e0a4437e6bd4abcefb6db18a",
+      "backup": "private\\phase3-p01-before\\demo-resource-cache.test.ts"
+    },
+    {
+      "file": "web/tests/prebuilt-replay.test.ts",
+      "before": "9ab6f20cf7f54087aabb824ccf97e83ebc2c5497769bff96cd6cc3b2bfa4b5ab",
+      "after": "08a45f6d3a96da28867aa4dbbeb865d1d95aa45b60211c70f08f4b08a25c51f1",
+      "backup": "private\\phase3-p01-before\\prebuilt-replay.test.ts"
+    },
+    {
+      "file": "web/tests/replay-time-format.test.ts",
+      "before": null,
+      "after": "2d9ce25b0cf853cf99b34bdc48a52c5c5b57b71ff204d5fa0f0f674691041ba0",
+      "backup": null
+    },
+    {
+      "file": "web/scripts/phase3-p0-server.mjs",
+      "before": "6fade62bac871ce594a995606b0acdd82e4e7d229d09f89e881130aff1b10480",
+      "after": "0ae7e541b94c5b3910de664afe1757cce7333a470be3370a549b15cd2303dc10",
+      "backup": "private\\phase3-p01-before\\web\\scripts\\phase3-p0-server.mjs"
+    },
+    {
+      "file": "web/scripts/phase3-p0-memory.mjs",
+      "before": "be048bd0de7daa7ae5d764f6234dfdf8e3402525e8846265cb32ec2e9db133e4",
+      "after": "736fcd1dec3df311bbbbd027fac6679793076d0b63e47793fe04d0e985a12840",
+      "backup": "private\\phase3-p01-before\\web\\scripts\\phase3-p0-memory.mjs"
+    },
+    {
+      "file": "web/scripts/phase3-p0-functional.mjs",
+      "before": "7f8e88412ffaf406773389810915d775fe80ffa5e60e398fdd22c69a2a02738d",
+      "after": "7a75ae2e619596cc5ce45a02ec89950d7c8a449599e2b8bab05db9bcd3bef107",
+      "backup": "private\\phase3-p01-before\\web\\scripts\\phase3-p0-functional.mjs"
+    },
+    {
+      "file": "web/scripts/routing-round3.mjs",
+      "before": "fff1d68aec7aa9710b0790ba9b262b17d7a4191b7696acaec033fe05a6a97516",
+      "after": "df61d7bd3417190912d6fe8e3e56b7872be5b32f9c93dd54c1704e06b5727ea4",
+      "backup": "private\\phase3-p01-before\\web\\scripts\\routing-round3.mjs"
+    },
+    {
+      "file": "web/scripts/phase3-p01-profile.mjs",
+      "before": null,
+      "after": "f8fb4eebcfdc3c86d161acc17e079753b57bc9ba3161178e3f693b994c75e1e1",
+      "backup": null
+    },
+    {
+      "file": "web/scripts/phase3-p01-summary.mjs",
+      "before": null,
+      "after": "65115e41a9ba0353bfdecdec710d6a1a78abc2494ecbbfa48ca816b47c1e1fe5",
+      "backup": null
+    }
+  ],
+  "report": "docs/3d-city-sandbox/phase3-p01-memory-acceptance.md",
+  "evidenceDirectory": "docs/3d-city-sandbox/evidence-p01",
+  "releases": [
+    {
+      "root": "private/phase3-p0-before/web/dist",
+      "indexSha256": "65183aad7396b5823930e7d7739c7e7bee7af69e7009c06c68e9cc5d4da352da",
+      "assets": [
+        {
+          "name": "assessment-B7V4ekW9.js",
+          "sha256": "beab80a9102639645d84d134978a20c49871f018d13e071feb01645b7726b29e"
+        },
+        {
+          "name": "Chart-DU_NbP0b.js",
+          "sha256": "d429c5e0014b541207e76f0ae0d09df0b33efd2b959b21a9f18cc79ba07241d4"
+        },
+        {
+          "name": "charts-Bx52NxXk.js",
+          "sha256": "e26d4888197b332e166771b249cfc503a784ae95dd9a8419ed70c0a2e86fc01a"
+        },
+        {
+          "name": "chevron-down-CeMDx8xb.js",
+          "sha256": "3b9d5c0e01d846312d1b15e181718b1a980138f0bcdf78ffb100a0241b52a505"
+        },
+        {
+          "name": "cityLayer-DJOIgsY8.js",
+          "sha256": "fcc4dd303d0c01bf7b22a2f46e9ee2197c6a084bc96b405646c71819e0d2a2a5"
+        },
+        {
+          "name": "Compare-KBEwplkb.js",
+          "sha256": "43621fb37e3eb46d9def368104dfacfcd16f8a9860a554d9113231f759ea97ba"
+        },
+        {
+          "name": "Datasets-SkAjgXof.js",
+          "sha256": "fec39b0ac22bae642d977559d3ef65dc0fe75a768d86eef1290879b51da2870e"
+        },
+        {
+          "name": "download-Bpp9zNFU.js",
+          "sha256": "9d4743058655f2e33d3cd59c00bba026c296865b689afe285006d820fde81ef7"
+        },
+        {
+          "name": "expression-Bl_GL2tO.js",
+          "sha256": "71e7147302c7fcea9e45948ec730d772f397a474154231115e5ecd040b6f02d2"
+        },
+        {
+          "name": "index-CNHjhBUR.js",
+          "sha256": "d24dd0163e09206b2aadd3057b45373f5dccfcbb586b0c89d21e0537cd240181"
+        },
+        {
+          "name": "index-CowsZS0_.css",
+          "sha256": "fe62ca1e5cb8b8babebf1cdbc90cb0c521b8859756cf7a2b43fc579e83fc5a75"
+        },
+        {
+          "name": "index-e4lakwK-.js",
+          "sha256": "4849c05fc619ac609ef6ac1263b0f78ab06d66d77de1145668a93ba0b9ade36b"
+        },
+        {
+          "name": "index-zURstxYy.js",
+          "sha256": "00481d3bc4da58a401a2a1d8cc85751db2edaba7086deb4a1bcf9bf4252500f4"
+        },
+        {
+          "name": "lab-CdUcpaVW.css",
+          "sha256": "8c33a25f29a95b1e813de4ef83e25561914d3a8ef54f2bfe502dbf6c49aaf725"
+        },
+        {
+          "name": "maplibre-DCyyX-h2.js",
+          "sha256": "a771b165c952c69769bad233de1f5e9f201b0f9c5981e32a9030a3eb5279efc2"
+        },
+        {
+          "name": "maplibre-gl-worker-Bn3N37MR.js",
+          "sha256": "4e94c2fa92116552aaeef7469d09ff0e53f47a939df3b0b1bdae94603c16e6c0"
+        },
+        {
+          "name": "maplibre-JR8eJ17e.css",
+          "sha256": "448eaf0d47a4e154ca8da64bcaa05d8e5617fb1106012e28316e80d2316bed85"
+        },
+        {
+          "name": "maplibreWorker-l7iZwShV.js",
+          "sha256": "8695907ff8caee24fb71e7175a62968b3cb2a45547db2f42ab8a30c901a99902"
+        },
+        {
+          "name": "odPreview.worker-CQ0b0btd.js",
+          "sha256": "7ce2806379588954599114f7fdaf89a22fe39b5cf4d684f8e95cfc9a3142d78f"
+        },
+        {
+          "name": "planner.worker-Bur3d8c9.js",
+          "sha256": "8f14d14013e6ed75f0ea5fe0279f7e38c2ea624cfa5d6b2eec3a3a1d2d4dd32c"
+        },
+        {
+          "name": "PlannerPage-CRuo5n_i.js",
+          "sha256": "6f79ec2c50ce6324a4d78e7b00b8e74f11569aa2d0594670425be4c80f958386"
+        },
+        {
+          "name": "Results-D484oNci.js",
+          "sha256": "6ae170364a57a347986ba92606df82366b33b3ead2b8811f5ae00f94796d5bd2"
+        },
+        {
+          "name": "Scenarios-Bt7MuGjs.js",
+          "sha256": "9d23ac4da01fa73f47d420b28db45381a1100a189b601bf7cfec74bdf1fe6442"
+        },
+        {
+          "name": "schedule.worker-R0op_l4N.js",
+          "sha256": "d5a926c674981ce82d6247474476c7c0a103b6299bb3b3c171c13cae556e5ac5"
+        },
+        {
+          "name": "style-D7Qxjjq6.js",
+          "sha256": "af7cc67f3ef4a98b542ebf3105f96412213765dce48a99c80eba9f34c7deed00"
+        },
+        {
+          "name": "summary-BpMDe7gs.js",
+          "sha256": "54fc252806c9961e7fd24db9ce80a30ea5a51ab9461c0ffce7b3e320d540fa81"
+        },
+        {
+          "name": "ui-DNntf-qi.js",
+          "sha256": "0679d2818c84f54b5b8269daa91a032046e2e63cf4c0f761a59fe0f9f1e84635"
+        },
+        {
+          "name": "Workspace--SpVpLzf.js",
+          "sha256": "af4388b97d8025bbc5e9d32b328deab2add97a83aca3e99543c6270316893ddb"
+        },
+        {
+          "name": "Workspace-BeCMBOjv.css",
+          "sha256": "6aa36c80bc54b8a02c4ac6701b74d6a4e61e164fd10830f380d3d00be5551feb"
+        },
+        {
+          "name": "WorkspaceRoute-hdABGzcy.js",
+          "sha256": "4f602ee96644d839e4e9dcd1c4dfd4ba2b00a4169ff01d723f5647deacf8b72e"
+        }
+      ]
+    },
+    {
+      "root": "private/phase3-p01-before/web/dist",
+      "indexSha256": "44cce46eb5620aff04270995e3de6fc76b3e338b679e9daca94de2a531f93921",
+      "assets": [
+        {
+          "name": "activity.worker-DWU_EFuZ.js",
+          "sha256": "9b3b7bcfebd49d6c3fcd8bf445c815b9f55cddeb007097727d313d8ed83a66dd"
+        },
+        {
+          "name": "assessment-CPSLjPTY.js",
+          "sha256": "72dba91bd77e39aefa76369ff7947ef358ec2099dce4af1ca127f19cd4868834"
+        },
+        {
+          "name": "Chart-DGR2zx-a.js",
+          "sha256": "9ef1f86b2eb6d91b8a54c1354b65a5a78e521fc3ec0ee7ed5b89ed80fca1c26f"
+        },
+        {
+          "name": "charts-Bx52NxXk.js",
+          "sha256": "e26d4888197b332e166771b249cfc503a784ae95dd9a8419ed70c0a2e86fc01a"
+        },
+        {
+          "name": "chevron-down-BntNrlJo.js",
+          "sha256": "01a08cdab1b417a3e90acb42fd6a6f9326f379ff1079fe6e62a520c49329ced6"
+        },
+        {
+          "name": "cityLayer-IFAi64E0.js",
+          "sha256": "d42ae0970c06c2821b288318d20c66b1dcc561e22a637770d46eb42873a317b4"
+        },
+        {
+          "name": "Compare-Bfmzixu0.js",
+          "sha256": "e639b7a7bb022de05fb521e834013927e898c4b048caaadb58a5c8d1becce0f1"
+        },
+        {
+          "name": "Datasets-DkKNP0f2.js",
+          "sha256": "3b32f3512132eefc322ed89ecc0d7202a2add439df8a171426be469f22c10573"
+        },
+        {
+          "name": "download-Bpp9zNFU.js",
+          "sha256": "9d4743058655f2e33d3cd59c00bba026c296865b689afe285006d820fde81ef7"
+        },
+        {
+          "name": "expression-Bl_GL2tO.js",
+          "sha256": "71e7147302c7fcea9e45948ec730d772f397a474154231115e5ecd040b6f02d2"
+        },
+        {
+          "name": "index-4sT3VR5u.js",
+          "sha256": "7cf006423de3c280d83d00f88b85d7a04155b0820a7b4cbc6858d468a3a1af27"
+        },
+        {
+          "name": "index-CowsZS0_.css",
+          "sha256": "fe62ca1e5cb8b8babebf1cdbc90cb0c521b8859756cf7a2b43fc579e83fc5a75"
+        },
+        {
+          "name": "index-DxypNw8m.js",
+          "sha256": "b97278be28ed9f7a1148f64df2ec3afb7f253ab575af530b1877997c4c69e865"
+        },
+        {
+          "name": "index-mfBvw95I.js",
+          "sha256": "e0d65714e37a493826fe9428b417d074d6024320e5503160539d10717949d64c"
+        },
+        {
+          "name": "lab-CdUcpaVW.css",
+          "sha256": "8c33a25f29a95b1e813de4ef83e25561914d3a8ef54f2bfe502dbf6c49aaf725"
+        },
+        {
+          "name": "maplibre-DCyyX-h2.js",
+          "sha256": "a771b165c952c69769bad233de1f5e9f201b0f9c5981e32a9030a3eb5279efc2"
+        },
+        {
+          "name": "maplibre-gl-worker-Bn3N37MR.js",
+          "sha256": "4e94c2fa92116552aaeef7469d09ff0e53f47a939df3b0b1bdae94603c16e6c0"
+        },
+        {
+          "name": "maplibre-JR8eJ17e.css",
+          "sha256": "448eaf0d47a4e154ca8da64bcaa05d8e5617fb1106012e28316e80d2316bed85"
+        },
+        {
+          "name": "maplibreWorker-l7iZwShV.js",
+          "sha256": "8695907ff8caee24fb71e7175a62968b3cb2a45547db2f42ab8a30c901a99902"
+        },
+        {
+          "name": "odPreview.worker-CQ0b0btd.js",
+          "sha256": "7ce2806379588954599114f7fdaf89a22fe39b5cf4d684f8e95cfc9a3142d78f"
+        },
+        {
+          "name": "planner.worker-Bur3d8c9.js",
+          "sha256": "8f14d14013e6ed75f0ea5fe0279f7e38c2ea624cfa5d6b2eec3a3a1d2d4dd32c"
+        },
+        {
+          "name": "PlannerPage-Dkg6vZIC.js",
+          "sha256": "3c61b9b5b6a92d3066920aa898971827125ed2c8a480318fd42a8b2e133bd222"
+        },
+        {
+          "name": "Results-fVzttCuB.js",
+          "sha256": "08acd7a475ad5ca61d30d907c6cdd406986ab8c6fa951e37880e788e5e16d37a"
+        },
+        {
+          "name": "Scenarios-DYet1Yx4.js",
+          "sha256": "673558decd95871d3b1510820eeaa4ec7b015d0e6e87b39be6eb44b827babae1"
+        },
+        {
+          "name": "schedule.worker-R0op_l4N.js",
+          "sha256": "d5a926c674981ce82d6247474476c7c0a103b6299bb3b3c171c13cae556e5ac5"
+        },
+        {
+          "name": "style-BnUtnH3C.js",
+          "sha256": "e39e89f018bfaa54d895a72a3f4508c7d38bb3742ba3cb01b32a5613290fe06d"
+        },
+        {
+          "name": "summary-BpMDe7gs.js",
+          "sha256": "54fc252806c9961e7fd24db9ce80a30ea5a51ab9461c0ffce7b3e320d540fa81"
+        },
+        {
+          "name": "ui-D3x_7mxr.js",
+          "sha256": "4e523f0456b0d9128b74a6163bf723aed78fea88b0ddac0e4cc5022f1a11a713"
+        },
+        {
+          "name": "Workspace-BeCMBOjv.css",
+          "sha256": "6aa36c80bc54b8a02c4ac6701b74d6a4e61e164fd10830f380d3d00be5551feb"
+        },
+        {
+          "name": "Workspace-D0OIKmIC.js",
+          "sha256": "1425a46623e35b244a94e7505de3b2c75763c48d8e00a4d28654a60ba4f66aa5"
+        },
+        {
+          "name": "WorkspaceRoute-DG_LI0d4.js",
+          "sha256": "f48bf788c909e7439dc6a563b18a58b0dae4481b78015b937f4a26fb56a264d1"
+        }
+      ]
+    },
+    {
+      "root": "private/phase3-p01-before/pre-intl-dist",
+      "indexSha256": "21330e93205e37a8040cfd902e4320318792489faf9c3c1888f2de2249276fc7",
+      "assets": [
+        {
+          "name": "activity.worker-C38Rjafd.js",
+          "sha256": "17f5b2b20d7e87654949ef5b706c6e1a04519d4698ba0e6c65269785af8a3729"
+        },
+        {
+          "name": "assessment-Cc4S0rmC.js",
+          "sha256": "1d2d6367b1db64d66df85170cc1f27033dcc03c4a3167271175d4c735f1097bc"
+        },
+        {
+          "name": "Chart-D0WGVbYh.js",
+          "sha256": "bb3625341d23605a037fe64ec91f8e643a669bff853782162f63bcf2885df91a"
+        },
+        {
+          "name": "charts-Bx52NxXk.js",
+          "sha256": "e26d4888197b332e166771b249cfc503a784ae95dd9a8419ed70c0a2e86fc01a"
+        },
+        {
+          "name": "chevron-down-D5h16_oZ.js",
+          "sha256": "c8a1d20793a8e16c2b4cfdbc0f9e3c81ebd24fe38dc755297746f22b80e546d7"
+        },
+        {
+          "name": "cityLayer-pF6zttkl.js",
+          "sha256": "477fb8ab2f2eaa64415d488b4434d27b732b395f3f269cd2b8762d7939712b45"
+        },
+        {
+          "name": "Compare-BHJRFLMw.js",
+          "sha256": "a015c036c16de5dda65ef513ed96bc2cc14c811b651f10b6e2802f4ef25e787a"
+        },
+        {
+          "name": "Datasets-C682byug.js",
+          "sha256": "2fddf5eb43ddd3e8194107d82068c6d715cad10c6d4e7f84ac846d6be6636a8b"
+        },
+        {
+          "name": "download-Bpp9zNFU.js",
+          "sha256": "9d4743058655f2e33d3cd59c00bba026c296865b689afe285006d820fde81ef7"
+        },
+        {
+          "name": "expression-Bl_GL2tO.js",
+          "sha256": "71e7147302c7fcea9e45948ec730d772f397a474154231115e5ecd040b6f02d2"
+        },
+        {
+          "name": "index-B_S1D7qk.js",
+          "sha256": "d696ffa9485564ea466c957200961aa133711863e72d10b41c0743a51882a364"
+        },
+        {
+          "name": "index-B7WLWKmG.js",
+          "sha256": "180d8dc7843aac6da457bef7fd0d5644c321de405c702c25d331600fb9a70b74"
+        },
+        {
+          "name": "index-CowsZS0_.css",
+          "sha256": "fe62ca1e5cb8b8babebf1cdbc90cb0c521b8859756cf7a2b43fc579e83fc5a75"
+        },
+        {
+          "name": "index-vLOBzWcQ.js",
+          "sha256": "8e9cad1482952a6c501e5dcc260e899c1d7e61eeba6a1230ca601dabf43ee5c0"
+        },
+        {
+          "name": "lab-CdUcpaVW.css",
+          "sha256": "8c33a25f29a95b1e813de4ef83e25561914d3a8ef54f2bfe502dbf6c49aaf725"
+        },
+        {
+          "name": "maplibre-DCyyX-h2.js",
+          "sha256": "a771b165c952c69769bad233de1f5e9f201b0f9c5981e32a9030a3eb5279efc2"
+        },
+        {
+          "name": "maplibre-gl-worker-Bn3N37MR.js",
+          "sha256": "4e94c2fa92116552aaeef7469d09ff0e53f47a939df3b0b1bdae94603c16e6c0"
+        },
+        {
+          "name": "maplibre-JR8eJ17e.css",
+          "sha256": "448eaf0d47a4e154ca8da64bcaa05d8e5617fb1106012e28316e80d2316bed85"
+        },
+        {
+          "name": "maplibreWorker-l7iZwShV.js",
+          "sha256": "8695907ff8caee24fb71e7175a62968b3cb2a45547db2f42ab8a30c901a99902"
+        },
+        {
+          "name": "odPreview.worker-CQ0b0btd.js",
+          "sha256": "7ce2806379588954599114f7fdaf89a22fe39b5cf4d684f8e95cfc9a3142d78f"
+        },
+        {
+          "name": "planner.worker-Bur3d8c9.js",
+          "sha256": "8f14d14013e6ed75f0ea5fe0279f7e38c2ea624cfa5d6b2eec3a3a1d2d4dd32c"
+        },
+        {
+          "name": "PlannerPage-CRzj2XOC.js",
+          "sha256": "2ae7727d236bc8b85874294efd1f400c966c1eaee0cb320f2495cd6a5ad13475"
+        },
+        {
+          "name": "Results-C7PdG8CC.js",
+          "sha256": "c609e03dbfbea1d6cf4614e38dc466e0cd370d169f4b72d454051524b9df3443"
+        },
+        {
+          "name": "Scenarios-DUWEWI3Q.js",
+          "sha256": "220331c9e5476c651334154eb638cafe9a7fbe9818cc16c9595ebfe528feb643"
+        },
+        {
+          "name": "schedule.worker-R0op_l4N.js",
+          "sha256": "d5a926c674981ce82d6247474476c7c0a103b6299bb3b3c171c13cae556e5ac5"
+        },
+        {
+          "name": "style-DkDrRHCP.js",
+          "sha256": "a6195643c17adbd2fa95b513dfd604f78795b279d9c0e0d9648efed54acabbb1"
+        },
+        {
+          "name": "summary-BpMDe7gs.js",
+          "sha256": "54fc252806c9961e7fd24db9ce80a30ea5a51ab9461c0ffce7b3e320d540fa81"
+        },
+        {
+          "name": "ui-D_ZBpgMx.js",
+          "sha256": "95a5a34ef2d8e63e68c4e1dafb7c71e73148f682caaba34bd36bda07380a78fb"
+        },
+        {
+          "name": "Workspace-BeCMBOjv.css",
+          "sha256": "6aa36c80bc54b8a02c4ac6701b74d6a4e61e164fd10830f380d3d00be5551feb"
+        },
+        {
+          "name": "Workspace-yhnPTYG7.js",
+          "sha256": "3feedbb0c3e0a341063e6274de39a3948ffd71628a12e516c1454b2fcf4d1256"
+        },
+        {
+          "name": "WorkspaceRoute-DBHBiN7f.js",
+          "sha256": "85ccef1f552d80a28a85b7587658dead8fd616a166da21cab14d691749246e27"
+        }
+      ]
+    },
+    {
+      "root": "web/dist",
+      "indexSha256": "f913cb164d24b880442759917d3902e93b1255b8deed437813530d93ac7207e3",
+      "assets": [
+        {
+          "name": "activity.worker-C38Rjafd.js",
+          "sha256": "17f5b2b20d7e87654949ef5b706c6e1a04519d4698ba0e6c65269785af8a3729"
+        },
+        {
+          "name": "assessment-C2-Q9SR_.js",
+          "sha256": "74123de96a6cae16814f642e7ea1a13a92823383607302be239833a9d168ff0d"
+        },
+        {
+          "name": "Chart-T7AxvmPg.js",
+          "sha256": "8ff7d14c034aee8110c0a0f00eb645fcb3724cafa4fb3c87abb7ebdb9107ac53"
+        },
+        {
+          "name": "charts-Bx52NxXk.js",
+          "sha256": "e26d4888197b332e166771b249cfc503a784ae95dd9a8419ed70c0a2e86fc01a"
+        },
+        {
+          "name": "chevron-down-DvAtQB3N.js",
+          "sha256": "82cde42151067969f5536dd549173f8cf20f289784b8ab123b1aad8ac6357027"
+        },
+        {
+          "name": "cityLayer-bKJqtJWZ.js",
+          "sha256": "e6e0e369bf58647295c68cfe6944026a39cbd873b76ad8aca997fae8184ab6a4"
+        },
+        {
+          "name": "Compare-BIpIT74K.js",
+          "sha256": "edebd5799638f7a8335ef8f15d6b9bcc06a802463c2f6f3571d86476994d8890"
+        },
+        {
+          "name": "Datasets-DHRUl9ya.js",
+          "sha256": "8df02b8af2c7889ae0d2305176111e92ba848c83ebd9efcd76349d7f11996464"
+        },
+        {
+          "name": "download-Bpp9zNFU.js",
+          "sha256": "9d4743058655f2e33d3cd59c00bba026c296865b689afe285006d820fde81ef7"
+        },
+        {
+          "name": "expression-Bl_GL2tO.js",
+          "sha256": "71e7147302c7fcea9e45948ec730d772f397a474154231115e5ecd040b6f02d2"
+        },
+        {
+          "name": "index-BBH9xWnb.js",
+          "sha256": "862260dab691177a7696bce0002dfed82c6e347cc115abef1939392f37faa37a"
+        },
+        {
+          "name": "index-CowsZS0_.css",
+          "sha256": "fe62ca1e5cb8b8babebf1cdbc90cb0c521b8859756cf7a2b43fc579e83fc5a75"
+        },
+        {
+          "name": "index-DfI0ygbc.js",
+          "sha256": "59cc8b8189792904a813a7b4ccdc3117cd23c6f46bbdca4a29847fcd6f561b04"
+        },
+        {
+          "name": "index-DYIB3wfV.js",
+          "sha256": "3911fb4df1f46b547678e09ad3d85f6542f23b2a71e6f553385fe41500be39b2"
+        },
+        {
+          "name": "lab-CdUcpaVW.css",
+          "sha256": "8c33a25f29a95b1e813de4ef83e25561914d3a8ef54f2bfe502dbf6c49aaf725"
+        },
+        {
+          "name": "maplibre-DCyyX-h2.js",
+          "sha256": "a771b165c952c69769bad233de1f5e9f201b0f9c5981e32a9030a3eb5279efc2"
+        },
+        {
+          "name": "maplibre-gl-worker-Bn3N37MR.js",
+          "sha256": "4e94c2fa92116552aaeef7469d09ff0e53f47a939df3b0b1bdae94603c16e6c0"
+        },
+        {
+          "name": "maplibre-JR8eJ17e.css",
+          "sha256": "448eaf0d47a4e154ca8da64bcaa05d8e5617fb1106012e28316e80d2316bed85"
+        },
+        {
+          "name": "maplibreWorker-l7iZwShV.js",
+          "sha256": "8695907ff8caee24fb71e7175a62968b3cb2a45547db2f42ab8a30c901a99902"
+        },
+        {
+          "name": "odPreview.worker-CQ0b0btd.js",
+          "sha256": "7ce2806379588954599114f7fdaf89a22fe39b5cf4d684f8e95cfc9a3142d78f"
+        },
+        {
+          "name": "planner.worker-Bur3d8c9.js",
+          "sha256": "8f14d14013e6ed75f0ea5fe0279f7e38c2ea624cfa5d6b2eec3a3a1d2d4dd32c"
+        },
+        {
+          "name": "PlannerPage-BEzAC8Bl.js",
+          "sha256": "ccdbe4706f40d79a82d63f7a95b090f145fbc8537ba9005807716b5d0d7fbedd"
+        },
+        {
+          "name": "Results-DqUU2CaV.js",
+          "sha256": "f475877c2ea337a5164a4f55c9bcd47d4caae7d1250370c529369e055f2dec57"
+        },
+        {
+          "name": "Scenarios-De7-h4NL.js",
+          "sha256": "a8f22fc3d172e0c73d06f0c8cd0711681f72659a0cdd0b996d6c06d4d94451d0"
+        },
+        {
+          "name": "schedule.worker-R0op_l4N.js",
+          "sha256": "d5a926c674981ce82d6247474476c7c0a103b6299bb3b3c171c13cae556e5ac5"
+        },
+        {
+          "name": "style-B4srZ4tM.js",
+          "sha256": "962d2136baec83b71038418cb8c3d5d97350c78e3177e9a18771ad0288f60ece"
+        },
+        {
+          "name": "summary-BpMDe7gs.js",
+          "sha256": "54fc252806c9961e7fd24db9ce80a30ea5a51ab9461c0ffce7b3e320d540fa81"
+        },
+        {
+          "name": "ui-BxgM__BF.js",
+          "sha256": "05c3c32429de26bf5d3e17d007e12ffe58327eeb0ab12e2fbf8003f6f783f17b"
+        },
+        {
+          "name": "Workspace-BeCMBOjv.css",
+          "sha256": "6aa36c80bc54b8a02c4ac6701b74d6a4e61e164fd10830f380d3d00be5551feb"
+        },
+        {
+          "name": "Workspace-nJUSIqcs.js",
+          "sha256": "96c066bbaa20d7d3d8c8856bc542e739c263e27d8d29730d24fa17f50721cc88"
+        },
+        {
+          "name": "WorkspaceRoute-Bh0c0me4.js",
+          "sha256": "65fb2782d58d11c778b6e80927345706833464df0e89bfaa79b8f1d68bd7f42f"
+        }
+      ]
+    }
+  ]
+}

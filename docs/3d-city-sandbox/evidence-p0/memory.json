@@ -1,0 +1,600 @@
+{
+  "browser": "158.0.4370.61",
+  "unit": "bytes",
+  "variants": {
+    "A": {
+      "statsMs": 8485,
+      "sampleCount": 48,
+      "rendererPrivatePeak": 2180935680,
+      "rendererWorkingSetPeak": 2249314304,
+      "browserFamilyPrivatePeak": 2577788928,
+      "mainHeapAtPause": {
+        "usedSize": 1375176532,
+        "totalSize": 1432666112,
+        "embedderHeapUsedSize": 5349056,
+        "backingStorageSize": 60238107
+      },
+      "samples": [
+        {
+          "t": 172,
+          "rendererPrivate": 63926272,
+          "rendererWorkingSet": 115851264,
+          "browserFamilyPrivate": 298438656
+        },
+        {
+          "t": 422,
+          "rendererPrivate": 193449984,
+          "rendererWorkingSet": 259825664,
+          "browserFamilyPrivate": 488656896
+        },
+        {
+          "t": 694,
+          "rendererPrivate": 181534720,
+          "rendererWorkingSet": 251371520,
+          "browserFamilyPrivate": 509558784
+        },
+        {
+          "t": 948,
+          "rendererPrivate": 206577664,
+          "rendererWorkingSet": 277016576,
+          "browserFamilyPrivate": 559505408
+        },
+        {
+          "t": 1207,
+          "rendererPrivate": 209723392,
+          "rendererWorkingSet": 280035328,
+          "browserFamilyPrivate": 560492544
+        },
+        {
+          "t": 1467,
+          "rendererPrivate": 340975616,
+          "rendererWorkingSet": 388448256,
+          "browserFamilyPrivate": 702717952
+        },
+        {
+          "t": 1726,
+          "rendererPrivate": 489517056,
+          "rendererWorkingSet": 553263104,
+          "browserFamilyPrivate": 877789184
+        },
+        {
+          "t": 1977,
+          "rendererPrivate": 567861248,
+          "rendererWorkingSet": 634761216,
+          "browserFamilyPrivate": 960192512
+        },
+        {
+          "t": 2256,
+          "rendererPrivate": 645005312,
+          "rendererWorkingSet": 711184384,
+          "browserFamilyPrivate": 1033498624
+        },
+        {
+          "t": 2529,
+          "rendererPrivate": 882143232,
+          "rendererWorkingSet": 932417536,
+          "browserFamilyPrivate": 1328521216
+        },
+        {
+          "t": 2796,
+          "rendererPrivate": 1263570944,
+          "rendererWorkingSet": 1263661056,
+          "browserFamilyPrivate": 1709981696
+        },
+        {
+          "t": 3060,
+          "rendererPrivate": 1612623872,
+          "rendererWorkingSet": 1617653760,
+          "browserFamilyPrivate": 2008182784
+        },
+        {
+          "t": 3318,
+          "rendererPrivate": 1609879552,
+          "rendererWorkingSet": 1555677184,
+          "browserFamilyPrivate": 2006073344
+        },
+        {
+          "t": 3569,
+          "rendererPrivate": 1954062336,
+          "rendererWorkingSet": 2024992768,
+          "browserFamilyPrivate": 2350600192
+        },
+        {
+          "t": 3825,
+          "rendererPrivate": 2018467840,
+          "rendererWorkingSet": 2089320448,
+          "browserFamilyPrivate": 2415329280
+        },
+        {
+          "t": 4093,
+          "rendererPrivate": 2180935680,
+          "rendererWorkingSet": 2249314304,
+          "browserFamilyPrivate": 2577788928
+        },
+        {
+          "t": 4370,
+          "rendererPrivate": 2008543232,
+          "rendererWorkingSet": 2059153408,
+          "browserFamilyPrivate": 2405543936
+        },
+        {
+          "t": 4664,
+          "rendererPrivate": 1990782976,
+          "rendererWorkingSet": 1596444672,
+          "browserFamilyPrivate": 2440425472
+        },
+        {
+          "t": 4939,
+          "rendererPrivate": 1375121408,
+          "rendererWorkingSet": 1450328064,
+          "browserFamilyPrivate": 1824768000
+        },
+        {
+          "t": 5209,
+          "rendererPrivate": 1437650944,
+          "rendererWorkingSet": 1512570880,
+          "browserFamilyPrivate": 1886367744
+        },
+        {
+          "t": 5468,
+          "rendererPrivate": 1501769728,
+          "rendererWorkingSet": 1576697856,
+          "browserFamilyPrivate": 1950486528
+        },
+        {
+          "t": 5740,
+          "rendererPrivate": 1576652800,
+          "rendererWorkingSet": 1651376128,
+          "browserFamilyPrivate": 2025369600
+        },
+        {
+          "t": 5995,
+          "rendererPrivate": 1701683200,
+          "rendererWorkingSet": 1776340992,
+          "browserFamilyPrivate": 2150400000
+        },
+        {
+          "t": 6244,
+          "rendererPrivate": 1458016256,
+          "rendererWorkingSet": 1531899904,
+          "browserFamilyPrivate": 1906208768
+        },
+        {
+          "t": 6492,
+          "rendererPrivate": 1523875840,
+          "rendererWorkingSet": 1595269120,
+          "browserFamilyPrivate": 1970200576
+        },
+        {
+          "t": 6748,
+          "rendererPrivate": 1553612800,
+          "rendererWorkingSet": 1625096192,
+          "browserFamilyPrivate": 1999941632
+        },
+        {
+          "t": 7007,
+          "rendererPrivate": 1618124800,
+          "rendererWorkingSet": 1690050560,
+          "browserFamilyPrivate": 2064453632
+        },
+        {
+          "t": 7269,
+          "rendererPrivate": 1689456640,
+          "rendererWorkingSet": 1761370112,
+          "browserFamilyPrivate": 2135515136
+        },
+        {
+          "t": 7522,
+          "rendererPrivate": 1760083968,
+          "rendererWorkingSet": 1832013824,
+          "browserFamilyPrivate": 2206142464
+        },
+        {
+          "t": 7777,
+          "rendererPrivate": 1830252544,
+          "rendererWorkingSet": 1902231552,
+          "browserFamilyPrivate": 2276311040
+        },
+        {
+          "t": 8025,
+          "rendererPrivate": 1894621184,
+          "rendererWorkingSet": 1966358528,
+          "browserFamilyPrivate": 2340679680
+        },
+        {
+          "t": 8280,
+          "rendererPrivate": 1945858048,
+          "rendererWorkingSet": 2017562624,
+          "browserFamilyPrivate": 2391916544
+        },
+        {
+          "t": 8540,
+          "rendererPrivate": 2008002560,
+          "rendererWorkingSet": 2078953472,
+          "browserFamilyPrivate": 2465226752
+        },
+        {
+          "t": 8794,
+          "rendererPrivate": 2008039424,
+          "rendererWorkingSet": 2079076352,
+          "browserFamilyPrivate": 2472890368
+        },
+        {
+          "t": 9062,
+          "rendererPrivate": 2016718848,
+          "rendererWorkingSet": 2087591936,
+          "browserFamilyPrivate": 2469195776
+        },
+        {
+          "t": 9337,
+          "rendererPrivate": 2018394112,
+          "rendererWorkingSet": 2089422848,
+          "browserFamilyPrivate": 2468093952
+        },
+        {
+          "t": 9605,
+          "rendererPrivate": 2019667968,
+          "rendererWorkingSet": 2091122688,
+          "browserFamilyPrivate": 2457464832
+        },
+        {
+          "t": 9859,
+          "rendererPrivate": 2030612480,
+          "rendererWorkingSet": 2099535872,
+          "browserFamilyPrivate": 2468409344
+        },
+        {
+          "t": 10112,
+          "rendererPrivate": 2025299968,
+          "rendererWorkingSet": 2095804416,
+          "browserFamilyPrivate": 2463121408
+        },
+        {
+          "t": 10374,
+          "rendererPrivate": 2026405888,
+          "rendererWorkingSet": 2097082368,
+          "browserFamilyPrivate": 2464198656
+        },
+        {
+          "t": 10631,
+          "rendererPrivate": 2027683840,
+          "rendererWorkingSet": 2098638848,
+          "browserFamilyPrivate": 2465398784
+        },
+        {
+          "t": 10897,
+          "rendererPrivate": 2029314048,
+          "rendererWorkingSet": 2100375552,
+          "browserFamilyPrivate": 2467028992
+        },
+        {
+          "t": 11157,
+          "rendererPrivate": 2031104000,
+          "rendererWorkingSet": 2102329344,
+          "browserFamilyPrivate": 2468855808
+        },
+        {
+          "t": 11417,
+          "rendererPrivate": 2031763456,
+          "rendererWorkingSet": 2103435264,
+          "browserFamilyPrivate": 2469515264
+        },
+        {
+          "t": 11674,
+          "rendererPrivate": 2033598464,
+          "rendererWorkingSet": 2104983552,
+          "browserFamilyPrivate": 2463223808
+        },
+        {
+          "t": 11927,
+          "rendererPrivate": 2035564544,
+          "rendererWorkingSet": 2106839040,
+          "browserFamilyPrivate": 2464927744
+        },
+        {
+          "t": 12178,
+          "rendererPrivate": 2035511296,
+          "rendererWorkingSet": 2105671680,
+          "browserFamilyPrivate": 2464886784
+        },
+        {
+          "t": 12440,
+          "rendererPrivate": 2018582528,
+          "rendererWorkingSet": 2091663360,
+          "browserFamilyPrivate": 2447958016
+        }
+      ]
+    },
+    "B": {
+      "statsMs": 8409,
+      "sampleCount": 46,
+      "rendererPrivatePeak": 2707329024,
+      "rendererWorkingSetPeak": 2776506368,
+      "browserFamilyPrivatePeak": 3128664064,
+      "mainHeapAtPause": {
+        "usedSize": 131845688,
+        "totalSize": 195096576,
+        "embedderHeapUsedSize": 7965448,
+        "backingStorageSize": 12967317
+      },
+      "samples": [
+        {
+          "t": 116,
+          "rendererPrivate": 50593792,
+          "rendererWorkingSet": 99876864,
+          "browserFamilyPrivate": 281231360
+        },
+        {
+          "t": 376,
+          "rendererPrivate": 217018368,
+          "rendererWorkingSet": 278642688,
+          "browserFamilyPrivate": 457441280
+        },
+        {
+          "t": 639,
+          "rendererPrivate": 194158592,
+          "rendererWorkingSet": 261971968,
+          "browserFamilyPrivate": 519049216
+        },
+        {
+          "t": 899,
+          "rendererPrivate": 215531520,
+          "rendererWorkingSet": 282296320,
+          "browserFamilyPrivate": 567472128
+        },
+        {
+          "t": 1149,
+          "rendererPrivate": 217608192,
+          "rendererWorkingSet": 283914240,
+          "browserFamilyPrivate": 563232768
+        },
+        {
+          "t": 1411,
+          "rendererPrivate": 362151936,
+          "rendererWorkingSet": 389201920,
+          "browserFamilyPrivate": 724140032
+        },
+        {
+          "t": 1688,
+          "rendererPrivate": 620699648,
+          "rendererWorkingSet": 674459648,
+          "browserFamilyPrivate": 1049739264
+        },
+        {
+          "t": 1959,
+          "rendererPrivate": 920723456,
+          "rendererWorkingSet": 928075776,
+          "browserFamilyPrivate": 1344442368
+        },
+        {
+          "t": 2239,
+          "rendererPrivate": 1301110784,
+          "rendererWorkingSet": 1285185536,
+          "browserFamilyPrivate": 1745559552
+        },
+        {
+          "t": 2521,
+          "rendererPrivate": 1445011456,
+          "rendererWorkingSet": 1518284800,
+          "browserFamilyPrivate": 1841463296
+        },
+        {
+          "t": 2817,
+          "rendererPrivate": 2132877312,
+          "rendererWorkingSet": 1831342080,
+          "browserFamilyPrivate": 2527346688
+        },
+        {
+          "t": 3105,
+          "rendererPrivate": 1657298944,
+          "rendererWorkingSet": 1730752512,
+          "browserFamilyPrivate": 2051158016
+        },
+        {
+          "t": 3382,
+          "rendererPrivate": 1788440576,
+          "rendererWorkingSet": 1861468160,
+          "browserFamilyPrivate": 2182340608
+        },
+        {
+          "t": 3667,
+          "rendererPrivate": 1935138816,
+          "rendererWorkingSet": 2005291008,
+          "browserFamilyPrivate": 2330468352
+        },
+        {
+          "t": 3978,
+          "rendererPrivate": 2007625728,
+          "rendererWorkingSet": 2078822400,
+          "browserFamilyPrivate": 2403135488
+        },
+        {
+          "t": 4310,
+          "rendererPrivate": 2057560064,
+          "rendererWorkingSet": 2130026496,
+          "browserFamilyPrivate": 2504974336
+        },
+        {
+          "t": 4606,
+          "rendererPrivate": 2108121088,
+          "rendererWorkingSet": 2180534272,
+          "browserFamilyPrivate": 2554523648
+        },
+        {
+          "t": 4882,
+          "rendererPrivate": 2171654144,
+          "rendererWorkingSet": 2244845568,
+          "browserFamilyPrivate": 2618068992
+        },
+        {
+          "t": 5167,
+          "rendererPrivate": 2219331584,
+          "rendererWorkingSet": 2292862976,
+          "browserFamilyPrivate": 2665803776
+        },
+        {
+          "t": 5446,
+          "rendererPrivate": 2278576128,
+          "rendererWorkingSet": 2351394816,
+          "browserFamilyPrivate": 2718765056
+        },
+        {
+          "t": 5735,
+          "rendererPrivate": 2375692288,
+          "rendererWorkingSet": 2448744448,
+          "browserFamilyPrivate": 2815811584
+        },
+        {
+          "t": 6014,
+          "rendererPrivate": 2506334208,
+          "rendererWorkingSet": 2579468288,
+          "browserFamilyPrivate": 2946490368
+        },
+        {
+          "t": 6283,
+          "rendererPrivate": 2543112192,
+          "rendererWorkingSet": 2615095296,
+          "browserFamilyPrivate": 2983292928
+        },
+        {
+          "t": 6564,
+          "rendererPrivate": 2620780544,
+          "rendererWorkingSet": 2690416640,
+          "browserFamilyPrivate": 3060928512
+        },
+        {
+          "t": 6817,
+          "rendererPrivate": 2632716288,
+          "rendererWorkingSet": 2702426112,
+          "browserFamilyPrivate": 3088080896
+        },
+        {
+          "t": 7084,
+          "rendererPrivate": 2633469952,
+          "rendererWorkingSet": 2703261696,
+          "browserFamilyPrivate": 3077177344
+        },
+        {
+          "t": 7350,
+          "rendererPrivate": 2634145792,
+          "rendererWorkingSet": 2704125952,
+          "browserFamilyPrivate": 3077861376
+        },
+        {
+          "t": 7622,
+          "rendererPrivate": 2635677696,
+          "rendererWorkingSet": 2705702912,
+          "browserFamilyPrivate": 3076984832
+        },
+        {
+          "t": 7893,
+          "rendererPrivate": 2637586432,
+          "rendererWorkingSet": 2707533824,
+          "browserFamilyPrivate": 3078856704
+        },
+        {
+          "t": 8149,
+          "rendererPrivate": 2655903744,
+          "rendererWorkingSet": 2724921344,
+          "browserFamilyPrivate": 3094061056
+        },
+        {
+          "t": 8415,
+          "rendererPrivate": 2683310080,
+          "rendererWorkingSet": 2752204800,
+          "browserFamilyPrivate": 3121745920
+        },
+        {
+          "t": 8682,
+          "rendererPrivate": 2686484480,
+          "rendererWorkingSet": 2755186688,
+          "browserFamilyPrivate": 3125444608
+        },
+        {
+          "t": 8955,
+          "rendererPrivate": 2688081920,
+          "rendererWorkingSet": 2756902912,
+          "browserFamilyPrivate": 3124428800
+        },
+        {
+          "t": 9223,
+          "rendererPrivate": 2689548288,
+          "rendererWorkingSet": 2758520832,
+          "browserFamilyPrivate": 3125886976
+        },
+        {
+          "t": 9488,
+          "rendererPrivate": 2691588096,
+          "rendererWorkingSet": 2760335360,
+          "browserFamilyPrivate": 3126714368
+        },
+        {
+          "t": 9754,
+          "rendererPrivate": 2693484544,
+          "rendererWorkingSet": 2762088448,
+          "browserFamilyPrivate": 3128664064
+        },
+        {
+          "t": 10017,
+          "rendererPrivate": 2694266880,
+          "rendererWorkingSet": 2763354112,
+          "browserFamilyPrivate": 3112771584
+        },
+        {
+          "t": 10270,
+          "rendererPrivate": 2696503296,
+          "rendererWorkingSet": 2765299712,
+          "browserFamilyPrivate": 3115044864
+        },
+        {
+          "t": 10535,
+          "rendererPrivate": 2698055680,
+          "rendererWorkingSet": 2767314944,
+          "browserFamilyPrivate": 3116597248
+        },
+        {
+          "t": 10796,
+          "rendererPrivate": 2700009472,
+          "rendererWorkingSet": 2768826368,
+          "browserFamilyPrivate": 3118546944
+        },
+        {
+          "t": 11050,
+          "rendererPrivate": 2700926976,
+          "rendererWorkingSet": 2770149376,
+          "browserFamilyPrivate": 3119476736
+        },
+        {
+          "t": 11302,
+          "rendererPrivate": 2703171584,
+          "rendererWorkingSet": 2771873792,
+          "browserFamilyPrivate": 3118837760
+        },
+        {
+          "t": 11567,
+          "rendererPrivate": 2704474112,
+          "rendererWorkingSet": 2773614592,
+          "browserFamilyPrivate": 3118051328
+        },
+        {
+          "t": 11830,
+          "rendererPrivate": 2705104896,
+          "rendererWorkingSet": 2774679552,
+          "browserFamilyPrivate": 3118731264
+        },
+        {
+          "t": 12083,
+          "rendererPrivate": 2707329024,
+          "rendererWorkingSet": 2776506368,
+          "browserFamilyPrivate": 3120955392
+        },
+        {
+          "t": 12338,
+          "rendererPrivate": 2691874816,
+          "rendererWorkingSet": 2762199040,
+          "browserFamilyPrivate": 3105509376
+        }
+      ]
+    }
+  }
+}

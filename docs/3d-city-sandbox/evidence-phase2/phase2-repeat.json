@@ -1,0 +1,146 @@
+{
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "startup": [
+    {
+      "playableMs": 2824.816,
+      "statsMs": 7875.388800000001,
+      "glbRequests": 0
+    },
+    {
+      "playableMs": 1974.3132000000005,
+      "statsMs": 7117.8704,
+      "glbRequests": 0
+    },
+    {
+      "playableMs": 1578.1008000000002,
+      "statsMs": 7401.962199999998,
+      "glbRequests": 0
+    }
+  ],
+  "cycles": [
+    {
+      "heapMiB": 507.9238967895508,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.2963409423828,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.4545364379883,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.62164306640625,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.6959571838379,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.7774467468262,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.8769226074219,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 508.9967613220215,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 509.1948127746582,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    },
+    {
+      "heapMiB": 509.235782623291,
+      "gl": {
+        "Texture": 143,
+        "Buffer": 230,
+        "Program": 11
+      },
+      "workers": 1,
+      "canvases": 2
+    }
+  ],
+  "nearTower": {
+    "heapMiB": 508.7513732910156,
+    "gl": {
+      "Texture": 187,
+      "Buffer": 434,
+      "Program": 15
+    },
+    "workers": 1,
+    "canvases": 2
+  },
+  "reference2D": {
+    "heapMiB": 507.5098114013672,
+    "gl": {
+      "Texture": 143,
+      "Buffer": 230,
+      "Program": 11
+    },
+    "workers": 1,
+    "canvases": 2
+  }
+}

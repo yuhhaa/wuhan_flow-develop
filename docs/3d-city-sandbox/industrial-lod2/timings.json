@@ -1,0 +1,527 @@
+[
+  {
+    "round": 1,
+    "version": "M2",
+    "enter": 13301.19999999553,
+    "queryableShell": 13542.89999999851,
+    "firstShellPixel": 13630.39999999851,
+    "marks": {}
+  },
+  {
+    "round": 1,
+    "version": "D1",
+    "enter": 12956.30000000447,
+    "firstShellPixel": 13258.10000000149,
+    "queryableShell": 13261,
+    "detailStart": 13874.30000000447,
+    "firstDetailPixel": 13973.80000000447,
+    "pickConfirmed": 13996.60000000149,
+    "exitRequested": 14046.20000000298,
+    "marks": {
+      "request": 13920.70000000298,
+      "downloaded": 13931.20000000298,
+      "parsed": 13935.20000000298,
+      "uploadStart": 13946.89999999851,
+      "drawSubmitted": 13970.70000000298,
+      "released": 14045.5
+    }
+  },
+  {
+    "round": 2,
+    "version": "D1",
+    "enter": 12489.29999999702,
+    "firstShellPixel": 12830.10000000149,
+    "queryableShell": 12833.10000000149,
+    "detailStart": 13454.89999999851,
+    "firstDetailPixel": 13557,
+    "pickConfirmed": 13579.20000000298,
+    "exitRequested": 13636.5,
+    "marks": {
+      "request": 13502.20000000298,
+      "downloaded": 13515.10000000149,
+      "parsed": 13521.70000000298,
+      "uploadStart": 13529.5,
+      "drawSubmitted": 13554.89999999851,
+      "released": 13635.79999999702
+    }
+  },
+  {
+    "round": 2,
+    "version": "M2",
+    "enter": 12045.70000000298,
+    "queryableShell": 12262.89999999851,
+    "firstShellPixel": 12346,
+    "marks": {}
+  },
+  {
+    "round": 3,
+    "version": "M2",
+    "enter": 12526.89999999851,
+    "queryableShell": 12753.5,
+    "firstShellPixel": 12835.89999999851,
+    "marks": {}
+  },
+  {
+    "round": 3,
+    "version": "D1",
+    "enter": 12344.30000000447,
+    "queryableShell": 12639.5,
+    "firstShellPixel": 12676.90000000596,
+    "detailStart": 13303.40000000596,
+    "firstDetailPixel": 13401.30000000447,
+    "pickConfirmed": 13421,
+    "exitRequested": 13468.20000000298,
+    "marks": {
+      "request": 13355.60000000149,
+      "downloaded": 13361.70000000298,
+      "parsed": 13365.90000000596,
+      "uploadStart": 13377.20000000298,
+      "drawSubmitted": 13399.60000000149,
+      "released": 13467.60000000149
+    }
+  },
+  {
+    "round": 4,
+    "version": "D1",
+    "enter": 12253.89999999851,
+    "firstShellPixel": 12598.09999999404,
+    "queryableShell": 12601.19999999553,
+    "detailStart": 13204.39999999851,
+    "firstDetailPixel": 13302.5,
+    "pickConfirmed": 13322.29999999702,
+    "exitRequested": 13369.69999999553,
+    "marks": {
+      "request": 13251.89999999851,
+      "downloaded": 13262,
+      "parsed": 13265.79999999702,
+      "uploadStart": 13278.39999999851,
+      "drawSubmitted": 13300.59999999404,
+      "released": 13368.89999999851
+    }
+  },
+  {
+    "round": 4,
+    "version": "M2",
+    "enter": 12960.5,
+    "queryableShell": 13222.60000000149,
+    "firstShellPixel": 13293.80000000447,
+    "marks": {}
+  },
+  {
+    "round": 5,
+    "version": "M2",
+    "enter": 11520,
+    "queryableShell": 11770.5,
+    "firstShellPixel": 11844.10000000149,
+    "marks": {}
+  },
+  {
+    "round": 5,
+    "version": "D1",
+    "enter": 12330.89999999851,
+    "firstShellPixel": 12693.69999999553,
+    "queryableShell": 12697.10000000149,
+    "detailStart": 13313.69999999553,
+    "firstDetailPixel": 13411.79999999702,
+    "pickConfirmed": 13424.39999999851,
+    "exitRequested": 13462.19999999553,
+    "marks": {
+      "request": 13362.29999999702,
+      "downloaded": 13371.89999999851,
+      "parsed": 13376.19999999553,
+      "uploadStart": 13388.19999999553,
+      "drawSubmitted": 13410.10000000149,
+      "released": 13461.5
+    }
+  },
+  {
+    "round": 6,
+    "version": "D1",
+    "enter": 13500.59999999404,
+    "firstShellPixel": 13848.19999999553,
+    "queryableShell": 13852.09999999404,
+    "detailStart": 14500.19999999553,
+    "firstDetailPixel": 14608.59999999404,
+    "pickConfirmed": 14636.69999999553,
+    "marks": {
+      "request": 14554.69999999553,
+      "downloaded": 14565.09999999404,
+      "parsed": 14570.09999999404,
+      "uploadStart": 14581.79999999702,
+      "drawSubmitted": 14606.39999999851,
+      "released": 14688.39999999851
+    }
+  },
+  {
+    "round": 6,
+    "version": "M2",
+    "enter": 13575.10000000149,
+    "queryableShell": 13882.70000000298,
+    "firstShellPixel": 13972.20000000298,
+    "marks": {}
+  },
+  {
+    "round": 7,
+    "version": "M2",
+    "enter": 13089.60000000149,
+    "queryableShell": 13356.5,
+    "firstShellPixel": 13428.79999999702,
+    "marks": {}
+  },
+  {
+    "round": 7,
+    "version": "D1",
+    "enter": 13423,
+    "firstShellPixel": 13775.70000000298,
+    "queryableShell": 13779,
+    "detailStart": 14398.30000000447,
+    "firstDetailPixel": 14497.60000000149,
+    "pickConfirmed": 14519.70000000298,
+    "marks": {
+      "request": 14446.80000000447,
+      "downloaded": 14456.70000000298,
+      "parsed": 14460.80000000447,
+      "uploadStart": 14472.10000000149,
+      "drawSubmitted": 14495.90000000596,
+      "released": 14570.90000000596
+    }
+  },
+  {
+    "round": 8,
+    "version": "D1",
+    "enter": 13507.60000000149,
+    "queryableShell": 13840.30000000447,
+    "firstShellPixel": 13876,
+    "detailStart": 14503.60000000149,
+    "firstDetailPixel": 14601.80000000447,
+    "pickConfirmed": 14623.80000000447,
+    "marks": {
+      "request": 14550,
+      "downloaded": 14560.90000000596,
+      "parsed": 14564.90000000596,
+      "uploadStart": 14577,
+      "drawSubmitted": 14600,
+      "released": 14675
+    }
+  },
+  {
+    "round": 8,
+    "version": "M2",
+    "enter": 13075.20000000298,
+    "queryableShell": 13316.60000000149,
+    "firstShellPixel": 13385.79999999702,
+    "marks": {}
+  },
+  {
+    "round": 9,
+    "version": "M2",
+    "enter": 12956.19999999553,
+    "queryableShell": 13209.39999999851,
+    "firstShellPixel": 13292.69999999553,
+    "marks": {}
+  },
+  {
+    "round": 9,
+    "version": "D1",
+    "enter": 12322.5,
+    "firstShellPixel": 12653.29999999702,
+    "queryableShell": 12659.10000000149,
+    "detailStart": 13290.19999999553,
+    "firstDetailPixel": 13393.29999999702,
+    "pickConfirmed": 13413.89999999851,
+    "marks": {
+      "request": 13338.39999999851,
+      "downloaded": 13348.39999999851,
+      "parsed": 13351.69999999553,
+      "uploadStart": 13363.69999999553,
+      "drawSubmitted": 13389.89999999851,
+      "released": 13464.10000000149
+    }
+  },
+  {
+    "round": 10,
+    "version": "D1",
+    "enter": 12655.39999999851,
+    "firstShellPixel": 13077.20000000298,
+    "queryableShell": 13080.70000000298,
+    "detailStart": 13713.10000000149,
+    "firstDetailPixel": 13813.5,
+    "pickConfirmed": 13833.20000000298,
+    "marks": {
+      "request": 13760.89999999851,
+      "downloaded": 13771.10000000149,
+      "parsed": 13774.5,
+      "uploadStart": 13787.29999999702,
+      "drawSubmitted": 13811.10000000149,
+      "released": 13877
+    }
+  },
+  {
+    "round": 10,
+    "version": "M2",
+    "enter": 13321.69999999553,
+    "queryableShell": 13535.29999999702,
+    "firstShellPixel": 13607.39999999851,
+    "marks": {}
+  },
+  {
+    "round": 11,
+    "version": "M2",
+    "enter": 13236.29999999702,
+    "queryableShell": 13480.10000000149,
+    "firstShellPixel": 13551.29999999702,
+    "marks": {}
+  },
+  {
+    "round": 11,
+    "version": "D1",
+    "enter": 13177.5,
+    "firstShellPixel": 13527.30000000447,
+    "queryableShell": 13530.5,
+    "detailStart": 14160.80000000447,
+    "firstDetailPixel": 14259,
+    "pickConfirmed": 14278.80000000447,
+    "marks": {
+      "request": 14208.5,
+      "downloaded": 14219,
+      "parsed": 14223,
+      "uploadStart": 14234.10000000149,
+      "drawSubmitted": 14257.10000000149,
+      "released": 14324.5
+    }
+  },
+  {
+    "round": 12,
+    "version": "D1",
+    "enter": 13204.5,
+    "firstShellPixel": 13576,
+    "queryableShell": 13579,
+    "detailStart": 14196.80000000447,
+    "firstDetailPixel": 14297.70000000298,
+    "pickConfirmed": 14321.30000000447,
+    "marks": {
+      "request": 14244.80000000447,
+      "downloaded": 14254.39999999851,
+      "parsed": 14258.20000000298,
+      "uploadStart": 14271.60000000149,
+      "drawSubmitted": 14295.89999999851,
+      "released": 14385.80000000447
+    }
+  },
+  {
+    "round": 12,
+    "version": "M2",
+    "enter": 13246.70000000298,
+    "queryableShell": 13475.90000000596,
+    "firstShellPixel": 13558.20000000298,
+    "marks": {}
+  },
+  {
+    "round": 13,
+    "version": "M2",
+    "enter": 13998.89999999851,
+    "queryableShell": 14495.10000000149,
+    "firstShellPixel": 14560,
+    "marks": {}
+  },
+  {
+    "round": 13,
+    "version": "D1",
+    "enter": 13380.69999999553,
+    "firstShellPixel": 13746.19999999553,
+    "queryableShell": 13749.39999999851,
+    "detailStart": 14373.5,
+    "firstDetailPixel": 14472.5,
+    "pickConfirmed": 14497.69999999553,
+    "marks": {
+      "request": 14420.79999999702,
+      "downloaded": 14431.5,
+      "parsed": 14435.89999999851,
+      "uploadStart": 14447.09999999404,
+      "drawSubmitted": 14470.69999999553,
+      "released": 14545.5
+    }
+  },
+  {
+    "round": 14,
+    "version": "D1",
+    "enter": 12596.10000000149,
+    "firstShellPixel": 12937.79999999702,
+    "queryableShell": 12940.89999999851,
+    "detailStart": 13563.39999999851,
+    "firstDetailPixel": 13662.79999999702,
+    "pickConfirmed": 13684.89999999851,
+    "marks": {
+      "request": 13610.79999999702,
+      "downloaded": 13620.89999999851,
+      "parsed": 13625.39999999851,
+      "uploadStart": 13636.79999999702,
+      "drawSubmitted": 13661,
+      "released": 13736
+    }
+  },
+  {
+    "round": 14,
+    "version": "M2",
+    "enter": 11946,
+    "queryableShell": 12202,
+    "firstShellPixel": 12269.30000000447,
+    "marks": {}
+  },
+  {
+    "round": 15,
+    "version": "M2",
+    "enter": 11804.39999999851,
+    "queryableShell": 12003.89999999851,
+    "firstShellPixel": 12079,
+    "marks": {}
+  },
+  {
+    "round": 15,
+    "version": "D1",
+    "enter": 13174.80000000447,
+    "firstShellPixel": 13524.70000000298,
+    "queryableShell": 13527.70000000298,
+    "detailStart": 14170.5,
+    "firstDetailPixel": 14281.10000000149,
+    "pickConfirmed": 14304.90000000596,
+    "marks": {
+      "request": 14223.90000000596,
+      "downloaded": 14237.5,
+      "parsed": 14243.5,
+      "uploadStart": 14250.80000000447,
+      "drawSubmitted": 14279.40000000596,
+      "released": 14357.10000000149
+    }
+  },
+  {
+    "round": 16,
+    "version": "D1",
+    "enter": 13188.60000000149,
+    "queryableShell": 13519,
+    "firstShellPixel": 13553.10000000149,
+    "detailStart": 14188.80000000447,
+    "firstDetailPixel": 14288.89999999851,
+    "pickConfirmed": 14311.5,
+    "marks": {
+      "request": 14236.60000000149,
+      "downloaded": 14247.10000000149,
+      "parsed": 14251.10000000149,
+      "uploadStart": 14263.20000000298,
+      "drawSubmitted": 14287.30000000447,
+      "released": 14361.60000000149
+    }
+  },
+  {
+    "round": 16,
+    "version": "M2",
+    "enter": 13255,
+    "queryableShell": 13512.80000000447,
+    "firstShellPixel": 13597.5,
+    "marks": {}
+  },
+  {
+    "round": 17,
+    "version": "M2",
+    "enter": 13041.60000000149,
+    "queryableShell": 13288.10000000149,
+    "firstShellPixel": 13378.20000000298,
+    "marks": {}
+  },
+  {
+    "round": 17,
+    "version": "D1",
+    "enter": 11899.5,
+    "firstShellPixel": 12246.89999999851,
+    "queryableShell": 12249.79999999702,
+    "detailStart": 12865.89999999851,
+    "firstDetailPixel": 12965.10000000149,
+    "pickConfirmed": 12990.79999999702,
+    "marks": {
+      "request": 12915.60000000149,
+      "downloaded": 12923.69999999553,
+      "parsed": 12928.5,
+      "uploadStart": 12939.19999999553,
+      "drawSubmitted": 12963.29999999702,
+      "released": 13038.69999999553
+    }
+  },
+  {
+    "round": 18,
+    "version": "D1",
+    "enter": 13742.5,
+    "firstShellPixel": 14217.69999999553,
+    "queryableShell": 14220.79999999702,
+    "detailStart": 14840.79999999702,
+    "firstDetailPixel": 14941,
+    "pickConfirmed": 14962.5,
+    "marks": {
+      "request": 14890.89999999851,
+      "downloaded": 14900.5,
+      "parsed": 14904.5,
+      "uploadStart": 14915,
+      "drawSubmitted": 14939.09999999404,
+      "released": 15015.89999999851
+    }
+  },
+  {
+    "round": 18,
+    "version": "M2",
+    "enter": 13100.20000000298,
+    "queryableShell": 13375.60000000149,
+    "firstShellPixel": 13446.70000000298,
+    "marks": {}
+  },
+  {
+    "round": 19,
+    "version": "M2",
+    "enter": 13133.79999999702,
+    "queryableShell": 13391.29999999702,
+    "firstShellPixel": 13457.39999999851,
+    "marks": {}
+  },
+  {
+    "round": 19,
+    "version": "D1",
+    "enter": 13060.39999999851,
+    "firstShellPixel": 13421.60000000149,
+    "queryableShell": 13424.79999999702,
+    "detailStart": 14042.89999999851,
+    "firstDetailPixel": 14140.29999999702,
+    "pickConfirmed": 14160.69999999553,
+    "marks": {
+      "request": 14091.5,
+      "downloaded": 14101.10000000149,
+      "parsed": 14105.10000000149,
+      "uploadStart": 14116.5,
+      "drawSubmitted": 14138.69999999553,
+      "released": 14207.60000000149
+    }
+  },
+  {
+    "round": 20,
+    "version": "D1",
+    "enter": 13688.79999999702,
+    "firstShellPixel": 14174.79999999702,
+    "queryableShell": 14178.39999999851,
+    "detailStart": 14795.59999999404,
+    "firstDetailPixel": 14894.29999999702,
+    "pickConfirmed": 14916.39999999851,
+    "marks": {
+      "request": 14842.89999999851,
+      "downloaded": 14852.5,
+      "parsed": 14856.29999999702,
+      "uploadStart": 14869.19999999553,
+      "drawSubmitted": 14892.39999999851,
+      "released": 14967.89999999851
+    }
+  },
+  {
+    "round": 20,
+    "version": "M2",
+    "enter": 13189.69999999553,
+    "queryableShell": 13450.10000000149,
+    "firstShellPixel": 13540,
+    "marks": {}
+  }
+]

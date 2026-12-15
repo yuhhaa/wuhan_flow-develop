@@ -1,0 +1,64 @@
+{
+  "buildings": [
+    {
+      "uid": "way/615187815",
+      "registered_m": 5.0,
+      "actual_y_range": [
+        0.0,
+        5.0
+      ],
+      "roof_seam_depth_m": 0.225,
+      "max_wall_inset_m": 0.14,
+      "area_symmetric_diff_m2": 0.0018763924413407436,
+      "outside_0_1mm_m2": 0.0,
+      "other_buildings_m2": 0.0,
+      "water_m2": 0.0,
+      "road_crossing_m": 0.0,
+      "unique_vertices": 7186,
+      "indices": 17316,
+      "triangles": 5772
+    },
+    {
+      "uid": "way/615187816",
+      "registered_m": 6.0,
+      "actual_y_range": [
+        0.0,
+        6.0
+      ],
+      "roof_seam_depth_m": 0.27,
+      "max_wall_inset_m": 0.14,
+      "area_symmetric_diff_m2": 0.0012085848570071377,
+      "outside_0_1mm_m2": 0.0,
+      "other_buildings_m2": 0.0,
+      "water_m2": 0.0,
+      "road_crossing_m": 0.0,
+      "unique_vertices": 8730,
+      "indices": 21048,
+      "triangles": 7016
+    },
+    {
+      "uid": "way/615187822",
+      "registered_m": 10.0,
+      "actual_y_range": [
+        0.0,
+        10.0
+      ],
+      "roof_seam_depth_m": 0.27,
+      "max_wall_inset_m": 0.14,
+      "area_symmetric_diff_m2": 0.0013198075146679156,
+      "outside_0_1mm_m2": 0.0,
+      "other_buildings_m2": 0.00011045592947458841,
+      "water_m2": 0.0,
+      "road_crossing_m": 0.0,
+      "unique_vertices": 5418,
+      "indices": 13008,
+      "triangles": 4336
+    }
+  ],
+  "concave_courtyard_fixture": "pass",
+  "buffer_bytes": 785432,
+  "atlas_rgba8_bytes": 32,
+  "extra_draw_calls_max": 3,
+  "atlas_sampler": "NEAREST/no mipmap",
+  "sha256": "70b1be853a5ee06986bffef2080fe371faf9726e63d911189b500560e9216daa"
+}

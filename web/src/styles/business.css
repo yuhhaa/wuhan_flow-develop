@@ -1,0 +1,527 @@
+/* Decision workspaces and data tools. Leave the live map and embedded map controls alone. */
+#root main.page:is(.compare-studio, .data-configuration, .scenario-studio:not(:has(.page-tabs .lab-link))) {
+  --studio-ink: var(--wf-canvas);
+  --studio-panel: var(--wf-paper);
+  --studio-field: white;
+  --studio-rule: var(--wf-rule);
+  --studio-text: var(--wf-ink);
+  --studio-muted: var(--wf-muted);
+  --studio-action: var(--wf-sea);
+  --studio-amber: var(--wf-warning);
+  --studio-green: var(--wf-sea);
+  --studio-blue: var(--wf-blue);
+  --line: var(--wf-rule);
+  --muted: var(--wf-muted);
+  --accent: var(--wf-sea);
+  --text: var(--wf-ink);
+  --panel: var(--wf-paper);
+  --bg: var(--wf-canvas);
+  --float: var(--wf-soft);
+  --inset: clamp(16px, 2vw, 32px);
+  padding: clamp(20px, 2vw, 32px) max(4vw, calc((100% - 1320px) / 2)) 48px;
+  background: var(--wf-canvas);
+  color: var(--wf-ink);
+  color-scheme: light;
+  font: var(--wf-body) / 1.55 var(--wf-font);
+  font-variant-numeric: tabular-nums;
+  & .page-heading {
+    --wf-muted: #d2e4f5;
+    --wf-sea: #8cf4e2;
+    margin-bottom: var(--wf-5);
+    align-items: center;
+    gap: 14px;
+    padding: clamp(16px, 1.6vw, 24px) var(--inset);
+    background:
+      url('./contours.svg') right center / auto 100% no-repeat,
+      var(--wf-banner);
+    border-radius: var(--wf-rl);
+    box-shadow: 0 7px 24px #12396119;
+    color: #f6fbff;
+  }
+  & .page-heading h1 {
+    color: #f6fbff;
+    margin: 0;
+  }
+  & .page-heading p {
+    color: #d2e4f5;
+    max-width: 65ch;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  & .page-heading a:hover {
+    color: white;
+  }
+  & .page-heading .release-badge.amber {
+    background: #0b1f38e8;
+    color: #ffcf8b !important;
+    border: 1px solid #ffde994d;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+  & .page-heading .scenario-context {
+    display: grid;
+    justify-items: end;
+    gap: 10px;
+  }
+  & .page-heading .scenario-context a {
+    background: #0c263dd9;
+    border-radius: 6px;
+    padding: 3px 8px;
+  }
+  & .active-config .dataset-badge {
+    align-self: flex-start;
+  }
+  & .active-config {
+    padding: 16px var(--inset);
+    background: white;
+    border: 1px solid var(--wf-rule);
+    border-radius: var(--wf-rl);
+    box-shadow: var(--wf-raise);
+  }
+  & .data-tools {
+    gap: 8px 20px;
+  }
+  & .data-tools a {
+    font-weight: 600;
+    text-decoration: none;
+    padding: 5px 0;
+    border-bottom: 2px solid #3ca49d4d;
+  }
+  & .data-tools a:hover {
+    border-color: currentColor;
+  }
+  & .drop-zone > svg {
+    color: var(--wf-sea);
+  }
+  & .impact-comparison {
+    gap: 14px;
+  }
+  & .impact-comparison > article {
+    padding: 16px;
+    border-radius: 12px;
+    background: #f4f8fe;
+  }
+  & .impact-comparison > article:has(.delta-up) {
+    background: #fff7eb;
+  }
+  & .impact-comparison > article:has(.delta-down) {
+    background: #ebf9f5;
+  }
+  @media (max-width: 900px) {
+    & .page-heading {
+      flex-wrap: wrap;
+      background-image: var(--wf-banner);
+    }
+    & .page-heading .scenario-context {
+      justify-items: start;
+    }
+  }
+  & .page-heading h1 {
+    font-size: var(--wf-h1);
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  & .page-heading p {
+    margin: 6px 0 0;
+  }
+  & :is(h2, h3, strong, legend, .field-label, .lab-head h2, .impact-amount) {
+    color: var(--wf-ink);
+  }
+  & h2 {
+    font-size: var(--wf-h2);
+    letter-spacing: 0;
+  }
+  &
+    :is(
+      .content-card p,
+      .content-card li,
+      .page-heading p,
+      .micro,
+      small,
+      .wf-lab p,
+      .wf-lab label,
+      .preview-placeholder,
+      .import-preview p,
+      dt,
+      .compare-metrics span,
+      .compare-metrics small
+    ) {
+    color: var(--wf-muted);
+  }
+  & :is(a, summary, .lab-link, .sample-links button, .compare-metrics strong) {
+    color: var(--wf-sea);
+    text-underline-offset: 4px;
+  }
+  & summary {
+    cursor: pointer;
+    line-height: 1.6;
+  }
+  &
+    :is(
+      input:not([type='checkbox'], [type='radio'], [type='range']),
+      select,
+      textarea,
+      button:where(:not(.maplibregl-ctrl button)),
+      a.button
+    ) {
+    background: var(--wf-paper);
+    border: 1px solid var(--wf-stroke);
+    color: var(--wf-ink);
+    border-radius: var(--wf-r);
+    font: var(--wf-sm) / 1.4 var(--wf-font);
+    min-height: 36px;
+    transition:
+      background-color var(--wf-fast),
+      border-color var(--wf-fast);
+  }
+  & :is(input, select, textarea):focus-visible {
+    outline: 2px solid var(--wf-sea);
+    outline-offset: 1px;
+  }
+  & input {
+    accent-color: var(--wf-sea);
+  }
+  & :is(button:where(:not(.maplibregl-ctrl button)), a.button):hover:not(:disabled) {
+    color: var(--wf-sea);
+    border-color: var(--wf-sea);
+    background: var(--wf-sea-bg);
+  }
+  &
+    :is(
+      .active-config button,
+      .inline-actions button:first-child,
+      .content-card > button:first-of-type,
+      button.lab-primary,
+      button.accent
+    ) {
+    background: var(--wf-sea);
+    color: white;
+    border-color: var(--wf-sea);
+    font-weight: 600;
+  }
+  & :is(button.lab-primary, button.accent):hover:enabled {
+    color: white;
+    background: #00534d;
+  }
+  & button:disabled {
+    opacity: 1;
+    color: #667889;
+    background: #f2f5f7;
+    border-color: var(--wf-rule);
+    cursor: not-allowed;
+  }
+  & :is(.release-badge, .dataset-badge) {
+    padding: 5px 10px;
+    background: var(--wf-warning-bg);
+    color: var(--wf-warning);
+    border: 0;
+    border-radius: var(--wf-r);
+    font-size: var(--wf-xs);
+  }
+  & .page-tabs {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 24px;
+    margin: 0 0 16px;
+  }
+  & .page-tabs button,
+  & .page-tabs button:hover:enabled {
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: var(--wf-muted);
+    font-size: 14px;
+    padding: 10px 0;
+    border-bottom: 3px solid transparent;
+  }
+  & .page-tabs button:is(.active, :hover:enabled) {
+    color: var(--wf-sea);
+    border-bottom-color: var(--wf-sea);
+    font-weight: 600;
+  }
+  & .page-tabs details button + button {
+    margin-left: 16px;
+  }
+  & .additional-assessment {
+    padding: 0;
+  }
+  &
+    :is(
+      .content-card,
+      .wf-lab.assessment,
+      .experiment-studio,
+      .import-workspace,
+      .saved-configurations,
+      .od-data-modes
+    ) {
+    background: var(--wf-paper);
+    padding: var(--inset);
+    border: 1px solid var(--wf-rule);
+    border-radius: var(--wf-rl);
+    min-width: 0;
+    box-shadow: var(--wf-raise);
+  }
+  & > .content-card + :is(.content-card, .content-grid) {
+    margin-top: 16px;
+  }
+  & .content-grid {
+    align-items: start;
+  }
+  & .content-card :is(details, .action-preview, .dependency-box, .validation-issues),
+  &
+    :is(
+      .import-preview,
+      .import-steps,
+      .completion-track,
+      .experiment-studio .policy-strip,
+      .field-tags code
+    ) {
+    background: var(--wf-soft);
+    color: var(--wf-ink);
+    border-color: var(--wf-rule);
+  }
+  & .content-card details {
+    border-radius: var(--wf-r);
+    padding: 10px 14px;
+  }
+  & :is(.impact-amount.delta-down, .delta-down, .cyan, .policy-strip small, .validation-issues strong) {
+    color: var(--wf-sea);
+  }
+  & .amber,
+  & .delta-up {
+    color: var(--wf-warning) !important;
+  }
+  & .impact-amount strong {
+    color: inherit;
+    font-size: clamp(30px, 3.2vw, 50px);
+  }
+  & .completion-track {
+    background: var(--wf-rule);
+    height: 6px;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  & .task-picker .policy-checks label:has(input:checked),
+  & .import-steps .active span {
+    background: var(--wf-sea-bg);
+    color: var(--wf-sea);
+  }
+  & .task-picker .policy-checks legend {
+    color: var(--wf-muted);
+  }
+  & .scope-preview {
+    background: var(--wf-ocean);
+    color: var(--wf-cloud);
+  }
+  & .import-workspace#trajectory-import {
+    padding: 0;
+  }
+  & .import-steps {
+    border-radius: var(--wf-rl) var(--wf-rl) 0 0;
+  }
+  & .import-steps button {
+    background: transparent;
+    border: none;
+  }
+  & .import-steps .active button span {
+    background: var(--wf-sea);
+    color: #fff;
+    box-shadow: 0 0 0 4px #00736f14;
+  }
+  & .import-steps .active button {
+    color: var(--wf-sea);
+    font-weight: 600;
+  }
+  & .import-steps button:disabled {
+    background: transparent;
+    color: var(--wf-muted);
+  }
+  & .drop-zone {
+    background: linear-gradient(115deg, #edf8fd, #eaf9f6);
+    border-color: #77acb8;
+    color: var(--wf-ink);
+  }
+  & .drop-zone:hover {
+    border-color: var(--wf-sea);
+  }
+  & :is(.config-notice, .inline-notice, .report-counts) {
+    color: var(--wf-ink);
+    background: var(--wf-blue-bg);
+    border-color: var(--wf-stroke);
+  }
+  & .config-modal {
+    background: white;
+    box-shadow: var(--wf-float);
+    border-radius: var(--wf-rl);
+  }
+  & :is(.validation-issues .error strong, .error) {
+    color: var(--wf-error);
+  }
+  & :is(.validation-issues .warning strong, .warning) {
+    color: var(--wf-warning);
+  }
+  & .table-scroll {
+    max-width: 100%;
+    overflow: auto;
+  }
+  & :is(th, td) {
+    border-color: var(--wf-rule);
+    color: var(--wf-ink);
+    padding-block: 10px;
+  }
+  & th {
+    background: var(--wf-soft);
+    color: var(--wf-muted);
+    font-weight: 600;
+  }
+  & tbody tr:hover {
+    background: var(--wf-soft);
+  }
+  @media (max-width: 900px) {
+    & .evaluation-spread {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    & .completion-plot {
+      padding: 14px 0 0;
+      border: 0;
+      border-top: 1px solid var(--wf-rule);
+    }
+  }
+  @media (max-width: 720px) {
+    --inset: 14px;
+    & .active-config {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+      overflow-wrap: anywhere;
+    }
+    & .active-config > div {
+      gap: 5px;
+      flex-flow: row wrap;
+      align-items: center;
+    }
+    & .active-config .inline-actions {
+      gap: 8px;
+    }
+    & .active-config strong {
+      font-size: 15px;
+    }
+    padding: 18px 12px 42px;
+    & .page-heading {
+      align-items: start;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    & .page-heading p {
+      font-size: 13px;
+    }
+    & .scenario-context {
+      gap: 5px;
+    }
+    & .page-tabs {
+      gap: 6px 14px;
+    }
+    & .page-tabs button {
+      font-size: 13px;
+      padding-block: 8px;
+    }
+    & .page-tabs details {
+      margin-left: 0;
+    }
+    & .impact-comparison {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    & .impact-amount strong {
+      font-size: 32px;
+    }
+    & .import-steps {
+      padding: 10px 0;
+    }
+    & .import-steps button {
+      padding: 0 2px;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+    }
+    & .import-steps button span {
+      width: 20px;
+      height: 20px;
+    }
+    & .import-workspace .import-main {
+      padding: 14px;
+    }
+    & .lab-head {
+      flex-wrap: wrap;
+    }
+  }
+}
+#root .studio-planner {
+  --studio-ink: var(--wf-night);
+  --studio-field: var(--wf-ocean);
+  --studio-panel: var(--wf-ocean);
+  --studio-rule: var(--wf-edge);
+  --studio-muted: var(--wf-haze);
+  --studio-action: var(--wf-mint);
+  & .route-heading h1 {
+    font-size: var(--wf-h1);
+    letter-spacing: 0;
+  }
+  & .planning-desk {
+    border-color: var(--wf-edge);
+  }
+  & :is(select, button, input:not([type='range'])) {
+    border-radius: var(--wf-r);
+  }
+}
+dialog.policy-drawer[open] {
+  --studio-rule: var(--wf-edge);
+  --studio-field: var(--wf-coast);
+  --studio-muted: var(--wf-haze);
+  background: var(--wf-night);
+  color: var(--wf-cloud);
+  box-shadow: var(--wf-float);
+  & > header,
+  & > footer,
+  & .policy-preview {
+    background: var(--wf-ocean);
+    color: var(--wf-cloud);
+  }
+  & :is(h2, h3, h4, strong, .lab-head h2) {
+    color: var(--wf-cloud);
+  }
+  & :is(label, legend, p, small) {
+    color: var(--wf-haze);
+  }
+  &::backdrop {
+    background: rgb(4 20 32 / 0.55);
+  }
+}
+/* Keep the full native time editor visible beside the end-of-day option. */
+dialog.policy-drawer .policy-end-time {
+  flex-wrap: wrap;
+}
+dialog.policy-drawer .policy-end-time input[type='time'] {
+  flex: 1 0 106px;
+  max-width: 100%;
+}
+@media (max-width: 480px) {
+  dialog.policy-drawer[open] {
+    width: 100%;
+    max-width: 100%;
+  }
+  dialog.policy-drawer .drawer-body {
+    padding-inline: 14px;
+  }
+  dialog.policy-drawer .policy-end-time input[type='time'] {
+    flex-basis: 100%;
+  }
+}
+
+#root main.page.data-configuration {
+  scroll-padding-block-start: 16px;
+  scrollbar-gutter: stable;
+}
+
+#root main.page.data-configuration > :is(#table-import, #advanced-data) {
+  margin-block-start: 16px;
+}

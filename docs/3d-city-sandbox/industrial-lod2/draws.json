@@ -1,0 +1,491 @@
+[
+  {
+    "version": "M2",
+    "mode": "historical",
+    "frames": [
+      {
+        "total": 322,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 322,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 322,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 322,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 322,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      }
+    ]
+  },
+  {
+    "version": "landform",
+    "mode": "historical",
+    "frames": [
+      {
+        "total": 323,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 323,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 323,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 323,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 323,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      }
+    ]
+  },
+  {
+    "version": "D1",
+    "mode": "LOD1",
+    "frames": [
+      {
+        "total": 331,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "factory-shell-9ca7a1": 6,
+          "factory-shell-879999": 2,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 331,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "factory-shell-9ca7a1": 6,
+          "factory-shell-879999": 2,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 331,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "factory-shell-9ca7a1": 6,
+          "factory-shell-879999": 2,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 331,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "factory-shell-9ca7a1": 6,
+          "factory-shell-879999": 2,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 331,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 1,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "factory-shell-9ca7a1": 6,
+          "factory-shell-879999": 2,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      }
+    ]
+  },
+  {
+    "version": "D1",
+    "mode": "LOD2",
+    "frames": [
+      {
+        "total": 326,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 4,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 326,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 4,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 326,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 4,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 326,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 4,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      },
+      {
+        "total": 326,
+        "layers": {
+          "outside-layer": 194,
+          "ground": 16,
+          "nature-relief": 1,
+          "nature-park": 3,
+          "nature-water": 6,
+          "road-casing": 13,
+          "roads": 13,
+          "wuhan-city-landmarks": 4,
+          "wuhan-lod1-first-near-879999": 8,
+          "wuhan-lod1-first-near-9ba6a5": 8,
+          "wuhan-lod1-first-near-9ca7a1": 8,
+          "wuhan-lod1-first-near-aba597": 8,
+          "wuhan-lod1-first-near-aca79a": 8,
+          "wuhan-lod1-first-near-b39c86": 6,
+          "wuhan-lod1-first-near-b5aa9b": 8,
+          "wuhan-lod1-first-near-c1ae96": 6,
+          "road-center": 13,
+          "deck-maplibre-layer-group-before:buildings": 3
+        }
+      }
+    ]
+  }
+]

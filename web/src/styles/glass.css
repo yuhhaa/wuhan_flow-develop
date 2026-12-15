@@ -1,0 +1,82 @@
+/* Shared optical surfaces. Keep map layers and data colours independent. */
+:root {
+  --wf-r: 12px;
+  --wf-rl: 21px;
+  --wf-banner: radial-gradient(ellipse at 78% 115%, #1da59977, transparent 55%), linear-gradient(120deg,#0a1d40,#17416b 62%,#10575f);
+  --wf-raise: inset 0 1px 1px #fff, 0 8px 26px #244d7912;
+  --wf-float: inset 0 1px 1px #ffffff38, 0 12px 34px #00112742;
+  --lens: linear-gradient(145deg,#ffffff25,transparent 50%,#b5eaff0d),#081b33e8;
+}
+#root header.topbar {
+  background: radial-gradient(ellipse at 15% 0%,#24668870,transparent 50%),linear-gradient(115deg,#091833,#133654 72%,#094449);
+  box-shadow: inset 0 -1px #cdfaff39,0 4px 18px #04122624;
+}
+#root header.topbar nav a {
+  border-radius: 100px;
+  transition: background-color .18s, box-shadow .18s;
+}
+#root header.topbar nav a:is(.active,:hover),
+#root header.topbar .wf-chat-toggle,
+#root .wf-hub .atlas-actions a:hover {
+  background: linear-gradient(165deg,#efffff38,#7edaff12 56%,#79ffe226);
+  box-shadow: inset 0 1px 1px #ffffff78,inset 0 0 0 1px #ccfaff33,0 3px 10px #00112725;
+  color: white;
+}
+#root header.topbar nav a.active:after {display:none}
+#root header.topbar .brand-icon {
+  border-radius: 32%;
+  background: linear-gradient(140deg,#91fff1,#35d3cf 58%,#57a9ff);
+  color:#082c41;
+  box-shadow: inset 0 2px 2px #ffffffad,0 0 20px #33e9dd36;
+}
+#root main.page:is(.wf-hub,.compare-studio,.data-configuration,.scenario-studio:not(:has(.lab-link))) {
+  background: radial-gradient(ellipse at 95% 4%,#a7e8e486,transparent 46%),
+    radial-gradient(ellipse at 0 55%,#c0d4ff88,transparent 53%),#edf4fb;
+}
+#root main.page :is(.atlas-stats,.atlas-jobs > a,.atlas-tools > a,.active-config,.impact-comparison > article,.import-steps) {
+  background: linear-gradient(125deg,#ffffffeb,#ffffffa8);
+  border:1px solid #ffffffde;
+  border-radius:var(--wf-rl);
+  box-shadow:var(--wf-raise);
+}
+#root main.page .atlas-cover {border-radius:24px;box-shadow:var(--wf-float)}
+#root :is(.wf-work,.wf-route,.wf-dispatch) :is(.panel,.map-tools,.map-legend,.region-menu,.map-control-popover),
+#root header .data-info.panel {
+  background:var(--lens);
+  border:1px solid #bfedff38;
+  border-radius:18px;
+  box-shadow:var(--wf-float);
+  backdrop-filter:blur(18px) saturate(145%);
+}
+#root :is(.wf-work,.wf-route,main.page) :is(input[type=date],input[type=time],select) {
+  border-radius:12px;
+  font-variant-numeric:tabular-nums;
+  box-shadow:inset 0 1px 3px #001d401a,0 1px 0 #ffffff30;
+}
+#root :is(.topbar,main.page,.wf-work,.wf-route) :is(button,a,input,select):focus-visible {
+  outline:2px solid #159edd;
+  outline-offset:2px;
+}
+@media (prefers-reduced-transparency:reduce) {
+  :root {--lens:#102640}
+}
+@media (prefers-reduced-motion:reduce) {
+  #root header.topbar nav a {transition:none}
+}
+#root .wf-route :is(.wf-desk,.wf-results,.wf-instructions) {
+  background:linear-gradient(150deg,#fff,#eff8fff2);
+  backdrop-filter:blur(16px);
+  box-shadow:inset 0 1px white,0 6px 24px #10284429;
+}
+#root .wf-dispatch :is(button,select,input:not([type=checkbox],[type=radio],[type=range])) {
+  border-radius:10px;
+  box-shadow:inset 0 1px 1px #ffffff54,0 2px 5px #10284410;
+}
+#root main.page.wf-hub {
+  background:radial-gradient(ellipse at 88% 5%,#144956,transparent 52%),#09192e;
+}
+#root main.page.wf-hub :is(.atlas-stats,.atlas-jobs > a,.atlas-tools > a) {
+  background:var(--lens);
+  border-color:#b4f4ff38;
+  box-shadow:var(--wf-float);
+}

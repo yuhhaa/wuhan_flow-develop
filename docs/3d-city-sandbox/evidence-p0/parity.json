@@ -1,0 +1,12 @@
+{
+  "equal": true,
+  "hours": 24,
+  "vehicles": 2000,
+  "totals": {
+    "points": 9173609,
+    "segments": 780522,
+    "events": 375865,
+    "distanceKm": 162158.59613998528
+  },
+  "idDigest": "40927d1fcdcdf231617427cedf9b478e73cb7d2bc965cb7382aff821a50fd9a8"
+}

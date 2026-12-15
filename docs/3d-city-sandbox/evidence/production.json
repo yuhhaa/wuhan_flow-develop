@@ -1,0 +1,26 @@
+{
+  "url": "http://127.0.0.1:5256/workspace?dataset=demo_wuhan_daily_v1",
+  "errors": [],
+  "responses": [
+    {
+      "path": "/assets/cityLayer-CDc1zHG4.js",
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/bridge.glb",
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/tower.glb",
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/customs.glb",
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/blocks.geojson",
+      "status": 200
+    }
+  ]
+}

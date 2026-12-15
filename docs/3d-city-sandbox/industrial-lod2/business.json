@@ -1,0 +1,173 @@
+{
+  "picks": {
+    "way/615187815/false": "工业 · 汉南区 · way/615187815 · v1 · OSM 登记高度 5 m",
+    "way/615187816/false": "工业 · 汉南区 · way/615187816 · v1 · OSM 登记高度 6 m",
+    "way/615187822/false": "工业 · 汉南区 · way/615187822 · v1 · OSM 登记高度 10 m",
+    "way/615187815/true": "工业厂房 · 汉南区 · way/615187815 · v1 · OSM 登记高度 5 m · 屋面板带与墙缝为程序化示意",
+    "way/615187816/true": "工业厂房 · 汉南区 · way/615187816 · v1 · OSM 登记高度 6 m · 屋面板带与墙缝为程序化示意",
+    "way/615187822/true": "工业厂房 · 汉南区 · way/615187822 · v1 · OSM 登记高度 10 m · 屋面板带与墙缝为程序化示意"
+  },
+  "routes": {
+    "S0": 283,
+    "S1": 365,
+    "S2": 275
+  },
+  "exits": [
+    {
+      "cycle": 1,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 2,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 121,
+        "Texture": 36,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 3,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 4,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 5,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 6,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 7,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 8,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 121,
+        "Texture": 36,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 9,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 114,
+        "Texture": 34,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    },
+    {
+      "cycle": 10,
+      "clock": "28800",
+      "gl": {
+        "Buffer": 121,
+        "Texture": 36,
+        "Program": 18
+      },
+      "restored": {
+        "Buffer": 311,
+        "Texture": 56,
+        "Program": 20
+      }
+    }
+  ],
+  "faults": {
+    "status": 503,
+    "fallback": "工业 · 汉南区 · way/615187815 · v1 · OSM 登记高度 5 m",
+    "cancelled": true
+  },
+  "headCount": 1,
+  "positionHash": "b9cd354201a15cbc639a2cce49bb7507725054226fccd9cb132d10df20b87ff4",
+  "fleet": [
+    "2,000",
+    "375,865",
+    "18,154",
+    "25.6"
+  ],
+  "time": "28800",
+  "errors": [],
+  "pass": true
+}

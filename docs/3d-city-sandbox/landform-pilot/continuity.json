@@ -1,0 +1,74 @@
+{
+  "routes": {
+    "S0": 283,
+    "S1": 365,
+    "S2": 275
+  },
+  "sites": [
+    {
+      "key": "hankou",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      }
+    },
+    {
+      "key": "moshan",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      }
+    },
+    {
+      "key": "outer",
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "light": {
+        "anchor": "map",
+        "color": "#fff2dc",
+        "intensity": 0.57,
+        "position": [
+          1.5,
+          315,
+          50
+        ]
+      }
+    }
+  ],
+  "restoredElevation": 75.65585393177489,
+  "demFallback": true,
+  "demRetry": true,
+  "landmarkFailure2D": true,
+  "pass": true
+}

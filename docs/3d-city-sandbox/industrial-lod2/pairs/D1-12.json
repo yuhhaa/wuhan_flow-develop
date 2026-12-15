@@ -1,0 +1,15 @@
+{
+  "version": "D1",
+  "round": 12,
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "load": 2000,
+  "interactive": 1804.4129999999423,
+  "earlyRequests": 0,
+  "errors": [],
+  "scenes": []
+}

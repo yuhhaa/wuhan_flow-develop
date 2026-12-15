@@ -1,0 +1,860 @@
+{
+  "source": "hubei-261201.osm.pbf",
+  "source_sha256": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "source_timestamp": "2026-12-01T20:58:13Z",
+  "input_sha256": {
+    "web\\public\\geo\\buildings.geojson": "8226204c49810dfd3830a1e36981162f4f6e07fd3602e03f20f0b3cd0b4c6fd5",
+    "web\\public\\geo\\city-sandbox\\blocks.geojson": "97066b6e5abaec6a5111959fe10d773c18019428764548308e81a6dd841b2dea",
+    "web\\public\\geo\\citywide-network.json": "f5c2496a7fdcb7735299d5a735e1928eb2bc0cbc741f130e90b34242b5f093f6",
+    "web\\public\\geo\\water.geojson": "d35c8c7a6baf57fb9ad92c35b8eaeaccd03ad54ac502fd4abebc5ab25f025d95",
+    "web\\public\\geo\\green.geojson": "0a4f0b3176c66bff0c93e625dc763aac97604b99f5c889894c57e2e6f3e70e17",
+    "web\\public\\geo\\city-sandbox\\parks.geojson": "ebad406ba08311bc7de1560a18bd2007636f2f93221b69f42fc0d0171ba16b5c",
+    "tools\\geo-source\\osm-source.osm": "bd97a5954d3b75a7fd4f9c65ceb7873e626a753b5a86439f76a66d4c80816877",
+    "tools\\geo-source\\policy\\LS-01-boundary-1.osm": "441bbcddf62681e491cbc9183713eed3366dc219278f4b08bed26e942997aa35",
+    "tools\\geo-source\\policy\\LS-01-boundary-10.osm": "9308b32e30d1bd197660a4674476a099933e47b2354d06b00098aaae417a0cfe",
+    "tools\\geo-source\\policy\\LS-01-boundary-11.osm": "f0f0060cafdfec5765d8ebc0e1ec091c1af36b8de15abb82975855734338667a",
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-1.osm": "b5e1b5090ead445c59320e961def4f985b22c1683e2f9c4893f4492bfd02ef86",
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-2.osm": "ab2b9f69a1c7a7b5929514eddd2e117f5944a460a5e44f6a2bb91a6ea7e1daa0",
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-3.osm": "191b3d96939eb8e92e34b82dbc6179e672809b89f415ae09e98ad384f9b3b285",
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-4.osm": "d4dce8fedb1fac40498db16aa655350dbcf692ab3ba052ca5d3515e7a8332ba3",
+    "tools\\geo-source\\policy\\LS-01-boundary-13.osm": "8e607807cd5aef5431c3bce71360ec715f8e5dae8ba7e80e0d316797acf07ee3",
+    "tools\\geo-source\\policy\\LS-01-boundary-14.osm": "a7d7f2bdacbfc704f9da33bf5780b9cc23563d76d19cf22e46769140279bf724",
+    "tools\\geo-source\\policy\\LS-01-boundary-15.osm": "28da9f0cd65f001c8dfc138996e89ee18657ea5b9611efa9a2222af8a6aca013",
+    "tools\\geo-source\\policy\\LS-01-boundary-16.osm": "3f0711622fc6a4477912a88c08b131e2c39ecb26936e16b5cca2ebdd58d3db6d",
+    "tools\\geo-source\\policy\\LS-01-boundary-17.osm": "48b7ebe8101a64945a3c66e6232bc9778bd0e9aeae2b701b35f3406ed72ffbbe",
+    "tools\\geo-source\\policy\\LS-01-boundary-18.osm": "996e46e40984fd1a39a280f872a72d43b9aef3481f1a4708d422a58f6b387edf",
+    "tools\\geo-source\\policy\\LS-01-boundary-19.osm": "02d9c09a0e45e0a876ab784640323808c9372671d4c1d53d4df633de23cb2512",
+    "tools\\geo-source\\policy\\LS-01-boundary-2.osm": "d3346168ffb38b1fac7701eedb6fd02ac5855cac80d261774b83e57881cdfe4b",
+    "tools\\geo-source\\policy\\LS-01-boundary-20.osm": "a4d3a35bf60043c44522fc58cec9e00db5063a87006cc34ced61a4eea985a1e4",
+    "tools\\geo-source\\policy\\LS-01-boundary-3.osm": "a31246027c3047aae982aff86c4b756448e37d9f3d8e15107d1e2f62d70216bd",
+    "tools\\geo-source\\policy\\LS-01-boundary-4.osm": "843a3cdd7bfdbb5bacb38335da049fd203720cb6c8381711c488b5967c7046d7",
+    "tools\\geo-source\\policy\\LS-01-boundary-5.osm": "ae4b40808c2c90552877a3db9952db5298aa8b41ed0455349e7dc9183d9690aa",
+    "tools\\geo-source\\policy\\LS-01-boundary-6.osm": "addd3b3a42f050f385425ea3bf43e2042844a99c57da76203a75cf935aedf925",
+    "tools\\geo-source\\policy\\LS-01-boundary-7.osm": "cdafb0905926a93fde0dca2317fcae803da3954b8ae0d8fbfbe4e8bc623161d8",
+    "tools\\geo-source\\policy\\LS-01-boundary-8.osm": "d0328e2e5a66b23c3957bff40e11b4b93bd76992205bbfac49f941d3a3ebb002",
+    "tools\\geo-source\\policy\\LS-01-boundary-9.osm": "214ceff09a2fd571043ae363cbaf4f4c7295da2751ce3b8b5aa6a90243bc989a",
+    "tools\\geo-source\\policy\\LS-02-boundary-1.osm": "ea0e8a8c1b6ed0472a7f305bf943218cb8ef686d3dc5f75769d457c1c1c5c72f",
+    "tools\\geo-source\\policy\\LS-02-boundary-10.osm": "2804cdeddfb67326caac83d4740fcd9026d5d0523c3783a0c2aa1607f35711ea",
+    "tools\\geo-source\\policy\\LS-02-boundary-11.osm": "2dc50bc7123f5eb90c9a0756254a1a3c99e7f2349472e7f006d7ef06ac6f7066",
+    "tools\\geo-source\\policy\\LS-02-boundary-12.osm": "8020088d4f514be4d7176625ad4e4e8556b3dd9a86879d8e9620a9915bc7c4f1",
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-1.osm": "5c71888e9cd372b98097a01141c288a9b8d7133121b50a010ee60fb00d76eef8",
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-2.osm": "bb9c4031a23b3164c5d194798495bb701656ed9f75eab1e0e3cc52146ef5b24d",
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-3.osm": "b730b2cf4342915eab6967ade54fb394f0febefd13506ce389e8993a2c801178",
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-4.osm": "7ef8a740962bb65a9a93d77578c887d78490cf51fcf8c2b409ff663979193a72",
+    "tools\\geo-source\\policy\\LS-02-boundary-3.osm": "882f0079c88635d2240d0d0bf3700ae2545dc28803d9514b7d663daf662a39dc",
+    "tools\\geo-source\\policy\\LS-02-boundary-4.osm": "ac01cd8edd9e505c0df4e986a35c0826c10d1a1f0c8e15608051dd2234e0f51c",
+    "tools\\geo-source\\policy\\LS-02-boundary-5.osm": "1b8c8c7bffcf2da880068c8515cae97a95d6612b8a1ddd5b4f0b83042d2d41a6",
+    "tools\\geo-source\\policy\\LS-02-boundary-6-part-1.osm": "4d0488a6803ea9da278829bfc7762eb72a281ffd3d28fcaeab6008d14e7d1369",
+    "tools\\geo-source\\policy\\LS-02-boundary-7.osm": "7bada36556c3ddb108b456cc1f38c3976c93a79e5082de87cf6d8bb0e9eba87c",
+    "tools\\geo-source\\policy\\LS-02-boundary-8.osm": "87d40aa934df152cbe041ecf6b1e96adf1b5b5c0b85124029bd4c573a6ea3a41",
+    "tools\\geo-source\\policy\\LS-02-boundary-9.osm": "e85769b1e5dddce648993fefa243a956e41a1dd7e346312db72d00401dd7ebf6",
+    "tools\\geo-source\\policy\\LS-02.osm": "868668848d9fd590009b8b9a4c55c9f1b4a19f50c80c2cc80afe6e9fe836c981",
+    "tools\\geo-source\\policy\\LS-03-boundary-1.osm": "43c45e67ef6292f175bddcb06496702adb9001ef7abb68025417655e9daae918",
+    "tools\\geo-source\\policy\\LS-03.osm": "92786615461eb96e9d3a287b9e99dc8a5ba74567299750b5144da533c1203f2a",
+    "tools\\geo-source\\policy\\LS-04-boundary-1.osm": "71193201070ae66cab0b64a68d4899a92ef84fd47726a4b610a71848f50ee2b2",
+    "tools\\geo-source\\policy\\LS-04-boundary-2.osm": "81cf70f65c2029c272226bd62c817a126d4b34bb2c9375895a64086519713849",
+    "tools\\geo-source\\policy\\LS-04-boundary-3.osm": "7a8fba3317c5f43f2700fab1d88b8182b94de2cfdc38947c3ab2791a8fd0f2a5",
+    "tools\\geo-source\\policy\\LS-04-boundary-4.osm": "a10f5ad62360a9caf28a59c69d5c4535809f5543287e834c02f8fa3885c54239",
+    "tools\\geo-source\\policy\\LS-04.osm": "79a9e80750e967bd80e058b407444cb515598c99b83d3713f9838d2b21537428",
+    "tools\\geo-source\\policy\\LS-05-boundary-1.osm": "c6a6cc2df09e0e4bf79b3bdd9b97036ec5dfd710a395d83aee36339842378089",
+    "tools\\geo-source\\policy\\LS-05-boundary-10.osm": "1c2089e1218e6808adefdfef87252e59f620f975c75cbdf8ca0644cbe0d0ff11",
+    "tools\\geo-source\\policy\\LS-05-boundary-11.osm": "9776c8f7eea75111eeac6ce16507f3405e6a8d591e48af91f086ca2a9e62535f",
+    "tools\\geo-source\\policy\\LS-05-boundary-12.osm": "470a35e16b6d0b3155bc0614907c288ccbedf12736ab9da6d948ab24cb7488b2",
+    "tools\\geo-source\\policy\\LS-05-boundary-2.osm": "9f89e2dd515c9aa7fc680ed58d7e4c0fc259cd1f6992e77048d7f7aff79eda21",
+    "tools\\geo-source\\policy\\LS-05-boundary-3.osm": "081df04ee483953757a9ae998f4f5a00b09475c83260d0ea546d3afe1f4e9949",
+    "tools\\geo-source\\policy\\LS-05-boundary-4.osm": "56687955d7ea03cf778f47b3fe295eae4e80edde33398459589a4c784ae910c6",
+    "tools\\geo-source\\policy\\LS-05-boundary-5.osm": "7c7da2a89de80ddbc8fa0e3507c9418dafb05ff3b57bb968d01d132fa2b101e4",
+    "tools\\geo-source\\policy\\LS-05-boundary-6.osm": "96dec379f065c70c780326b6cf4ce07f04203d61bea2f6377d9486ccc66056fb",
+    "tools\\geo-source\\policy\\LS-05-boundary-7.osm": "ab837bc6bea4b91c0dd8c2f5f826d3a574cb1f061ff3c835c85c736c2d5af5ee",
+    "tools\\geo-source\\policy\\LS-05-boundary-8.osm": "03b2b053219064485175e1a80d654f9a1c79529fe9a78116115511df18eeb8a1",
+    "tools\\geo-source\\policy\\LS-05-boundary-9.osm": "babfc90df373d77262231bbf63575d32bd962bd43cb3e518af5166ca1814c1fb",
+    "tools\\geo-source\\policy\\LS-05.osm": "6f01795db7c95f61718cdd95fa8ccbbf7389a0251075db9429a7a289aaba7181",
+    "tools\\geo-source\\policy\\LS-06-boundary-1.osm": "f32f294320af88db73af7db1cb63c326178091633883ed9b9d5298ff76ac53f4",
+    "tools\\geo-source\\policy\\LS-06-boundary-2.osm": "ef332cda1301deeebc549dad218fd686722895d9b61b93b15cb518cc7a125107",
+    "tools\\geo-source\\policy\\LS-06-boundary-3.osm": "869020cfd184c2708752a1c8aaab38e2c1c949e1936a5275b92ef2fcb402fbc8",
+    "tools\\geo-source\\policy\\LS-06-boundary-4.osm": "6bf405e7ab324460e9917916c66a8871ccfdd8c09425fc0b390bbc16de7d3056",
+    "tools\\geo-source\\policy\\LS-06-boundary-5.osm": "9163c56ce6112163af4d3ff9ea49e38d41bf988ccfbe54aea40f32f4f80ab040",
+    "tools\\geo-source\\policy\\LS-06-boundary-6.osm": "008ae27a6f1b191265d57776b341d00839527bbc1f1a2b81ff5aade1f2b1ee86",
+    "tools\\geo-source\\policy\\LS-06.osm": "a54ec62b44ddc922e92ce4e0a9a8fee523533fb03b596db24c34c52b1253ad90",
+    "tools\\geo-source\\policy\\LS-07-boundary-1.osm": "d8267ffa173afd0254cb27d63156bd7e608a5ec59edd80e877154302c87e62c7",
+    "tools\\geo-source\\policy\\LS-07-boundary-2.osm": "58c494f289c4577d634fcf53aa5fd6eaf1a98e30d41ab68b4a891e61d8eb5c1d",
+    "tools\\geo-source\\policy\\LS-07-boundary-3.osm": "6ccc087f9e36930634828e1c2cc630c440937e39b180da7fb20e2ef69d473c23",
+    "tools\\geo-source\\policy\\LS-07-boundary-4.osm": "b51bd98a3fa12930f7c3c8f92e34a48091c880c0da24b300ae7fe527c4cf51e7",
+    "tools\\geo-source\\policy\\LS-07.osm": "bcf447fa42f5c551da50c8940704710b7a613464a5f3990cf64dbed2267329de",
+    "tools\\geo-source\\policy\\LS-08-boundary-1.osm": "e5792b2e13aeb1b6a176208b26356fb5db12df71bd98b11b3a4c19739bad0993",
+    "tools\\geo-source\\policy\\LS-08.osm": "cd2aa753ebf28539b09cf226471baf7ea29741cc9942c7b0bb828f319de7ed63",
+    "tools\\geo-source\\policy\\LS-09-boundary-1.osm": "6a1ffb3fc7f9193705c9642399cbef001747b42f1d659a8bea3dfe1b591589b5",
+    "tools\\geo-source\\policy\\LS-09.osm": "0036f3f3ad0a266d6962151753e58ef3af485db4974a9068f7ee0c2745574f2b",
+    "tools\\geo-source\\policy\\LT-01-boundary-1.osm": "a63452731bd33f0c70c07bad512ca1b84acc2f920b3e0d309daa5dac4d6faabf",
+    "tools\\geo-source\\policy\\LT-01-boundary-2.osm": "eae43f98e8181a37d58b9e1ab64a5774d68dec28556effcc413bf1c0233d4d4f",
+    "tools\\geo-source\\policy\\LT-01-boundary-3.osm": "2aaa945c0052313e7f709d27ffc908f2abc16d6df9cf00ab4b5c29dd616ed734",
+    "tools\\geo-source\\policy\\LT-01-boundary-4.osm": "a3338e900cfe77d4146234871f2fe2018968850c852b41ab1b0aeea0514a9f1e",
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-1.osm": "3c8dfc9f8b2c5b7dfcc6dbd91e2c2b517e4fa7399e158c1373f9193049b6ea2b",
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-2.osm": "12bcefc23867af6ae99e08a27b106ba226e8250d19639282f4ab05961247ffb0",
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-3.osm": "c3fc6e444333834d85bd2ced09c48408c23ea32ce9b5daac52ee58defb6d0a8f",
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-4.osm": "41933793c796d764acc00b978c0c728a75e8da3ce0090d47431da45ef31dd72e",
+    "tools\\geo-source\\policy\\LT-02-boundary-2.osm": "4ce42a7cb1e416d480f55262f51a0de5566c6c8a2041b6ca1684f9addcfb18d2",
+    "tools\\geo-source\\policy\\LT-02-boundary-3.osm": "d6fef99a38b81bf3179f2f2c4f16ce6d61a3580620cdeeadd4843d7a1de9325a",
+    "tools\\geo-source\\policy\\LT-02-boundary-4.osm": "8737ff4b2d72c4640b918ff36445aaf8797f59dd471a7ba33aa949bbacd75444",
+    "tools\\geo-source\\policy\\LT-02-boundary-5.osm": "604ec42d013084f2f3bfec049a968d3e6c319f6f0ccc5292aff0aecd0f55e052",
+    "tools\\geo-source\\policy\\LT-02-boundary-6.osm": "a7ff746007dc4ff8f968ecc18493bf1345600381e83571b277c0b5c4f5309fdf",
+    "tools\\geo-source\\policy\\LT-02.osm": "1230bd98f8d4719b473f9d13a02fc023f449ec5b7ba9adfccdc9f0cc147938bb",
+    "tools\\geo-source\\policy\\LT-03-boundary-1.osm": "5ea906f985c139bb1eac491879fb5244f68d33ebc4ec58d8a47b6d255460fcc0",
+    "tools\\geo-source\\policy\\LT-03-boundary-2.osm": "37cba4d82cb76d55eb447fe3e243b26795fc27c85ad5b1c8b392b98f18242e59",
+    "tools\\geo-source\\policy\\LT-03.osm": "80ca25422c8ab5e8a230c1026156df965717c7964f14dbf7ef81a257fafabbcf",
+    "tools\\geo-source\\river.osm": "570171dbe2f7dbe2539f79ebca5130f1ccc98075eda17c963b7d9ddf5bb49d46"
+  },
+  "district_relations": {
+    "江岸区": 3077255,
+    "硚口区": 3077257,
+    "黄陂区": 3076296,
+    "武昌区": 3076297,
+    "江汉区": 3077256,
+    "青山区": 3079613,
+    "洪山区": 3080399,
+    "东西湖区": 3076293,
+    "汉阳区": 3076295,
+    "汉南区": 3076294,
+    "蔡甸区": 3076292,
+    "新洲区": 3076298,
+    "江夏区": 3080417
+  },
+  "districts": {
+    "江岸区": {
+      "reference": 2266,
+      "parts": 2266,
+      "holes": 4,
+      "height_tag": 5,
+      "levels_tag": 1072,
+      "specific_building_tag": 942,
+      "two": 435,
+      "three": 437,
+      "matched": 437,
+      "local_objects": 437,
+      "snapshot_cells_1km": 62,
+      "published_cells_1km": 8,
+      "matched_cells_1km": 8,
+      "archive_objects": 2213,
+      "archive_not_in_published": 1776,
+      "archive_also_in_reference": 2212,
+      "osm_landuse_objects": 760,
+      "osm_landuse_without_building_point": 536
+    },
+    "江汉区": {
+      "reference": 860,
+      "parts": 860,
+      "holes": 3,
+      "height_tag": 20,
+      "levels_tag": 264,
+      "specific_building_tag": 313,
+      "two": 54,
+      "three": 55,
+      "matched": 54,
+      "local_objects": 54,
+      "snapshot_cells_1km": 38,
+      "published_cells_1km": 4,
+      "matched_cells_1km": 4,
+      "archive_objects": 812,
+      "archive_not_in_published": 758,
+      "archive_also_in_reference": 811,
+      "osm_landuse_objects": 399,
+      "osm_landuse_without_building_point": 321
+    },
+    "硚口区": {
+      "reference": 282,
+      "parts": 282,
+      "holes": 1,
+      "height_tag": 0,
+      "levels_tag": 67,
+      "specific_building_tag": 189,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 33,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 278,
+      "archive_not_in_published": 278,
+      "archive_also_in_reference": 278,
+      "osm_landuse_objects": 309,
+      "osm_landuse_without_building_point": 292
+    },
+    "汉阳区": {
+      "reference": 1846,
+      "parts": 1846,
+      "holes": 10,
+      "height_tag": 42,
+      "levels_tag": 175,
+      "specific_building_tag": 510,
+      "three": 123,
+      "matched": 122,
+      "local_objects": 122,
+      "snapshot_cells_1km": 58,
+      "published_cells_1km": 5,
+      "matched_cells_1km": 5,
+      "archive_objects": 1642,
+      "archive_not_in_published": 1520,
+      "archive_also_in_reference": 1626,
+      "osm_landuse_objects": 285,
+      "osm_landuse_without_building_point": 202
+    },
+    "武昌区": {
+      "reference": 5545,
+      "parts": 5549,
+      "holes": 62,
+      "height_tag": 80,
+      "levels_tag": 547,
+      "specific_building_tag": 2615,
+      "two": 59,
+      "three": 235,
+      "matched": 235,
+      "local_objects": 235,
+      "snapshot_cells_1km": 97,
+      "published_cells_1km": 8,
+      "matched_cells_1km": 8,
+      "archive_objects": 5432,
+      "archive_not_in_published": 5197,
+      "archive_also_in_reference": 5403,
+      "osm_landuse_objects": 717,
+      "osm_landuse_without_building_point": 337
+    },
+    "青山区": {
+      "reference": 1542,
+      "parts": 1542,
+      "holes": 0,
+      "height_tag": 0,
+      "levels_tag": 1113,
+      "specific_building_tag": 384,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 54,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 1450,
+      "archive_not_in_published": 1450,
+      "archive_also_in_reference": 1449,
+      "osm_landuse_objects": 151,
+      "osm_landuse_without_building_point": 95
+    },
+    "洪山区": {
+      "reference": 18006,
+      "parts": 18011,
+      "holes": 101,
+      "height_tag": 682,
+      "levels_tag": 1396,
+      "specific_building_tag": 5383,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 321,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 15290,
+      "archive_not_in_published": 15290,
+      "archive_also_in_reference": 15288,
+      "osm_landuse_objects": 975,
+      "osm_landuse_without_building_point": 371
+    },
+    "东西湖区": {
+      "reference": 750,
+      "parts": 751,
+      "holes": 17,
+      "height_tag": 0,
+      "levels_tag": 247,
+      "specific_building_tag": 160,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 101,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 670,
+      "archive_not_in_published": 670,
+      "archive_also_in_reference": 670,
+      "osm_landuse_objects": 328,
+      "osm_landuse_without_building_point": 282
+    },
+    "汉南区": {
+      "reference": 8088,
+      "parts": 8088,
+      "holes": 4,
+      "height_tag": 7529,
+      "levels_tag": 371,
+      "specific_building_tag": 2846,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 204,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 669,
+      "archive_not_in_published": 669,
+      "archive_also_in_reference": 669,
+      "osm_landuse_objects": 171,
+      "osm_landuse_without_building_point": 81
+    },
+    "蔡甸区": {
+      "reference": 2626,
+      "parts": 2626,
+      "holes": 0,
+      "height_tag": 951,
+      "levels_tag": 156,
+      "specific_building_tag": 878,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 127,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 46,
+      "archive_not_in_published": 46,
+      "archive_also_in_reference": 46,
+      "osm_landuse_objects": 423,
+      "osm_landuse_without_building_point": 378
+    },
+    "江夏区": {
+      "reference": 5349,
+      "parts": 5350,
+      "holes": 26,
+      "height_tag": 142,
+      "levels_tag": 78,
+      "specific_building_tag": 675,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 226,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 3179,
+      "archive_not_in_published": 3179,
+      "archive_also_in_reference": 3179,
+      "osm_landuse_objects": 625,
+      "osm_landuse_without_building_point": 347
+    },
+    "黄陂区": {
+      "reference": 1999,
+      "parts": 1999,
+      "holes": 14,
+      "height_tag": 2,
+      "levels_tag": 662,
+      "specific_building_tag": 312,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 243,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "archive_objects": 195,
+      "archive_not_in_published": 195,
+      "archive_also_in_reference": 195,
+      "osm_landuse_objects": 1006,
+      "osm_landuse_without_building_point": 932
+    },
+    "新洲区": {
+      "reference": 8048,
+      "parts": 8048,
+      "holes": 3,
+      "height_tag": 0,
+      "levels_tag": 2,
+      "specific_building_tag": 609,
+      "matched": 0,
+      "local_objects": 0,
+      "snapshot_cells_1km": 182,
+      "published_cells_1km": 0,
+      "matched_cells_1km": 0,
+      "osm_landuse_objects": 1880,
+      "osm_landuse_without_building_point": 1429
+    }
+  },
+  "existing": {
+    "bounds_2d": [
+      114.2810566,
+      30.574745,
+      114.3124801,
+      30.5986022
+    ],
+    "bounds_3d": [
+      114.2666745,
+      30.5416241,
+      114.3124801,
+      30.5986022
+    ],
+    "invalid_2d": [],
+    "invalid_3d": [],
+    "duplicate_geometry_2d": 0,
+    "duplicate_geometry_3d": 0,
+    "shared_geometry_count": 547,
+    "overlap_pairs_gt_1m2": [
+      [
+        "1490035692",
+        "683637442",
+        763.03
+      ]
+    ],
+    "heights": {
+      "分类示意高度": 739,
+      "OSM levels × 3 m": 87,
+      "OSM levels × 3.4 m": 5,
+      "OSM height": 11,
+      "OSM levels × 3.6 m": 8
+    },
+    "category": {
+      "unknown": 732,
+      "public": 48,
+      "residential": 29,
+      "office": 12,
+      "commercial": 27,
+      "industrial": 2
+    },
+    "roofs": {
+      "flat": 503,
+      "hip": 197,
+      "gable": 148,
+      "shed": 2
+    },
+    "raw_height": 11,
+    "raw_levels": 104,
+    "raw_roof": 4,
+    "height_range_m": [
+      1,
+      330
+    ],
+    "local_holes": 4,
+    "water_mask": {
+      "valid_polygons": 4,
+      "faces_over_1m2": 0
+    },
+    "green_mask": {
+      "valid_polygons": 28,
+      "faces_over_1m2": 8
+    },
+    "city-sandbox/parks_mask": {
+      "valid_polygons": 10,
+      "faces_over_1m2": 65
+    },
+    "road_pairs_gt_1m": {
+      "grade_separated": 19,
+      "surface_candidate": 4,
+      "passage": 3
+    },
+    "road_affected_faces": [
+      "1043681341",
+      "1043681343",
+      "1043681346",
+      "1043681349",
+      "1094766715",
+      "1094766717",
+      "1094766718",
+      "1094766720",
+      "1135986380",
+      "1313792261",
+      "1313911146",
+      "534165009",
+      "614353287",
+      "675137415",
+      "770782902",
+      "789936174",
+      "relation/10977837/789936176",
+      "relation/20802715/1161133512"
+    ]
+  },
+  "reference_checks": {
+    "duplicate_geometry": 1,
+    "overlap_pairs_gt_1m2": 522,
+    "top_overlap_pairs": [
+      [
+        [
+          "way",
+          1230293026
+        ],
+        [
+          "way",
+          1230301927
+        ],
+        41861.13
+      ],
+      [
+        [
+          "way",
+          927232886
+        ],
+        [
+          "way",
+          927232887
+        ],
+        11702.24
+      ],
+      [
+        [
+          "way",
+          614631752
+        ],
+        [
+          "way",
+          618754099
+        ],
+        10385.14
+      ],
+      [
+        [
+          "way",
+          775268601
+        ],
+        [
+          "way",
+          1219253839
+        ],
+        8468.37
+      ],
+      [
+        [
+          "way",
+          947981953
+        ],
+        [
+          "way",
+          947981954
+        ],
+        7787.16
+      ],
+      [
+        [
+          "way",
+          615040534
+        ],
+        [
+          "way",
+          1216374533
+        ],
+        7059.0
+      ],
+      [
+        [
+          "way",
+          378863200
+        ],
+        [
+          "way",
+          378863220
+        ],
+        6759.54
+      ],
+      [
+        [
+          "way",
+          1183348333
+        ],
+        [
+          "way",
+          1234205363
+        ],
+        5898.57
+      ],
+      [
+        [
+          "way",
+          615040532
+        ],
+        [
+          "way",
+          1216374533
+        ],
+        5352.53
+      ],
+      [
+        [
+          "way",
+          947981953
+        ],
+        [
+          "way",
+          947981955
+        ],
+        4525.9
+      ],
+      [
+        [
+          "relation",
+          18101828
+        ],
+        [
+          "relation",
+          18101829
+        ],
+        4186.23
+      ],
+      [
+        [
+          "relation",
+          18101827
+        ],
+        [
+          "relation",
+          18101828
+        ],
+        4186.23
+      ],
+      [
+        [
+          "relation",
+          18101827
+        ],
+        [
+          "relation",
+          18101829
+        ],
+        4186.23
+      ],
+      [
+        [
+          "way",
+          948298535
+        ],
+        [
+          "way",
+          1214237060
+        ],
+        4059.18
+      ],
+      [
+        [
+          "way",
+          404543709
+        ],
+        [
+          "way",
+          821956384
+        ],
+        3957.62
+      ],
+      [
+        [
+          "way",
+          1230032499
+        ],
+        [
+          "way",
+          1383025882
+        ],
+        3847.75
+      ],
+      [
+        [
+          "way",
+          1584092690
+        ],
+        [
+          "way",
+          1584092693
+        ],
+        3749.48
+      ],
+      [
+        [
+          "relation",
+          21429623
+        ],
+        [
+          "relation",
+          21429624
+        ],
+        3491.0
+      ],
+      [
+        [
+          "way",
+          1382965689
+        ],
+        [
+          "way",
+          1382965690
+        ],
+        2883.14
+      ],
+      [
+        [
+          "way",
+          101941201
+        ],
+        [
+          "way",
+          226560864
+        ],
+        2778.01
+      ]
+    ]
+  },
+  "new_town_samples": {
+    "左岭街道": {
+      "node": 1188922892,
+      "radius_m": 2000,
+      "reference_objects": 106,
+      "archive_objects": 0,
+      "published_faces": 0
+    },
+    "豹澥街道": {
+      "node": 1188922910,
+      "radius_m": 2000,
+      "reference_objects": 232,
+      "archive_objects": 198,
+      "published_faces": 0
+    },
+    "纸坊街道": {
+      "node": 1192374692,
+      "radius_m": 2000,
+      "reference_objects": 6,
+      "archive_objects": 6,
+      "published_faces": 0
+    },
+    "沌口街道": {
+      "node": 2387624241,
+      "radius_m": 2000,
+      "reference_objects": 842,
+      "archive_objects": 51,
+      "published_faces": 0
+    },
+    "阳逻街道": {
+      "node": 8774823740,
+      "radius_m": 2000,
+      "reference_objects": 1101,
+      "archive_objects": 0,
+      "published_faces": 0
+    },
+    "盘龙城经济开发区": {
+      "node": 8909155002,
+      "radius_m": 2000,
+      "reference_objects": 396,
+      "archive_objects": 0,
+      "published_faces": 0
+    },
+    "吴家山街道": {
+      "node": 13564392637,
+      "radius_m": 2000,
+      "reference_objects": 64,
+      "archive_objects": 64,
+      "published_faces": 0
+    }
+  },
+  "archive_files_assembled_candidates": {
+    "tools\\geo-source\\osm-source.osm": 552,
+    "tools\\geo-source\\policy\\LS-01-boundary-1.osm": 595,
+    "tools\\geo-source\\policy\\LS-01-boundary-10.osm": 63,
+    "tools\\geo-source\\policy\\LS-01-boundary-11.osm": 2876,
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-1.osm": 492,
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-2.osm": 1524,
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-3.osm": 542,
+    "tools\\geo-source\\policy\\LS-01-boundary-12-part-4.osm": 627,
+    "tools\\geo-source\\policy\\LS-01-boundary-13.osm": 1246,
+    "tools\\geo-source\\policy\\LS-01-boundary-14.osm": 591,
+    "tools\\geo-source\\policy\\LS-01-boundary-15.osm": 0,
+    "tools\\geo-source\\policy\\LS-01-boundary-16.osm": 3075,
+    "tools\\geo-source\\policy\\LS-01-boundary-17.osm": 1209,
+    "tools\\geo-source\\policy\\LS-01-boundary-18.osm": 1400,
+    "tools\\geo-source\\policy\\LS-01-boundary-19.osm": 485,
+    "tools\\geo-source\\policy\\LS-01-boundary-2.osm": 1053,
+    "tools\\geo-source\\policy\\LS-01-boundary-20.osm": 6,
+    "tools\\geo-source\\policy\\LS-01-boundary-3.osm": 70,
+    "tools\\geo-source\\policy\\LS-01-boundary-4.osm": 126,
+    "tools\\geo-source\\policy\\LS-01-boundary-5.osm": 0,
+    "tools\\geo-source\\policy\\LS-01-boundary-6.osm": 513,
+    "tools\\geo-source\\policy\\LS-01-boundary-7.osm": 1281,
+    "tools\\geo-source\\policy\\LS-01-boundary-8.osm": 1409,
+    "tools\\geo-source\\policy\\LS-01-boundary-9.osm": 1136,
+    "tools\\geo-source\\policy\\LS-02-boundary-1.osm": 2335,
+    "tools\\geo-source\\policy\\LS-02-boundary-10.osm": 122,
+    "tools\\geo-source\\policy\\LS-02-boundary-11.osm": 1,
+    "tools\\geo-source\\policy\\LS-02-boundary-12.osm": 13,
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-1.osm": 1104,
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-2.osm": 1118,
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-3.osm": 968,
+    "tools\\geo-source\\policy\\LS-02-boundary-2-part-4.osm": 1495,
+    "tools\\geo-source\\policy\\LS-02-boundary-3.osm": 2205,
+    "tools\\geo-source\\policy\\LS-02-boundary-4.osm": 647,
+    "tools\\geo-source\\policy\\LS-02-boundary-5.osm": 3823,
+    "tools\\geo-source\\policy\\LS-02-boundary-6-part-1.osm": 1472,
+    "tools\\geo-source\\policy\\LS-02-boundary-7.osm": 476,
+    "tools\\geo-source\\policy\\LS-02-boundary-8.osm": 411,
+    "tools\\geo-source\\policy\\LS-02-boundary-9.osm": 264,
+    "tools\\geo-source\\policy\\LS-02.osm": 1252,
+    "tools\\geo-source\\policy\\LS-03-boundary-1.osm": 741,
+    "tools\\geo-source\\policy\\LS-03.osm": 276,
+    "tools\\geo-source\\policy\\LS-04-boundary-1.osm": 1776,
+    "tools\\geo-source\\policy\\LS-04-boundary-2.osm": 17,
+    "tools\\geo-source\\policy\\LS-04-boundary-3.osm": 354,
+    "tools\\geo-source\\policy\\LS-04-boundary-4.osm": 64,
+    "tools\\geo-source\\policy\\LS-04.osm": 450,
+    "tools\\geo-source\\policy\\LS-05-boundary-1.osm": 83,
+    "tools\\geo-source\\policy\\LS-05-boundary-10.osm": 6,
+    "tools\\geo-source\\policy\\LS-05-boundary-11.osm": 0,
+    "tools\\geo-source\\policy\\LS-05-boundary-12.osm": 0,
+    "tools\\geo-source\\policy\\LS-05-boundary-2.osm": 10,
+    "tools\\geo-source\\policy\\LS-05-boundary-3.osm": 0,
+    "tools\\geo-source\\policy\\LS-05-boundary-4.osm": 76,
+    "tools\\geo-source\\policy\\LS-05-boundary-5.osm": 65,
+    "tools\\geo-source\\policy\\LS-05-boundary-6.osm": 21,
+    "tools\\geo-source\\policy\\LS-05-boundary-7.osm": 68,
+    "tools\\geo-source\\policy\\LS-05-boundary-8.osm": 94,
+    "tools\\geo-source\\policy\\LS-05-boundary-9.osm": 0,
+    "tools\\geo-source\\policy\\LS-05.osm": 49,
+    "tools\\geo-source\\policy\\LS-06-boundary-1.osm": 2663,
+    "tools\\geo-source\\policy\\LS-06-boundary-2.osm": 2036,
+    "tools\\geo-source\\policy\\LS-06-boundary-3.osm": 1140,
+    "tools\\geo-source\\policy\\LS-06-boundary-4.osm": 798,
+    "tools\\geo-source\\policy\\LS-06-boundary-5.osm": 549,
+    "tools\\geo-source\\policy\\LS-06-boundary-6.osm": 253,
+    "tools\\geo-source\\policy\\LS-06.osm": 335,
+    "tools\\geo-source\\policy\\LS-07-boundary-1.osm": 52,
+    "tools\\geo-source\\policy\\LS-07-boundary-2.osm": 190,
+    "tools\\geo-source\\policy\\LS-07-boundary-3.osm": 26,
+    "tools\\geo-source\\policy\\LS-07-boundary-4.osm": 30,
+    "tools\\geo-source\\policy\\LS-07.osm": 2,
+    "tools\\geo-source\\policy\\LS-08-boundary-1.osm": 195,
+    "tools\\geo-source\\policy\\LS-08.osm": 153,
+    "tools\\geo-source\\policy\\LS-09-boundary-1.osm": 143,
+    "tools\\geo-source\\policy\\LS-09.osm": 77,
+    "tools\\geo-source\\policy\\LT-01-boundary-1.osm": 1288,
+    "tools\\geo-source\\policy\\LT-01-boundary-2.osm": 247,
+    "tools\\geo-source\\policy\\LT-01-boundary-3.osm": 933,
+    "tools\\geo-source\\policy\\LT-01-boundary-4.osm": 57,
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-1.osm": 682,
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-2.osm": 2012,
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-3.osm": 985,
+    "tools\\geo-source\\policy\\LT-02-boundary-1-part-4.osm": 841,
+    "tools\\geo-source\\policy\\LT-02-boundary-2.osm": 1837,
+    "tools\\geo-source\\policy\\LT-02-boundary-3.osm": 1478,
+    "tools\\geo-source\\policy\\LT-02-boundary-4.osm": 946,
+    "tools\\geo-source\\policy\\LT-02-boundary-5.osm": 6,
+    "tools\\geo-source\\policy\\LT-02-boundary-6.osm": 55,
+    "tools\\geo-source\\policy\\LT-02.osm": 1287,
+    "tools\\geo-source\\policy\\LT-03-boundary-1.osm": 370,
+    "tools\\geo-source\\policy\\LT-03-boundary-2.osm": 148,
+    "tools\\geo-source\\policy\\LT-03.osm": 166,
+    "tools\\geo-source\\river.osm": 0
+  },
+  "archive_point_extent": [
+    114.04873211550087,
+    30.336168800000003,
+    114.55573374386509,
+    30.897824999999997
+  ],
+  "rejected_emitted_areas_before_district_assignment": {
+    "province_buildings": [
+      [
+        "relation",
+        18209153,
+        "invalid area (area_id=36418307)"
+      ],
+      [
+        "relation",
+        20250723,
+        "invalid area (area_id=40501447)"
+      ],
+      [
+        "relation",
+        21036570,
+        "invalid area (area_id=42073141)"
+      ]
+    ],
+    "archived_buildings": [],
+    "province_landuse": [
+      [
+        "way",
+        1576989973,
+        "invalid area (area_id=3153979946)"
+      ]
+    ]
+  }
+}

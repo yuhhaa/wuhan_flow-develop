@@ -1,0 +1,44 @@
+:root {
+  --native-canvas: #F6F6F4;
+  --native-well: #ECECE9;
+  --native-hairline: #DCDCD8;
+  --native-ink: #111113;
+  --native-ink-2: #6E6E73;
+  --native-ink-3: #B4B4B9;
+  --native-tint: #B4791F;
+  --native-glow: #F2C97A;
+  --native-mist: #DCE5EB;
+  --native-glass: rgba(255,255,255,0.72);
+  --native-glass-clear: rgba(255,255,255,0.50);
+  --native-rim: #FFFFFF;
+  --native-ribbon: 8px;
+  --native-tile: 24px;
+  --native-panel: 26px;
+  --native-hero-panel: 28px;
+  --native-full: 9999px;
+  --native-page-hero: 20px;
+  --native-page-list: 16px;
+  --native-panel-gap: 14px;
+  --native-panel-pad: 18px;
+  --native-row: 54px;
+  --native-row-two-line: 66px;
+
+  --native-font: -apple-system,BlinkMacSystemFont,"Segoe UI Variable","Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif;
+  --native-sky: radial-gradient(ellipse 40% 38% at 86% 5%,#f2c97a52,transparent),linear-gradient(var(--native-mist),var(--native-canvas) 42%);
+  --native-shadow: inset 0 1px 0 var(--native-rim),0 10px 30px rgba(17,17,19,.07);
+  --native-blur: blur(24px) saturate(125%);
+}
+[data-native-theme="dark"] {
+  --native-canvas: #0B0B0D;
+  --native-well: #2A2A2E;
+  --native-hairline: #303034;
+  --native-ink: #F5F5F7;
+  --native-ink-2: #98989F;
+  --native-ink-3: #4A4A50;
+  --native-tint: #E9B45C;
+  --native-glow: #F3CB84;
+  --native-mist: #141A20;
+  --native-glass: rgba(44,44,48,0.60);
+  --native-glass-clear: rgba(44,44,48,0.40);
+  --native-rim: rgba(255,255,255,0.18);
+}

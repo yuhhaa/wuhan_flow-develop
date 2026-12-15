@@ -1,0 +1,258 @@
+[
+  {
+    "key": "block",
+    "file": "review-block-D2-near.png",
+    "yard": true,
+    "model": true,
+    "rendered": {
+      "yard-shade": 138,
+      "yard-edge": 25,
+      "yard-pavement": 25,
+      "yard-rail-edge": 0,
+      "yard-rail-pavement": 0,
+      "yard-lane": 18,
+      "yard-rails": 0
+    },
+    "state": {
+      "center": [
+        114.1808,
+        30.47744
+      ],
+      "zoom": 16.08,
+      "pitch": 28,
+      "bearing": 66,
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "owners": [
+        "way/615187815",
+        "way/615187816",
+        "way/615187822"
+      ],
+      "shell": [
+        0,
+        0
+      ],
+      "gl": {
+        "Buffer": 378,
+        "Texture": 94,
+        "Program": 21
+      },
+      "marks": {
+        "request": 7539,
+        "downloaded": 9727.5,
+        "parsed": 9837.59999999404,
+        "uploadStart": 9841.89999999851,
+        "drawSubmitted": 9867.09999999404
+      },
+      "requests": [
+        {
+          "start": 7539.19999999553,
+          "response": 7542.19999999553,
+          "transfer": 143051,
+          "encoded": 142751
+        }
+      ],
+      "canvases": 1
+    },
+    "headHash": "eeabb46b0b433777782895075b6b6ce121cf0e07122184eafee09818e897bb36",
+    "heads": 2
+  },
+  {
+    "key": "road",
+    "file": "review-road-D2-near.png",
+    "yard": true,
+    "model": true,
+    "rendered": {
+      "yard-shade": 144,
+      "yard-edge": 25,
+      "yard-pavement": 25,
+      "yard-rail-edge": 0,
+      "yard-rail-pavement": 0,
+      "yard-lane": 18,
+      "yard-rails": 0
+    },
+    "state": {
+      "center": [
+        114.17918,
+        30.4807
+      ],
+      "zoom": 16.15,
+      "pitch": 60,
+      "bearing": 117.99999999999999,
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "owners": [
+        "way/615187815",
+        "way/615187816",
+        "way/615187822"
+      ],
+      "shell": [
+        0,
+        0
+      ],
+      "gl": {
+        "Buffer": 612,
+        "Texture": 150,
+        "Program": 21
+      },
+      "marks": {
+        "request": 7539,
+        "downloaded": 9727.5,
+        "parsed": 9837.59999999404,
+        "uploadStart": 9841.89999999851,
+        "drawSubmitted": 9867.09999999404
+      },
+      "requests": [
+        {
+          "start": 7539.19999999553,
+          "response": 7542.19999999553,
+          "transfer": 143051,
+          "encoded": 142751
+        }
+      ],
+      "canvases": 1
+    },
+    "headHash": "7db44fc9b9a060a468bab6c103d44799af3ec8a5fadf0638cf16bc3e8cb21ba8",
+    "heads": 2
+  },
+  {
+    "key": "middle",
+    "file": "review-middle-D2-near.png",
+    "yard": true,
+    "model": true,
+    "rendered": {
+      "yard-shade": 144,
+      "yard-edge": 19,
+      "yard-pavement": 19,
+      "yard-rail-edge": 0,
+      "yard-rail-pavement": 0,
+      "yard-lane": 12,
+      "yard-rails": 0
+    },
+    "state": {
+      "center": [
+        114.1808,
+        30.47744
+      ],
+      "zoom": 15.08,
+      "pitch": 42,
+      "bearing": 50,
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "owners": [],
+      "shell": [
+        0.65,
+        0.65
+      ],
+      "gl": {
+        "Buffer": 744,
+        "Texture": 170,
+        "Program": 19
+      },
+      "marks": {
+        "request": 7539,
+        "downloaded": 9727.5,
+        "parsed": 9837.59999999404,
+        "uploadStart": 9841.89999999851,
+        "drawSubmitted": 9867.09999999404,
+        "released": 22891.89999999851
+      },
+      "requests": [
+        {
+          "start": 7539.19999999553,
+          "response": 7542.19999999553,
+          "transfer": 143051,
+          "encoded": 142751
+        }
+      ],
+      "canvases": 1
+    },
+    "headHash": "51e6eab7f38e71e688798749c2bff80b6f70b36cb48c5b907622f1b5790db894",
+    "heads": 6
+  },
+  {
+    "key": "wall816",
+    "file": "review-wall816-D2-near.png",
+    "yard": true,
+    "model": true,
+    "rendered": {
+      "yard-shade": 169,
+      "yard-edge": 12,
+      "yard-pavement": 12,
+      "yard-rail-edge": 0,
+      "yard-rail-pavement": 0,
+      "yard-lane": 11,
+      "yard-rails": 0
+    },
+    "state": {
+      "center": [
+        114.17962,
+        30.4769
+      ],
+      "zoom": 18,
+      "pitch": 60,
+      "bearing": 13.000000000000002,
+      "stats": [
+        "2,000",
+        "375,865",
+        "18,154",
+        "25.6"
+      ],
+      "clock": "28800",
+      "owners": [
+        "way/615187815",
+        "way/615187816",
+        "way/615187822"
+      ],
+      "shell": [
+        0,
+        0
+      ],
+      "gl": {
+        "Buffer": 715,
+        "Texture": 205,
+        "Program": 21
+      },
+      "marks": {
+        "released": 22891.89999999851,
+        "request": 30800.5,
+        "downloaded": 33362.19999999553,
+        "parsed": 33416.5,
+        "uploadStart": 33420.19999999553,
+        "drawSubmitted": 33426.09999999404
+      },
+      "requests": [
+        {
+          "start": 7539.19999999553,
+          "response": 7542.19999999553,
+          "transfer": 143051,
+          "encoded": 142751
+        },
+        {
+          "start": 30800.69999999553,
+          "response": 30802,
+          "transfer": 0,
+          "encoded": 142751
+        }
+      ],
+      "canvases": 1
+    },
+    "headHash": "b9cd354201a15cbc639a2cce49bb7507725054226fccd9cb132d10df20b87ff4",
+    "heads": 1
+  }
+]

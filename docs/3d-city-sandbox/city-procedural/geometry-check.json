@@ -1,0 +1,19 @@
+{
+  "generated": 42664,
+  "duplicate_ids": 0,
+  "duplicate_or_touching_pairs": 0,
+  "outside_urban_land": 0,
+  "existing_features_or_exclusion_intersections": 0,
+  "road_rail_channel_centerline_hits": 0,
+  "audited_water_green_hits": 0,
+  "new_real": 19921,
+  "missing_canonical": [],
+  "unexpected_real": [],
+  "template_counts": {
+    "town": 9181,
+    "street": 3245,
+    "housing": 24953,
+    "business": 116,
+    "works": 5169
+  }
+}

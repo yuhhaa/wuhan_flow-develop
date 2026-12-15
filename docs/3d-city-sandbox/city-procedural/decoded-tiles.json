@@ -1,0 +1,18 @@
+{
+  "sim": {
+    "canonical": 42664,
+    "decodedIds": 42664,
+    "fragments": 45367,
+    "additionalTileFragments": 2703,
+    "missing": [],
+    "unexpected": []
+  },
+  "real": {
+    "canonical": 19921,
+    "decodedIds": 19921,
+    "fragments": 21124,
+    "additionalTileFragments": 1203,
+    "missing": [],
+    "unexpected": []
+  }
+}

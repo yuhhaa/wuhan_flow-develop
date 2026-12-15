@@ -1,0 +1,254 @@
+.audit {
+  padding: 24px 0 26px;
+  color: var(--ink);
+  --soft: #f1f6f9;
+}
+.audit header,
+.audit h3,
+.audit a,
+.audit .keys,
+.audit button,
+.stack,
+.measure {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.audit header {
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+.audit header > span {
+  font-size: 12px;
+  color: #3d6279;
+  background: #eaf3fa;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+.audit a {
+  margin-left: auto;
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+.audit button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  line-height: 1.5;
+  min-width: 0;
+}
+.audit button:hover,
+.audit button[aria-pressed='true'] {
+  color: var(--blue);
+  background: #eaf4fc;
+}
+.audit h3 {
+  justify-content: space-between;
+  gap: 4px;
+}
+.audit h3 small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.columns,
+.methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(1.6 * var(--pad));
+}
+.keys {
+  margin: 16px 0;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.keys button {
+  padding: 4px 6px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+.keys i {
+  display: block;
+  height: 10px;
+  width: 10px;
+  border-radius: 2px;
+}
+.stack {
+  display: grid;
+  grid-template-columns: 3em 1fr 3.5em;
+  padding: 10px 6px;
+  border-radius: 5px;
+}
+.stack[data-current='true'] {
+  background: var(--soft);
+  color: var(--blue);
+  font-weight: 650;
+}
+.stack > b {
+  font-weight: 600;
+  text-align: right;
+}
+.stack > div {
+  display: flex;
+  height: 18px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #f5f7f9;
+}
+.stack > div button {
+  height: 100%;
+}
+.stack > div button:hover,
+.stack > div button:focus-visible {
+  filter: brightness(0.8);
+}
+.detail {
+  background: var(--soft);
+  border-left: 3px solid #91b7d4;
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  font-size: 13px;
+  display: grid;
+  gap: 2px;
+  margin-top: 14px;
+  color: #385268;
+}
+.detail strong,
+.reason strong {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+}
+.audit p {
+  color: var(--muted);
+  margin: 10px 0 0;
+  font-size: 13px;
+}
+.water {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0 0;
+  border-bottom: 1px solid var(--rule);
+}
+.water button {
+  flex: 1;
+  flex-direction: column;
+  border-radius: 5px;
+  padding: 6px 1px;
+  font-size: 13px;
+}
+.water b {
+  font-size: 14px;
+  font-weight: 600;
+}
+.water span {
+  width: 48%;
+  position: relative;
+  height: 103px;
+}
+.water i {
+  display: block;
+  width: 100%;
+  position: absolute;
+  min-height: 2px;
+  border-radius: 2px;
+}
+.water em {
+  position: absolute;
+  left: 100%;
+  width: 110%;
+  border-top: 1px dashed #8097a8;
+}
+.methods {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+}
+.methods h3 {
+  margin-bottom: 10px;
+}
+.measure {
+  width: 100%;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+.audit .measure {
+  padding: 7px 9px;
+  text-align: left;
+}
+.measure small {
+  font-size: 12px;
+}
+.measure span:first-child {
+  width: 8em;
+  flex-shrink: 0;
+}
+.track {
+  flex: 1;
+  position: relative;
+  background: #e5ebef;
+  height: 10px;
+}
+.track i {
+  position: absolute;
+  height: 100%;
+}
+.track:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  height: 16px;
+  top: -3px;
+  border-left: 1px solid #566d82;
+}
+.reason {
+  background: #f4f8fa;
+  padding: 18px;
+  border-radius: 8px;
+  align-self: center;
+}
+.reason button {
+  margin-top: 13px;
+  color: var(--blue);
+  font-weight: 600;
+  font-size: 13px;
+}
+:global([data-testid='fleet-analysis']) button[data-kind='dominated']:not([aria-pressed='true']):not(:hover) {
+  opacity: 0.62;
+}
+@media (max-width: 900px) {
+  .columns,
+  .methods {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .view + .view {
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+  .audit a {
+    margin-left: 0;
+  }
+  .audit h3 {
+    flex-wrap: wrap;
+  }
+  .water b,
+  .water button {
+    font-size: 12px;
+  }
+  .audit .keys {
+    gap: 3px;
+  }
+  .keys button {
+    font-size: 12px;
+    gap: 4px;
+    padding: 5px 4px;
+  }
+  .audit .measure {
+    font-size: 13px;
+  }
+}

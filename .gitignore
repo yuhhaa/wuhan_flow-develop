@@ -1,0 +1,53 @@
+web/node_modules/
+web/dist/
+web/test-results/
+.env
+*.local
+# Controlled OD source archive and derived private routing work products.
+/return_small.zip
+/private/
+
+# Local credentials, generated caches, and internal submission materials.
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+/.vite/
+/web/out/
+/copyright_materials/
+/参考路径规划/
+/tmp/*
+!/tmp/phase2-2-quality-build/
+!/tmp/terrain-water-audit/
+/tmp/terrain-water-audit/*
+!/tmp/terrain-water-audit/districts.json
+!/tmp/terrain-water-audit/osm.geojson.gz
+!/tmp/citywide-lod1-audit/
+/tmp/citywide-lod1-audit/*
+!/tmp/citywide-lod1-audit/ranges/
+/tmp/citywide-lod1-audit/ranges/*
+!/tmp/citywide-lod1-audit/ranges/hubei-261201.osm.pbf
+
+# Local installations, test output and per-developer files.
+node_modules/
+dist/
+build/
+coverage/
+.venv/
+venv/
+.pytest_cache/
+*.log
+.DS_Store
+Thumbs.db
+*.user
+/private-test-data/
+/data/private/
+/data/raw-gps/
+/hubei-261211.osm.pbf
+
+# Local hydration of 2.5 research data. Do not commit generated inputs.
+/docs/optimization/universal-od-research/phase2-3/road-network-v2/candidate/
+/docs/optimization/universal-od-research/phase2-3/od-comparison/adapter/waters.json.gz
+/docs/optimization/universal-od-research/phase2-3/od-comparison/adapter/*.partial
+/docs/development/platform-integration/evidence/test-schedule.json
+/docs/development/platform-integration/evidence/route-replay-*.csv

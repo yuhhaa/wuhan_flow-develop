@@ -1,0 +1,70 @@
+.ledger {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.ledger .summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px 16px;
+  padding: 12px 0;
+  color: var(--muted);
+}
+.summary b {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+}
+.issue {
+  color: var(--orange);
+}
+.note {
+  color: var(--muted);
+}
+.ledger .list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.segment {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr) minmax(0, 0.9fr) minmax(0, 1fr);
+  gap: 6px 16px;
+  align-items: start;
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+}
+.segment > div {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+}
+.segment b {
+  color: var(--ink);
+}
+.segment span {
+  color: var(--muted);
+}
+.segment .details {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+}
+@media (max-width: 760px) {
+  .ledger .summary,
+  .segment {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .segment .identity,
+  .segment .flow {
+    display: flex;
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+  }
+  .summary b {
+    font-size: 14px;
+  }
+}

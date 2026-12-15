@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-10",
+  "candidate": "D1",
+  "preview": "http://127.0.0.1:5312/workspace",
+  "build": {
+    "command": "node scripts/industrial/build.mjs",
+    "exitCode": 0,
+    "outputDirectory": "tmp/industrial-d1-build",
+    "mode": "Vite production",
+    "pageHttpStatus": 200,
+    "modelHttpStatus": 200
+  },
+  "geometry": {
+    "record": "geometry.json",
+    "rebuild": "check_rebuild.py",
+    "identical": [
+      "factories.glb",
+      "factories.glb.gz",
+      "outer-background.glb",
+      "parts.json"
+    ]
+  },
+  "browser": {
+    "browser": "Edge 158.0.4370.61",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "interactivePairs": 20,
+    "shellPixelPairs": 20,
+    "fullSceneRounds": 5,
+    "fullSceneCountPerVersion": 4,
+    "base": "M2",
+    "additionalComparator": "frozen landform",
+    "replicateData": "pairs/",
+    "functionalRecord": "business.json",
+    "playTimeMinutes": 10,
+    "endurance": "endurance.json",
+    "drawsAndResources": [
+      "draws.json",
+      "release-timing.json"
+    ],
+    "screenshots": 18
+  },
+  "checks": {
+    "more_photos": {
+      "code": 0,
+      "output": ""
+    },
+    "draws": {
+      "code": 0,
+      "output": ""
+    },
+    "extended_shell": {
+      "code": 0,
+      "output": ""
+    },
+    "private_gps": {
+      "code": 0,
+      "output": ""
+    },
+    "typecheck": {
+      "code": 0,
+      "output": "\n> wuhan-flow@0.1.0 typecheck\n> tsc --noEmit\n\n"
+    },
+    "lint": {
+      "code": 0,
+      "output": "\n> wuhan-flow@0.1.0 lint\n> eslint .\n\n"
+    },
+    "unit": {
+      "code": 0,
+      "output": "\n> wuhan-flow@0.1.0 test\n> vitest run --no-file-parallelism\n\n\n RUN  v5.0.1 D:/school/前端2/web\n\n\n Test Files  58 passed (58)\n      Tests  268 passed (268)\n   Start at  22:04:59\n   Duration  42.77s (tests 82%, import 14%, transform 3%, worker 1%)\n\n    Isolate  58 workers spawned · ~104ms startup each (spawn + environment, per file)\n             at least ~5.91s faster with isolate: false — reuses workers across files instead of one per file\n\n"
+    }
+  },
+  "gpsEvidence": "private/private-test-data/real-gps-sample/browser-phase4-1MF4cS",
+  "gpsScope": "原有受控本机服务和共享代码，导入、预览、实际断点与恢复。私有记录未打进候选包。",
+  "decision": "hold",
+  "gatesFailed": [
+    "2D first interactive 3/20 over +10%",
+    "native shell first pixel 10/20 over +10%",
+    "renderer private 7/20 paired scenes over +128 MiB"
+  ]
+}

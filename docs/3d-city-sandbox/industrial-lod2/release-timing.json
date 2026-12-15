@@ -1,0 +1,552 @@
+[
+  {
+    "round": 1,
+    "before": {
+      "Buffer": 311,
+      "Texture": 59,
+      "Program": 16
+    },
+    "click": 15726.20000000298,
+    "finished": 15726.60000000149,
+    "after": {
+      "Buffer": 299,
+      "Texture": 58,
+      "Program": 15
+    },
+    "owner": false,
+    "opacity": 0.65,
+    "upload": {
+      "calls": [
+        {
+          "name": "bufferData",
+          "begin": 15831.70000000298,
+          "end": 15831.80000000447,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 57488
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 69840
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 15831.80000000447,
+          "end": 15831.80000000447,
+          "bytes": 43344
+        },
+        {
+          "name": "texStorage2D",
+          "begin": 15837.30000000447,
+          "end": 15837.30000000447,
+          "levels": 1,
+          "format": 35907,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "name": "texSubImage2D",
+          "begin": 15837.30000000447,
+          "end": 15837.30000000447
+        },
+        {
+          "name": "bufferData",
+          "begin": 15837.30000000447,
+          "end": 15837.30000000447,
+          "bytes": 34632
+        },
+        {
+          "name": "bufferData",
+          "begin": 15837.40000000596,
+          "end": 15837.40000000596,
+          "bytes": 42096
+        },
+        {
+          "name": "bufferData",
+          "begin": 15837.5,
+          "end": 15837.5,
+          "bytes": 26016
+        }
+      ],
+      "start": 15831.60000000149,
+      "submitted": 15837.5,
+      "gpuCompletionUpperBound": 15845
+    }
+  },
+  {
+    "round": 2,
+    "before": {
+      "Buffer": 311,
+      "Texture": 59,
+      "Program": 16
+    },
+    "click": 16350.30000000447,
+    "finished": 16350.70000000298,
+    "after": {
+      "Buffer": 299,
+      "Texture": 58,
+      "Program": 15
+    },
+    "owner": false,
+    "opacity": 0.65,
+    "upload": {
+      "calls": [
+        {
+          "name": "bufferData",
+          "begin": 16448.70000000298,
+          "end": 16448.80000000447,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 57488
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 69840
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 16448.80000000447,
+          "end": 16448.80000000447,
+          "bytes": 43344
+        },
+        {
+          "name": "texStorage2D",
+          "begin": 16454.40000000596,
+          "end": 16454.40000000596,
+          "levels": 1,
+          "format": 35907,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "name": "texSubImage2D",
+          "begin": 16454.40000000596,
+          "end": 16454.5
+        },
+        {
+          "name": "bufferData",
+          "begin": 16454.5,
+          "end": 16454.5,
+          "bytes": 34632
+        },
+        {
+          "name": "bufferData",
+          "begin": 16454.60000000149,
+          "end": 16454.60000000149,
+          "bytes": 42096
+        },
+        {
+          "name": "bufferData",
+          "begin": 16454.60000000149,
+          "end": 16454.60000000149,
+          "bytes": 26016
+        }
+      ],
+      "start": 16448.70000000298,
+      "submitted": 16454.60000000149,
+      "gpuCompletionUpperBound": 16462
+    }
+  },
+  {
+    "round": 3,
+    "before": {
+      "Buffer": 311,
+      "Texture": 59,
+      "Program": 16
+    },
+    "click": 16974.90000000596,
+    "finished": 16975.20000000298,
+    "after": {
+      "Buffer": 299,
+      "Texture": 58,
+      "Program": 15
+    },
+    "owner": false,
+    "opacity": 0.65,
+    "upload": {
+      "calls": [
+        {
+          "name": "bufferData",
+          "begin": 17073.5,
+          "end": 17073.5,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.5,
+          "end": 17073.5,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.5,
+          "end": 17073.60000000149,
+          "bytes": 57488
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 69840
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 17073.60000000149,
+          "end": 17073.60000000149,
+          "bytes": 43344
+        },
+        {
+          "name": "texStorage2D",
+          "begin": 17079.20000000298,
+          "end": 17079.20000000298,
+          "levels": 1,
+          "format": 35907,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "name": "texSubImage2D",
+          "begin": 17079.20000000298,
+          "end": 17079.20000000298
+        },
+        {
+          "name": "bufferData",
+          "begin": 17079.30000000447,
+          "end": 17079.30000000447,
+          "bytes": 34632
+        },
+        {
+          "name": "bufferData",
+          "begin": 17079.30000000447,
+          "end": 17079.30000000447,
+          "bytes": 42096
+        },
+        {
+          "name": "bufferData",
+          "begin": 17079.30000000447,
+          "end": 17079.30000000447,
+          "bytes": 26016
+        }
+      ],
+      "start": 17073.5,
+      "submitted": 17079.30000000447,
+      "gpuCompletionUpperBound": 17086.80000000447
+    }
+  },
+  {
+    "round": 4,
+    "before": {
+      "Buffer": 311,
+      "Texture": 59,
+      "Program": 16
+    },
+    "click": 17582.80000000447,
+    "finished": 17583.10000000149,
+    "after": {
+      "Buffer": 299,
+      "Texture": 58,
+      "Program": 15
+    },
+    "owner": false,
+    "opacity": 0.65,
+    "upload": {
+      "calls": [
+        {
+          "name": "bufferData",
+          "begin": 17681.70000000298,
+          "end": 17681.70000000298,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.70000000298,
+          "end": 17681.70000000298,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.70000000298,
+          "end": 17681.70000000298,
+          "bytes": 57488
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.70000000298,
+          "end": 17681.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.80000000447,
+          "end": 17681.80000000447,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.80000000447,
+          "end": 17681.80000000447,
+          "bytes": 69840
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.80000000447,
+          "end": 17681.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.80000000447,
+          "end": 17681.80000000447,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 17681.80000000447,
+          "end": 17681.80000000447,
+          "bytes": 43344
+        },
+        {
+          "name": "texStorage2D",
+          "begin": 17687.5,
+          "end": 17687.5,
+          "levels": 1,
+          "format": 35907,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "name": "texSubImage2D",
+          "begin": 17687.5,
+          "end": 17687.5
+        },
+        {
+          "name": "bufferData",
+          "begin": 17687.5,
+          "end": 17687.5,
+          "bytes": 34632
+        },
+        {
+          "name": "bufferData",
+          "begin": 17687.60000000149,
+          "end": 17687.60000000149,
+          "bytes": 42096
+        },
+        {
+          "name": "bufferData",
+          "begin": 17687.60000000149,
+          "end": 17687.60000000149,
+          "bytes": 26016
+        }
+      ],
+      "start": 17681.60000000149,
+      "submitted": 17687.60000000149,
+      "gpuCompletionUpperBound": 17696
+    }
+  },
+  {
+    "round": 5,
+    "before": {
+      "Buffer": 311,
+      "Texture": 59,
+      "Program": 16
+    },
+    "click": 18183.80000000447,
+    "finished": 18184.10000000149,
+    "after": {
+      "Buffer": 299,
+      "Texture": 58,
+      "Program": 15
+    },
+    "owner": false,
+    "opacity": 0.65,
+    "upload": {
+      "calls": [
+        {
+          "name": "bufferData",
+          "begin": 18282,
+          "end": 18282,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 86232
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 57488
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 104760
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 69840
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 65016
+        },
+        {
+          "name": "bufferData",
+          "begin": 18282.10000000149,
+          "end": 18282.10000000149,
+          "bytes": 43344
+        },
+        {
+          "name": "texStorage2D",
+          "begin": 18288.20000000298,
+          "end": 18288.20000000298,
+          "levels": 1,
+          "format": 35907,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "name": "texSubImage2D",
+          "begin": 18288.30000000447,
+          "end": 18288.30000000447
+        },
+        {
+          "name": "bufferData",
+          "begin": 18288.40000000596,
+          "end": 18288.40000000596,
+          "bytes": 34632
+        },
+        {
+          "name": "bufferData",
+          "begin": 18288.40000000596,
+          "end": 18288.5,
+          "bytes": 42096
+        },
+        {
+          "name": "bufferData",
+          "begin": 18288.5,
+          "end": 18288.5,
+          "bytes": 26016
+        }
+      ],
+      "start": 18282,
+      "submitted": 18288.5,
+      "gpuCompletionUpperBound": 18294.40000000596
+    }
+  }
+]

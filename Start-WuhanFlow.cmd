@@ -1,0 +1,5 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $url='http://127.0.0.1:5268/overview'; function Test-FlowReady { try { $r=Invoke-WebRequest -UseBasicParsing -TimeoutSec 2 -Uri $url; return $r.StatusCode -eq 200 -and $r.Content.Contains('/src/main.tsx') } catch { return $false } }; if (!(Test-FlowReady)) { $env:VITE_UNIFIED='1'; New-Item -ItemType Directory -Force -Path tmp | Out-Null; $server=Start-Process -FilePath (Get-Command node.exe).Source -ArgumentList 'node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5268 --strictPort' -WorkingDirectory (Resolve-Path web).Path -WindowStyle Hidden -RedirectStandardOutput tmp/flow-server.log -RedirectStandardError tmp/flow-server-error.log -PassThru; for ($i=0;$i -lt 30;$i++) { if (Test-FlowReady) { break }; if ($server.HasExited) { break }; Start-Sleep -Milliseconds 500 }; if (!(Test-FlowReady)) { Get-Content tmp/flow-server-error.log -Tail 15; throw 'Wuhan Flow failed to start. Check port 5268 and tmp/flow-server-error.log.' } }; if ($env:WF_NO_OPEN -ne '1') { Start-Process $url }"
+if errorlevel 1 pause

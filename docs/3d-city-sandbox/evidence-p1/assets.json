@@ -1,0 +1,94 @@
+{
+  "releaseEntries": {
+    "before": "f913cb164d24b880442759917d3902e93b1255b8deed437813530d93ac7207e3",
+    "after": "d8cae90bb427651f33c792b05730d49d2cffc2e2fbb078fa0e8bc587c90effa6"
+  },
+  "glbCount": 235,
+  "changed": [
+    {
+      "file": "blocks.geojson",
+      "before": "95d02ade2e9de975ccffcc6e60b72d03f5f7da6fb8fc27412aa7568c16ba321f",
+      "after": "97066b6e5abaec6a5111959fe10d773c18019428764548308e81a6dd841b2dea"
+    },
+    {
+      "file": "districts/47995-12833-faces.glb",
+      "before": "2e91ae797683eacebe703e6164a30e95131ab95c45bd9bf0faa48b8d37e1de3a",
+      "after": "ebc222268ba776e266112c004bacc79cda748519960d2a545ff3ed2ec06a8ab9"
+    },
+    {
+      "file": "districts/47996-12833-faces.glb",
+      "before": "3b908f59f0bb4bba5c139cf2bdd3c4af272b7d8fe068b7fdaa9b69cfeb14cdb8",
+      "after": "440b644dcf6df692843fb59a2471c7bca559f9ade7fd924b74723b3854e14073"
+    },
+    {
+      "file": "districts/47996-12834-faces.glb",
+      "before": "525725880f025fc21c1a14a2eca4e6782f6e2326736ddccd70fbb5127a0d4913",
+      "after": "c0f1f12a257e0fab24e0a9e1f368d273d047427bfb9cd84df53d1ae6ad449d94"
+    },
+    {
+      "file": "districts/47997-12834-faces.glb",
+      "before": "592ab85cce52b85c79fdfc5d1c27cc93e81de88f84cdbf2e328ed7cfed536175",
+      "after": "938feb7fcc3a806c0db9dfb9667064c4d67907fc6c7b59c261f8e1b70e6af4fd"
+    }
+  ],
+  "tiles": [
+    {
+      "key": "47997-12834",
+      "count": 16,
+      "beforeFace": 16112,
+      "afterFace": 87104,
+      "roofBytes": 38228
+    },
+    {
+      "key": "47996-12834",
+      "count": 6,
+      "beforeFace": 20928,
+      "afterFace": 41856,
+      "roofBytes": 14740
+    },
+    {
+      "key": "47996-12833",
+      "count": 8,
+      "beforeFace": 32116,
+      "afterFace": 78476,
+      "roofBytes": 23464
+    },
+    {
+      "key": "47995-12833",
+      "count": 5,
+      "beforeFace": 21572,
+      "afterFace": 33880,
+      "roofBytes": 9412
+    }
+  ],
+  "footprintGeometryEqual": 850,
+  "sampleFaces": 35,
+  "totalBeforeBytes": 176572,
+  "totalAfterBytes": 327160,
+  "protectedCode": [
+    {
+      "file": "web/src/simulation/resourceCache.ts",
+      "sha256": "ea6783459fd20cad2cfad2dd296d978624a1c128a84926144295d21dfce1d8a5"
+    },
+    {
+      "file": "web/src/simulation/activityClient.ts",
+      "sha256": "8d648b4660890350cc5f989cbf11e70d22ab41a0b66f84b8cf11f89536b1c84d"
+    },
+    {
+      "file": "web/src/simulation/activity.worker.ts",
+      "sha256": "a5bed5844afd62400590efa8d60b0d428cf733c3cd8ac237c249301162b42e5f"
+    },
+    {
+      "file": "web/src/simulation/prebuiltReplay.ts",
+      "sha256": "bd152ebf4de7a049d8eb1873907ba01da010fbc973828d11aa3ee66e9b7e239b"
+    },
+    {
+      "file": "web/src/datasets/configuration.ts",
+      "sha256": "eebaee29f4abe1fcb66462a45653d16a9f1d287063119058f90a2382b92b9926"
+    },
+    {
+      "file": "web/src/timeline/Timeline.tsx",
+      "sha256": "43e9a566d062fecf4ec15ed6ccce68d32908a0cec0c790962fb2580d99a47e3c"
+    }
+  ]
+}

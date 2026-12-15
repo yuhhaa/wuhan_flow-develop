@@ -1,0 +1,15 @@
+{
+  "version": "M2",
+  "round": 6,
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "dpr": 1,
+  "load": 2000,
+  "interactive": 1776.7560000000522,
+  "earlyRequests": 0,
+  "errors": [],
+  "scenes": []
+}

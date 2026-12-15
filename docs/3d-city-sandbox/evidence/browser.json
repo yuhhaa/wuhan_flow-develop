@@ -1,0 +1,98 @@
+{
+  "browser": "158.0.4370.61",
+  "checks": [
+    "paused camera, time, dataset and region preserved",
+    "buildings, particles, road lighting and area display settings accepted",
+    "offline style reload",
+    "failed asset returns to 2D",
+    "playback continues across toggle",
+    "computed planner route geometry identical through both mode switches"
+  ],
+  "pageErrors": [],
+  "cycles": [
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    },
+    {
+      "canvases": 2,
+      "workers": 1,
+      "pendingRaf": 1
+    }
+  ],
+  "bridgeTrip": {
+    "id": "SYN-DAY-0351",
+    "edge": "osm-455183575-forward",
+    "t": 2136.8944050693854,
+    "end": 2210.256516738619,
+    "xy": [
+      114.28638667528877,
+      30.550114158661664
+    ]
+  },
+  "bridgeEnd": {
+    "time": 2140.828405069384,
+    "playing": false,
+    "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+    "regions": [],
+    "center": [
+      114.28638667528877,
+      30.550114158661664
+    ],
+    "zoom": 17,
+    "bearing": 0,
+    "canvases": 2,
+    "style": 1
+  },
+  "frames3D": {
+    "samples": 503,
+    "p50": 8.299999982118607,
+    "p95": 9.800000011920929
+  },
+  "frames2D": {
+    "samples": 503,
+    "p50": 8.300000011920929,
+    "p95": 10
+  }
+}

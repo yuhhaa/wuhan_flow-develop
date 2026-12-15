@@ -1,0 +1,308 @@
+.demo {
+  padding: 24px 0;
+  color: var(--ink);
+  font-size: 14px;
+}
+.demo .heading,
+.demo .actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.demo .heading span,
+.demo span,
+.demo dt,
+.demo label,
+.demo time {
+  color: var(--muted);
+  font-size: 13px;
+}
+.demo .progress,
+.demo .legs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+  margin: 18px 0 26px;
+}
+.demo .progress {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  line-height: 1.5;
+  font-size: 13px;
+}
+.demo .dispatch {
+  display: inline-block;
+  color: var(--blue);
+  text-underline-offset: 3px;
+  padding: 6px 0;
+}
+.demo .extra {
+  overflow-wrap: anywhere;
+}
+.demo .progress li {
+  padding: 8px 0;
+  border-bottom: 3px solid var(--rule);
+  color: var(--muted);
+}
+.demo .progress li[aria-current] {
+  border-color: var(--blue);
+  color: var(--blue);
+  font-weight: 650;
+}
+.demo p {
+  margin: 9px 0;
+  line-height: 1.8;
+}
+.demo .pickers,
+.demo .facts,
+.demo .balance {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px 28px;
+  margin: 22px 0;
+}
+.demo .pickers {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 4px 0;
+}
+.demo select {
+  display: block;
+  width: 100%;
+  height: 40px;
+  margin-top: 6px;
+  padding: 5px 10px;
+  background: white;
+  color: var(--ink);
+  font-size: 14px;
+  border: 1px solid #b6c8d6;
+  border-radius: 4px;
+}
+.demo select:disabled {
+  background: #f5f7f8;
+  color: var(--muted);
+  cursor: default;
+}
+.demo .balance b,
+.demo .legs b,
+.demo .legs span,
+.demo .legs small {
+  display: block;
+}
+.demo dd,
+.demo .balance b {
+  font-weight: 600;
+  font-size: 17px;
+  margin: 4px 0;
+}
+.demo .balance > div,
+.demo .legs li,
+.demo .facts > div {
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+}
+.demo .balance > div:last-child b,
+.demo .balance > div:last-child span {
+  color: var(--green);
+  font-weight: 650;
+}
+.demo .legs b {
+  margin: 6px 0;
+}
+.demo .legs li {
+  border-color: var(--green);
+}
+.demo .routes {
+  margin: 20px 0;
+}
+.demo .routes > div {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--rule);
+  padding: 12px 0;
+}
+.demo .routes small {
+  display: block;
+}
+.demo .routes > div:nth-child(2) b {
+  color: var(--green);
+}
+.demo .routes > div:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+.demo .matrix {
+  margin: 12px 0;
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.demo .matrix :is(td, th) {
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+  background: transparent;
+  padding: 7px;
+  text-align: right;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.demo .matrix th:first-child {
+  text-align: left;
+  font-weight: 500;
+  color: var(--muted);
+}
+.demo .matrix :is(td, th):last-child {
+  background: #f1f9f7;
+  color: var(--green);
+  font-weight: 600;
+}
+.demo .warning {
+  color: var(--orange);
+  background: #fff7eb;
+  padding: 10px 14px;
+  border-left: 3px solid var(--orange);
+}
+.demo .actions {
+  border-top: 1px solid var(--rule);
+  margin: 22px 0 0;
+  padding-top: 14px;
+}
+.demo .cta,
+.demo .back,
+.open.open {
+  border: 1px solid var(--blue);
+  border-radius: 4px;
+  padding: 8px 16px;
+  min-height: 34px;
+  cursor: pointer;
+  color: white;
+  background: var(--blue);
+  font: inherit;
+}
+.demo .cta:disabled {
+  background: #e2e9ee;
+  border-color: #e2e9ee;
+  color: var(--muted);
+  cursor: default;
+}
+.demo .back,
+.open.open {
+  color: var(--blue);
+  background: transparent;
+}
+.open.open {
+  margin-left: 10px;
+  font-size: 13px;
+  padding: 4px 12px;
+}
+.open.open:hover,
+.demo .back:hover {
+  background: #edf5fa;
+}
+.demo .explain {
+  background: #f1f9f7;
+  border-left: 3px solid var(--green);
+  padding: 15px 18px;
+}
+.demo .explain p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+.demo .extra {
+  margin: 12px 0 18px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.demo .extra summary {
+  font-size: 14px;
+  color: var(--blue);
+  cursor: pointer;
+  padding: 6px 0;
+}
+@media (max-width: 1050px) {
+  .demo .progress {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 800px) {
+  .demo .legs,
+  .demo .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .demo .routes > div {
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .demo .balance {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .demo .balance > div {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 10px;
+  }
+  .demo .pickers {
+    gap: 10px;
+  }
+  .demo .progress li {
+    font-size: 12px;
+  }
+}
+@media (max-width: 560px) {
+  .demo .pickers {
+    grid-template-columns: 1fr;
+  }
+  .demo .progress {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    line-height: 1.5;
+  }
+  .demo .progress li {
+    word-spacing: 0;
+    white-space: normal;
+  }
+  .demo .matrix :is(td, th) {
+    font-size: 12px;
+    padding: 7px 2px;
+    line-height: 1.4;
+  }
+  .demo .legs,
+  .demo .facts {
+    gap: 10px;
+  }
+  .demo dd,
+  .demo .balance b {
+    font-size: 15px;
+  }
+  .demo .routes b {
+    font-size: 12px;
+  }
+  .demo select {
+    font-size: 14px;
+    height: 35px;
+  }
+  .open.open {
+    margin: 6px 0 0;
+  }
+}
+.controlLine {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+.controlLine .open {
+  margin-left: 4px;
+  min-height: 30px;
+  font-size: 13px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}

@@ -1,0 +1,330 @@
+{
+  "AGeometry": [],
+  "BGeometry": [
+    {
+      "id": 1490035692,
+      "visible": [
+        {
+          "id": 683637442,
+          "osm": "683637442",
+          "reason": "与 layer=1 的建筑轮廓重叠，垂直关系待核验"
+        },
+        {
+          "id": 1490035692,
+          "osm": "1490035692",
+          "reason": "OSM layer=1；与相邻建筑重叠，部件归属与底部标高待核验"
+        },
+        {
+          "id": 683637442,
+          "osm": "683637442",
+          "reason": "与 layer=1 的建筑轮廓重叠，垂直关系待核验"
+        },
+        {
+          "id": 1490035692,
+          "osm": "1490035692",
+          "reason": "OSM layer=1；与相邻建筑重叠，部件归属与底部标高待核验"
+        }
+      ],
+      "filter": [
+        "!",
+        [
+          "has",
+          "spatial_review"
+        ]
+      ]
+    },
+    {
+      "id": 614353287,
+      "visible": [
+        {
+          "id": 614353287,
+          "osm": "614353287",
+          "reason": "OSM layer=1；下方有道路，建筑净空待核验"
+        },
+        {
+          "id": 614353287,
+          "osm": "614353287",
+          "reason": "OSM layer=1；下方有道路，建筑净空待核验"
+        },
+        {
+          "id": 614353287,
+          "osm": "614353287",
+          "reason": "OSM layer=1；下方有道路，建筑净空待核验"
+        }
+      ],
+      "filter": [
+        "!",
+        [
+          "has",
+          "spatial_review"
+        ]
+      ]
+    },
+    {
+      "id": 1313911146,
+      "visible": [
+        {
+          "id": 1313911146,
+          "osm": "1313911146",
+          "reason": "生活道路穿过轮廓，通廊和垂直关系待核验"
+        },
+        {
+          "id": 1313911146,
+          "osm": "1313911146",
+          "reason": "生活道路穿过轮廓，通廊和垂直关系待核验"
+        },
+        {
+          "id": 1313911146,
+          "osm": "1313911146",
+          "reason": "生活道路穿过轮廓，通廊和垂直关系待核验"
+        },
+        {
+          "id": 1313911146,
+          "osm": "1313911146",
+          "reason": "生活道路穿过轮廓，通廊和垂直关系待核验"
+        }
+      ],
+      "filter": [
+        "!",
+        [
+          "has",
+          "spatial_review"
+        ]
+      ]
+    }
+  ],
+  "realPointerDrag": 68753,
+  "seek": {
+    "t": 21602,
+    "playing": false,
+    "window": [
+      21600,
+      25200,
+      "ready"
+    ],
+    "date": "2026-10-18",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "vehicles": 2000,
+    "resources": {
+      "immutableResources": 0,
+      "estimatedResourceBytes": 0,
+      "immutableResourceLimit": 10,
+      "immutableResourceByteLimit": 67108864,
+      "decodedIndices": 0,
+      "decodedIndexLimit": 2,
+      "decodedWindows": 3,
+      "decodedWindowLimit": 3
+    }
+  },
+  "crossWindowAndPause": {
+    "t": 3606.50199999998,
+    "playing": false,
+    "window": [
+      3600,
+      7200,
+      "ready"
+    ],
+    "date": "2026-10-18",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "vehicles": 2000,
+    "resources": {
+      "immutableResources": 1,
+      "estimatedResourceBytes": 51542326,
+      "immutableResourceLimit": 10,
+      "immutableResourceByteLimit": 67108864,
+      "decodedIndices": 0,
+      "decodedIndexLimit": 2,
+      "decodedWindows": 3,
+      "decodedWindowLimit": 3
+    }
+  },
+  "filter": {
+    "t": 21602,
+    "playing": false,
+    "window": [
+      21600,
+      25200,
+      "ready"
+    ],
+    "date": "2026-10-18",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "vehicles": 1472,
+    "resources": {
+      "immutableResources": 0,
+      "estimatedResourceBytes": 0,
+      "immutableResourceLimit": 10,
+      "immutableResourceByteLimit": 67108864,
+      "decodedIndices": 0,
+      "decodedIndexLimit": 2,
+      "decodedWindows": 3,
+      "decodedWindowLimit": 3
+    }
+  },
+  "finalDate": {
+    "t": 0,
+    "playing": false,
+    "window": [
+      0,
+      3600,
+      "ready"
+    ],
+    "date": "2026-10-20",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "vehicles": 2000,
+    "resources": {
+      "immutableResources": 2,
+      "estimatedResourceBytes": 33640780,
+      "immutableResourceLimit": 10,
+      "immutableResourceByteLimit": 67108864,
+      "decodedIndices": 0,
+      "decodedIndexLimit": 2,
+      "decodedWindows": 1,
+      "decodedWindowLimit": 3
+    }
+  },
+  "tabs": {
+    "roundTrips": 4,
+    "createdActivityBefore": 2,
+    "createdActivityAfter": 2,
+    "live": [
+      "maplibre-gl-worker.mjs?worker_file&type=module",
+      "activity.worker.ts?worker_file&type=module"
+    ]
+  },
+  "afterReturn": {
+    "t": 0,
+    "playing": false,
+    "window": [
+      0,
+      3600,
+      "ready"
+    ],
+    "date": "2026-10-20",
+    "filter": {
+      "regions": [],
+      "start": 0,
+      "end": 86400,
+      "energies": [
+        "electric",
+        "fuel",
+        "unknown"
+      ],
+      "classes": [
+        "light",
+        "medium",
+        "heavy",
+        "unknown"
+      ],
+      "operations": [
+        "Idle",
+        "Cruise",
+        "Accel",
+        "Decel",
+        "unknown"
+      ]
+    },
+    "vehicles": 2000,
+    "resources": {
+      "immutableResources": 2,
+      "estimatedResourceBytes": 33640780,
+      "immutableResourceLimit": 10,
+      "immutableResourceByteLimit": 67108864,
+      "decodedIndices": 0,
+      "decodedIndexLimit": 2,
+      "decodedWindows": 1,
+      "decodedWindowLimit": 3
+    }
+  },
+  "retry": {
+    "index503": true,
+    "playedWhileFailed": true,
+    "vehiclesAfterRetry": 2000
+  }
+}

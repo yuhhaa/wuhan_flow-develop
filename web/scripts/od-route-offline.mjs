@@ -1,0 +1,11 @@
+import { build } from "esbuild";
+import { mkdirSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const output = path.join(root, "private/od_candidates/runtime/od-route-offline.mjs");
+mkdirSync(path.dirname(output), { recursive: true });
+await build({ entryPoints: [path.join(root, "tools/od-route-offline.ts")], outfile: output, bundle: true, platform: "node", format: "esm", target: "node22", logLevel: "warning" });
+const result = spawnSync(process.execPath, [output, `--root=${root}`, ...process.argv.slice(2)], { cwd: root, stdio: "inherit" });
+process.exitCode = result.status ?? 1;

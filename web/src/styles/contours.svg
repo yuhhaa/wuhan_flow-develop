@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" fill="none">
+  <defs>
+    <linearGradient id="flow">
+      <stop stop-color="#69ceff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#69ceff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#6effde"/>
+    </linearGradient>
+    <path id="arc" d="M0 134C215 22 374 210 558 72S790 70 850 -48"/>
+    <g id="bundle">
+      <use href="#arc"/><use href="#arc" y="6"/><use href="#arc" y="12"/><use href="#arc" y="18"/><use href="#arc" y="24"/>
+    </g>
+  </defs>
+  <g stroke="url(#flow)" stroke-width=".85" opacity=".38">
+    <use href="#bundle" y="-60"/><use href="#bundle" y="-30"/><use href="#bundle"/>
+    <use href="#bundle" y="30"/><use href="#bundle" y="60"/><use href="#bundle" y="90"/>
+  </g>
+  <path d="M0 105C255 15 416 207 622 85S778 100 834 60" stroke="url(#flow)" stroke-width="1.65"/>
+  <g fill="#88ffe7">
+    <circle cx="622" cy="85" r="4"/><circle cx="622" cy="85" r="10" opacity=".17"/>
+  </g>
+</svg>

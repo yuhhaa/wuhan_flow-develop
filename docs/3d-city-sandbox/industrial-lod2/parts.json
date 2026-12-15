@@ -1,0 +1,84 @@
+{
+  "rule": "dunkou-panel/1",
+  "anchor": [
+    114.1802,
+    30.4774
+  ],
+  "buildings": [
+    {
+      "uid": "way/615187815",
+      "version": "1",
+      "height": 5.0,
+      "source": "height",
+      "part": 0,
+      "seed": 1309053759,
+      "area_m2": 25456.30552792581,
+      "angle_deg": 164.46705612204192,
+      "panel_pitch_m": 5.686771999598692,
+      "vertices": 7186,
+      "triangles": 5772,
+      "ranges": [
+        {
+          "part": "roof_and_fascia",
+          "first_index": 0,
+          "index_count": 1812
+        },
+        {
+          "part": "recessed_wall_panels_and_plinth",
+          "first_index": 1812,
+          "index_count": 15504
+        }
+      ]
+    },
+    {
+      "uid": "way/615187816",
+      "version": "1",
+      "height": 6.0,
+      "source": "height",
+      "part": 0,
+      "seed": 4004344614,
+      "area_m2": 35119.972014662526,
+      "angle_deg": 165.4522871605201,
+      "panel_pitch_m": 5.9079366951591785,
+      "vertices": 8730,
+      "triangles": 7016,
+      "ranges": [
+        {
+          "part": "roof_and_fascia",
+          "first_index": 0,
+          "index_count": 2352
+        },
+        {
+          "part": "recessed_wall_panels_and_plinth",
+          "first_index": 2352,
+          "index_count": 18696
+        }
+      ]
+    },
+    {
+      "uid": "way/615187822",
+      "version": "1",
+      "height": 10.0,
+      "source": "height",
+      "part": 0,
+      "seed": 612934617,
+      "area_m2": 11376.699513988175,
+      "angle_deg": 164.93081684110504,
+      "panel_pitch_m": 5.037566832182035,
+      "vertices": 5418,
+      "triangles": 4336,
+      "ranges": [
+        {
+          "part": "roof_and_fascia",
+          "first_index": 0,
+          "index_count": 1380
+        },
+        {
+          "part": "recessed_wall_panels_and_plinth",
+          "first_index": 1380,
+          "index_count": 11628
+        }
+      ]
+    }
+  ]
+}

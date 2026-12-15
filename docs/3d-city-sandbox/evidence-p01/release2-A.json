@@ -1,0 +1,3423 @@
+{
+  "variant": "A",
+  "label": "release2",
+  "browser": "158.0.4370.61",
+  "start": 1796734743988,
+  "firstHourMs": 1852,
+  "statsMs": 7496,
+  "windows": [
+    {
+      "date": "2026-10-19",
+      "ms": 3663,
+      "living": 1
+    },
+    {
+      "date": "2026-10-18",
+      "ms": 3348,
+      "living": 1
+    },
+    {
+      "date": "2026-10-19",
+      "ms": 3268,
+      "living": 1
+    },
+    {
+      "date": "2026-10-18",
+      "ms": 3974,
+      "living": 1
+    },
+    {
+      "date": "2026-10-19",
+      "ms": 3480,
+      "living": 1
+    },
+    {
+      "date": "2026-10-18",
+      "ms": 3363,
+      "living": 1
+    },
+    {
+      "date": "2026-10-19",
+      "ms": 3563,
+      "living": 1
+    },
+    {
+      "date": "2026-10-18",
+      "ms": 3338,
+      "living": 1
+    }
+  ],
+  "stages": [
+    {
+      "name": "first-statistics",
+      "t": 7496,
+      "main": {
+        "usedSize": 1352436960,
+        "totalSize": 1406357504,
+        "embedderHeapUsedSize": 3857040,
+        "backingStorageSize": 60206871
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 660088,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 133,
+          "del": 10
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 7433,
+        "phase": "index",
+        "renderer": 2339332096,
+        "rendererWS": 2409971712,
+        "gpuProcess": 283054080,
+        "family": 2785370112
+      }
+    },
+    {
+      "name": "continuous-play",
+      "t": 11562,
+      "main": {
+        "usedSize": 1382703052,
+        "totalSize": 1431523328,
+        "embedderHeapUsedSize": 5418664,
+        "backingStorageSize": 60239821
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 660088,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 11404,
+        "phase": "play",
+        "renderer": 2041544704,
+        "rendererWS": 2113744896,
+        "gpuProcess": 266768384,
+        "family": 2461016064
+      }
+    },
+    {
+      "name": "date-1",
+      "t": 15230,
+      "main": {
+        "usedSize": 700733268,
+        "totalSize": 1150550016,
+        "embedderHeapUsedSize": 3952600,
+        "backingStorageSize": 99500886
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 660088,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 15152,
+        "phase": "date-1",
+        "renderer": 2417668096,
+        "rendererWS": 2489679872,
+        "gpuProcess": 272875520,
+        "family": 2843684864
+      }
+    },
+    {
+      "name": "date-2",
+      "t": 18582,
+      "main": {
+        "usedSize": 1213646428,
+        "totalSize": 1318805504,
+        "embedderHeapUsedSize": 4630080,
+        "backingStorageSize": 221720233
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 660088,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 18447,
+        "phase": "date-2",
+        "renderer": 2782543872,
+        "rendererWS": 2853031936,
+        "gpuProcess": 272932864,
+        "family": 3218800640
+      }
+    },
+    {
+      "name": "date-3",
+      "t": 21854,
+      "main": {
+        "usedSize": 1716935612,
+        "totalSize": 1827794944,
+        "embedderHeapUsedSize": 5449896,
+        "backingStorageSize": 327118527
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 660088,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 21773,
+        "phase": "date-3",
+        "renderer": 3134693376,
+        "rendererWS": 3202875392,
+        "gpuProcess": 268722176,
+        "family": 3576918016
+      }
+    },
+    {
+      "name": "date-4",
+      "t": 25832,
+      "main": {
+        "usedSize": 887268992,
+        "totalSize": 1159639040,
+        "embedderHeapUsedSize": 3991536,
+        "backingStorageSize": 67648574
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 664440,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 25811,
+        "phase": "date-4",
+        "renderer": 1801224192,
+        "rendererWS": 1873850368,
+        "gpuProcess": 276844544,
+        "family": 2231283712
+      }
+    },
+    {
+      "name": "date-5",
+      "t": 29315,
+      "main": {
+        "usedSize": 1392088700,
+        "totalSize": 1502769152,
+        "embedderHeapUsedSize": 4575008,
+        "backingStorageSize": 189867935
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176555064,
+          "totalSize": 235814912,
+          "embedderHeapUsedSize": 664440,
+          "backingStorageSize": 8869244
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 29130,
+        "phase": "date-5",
+        "renderer": 2474307584,
+        "rendererWS": 2543460352,
+        "gpuProcess": 271941632,
+        "family": 2909622272
+      }
+    },
+    {
+      "name": "date-6",
+      "t": 32682,
+      "main": {
+        "usedSize": 1899954160,
+        "totalSize": 2015223808,
+        "embedderHeapUsedSize": 5408736,
+        "backingStorageSize": 295266229
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 93384916,
+          "totalSize": 96157696,
+          "embedderHeapUsedSize": 322568,
+          "backingStorageSize": 4413318
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 32621,
+        "phase": "date-6",
+        "renderer": 3154472960,
+        "rendererWS": 3223420928,
+        "gpuProcess": 269410304,
+        "family": 3596775424
+      }
+    },
+    {
+      "name": "date-7",
+      "t": 36250,
+      "main": {
+        "usedSize": 1094383248,
+        "totalSize": 1262661632,
+        "embedderHeapUsedSize": 5513008,
+        "backingStorageSize": 99500897
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 93384916,
+          "totalSize": 96157696,
+          "embedderHeapUsedSize": 441448,
+          "backingStorageSize": 4413318
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 36103,
+        "phase": "date-7",
+        "renderer": 2664259584,
+        "rendererWS": 2735063040,
+        "gpuProcess": 269185024,
+        "family": 3084079104
+      }
+    },
+    {
+      "name": "date-8",
+      "t": 39591,
+      "main": {
+        "usedSize": 1594247504,
+        "totalSize": 1706008576,
+        "embedderHeapUsedSize": 6332720,
+        "backingStorageSize": 221720166
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 93384916,
+          "totalSize": 96157696,
+          "embedderHeapUsedSize": 441448,
+          "backingStorageSize": 4413318
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 141,
+          "del": 18
+        },
+        "Texture": {
+          "create": 70,
+          "del": 5
+        },
+        "Program": {
+          "create": 10,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 46,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 1,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 39518,
+        "phase": "date-8",
+        "renderer": 2677911552,
+        "rendererWS": 2746986496,
+        "gpuProcess": 272834560,
+        "family": 3111534592
+      }
+    },
+    {
+      "name": "3d-1",
+      "t": 41592,
+      "main": {
+        "usedSize": 1614843468,
+        "totalSize": 1727229952,
+        "embedderHeapUsedSize": 8881040,
+        "backingStorageSize": 236990252
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 141410464,
+          "totalSize": 180428800,
+          "embedderHeapUsedSize": 2107640,
+          "backingStorageSize": 8837412
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 902,
+          "del": 20
+        },
+        "Texture": {
+          "create": 466,
+          "del": 7
+        },
+        "Program": {
+          "create": 15,
+          "del": 0
+        },
+        "VertexArray": {
+          "create": 372,
+          "del": 0
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 41580,
+        "phase": "3d-1",
+        "renderer": 2808270848,
+        "rendererWS": 2878758912,
+        "gpuProcess": 307974144,
+        "family": 3281211392
+      }
+    },
+    {
+      "name": "2d-1",
+      "t": 42315,
+      "main": {
+        "usedSize": 1613642292,
+        "totalSize": 1729589248,
+        "embedderHeapUsedSize": 9198632,
+        "backingStorageSize": 237472854
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 134911724,
+          "totalSize": 185671680,
+          "embedderHeapUsedSize": 2316448,
+          "backingStorageSize": 6177714
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 962,
+          "del": 306
+        },
+        "Texture": {
+          "create": 492,
+          "del": 111
+        },
+        "Program": {
+          "create": 16,
+          "del": 4
+        },
+        "VertexArray": {
+          "create": 384,
+          "del": 70
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 42191,
+        "phase": "2d-1",
+        "renderer": 2817224704,
+        "rendererWS": 2886836224,
+        "gpuProcess": 324734976,
+        "family": 3310350336
+      }
+    },
+    {
+      "name": "3d-2",
+      "t": 44210,
+      "main": {
+        "usedSize": 1628682372,
+        "totalSize": 1736142848,
+        "embedderHeapUsedSize": 10256288,
+        "backingStorageSize": 242566330
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 150633768,
+          "totalSize": 185671680,
+          "embedderHeapUsedSize": 2785232,
+          "backingStorageSize": 8520383
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 1164,
+          "del": 380
+        },
+        "Texture": {
+          "create": 534,
+          "del": 137
+        },
+        "Program": {
+          "create": 19,
+          "del": 4
+        },
+        "VertexArray": {
+          "create": 426,
+          "del": 84
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 44032,
+        "phase": "3d-2",
+        "renderer": 2837360640,
+        "rendererWS": 2906918912,
+        "gpuProcess": 320933888,
+        "family": 3326337024
+      }
+    },
+    {
+      "name": "2d-2",
+      "t": 44841,
+      "main": {
+        "usedSize": 1626351500,
+        "totalSize": 1738502144,
+        "embedderHeapUsedSize": 10692600,
+        "backingStorageSize": 243022172
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 144564488,
+          "totalSize": 191963136,
+          "embedderHeapUsedSize": 2424664,
+          "backingStorageSize": 7096663
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 1219,
+          "del": 553
+        },
+        "Texture": {
+          "create": 558,
+          "del": 171
+        },
+        "Program": {
+          "create": 19,
+          "del": 7
+        },
+        "VertexArray": {
+          "create": 437,
+          "del": 121
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 44829,
+        "phase": "2d-2",
+        "renderer": 2846666752,
+        "rendererWS": 2916122624,
+        "gpuProcess": 318205952,
+        "family": 3332915200
+      }
+    },
+    {
+      "name": "leave",
+      "t": 45421,
+      "main": {
+        "usedSize": 1630541992,
+        "totalSize": 1739288576,
+        "embedderHeapUsedSize": 11577712,
+        "backingStorageSize": 243040902
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 144564488,
+          "totalSize": 191963136,
+          "embedderHeapUsedSize": 2424664,
+          "backingStorageSize": 7096663
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 1219,
+          "del": 553
+        },
+        "Texture": {
+          "create": 558,
+          "del": 171
+        },
+        "Program": {
+          "create": 19,
+          "del": 7
+        },
+        "VertexArray": {
+          "create": 437,
+          "del": 121
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 45232,
+        "phase": "leave",
+        "renderer": 2848980992,
+        "rendererWS": 2918588416,
+        "gpuProcess": 322801664,
+        "family": 3340083200
+      }
+    },
+    {
+      "name": "return",
+      "t": 46133,
+      "main": {
+        "usedSize": 1637140584,
+        "totalSize": 1739288576,
+        "embedderHeapUsedSize": 15263928,
+        "backingStorageSize": 243079899
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 144564488,
+          "totalSize": 191963136,
+          "embedderHeapUsedSize": 2424664,
+          "backingStorageSize": 7096663
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 1219,
+          "del": 553
+        },
+        "Texture": {
+          "create": 558,
+          "del": 171
+        },
+        "Program": {
+          "create": 19,
+          "del": 7
+        },
+        "VertexArray": {
+          "create": 437,
+          "del": 121
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 46038,
+        "phase": "return",
+        "renderer": 2876751872,
+        "rendererWS": 2946912256,
+        "gpuProcess": 359239680,
+        "family": 3404525568
+      }
+    },
+    {
+      "name": "post-gc",
+      "t": 48055,
+      "main": {
+        "usedSize": 596222416,
+        "totalSize": 945704960,
+        "embedderHeapUsedSize": 4222912,
+        "backingStorageSize": 12899583
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116479036,
+          "totalSize": 180166656,
+          "embedderHeapUsedSize": 480616,
+          "backingStorageSize": 4432798
+        }
+      ],
+      "gl": {
+        "Buffer": {
+          "create": 1219,
+          "del": 553
+        },
+        "Texture": {
+          "create": 558,
+          "del": 171
+        },
+        "Program": {
+          "create": 19,
+          "del": 7
+        },
+        "VertexArray": {
+          "create": 437,
+          "del": 121
+        },
+        "Framebuffer": {
+          "create": 4,
+          "del": 1
+        }
+      },
+      "os": {
+        "t": 47884,
+        "phase": "gc",
+        "renderer": 2267000832,
+        "rendererWS": 2344869888,
+        "gpuProcess": 355569664,
+        "family": 2774847488
+      }
+    }
+  ],
+  "samples": [
+    {
+      "t": 109,
+      "phase": "cold",
+      "renderer": 54157312,
+      "rendererWS": 103628800,
+      "gpuProcess": 131993600,
+      "family": 279461888
+    },
+    {
+      "t": 318,
+      "phase": "cold",
+      "renderer": 180338688,
+      "rendererWS": 242511872,
+      "gpuProcess": 137711616,
+      "family": 422981632
+    },
+    {
+      "t": 522,
+      "phase": "cold",
+      "renderer": 200941568,
+      "rendererWS": 269479936,
+      "gpuProcess": 225546240,
+      "family": 535154688
+    },
+    {
+      "t": 744,
+      "phase": "cold",
+      "renderer": 224206848,
+      "rendererWS": 294526976,
+      "gpuProcess": 244248576,
+      "family": 579244032
+    },
+    {
+      "t": 962,
+      "phase": "cold",
+      "renderer": 224210944,
+      "rendererWS": 294543360,
+      "gpuProcess": 245161984,
+      "family": 580427776
+    },
+    {
+      "t": 1177,
+      "phase": "cold",
+      "renderer": 226152448,
+      "rendererWS": 296394752,
+      "gpuProcess": 243437568,
+      "family": 580759552
+    },
+    {
+      "t": 1388,
+      "phase": "cold",
+      "renderer": 314691584,
+      "rendererWS": 386764800,
+      "gpuProcess": 248844288,
+      "family": 682659840
+    },
+    {
+      "t": 1606,
+      "phase": "cold",
+      "renderer": 547221504,
+      "rendererWS": 619937792,
+      "gpuProcess": 265801728,
+      "family": 934584320
+    },
+    {
+      "t": 1818,
+      "phase": "cold",
+      "renderer": 575987712,
+      "rendererWS": 641990656,
+      "gpuProcess": 269152256,
+      "family": 971223040
+    },
+    {
+      "t": 2049,
+      "phase": "index",
+      "renderer": 673878016,
+      "rendererWS": 728096768,
+      "gpuProcess": 280772608,
+      "family": 1065725952
+    },
+    {
+      "t": 2269,
+      "phase": "index",
+      "renderer": 983216128,
+      "rendererWS": 1022967808,
+      "gpuProcess": 293687296,
+      "family": 1438384128
+    },
+    {
+      "t": 2483,
+      "phase": "index",
+      "renderer": 1310183424,
+      "rendererWS": 1308114944,
+      "gpuProcess": 293687296,
+      "family": 1765351424
+    },
+    {
+      "t": 2693,
+      "phase": "index",
+      "renderer": 1499410432,
+      "rendererWS": 1529036800,
+      "gpuProcess": 291401728,
+      "family": 1901985792
+    },
+    {
+      "t": 2913,
+      "phase": "index",
+      "renderer": 1594814464,
+      "rendererWS": 1473380352,
+      "gpuProcess": 293847040,
+      "family": 1999917056
+    },
+    {
+      "t": 3133,
+      "phase": "index",
+      "renderer": 1938997248,
+      "rendererWS": 2011901952,
+      "gpuProcess": 293990400,
+      "family": 2344243200
+    },
+    {
+      "t": 3349,
+      "phase": "index",
+      "renderer": 1901748224,
+      "rendererWS": 1972633600,
+      "gpuProcess": 294019072,
+      "family": 2307022848
+    },
+    {
+      "t": 3568,
+      "phase": "index",
+      "renderer": 2046439424,
+      "rendererWS": 2115514368,
+      "gpuProcess": 294252544,
+      "family": 2451947520
+    },
+    {
+      "t": 3779,
+      "phase": "index",
+      "renderer": 2150039552,
+      "rendererWS": 2220679168,
+      "gpuProcess": 294293504,
+      "family": 2555555840
+    },
+    {
+      "t": 4009,
+      "phase": "index",
+      "renderer": 1991974912,
+      "rendererWS": 2065616896,
+      "gpuProcess": 295686144,
+      "family": 2450558976
+    },
+    {
+      "t": 4224,
+      "phase": "index",
+      "renderer": 1364226048,
+      "rendererWS": 1439473664,
+      "gpuProcess": 295690240,
+      "family": 1822834688
+    },
+    {
+      "t": 4442,
+      "phase": "index",
+      "renderer": 1444474880,
+      "rendererWS": 1519570944,
+      "gpuProcess": 295690240,
+      "family": 1903083520
+    },
+    {
+      "t": 4650,
+      "phase": "index",
+      "renderer": 1499725824,
+      "rendererWS": 1574780928,
+      "gpuProcess": 294715392,
+      "family": 1957359616
+    },
+    {
+      "t": 4861,
+      "phase": "index",
+      "renderer": 1558020096,
+      "rendererWS": 1632591872,
+      "gpuProcess": 294768640,
+      "family": 2015715328
+    },
+    {
+      "t": 5084,
+      "phase": "index",
+      "renderer": 1680850944,
+      "rendererWS": 1754853376,
+      "gpuProcess": 292753408,
+      "family": 2136530944
+    },
+    {
+      "t": 5309,
+      "phase": "index",
+      "renderer": 1802272768,
+      "rendererWS": 1875718144,
+      "gpuProcess": 292753408,
+      "family": 2258010112
+    },
+    {
+      "t": 5525,
+      "phase": "index",
+      "renderer": 1870823424,
+      "rendererWS": 1943064576,
+      "gpuProcess": 292753408,
+      "family": 2326560768
+    },
+    {
+      "t": 5735,
+      "phase": "index",
+      "renderer": 1890832384,
+      "rendererWS": 1961525248,
+      "gpuProcess": 292503552,
+      "family": 2346319872
+    },
+    {
+      "t": 5948,
+      "phase": "index",
+      "renderer": 1936666624,
+      "rendererWS": 2008100864,
+      "gpuProcess": 283054080,
+      "family": 2382704640
+    },
+    {
+      "t": 6167,
+      "phase": "index",
+      "renderer": 1999097856,
+      "rendererWS": 2070532096,
+      "gpuProcess": 283054080,
+      "family": 2445135872
+    },
+    {
+      "t": 6386,
+      "phase": "index",
+      "renderer": 2062303232,
+      "rendererWS": 2133413888,
+      "gpuProcess": 283054080,
+      "family": 2508341248
+    },
+    {
+      "t": 6600,
+      "phase": "index",
+      "renderer": 2120597504,
+      "rendererWS": 2191437824,
+      "gpuProcess": 283054080,
+      "family": 2566635520
+    },
+    {
+      "t": 6808,
+      "phase": "index",
+      "renderer": 2178404352,
+      "rendererWS": 2249113600,
+      "gpuProcess": 283054080,
+      "family": 2624442368
+    },
+    {
+      "t": 7014,
+      "phase": "index",
+      "renderer": 2236203008,
+      "rendererWS": 2306732032,
+      "gpuProcess": 283054080,
+      "family": 2682241024
+    },
+    {
+      "t": 7225,
+      "phase": "index",
+      "renderer": 2285793280,
+      "rendererWS": 2356920320,
+      "gpuProcess": 283054080,
+      "family": 2731831296
+    },
+    {
+      "t": 7433,
+      "phase": "index",
+      "renderer": 2339332096,
+      "rendererWS": 2409971712,
+      "gpuProcess": 283054080,
+      "family": 2785370112
+    },
+    {
+      "t": 7642,
+      "phase": "play",
+      "renderer": 2010419200,
+      "rendererWS": 2082516992,
+      "gpuProcess": 301457408,
+      "family": 2474938368
+    },
+    {
+      "t": 7866,
+      "phase": "play",
+      "renderer": 2018033664,
+      "rendererWS": 2089615360,
+      "gpuProcess": 288849920,
+      "family": 2469945344
+    },
+    {
+      "t": 8098,
+      "phase": "play",
+      "renderer": 2019868672,
+      "rendererWS": 2091962368,
+      "gpuProcess": 288854016,
+      "family": 2471784448
+    },
+    {
+      "t": 8320,
+      "phase": "play",
+      "renderer": 2022453248,
+      "rendererWS": 2094014464,
+      "gpuProcess": 287903744,
+      "family": 2473418752
+    },
+    {
+      "t": 8537,
+      "phase": "play",
+      "renderer": 2024681472,
+      "rendererWS": 2095980544,
+      "gpuProcess": 287903744,
+      "family": 2475646976
+    },
+    {
+      "t": 8765,
+      "phase": "play",
+      "renderer": 2025197568,
+      "rendererWS": 2096975872,
+      "gpuProcess": 285659136,
+      "family": 2473885696
+    },
+    {
+      "t": 8986,
+      "phase": "play",
+      "renderer": 2026639360,
+      "rendererWS": 2098884608,
+      "gpuProcess": 285659136,
+      "family": 2475360256
+    },
+    {
+      "t": 9206,
+      "phase": "play",
+      "renderer": 2028380160,
+      "rendererWS": 2099982336,
+      "gpuProcess": 285659136,
+      "family": 2477101056
+    },
+    {
+      "t": 9429,
+      "phase": "play",
+      "renderer": 2029563904,
+      "rendererWS": 2101440512,
+      "gpuProcess": 285659136,
+      "family": 2478284800
+    },
+    {
+      "t": 9656,
+      "phase": "play",
+      "renderer": 2030141440,
+      "rendererWS": 2102571008,
+      "gpuProcess": 285659136,
+      "family": 2478931968
+    },
+    {
+      "t": 9878,
+      "phase": "play",
+      "renderer": 2032398336,
+      "rendererWS": 2104213504,
+      "gpuProcess": 285655040,
+      "family": 2481139712
+    },
+    {
+      "t": 10099,
+      "phase": "play",
+      "renderer": 2033389568,
+      "rendererWS": 2105208832,
+      "gpuProcess": 285655040,
+      "family": 2471755776
+    },
+    {
+      "t": 10319,
+      "phase": "play",
+      "renderer": 2034978816,
+      "rendererWS": 2106933248,
+      "gpuProcess": 285655040,
+      "family": 2473345024
+    },
+    {
+      "t": 10536,
+      "phase": "play",
+      "renderer": 2036142080,
+      "rendererWS": 2108104704,
+      "gpuProcess": 285655040,
+      "family": 2474508288
+    },
+    {
+      "t": 10749,
+      "phase": "play",
+      "renderer": 2037735424,
+      "rendererWS": 2109714432,
+      "gpuProcess": 280412160,
+      "family": 2470850560
+    },
+    {
+      "t": 10961,
+      "phase": "play",
+      "renderer": 2039087104,
+      "rendererWS": 2111029248,
+      "gpuProcess": 266768384,
+      "family": 2458525696
+    },
+    {
+      "t": 11182,
+      "phase": "play",
+      "renderer": 2040164352,
+      "rendererWS": 2112569344,
+      "gpuProcess": 266768384,
+      "family": 2459635712
+    },
+    {
+      "t": 11404,
+      "phase": "play",
+      "renderer": 2041544704,
+      "rendererWS": 2113744896,
+      "gpuProcess": 266768384,
+      "family": 2461016064
+    },
+    {
+      "t": 11606,
+      "phase": "date-1",
+      "renderer": 2048622592,
+      "rendererWS": 2120941568,
+      "gpuProcess": 266776576,
+      "family": 2468110336
+    },
+    {
+      "t": 11816,
+      "phase": "date-1",
+      "renderer": 2154033152,
+      "rendererWS": 2227036160,
+      "gpuProcess": 267640832,
+      "family": 2578870272
+    },
+    {
+      "t": 12019,
+      "phase": "date-1",
+      "renderer": 2274275328,
+      "rendererWS": 2346622976,
+      "gpuProcess": 274128896,
+      "family": 2711703552
+    },
+    {
+      "t": 12222,
+      "phase": "date-1",
+      "renderer": 2332680192,
+      "rendererWS": 2405343232,
+      "gpuProcess": 274128896,
+      "family": 2770141184
+    },
+    {
+      "t": 12430,
+      "phase": "date-1",
+      "renderer": 2356809728,
+      "rendererWS": 2428407808,
+      "gpuProcess": 274128896,
+      "family": 2794270720
+    },
+    {
+      "t": 12633,
+      "phase": "date-1",
+      "renderer": 2415505408,
+      "rendererWS": 2487042048,
+      "gpuProcess": 274128896,
+      "family": 2852958208
+    },
+    {
+      "t": 12849,
+      "phase": "date-1",
+      "renderer": 2479603712,
+      "rendererWS": 2550743040,
+      "gpuProcess": 274128896,
+      "family": 2917056512
+    },
+    {
+      "t": 13056,
+      "phase": "date-1",
+      "renderer": 2537365504,
+      "rendererWS": 2607992832,
+      "gpuProcess": 274120704,
+      "family": 2974777344
+    },
+    {
+      "t": 13272,
+      "phase": "date-1",
+      "renderer": 2595405824,
+      "rendererWS": 2665844736,
+      "gpuProcess": 274120704,
+      "family": 3032817664
+    },
+    {
+      "t": 13488,
+      "phase": "date-1",
+      "renderer": 2652991488,
+      "rendererWS": 2723942400,
+      "gpuProcess": 271994880,
+      "family": 3088277504
+    },
+    {
+      "t": 13703,
+      "phase": "date-1",
+      "renderer": 2725400576,
+      "rendererWS": 2795016192,
+      "gpuProcess": 271994880,
+      "family": 3160686592
+    },
+    {
+      "t": 13906,
+      "phase": "date-1",
+      "renderer": 2494541824,
+      "rendererWS": 2567606272,
+      "gpuProcess": 271994880,
+      "family": 2929827840
+    },
+    {
+      "t": 14114,
+      "phase": "date-1",
+      "renderer": 2392281088,
+      "rendererWS": 2464997376,
+      "gpuProcess": 271876096,
+      "family": 2827448320
+    },
+    {
+      "t": 14321,
+      "phase": "date-1",
+      "renderer": 2412052480,
+      "rendererWS": 2484342784,
+      "gpuProcess": 271876096,
+      "family": 2847219712
+    },
+    {
+      "t": 14529,
+      "phase": "date-1",
+      "renderer": 2416136192,
+      "rendererWS": 2488139776,
+      "gpuProcess": 272928768,
+      "family": 2842206208
+    },
+    {
+      "t": 14737,
+      "phase": "date-1",
+      "renderer": 2417668096,
+      "rendererWS": 2489679872,
+      "gpuProcess": 272928768,
+      "family": 2843738112
+    },
+    {
+      "t": 14945,
+      "phase": "date-1",
+      "renderer": 2417668096,
+      "rendererWS": 2489679872,
+      "gpuProcess": 272928768,
+      "family": 2843738112
+    },
+    {
+      "t": 15152,
+      "phase": "date-1",
+      "renderer": 2417668096,
+      "rendererWS": 2489679872,
+      "gpuProcess": 272875520,
+      "family": 2843684864
+    },
+    {
+      "t": 15355,
+      "phase": "date-2",
+      "renderer": 2502160384,
+      "rendererWS": 2572902400,
+      "gpuProcess": 272883712,
+      "family": 2932224000
+    },
+    {
+      "t": 15570,
+      "phase": "date-2",
+      "renderer": 2559238144,
+      "rendererWS": 2629812224,
+      "gpuProcess": 272883712,
+      "family": 2989301760
+    },
+    {
+      "t": 15778,
+      "phase": "date-2",
+      "renderer": 2636521472,
+      "rendererWS": 2707095552,
+      "gpuProcess": 278671360,
+      "family": 3078492160
+    },
+    {
+      "t": 15984,
+      "phase": "date-2",
+      "renderer": 2679943168,
+      "rendererWS": 2750062592,
+      "gpuProcess": 278675456,
+      "family": 3121917952
+    },
+    {
+      "t": 16192,
+      "phase": "date-2",
+      "renderer": 2684993536,
+      "rendererWS": 2754936832,
+      "gpuProcess": 278667264,
+      "family": 3126960128
+    },
+    {
+      "t": 16400,
+      "phase": "date-2",
+      "renderer": 2684723200,
+      "rendererWS": 2754723840,
+      "gpuProcess": 278142976,
+      "family": 3126165504
+    },
+    {
+      "t": 16604,
+      "phase": "date-2",
+      "renderer": 2684706816,
+      "rendererWS": 2754715648,
+      "gpuProcess": 278142976,
+      "family": 3126149120
+    },
+    {
+      "t": 16809,
+      "phase": "date-2",
+      "renderer": 2684604416,
+      "rendererWS": 2754637824,
+      "gpuProcess": 278142976,
+      "family": 3126046720
+    },
+    {
+      "t": 17021,
+      "phase": "date-2",
+      "renderer": 2685050880,
+      "rendererWS": 2755858432,
+      "gpuProcess": 278142976,
+      "family": 3126493184
+    },
+    {
+      "t": 17227,
+      "phase": "date-2",
+      "renderer": 2685120512,
+      "rendererWS": 2755956736,
+      "gpuProcess": 278142976,
+      "family": 3126562816
+    },
+    {
+      "t": 17427,
+      "phase": "date-2",
+      "renderer": 2688978944,
+      "rendererWS": 2759688192,
+      "gpuProcess": 271998976,
+      "family": 3124277248
+    },
+    {
+      "t": 17629,
+      "phase": "date-2",
+      "renderer": 2700570624,
+      "rendererWS": 2770808832,
+      "gpuProcess": 271998976,
+      "family": 3135868928
+    },
+    {
+      "t": 17846,
+      "phase": "date-2",
+      "renderer": 2783141888,
+      "rendererWS": 2853429248,
+      "gpuProcess": 272973824,
+      "family": 3219406848
+    },
+    {
+      "t": 18044,
+      "phase": "date-2",
+      "renderer": 2782543872,
+      "rendererWS": 2853031936,
+      "gpuProcess": 272932864,
+      "family": 3218800640
+    },
+    {
+      "t": 18243,
+      "phase": "date-2",
+      "renderer": 2782543872,
+      "rendererWS": 2853031936,
+      "gpuProcess": 272932864,
+      "family": 3218800640
+    },
+    {
+      "t": 18447,
+      "phase": "date-2",
+      "renderer": 2782543872,
+      "rendererWS": 2853031936,
+      "gpuProcess": 272932864,
+      "family": 3218800640
+    },
+    {
+      "t": 18658,
+      "phase": "date-3",
+      "renderer": 2800623616,
+      "rendererWS": 2870779904,
+      "gpuProcess": 272941056,
+      "family": 3237330944
+    },
+    {
+      "t": 18860,
+      "phase": "date-3",
+      "renderer": 2874732544,
+      "rendererWS": 2944548864,
+      "gpuProcess": 272941056,
+      "family": 3315007488
+    },
+    {
+      "t": 19069,
+      "phase": "date-3",
+      "renderer": 2986598400,
+      "rendererWS": 3055874048,
+      "gpuProcess": 272936960,
+      "family": 3432984576
+    },
+    {
+      "t": 19281,
+      "phase": "date-3",
+      "renderer": 3032891392,
+      "rendererWS": 3101450240,
+      "gpuProcess": 272936960,
+      "family": 3479277568
+    },
+    {
+      "t": 19490,
+      "phase": "date-3",
+      "renderer": 3038523392,
+      "rendererWS": 3106926592,
+      "gpuProcess": 272936960,
+      "family": 3484909568
+    },
+    {
+      "t": 19704,
+      "phase": "date-3",
+      "renderer": 3038453760,
+      "rendererWS": 3106914304,
+      "gpuProcess": 272936960,
+      "family": 3484852224
+    },
+    {
+      "t": 19906,
+      "phase": "date-3",
+      "renderer": 3038674944,
+      "rendererWS": 3107135488,
+      "gpuProcess": 272936960,
+      "family": 3485093888
+    },
+    {
+      "t": 20110,
+      "phase": "date-3",
+      "renderer": 3038892032,
+      "rendererWS": 3107352576,
+      "gpuProcess": 272936960,
+      "family": 3485310976
+    },
+    {
+      "t": 20316,
+      "phase": "date-3",
+      "renderer": 3039150080,
+      "rendererWS": 3107610624,
+      "gpuProcess": 272936960,
+      "family": 3485569024
+    },
+    {
+      "t": 20522,
+      "phase": "date-3",
+      "renderer": 3039383552,
+      "rendererWS": 3107844096,
+      "gpuProcess": 272936960,
+      "family": 3485802496
+    },
+    {
+      "t": 20729,
+      "phase": "date-3",
+      "renderer": 3043319808,
+      "rendererWS": 3111624704,
+      "gpuProcess": 272936960,
+      "family": 3489730560
+    },
+    {
+      "t": 20938,
+      "phase": "date-3",
+      "renderer": 3054968832,
+      "rendererWS": 3122864128,
+      "gpuProcess": 263114752,
+      "family": 3491557376
+    },
+    {
+      "t": 21137,
+      "phase": "date-3",
+      "renderer": 3135229952,
+      "rendererWS": 3203158016,
+      "gpuProcess": 268722176,
+      "family": 3577417728
+    },
+    {
+      "t": 21346,
+      "phase": "date-3",
+      "renderer": 3134689280,
+      "rendererWS": 3202801664,
+      "gpuProcess": 268722176,
+      "family": 3576913920
+    },
+    {
+      "t": 21554,
+      "phase": "date-3",
+      "renderer": 3134689280,
+      "rendererWS": 3202805760,
+      "gpuProcess": 268722176,
+      "family": 3576913920
+    },
+    {
+      "t": 21773,
+      "phase": "date-3",
+      "renderer": 3134693376,
+      "rendererWS": 3202875392,
+      "gpuProcess": 268722176,
+      "family": 3576918016
+    },
+    {
+      "t": 21987,
+      "phase": "date-4",
+      "renderer": 3218669568,
+      "rendererWS": 3270459392,
+      "gpuProcess": 268722176,
+      "family": 3664936960
+    },
+    {
+      "t": 22192,
+      "phase": "date-4",
+      "renderer": 3278254080,
+      "rendererWS": 3345170432,
+      "gpuProcess": 268713984,
+      "family": 3724476416
+    },
+    {
+      "t": 22395,
+      "phase": "date-4",
+      "renderer": 3417473024,
+      "rendererWS": 3482894336,
+      "gpuProcess": 268726272,
+      "family": 3869814784
+    },
+    {
+      "t": 22606,
+      "phase": "date-4",
+      "renderer": 3466498048,
+      "rendererWS": 3531378688,
+      "gpuProcess": 268726272,
+      "family": 3918839808
+    },
+    {
+      "t": 22824,
+      "phase": "date-4",
+      "renderer": 3512475648,
+      "rendererWS": 3577692160,
+      "gpuProcess": 268726272,
+      "family": 3964817408
+    },
+    {
+      "t": 23033,
+      "phase": "date-4",
+      "renderer": 3571240960,
+      "rendererWS": 3636346880,
+      "gpuProcess": 268726272,
+      "family": 4023582720
+    },
+    {
+      "t": 23260,
+      "phase": "date-4",
+      "renderer": 3643510784,
+      "rendererWS": 3707559936,
+      "gpuProcess": 268718080,
+      "family": 4095844352
+    },
+    {
+      "t": 23484,
+      "phase": "date-4",
+      "renderer": 3371925504,
+      "rendererWS": 3441483776,
+      "gpuProcess": 268718080,
+      "family": 3824259072
+    },
+    {
+      "t": 23688,
+      "phase": "date-4",
+      "renderer": 2916147200,
+      "rendererWS": 2985705472,
+      "gpuProcess": 268718080,
+      "family": 3368480768
+    },
+    {
+      "t": 23906,
+      "phase": "date-4",
+      "renderer": 2914181120,
+      "rendererWS": 2983727104,
+      "gpuProcess": 268718080,
+      "family": 3366514688
+    },
+    {
+      "t": 24130,
+      "phase": "date-4",
+      "renderer": 2913579008,
+      "rendererWS": 2983133184,
+      "gpuProcess": 267710464,
+      "family": 3364904960
+    },
+    {
+      "t": 24350,
+      "phase": "date-4",
+      "renderer": 2080337920,
+      "rendererWS": 2153291776,
+      "gpuProcess": 267710464,
+      "family": 2531663872
+    },
+    {
+      "t": 24564,
+      "phase": "date-4",
+      "renderer": 2038181888,
+      "rendererWS": 2110709760,
+      "gpuProcess": 267710464,
+      "family": 2489507840
+    },
+    {
+      "t": 24767,
+      "phase": "date-4",
+      "renderer": 2058153984,
+      "rendererWS": 2130239488,
+      "gpuProcess": 267710464,
+      "family": 2509479936
+    },
+    {
+      "t": 24981,
+      "phase": "date-4",
+      "renderer": 2094514176,
+      "rendererWS": 2165534720,
+      "gpuProcess": 276836352,
+      "family": 2554966016
+    },
+    {
+      "t": 25196,
+      "phase": "date-4",
+      "renderer": 1801265152,
+      "rendererWS": 1873887232,
+      "gpuProcess": 276844544,
+      "family": 2231324672
+    },
+    {
+      "t": 25397,
+      "phase": "date-4",
+      "renderer": 1801265152,
+      "rendererWS": 1873887232,
+      "gpuProcess": 276844544,
+      "family": 2231324672
+    },
+    {
+      "t": 25594,
+      "phase": "date-4",
+      "renderer": 1801224192,
+      "rendererWS": 1873850368,
+      "gpuProcess": 276844544,
+      "family": 2231283712
+    },
+    {
+      "t": 25811,
+      "phase": "date-4",
+      "renderer": 1801224192,
+      "rendererWS": 1873850368,
+      "gpuProcess": 276844544,
+      "family": 2231283712
+    },
+    {
+      "t": 26015,
+      "phase": "date-5",
+      "renderer": 1879564288,
+      "rendererWS": 1951948800,
+      "gpuProcess": 276852736,
+      "family": 2313670656
+    },
+    {
+      "t": 26235,
+      "phase": "date-5",
+      "renderer": 1969623040,
+      "rendererWS": 2043158528,
+      "gpuProcess": 276852736,
+      "family": 2403700736
+    },
+    {
+      "t": 26439,
+      "phase": "date-5",
+      "renderer": 2064838656,
+      "rendererWS": 2136518656,
+      "gpuProcess": 276852736,
+      "family": 2505027584
+    },
+    {
+      "t": 26644,
+      "phase": "date-5",
+      "renderer": 2129379328,
+      "rendererWS": 2199171072,
+      "gpuProcess": 276852736,
+      "family": 2569568256
+    },
+    {
+      "t": 26847,
+      "phase": "date-5",
+      "renderer": 2128793600,
+      "rendererWS": 2198675456,
+      "gpuProcess": 276852736,
+      "family": 2568982528
+    },
+    {
+      "t": 27060,
+      "phase": "date-5",
+      "renderer": 2155237376,
+      "rendererWS": 2225172480,
+      "gpuProcess": 276852736,
+      "family": 2595426304
+    },
+    {
+      "t": 27263,
+      "phase": "date-5",
+      "renderer": 2196647936,
+      "rendererWS": 2266624000,
+      "gpuProcess": 276844544,
+      "family": 2636828672
+    },
+    {
+      "t": 27479,
+      "phase": "date-5",
+      "renderer": 2238771200,
+      "rendererWS": 2308747264,
+      "gpuProcess": 276844544,
+      "family": 2678951936
+    },
+    {
+      "t": 27688,
+      "phase": "date-5",
+      "renderer": 2283311104,
+      "rendererWS": 2353299456,
+      "gpuProcess": 276844544,
+      "family": 2723491840
+    },
+    {
+      "t": 27907,
+      "phase": "date-5",
+      "renderer": 2332438528,
+      "rendererWS": 2402480128,
+      "gpuProcess": 265187328,
+      "family": 2760962048
+    },
+    {
+      "t": 28123,
+      "phase": "date-5",
+      "renderer": 2378797056,
+      "rendererWS": 2448695296,
+      "gpuProcess": 265187328,
+      "family": 2807320576
+    },
+    {
+      "t": 28323,
+      "phase": "date-5",
+      "renderer": 2407096320,
+      "rendererWS": 2476314624,
+      "gpuProcess": 265105408,
+      "family": 2835537920
+    },
+    {
+      "t": 28525,
+      "phase": "date-5",
+      "renderer": 2474037248,
+      "rendererWS": 2543239168,
+      "gpuProcess": 271941632,
+      "family": 2909315072
+    },
+    {
+      "t": 28729,
+      "phase": "date-5",
+      "renderer": 2474307584,
+      "rendererWS": 2543460352,
+      "gpuProcess": 271941632,
+      "family": 2909622272
+    },
+    {
+      "t": 28932,
+      "phase": "date-5",
+      "renderer": 2474307584,
+      "rendererWS": 2543460352,
+      "gpuProcess": 271941632,
+      "family": 2909622272
+    },
+    {
+      "t": 29130,
+      "phase": "date-5",
+      "renderer": 2474307584,
+      "rendererWS": 2543460352,
+      "gpuProcess": 271941632,
+      "family": 2909622272
+    },
+    {
+      "t": 29336,
+      "phase": "date-6",
+      "renderer": 2474307584,
+      "rendererWS": 2543460352,
+      "gpuProcess": 271929344,
+      "family": 2909609984
+    },
+    {
+      "t": 29542,
+      "phase": "date-6",
+      "renderer": 2576134144,
+      "rendererWS": 2645315584,
+      "gpuProcess": 271937536,
+      "family": 3015520256
+    },
+    {
+      "t": 29742,
+      "phase": "date-6",
+      "renderer": 2704736256,
+      "rendererWS": 2774831104,
+      "gpuProcess": 271982592,
+      "family": 3150172160
+    },
+    {
+      "t": 29947,
+      "phase": "date-6",
+      "renderer": 2800504832,
+      "rendererWS": 2868928512,
+      "gpuProcess": 271982592,
+      "family": 3245703168
+    },
+    {
+      "t": 30155,
+      "phase": "date-6",
+      "renderer": 2842386432,
+      "rendererWS": 2910056448,
+      "gpuProcess": 271982592,
+      "family": 3287584768
+    },
+    {
+      "t": 30364,
+      "phase": "date-6",
+      "renderer": 2901168128,
+      "rendererWS": 2969079808,
+      "gpuProcess": 271974400,
+      "family": 3346358272
+    },
+    {
+      "t": 30565,
+      "phase": "date-6",
+      "renderer": 2960601088,
+      "rendererWS": 3027865600,
+      "gpuProcess": 271974400,
+      "family": 3405381632
+    },
+    {
+      "t": 30779,
+      "phase": "date-6",
+      "renderer": 3024457728,
+      "rendererWS": 3092066304,
+      "gpuProcess": 271974400,
+      "family": 3469238272
+    },
+    {
+      "t": 30982,
+      "phase": "date-6",
+      "renderer": 3083329536,
+      "rendererWS": 3150802944,
+      "gpuProcess": 271974400,
+      "family": 3528110080
+    },
+    {
+      "t": 31197,
+      "phase": "date-6",
+      "renderer": 3142807552,
+      "rendererWS": 3210014720,
+      "gpuProcess": 271974400,
+      "family": 3587588096
+    },
+    {
+      "t": 31400,
+      "phase": "date-6",
+      "renderer": 3201167360,
+      "rendererWS": 3268370432,
+      "gpuProcess": 265306112,
+      "family": 3639279616
+    },
+    {
+      "t": 31613,
+      "phase": "date-6",
+      "renderer": 3120492544,
+      "rendererWS": 3191050240,
+      "gpuProcess": 265306112,
+      "family": 3558604800
+    },
+    {
+      "t": 31815,
+      "phase": "date-6",
+      "renderer": 3154513920,
+      "rendererWS": 3224469504,
+      "gpuProcess": 269438976,
+      "family": 3596759040
+    },
+    {
+      "t": 32017,
+      "phase": "date-6",
+      "renderer": 3193872384,
+      "rendererWS": 3264188416,
+      "gpuProcess": 269443072,
+      "family": 3636207616
+    },
+    {
+      "t": 32216,
+      "phase": "date-6",
+      "renderer": 3154468864,
+      "rendererWS": 3223351296,
+      "gpuProcess": 269410304,
+      "family": 3596771328
+    },
+    {
+      "t": 32421,
+      "phase": "date-6",
+      "renderer": 3154472960,
+      "rendererWS": 3223420928,
+      "gpuProcess": 269410304,
+      "family": 3596775424
+    },
+    {
+      "t": 32621,
+      "phase": "date-6",
+      "renderer": 3154472960,
+      "rendererWS": 3223420928,
+      "gpuProcess": 269410304,
+      "family": 3596775424
+    },
+    {
+      "t": 32822,
+      "phase": "date-7",
+      "renderer": 3232882688,
+      "rendererWS": 3301191680,
+      "gpuProcess": 269418496,
+      "family": 3679240192
+    },
+    {
+      "t": 33021,
+      "phase": "date-7",
+      "renderer": 3308396544,
+      "rendererWS": 3377754112,
+      "gpuProcess": 269418496,
+      "family": 3754717184
+    },
+    {
+      "t": 33241,
+      "phase": "date-7",
+      "renderer": 3405103104,
+      "rendererWS": 3472510976,
+      "gpuProcess": 269410304,
+      "family": 3851415552
+    },
+    {
+      "t": 33441,
+      "phase": "date-7",
+      "renderer": 3287457792,
+      "rendererWS": 3358879744,
+      "gpuProcess": 269410304,
+      "family": 3729731584
+    },
+    {
+      "t": 33646,
+      "phase": "date-7",
+      "renderer": 2911457280,
+      "rendererWS": 2981601280,
+      "gpuProcess": 269410304,
+      "family": 3353731072
+    },
+    {
+      "t": 33849,
+      "phase": "date-7",
+      "renderer": 2817916928,
+      "rendererWS": 2889117696,
+      "gpuProcess": 269410304,
+      "family": 3260190720
+    },
+    {
+      "t": 34070,
+      "phase": "date-7",
+      "renderer": 2816278528,
+      "rendererWS": 2887479296,
+      "gpuProcess": 269410304,
+      "family": 3258552320
+    },
+    {
+      "t": 34269,
+      "phase": "date-7",
+      "renderer": 2815963136,
+      "rendererWS": 2887163904,
+      "gpuProcess": 269410304,
+      "family": 3250151424
+    },
+    {
+      "t": 34476,
+      "phase": "date-7",
+      "renderer": 2815963136,
+      "rendererWS": 2887163904,
+      "gpuProcess": 269410304,
+      "family": 3250151424
+    },
+    {
+      "t": 34685,
+      "phase": "date-7",
+      "renderer": 2815963136,
+      "rendererWS": 2887163904,
+      "gpuProcess": 269148160,
+      "family": 3249889280
+    },
+    {
+      "t": 34890,
+      "phase": "date-7",
+      "renderer": 2815873024,
+      "rendererWS": 2887204864,
+      "gpuProcess": 265363456,
+      "family": 3246014464
+    },
+    {
+      "t": 35089,
+      "phase": "date-7",
+      "renderer": 2815700992,
+      "rendererWS": 2887049216,
+      "gpuProcess": 265363456,
+      "family": 3245842432
+    },
+    {
+      "t": 35295,
+      "phase": "date-7",
+      "renderer": 2828128256,
+      "rendererWS": 2899222528,
+      "gpuProcess": 265170944,
+      "family": 3258077184
+    },
+    {
+      "t": 35497,
+      "phase": "date-7",
+      "renderer": 2680229888,
+      "rendererWS": 2751979520,
+      "gpuProcess": 269185024,
+      "family": 3106115584
+    },
+    {
+      "t": 35698,
+      "phase": "date-7",
+      "renderer": 2664259584,
+      "rendererWS": 2735063040,
+      "gpuProcess": 269185024,
+      "family": 3084079104
+    },
+    {
+      "t": 35900,
+      "phase": "date-7",
+      "renderer": 2664259584,
+      "rendererWS": 2735063040,
+      "gpuProcess": 269185024,
+      "family": 3084079104
+    },
+    {
+      "t": 36103,
+      "phase": "date-7",
+      "renderer": 2664259584,
+      "rendererWS": 2735063040,
+      "gpuProcess": 269185024,
+      "family": 3084079104
+    },
+    {
+      "t": 36304,
+      "phase": "date-8",
+      "renderer": 2677190656,
+      "rendererWS": 2747981824,
+      "gpuProcess": 269185024,
+      "family": 3094110208
+    },
+    {
+      "t": 36503,
+      "phase": "date-8",
+      "renderer": 1989550080,
+      "rendererWS": 2061918208,
+      "gpuProcess": 269185024,
+      "family": 2413371392
+    },
+    {
+      "t": 36700,
+      "phase": "date-8",
+      "renderer": 2089197568,
+      "rendererWS": 2161532928,
+      "gpuProcess": 269185024,
+      "family": 2519134208
+    },
+    {
+      "t": 36899,
+      "phase": "date-8",
+      "renderer": 2156523520,
+      "rendererWS": 2228133888,
+      "gpuProcess": 269185024,
+      "family": 2586460160
+    },
+    {
+      "t": 37097,
+      "phase": "date-8",
+      "renderer": 2192588800,
+      "rendererWS": 2262675456,
+      "gpuProcess": 269185024,
+      "family": 2622525440
+    },
+    {
+      "t": 37296,
+      "phase": "date-8",
+      "renderer": 2235179008,
+      "rendererWS": 2305605632,
+      "gpuProcess": 269176832,
+      "family": 2665111552
+    },
+    {
+      "t": 37503,
+      "phase": "date-8",
+      "renderer": 2277994496,
+      "rendererWS": 2348437504,
+      "gpuProcess": 269176832,
+      "family": 2707927040
+    },
+    {
+      "t": 37715,
+      "phase": "date-8",
+      "renderer": 2327162880,
+      "rendererWS": 2397614080,
+      "gpuProcess": 269176832,
+      "family": 2757095424
+    },
+    {
+      "t": 37909,
+      "phase": "date-8",
+      "renderer": 2372026368,
+      "rendererWS": 2442412032,
+      "gpuProcess": 269176832,
+      "family": 2801958912
+    },
+    {
+      "t": 38113,
+      "phase": "date-8",
+      "renderer": 2425585664,
+      "rendererWS": 2495397888,
+      "gpuProcess": 269176832,
+      "family": 2855518208
+    },
+    {
+      "t": 38320,
+      "phase": "date-8",
+      "renderer": 2482184192,
+      "rendererWS": 2552197120,
+      "gpuProcess": 269176832,
+      "family": 2912116736
+    },
+    {
+      "t": 38520,
+      "phase": "date-8",
+      "renderer": 2525425664,
+      "rendererWS": 2595590144,
+      "gpuProcess": 268267520,
+      "family": 2954448896
+    },
+    {
+      "t": 38715,
+      "phase": "date-8",
+      "renderer": 2558337024,
+      "rendererWS": 2628194304,
+      "gpuProcess": 268267520,
+      "family": 2987360256
+    },
+    {
+      "t": 38912,
+      "phase": "date-8",
+      "renderer": 2655862784,
+      "rendererWS": 2724687872,
+      "gpuProcess": 272912384,
+      "family": 3089522688
+    },
+    {
+      "t": 39119,
+      "phase": "date-8",
+      "renderer": 2677911552,
+      "rendererWS": 2746920960,
+      "gpuProcess": 272912384,
+      "family": 3111608320
+    },
+    {
+      "t": 39314,
+      "phase": "date-8",
+      "renderer": 2677911552,
+      "rendererWS": 2746920960,
+      "gpuProcess": 272834560,
+      "family": 3111530496
+    },
+    {
+      "t": 39518,
+      "phase": "date-8",
+      "renderer": 2677911552,
+      "rendererWS": 2746986496,
+      "gpuProcess": 272834560,
+      "family": 3111534592
+    },
+    {
+      "t": 39733,
+      "phase": "3d-1",
+      "renderer": 2670845952,
+      "rendererWS": 2741673984,
+      "gpuProcess": 273047552,
+      "family": 3105546240
+    },
+    {
+      "t": 39962,
+      "phase": "3d-1",
+      "renderer": 2732937216,
+      "rendererWS": 2800771072,
+      "gpuProcess": 279539712,
+      "family": 3174084608
+    },
+    {
+      "t": 40168,
+      "phase": "3d-1",
+      "renderer": 2788831232,
+      "rendererWS": 2858995712,
+      "gpuProcess": 306159616,
+      "family": 3256598528
+    },
+    {
+      "t": 40369,
+      "phase": "3d-1",
+      "renderer": 2805870592,
+      "rendererWS": 2876510208,
+      "gpuProcess": 312127488,
+      "family": 3282968576
+    },
+    {
+      "t": 40575,
+      "phase": "3d-1",
+      "renderer": 2808381440,
+      "rendererWS": 2878636032,
+      "gpuProcess": 311005184,
+      "family": 3284361216
+    },
+    {
+      "t": 40778,
+      "phase": "3d-1",
+      "renderer": 2808270848,
+      "rendererWS": 2878717952,
+      "gpuProcess": 311009280,
+      "family": 3284246528
+    },
+    {
+      "t": 40976,
+      "phase": "3d-1",
+      "renderer": 2808270848,
+      "rendererWS": 2878726144,
+      "gpuProcess": 311013376,
+      "family": 3284250624
+    },
+    {
+      "t": 41177,
+      "phase": "3d-1",
+      "renderer": 2808270848,
+      "rendererWS": 2878738432,
+      "gpuProcess": 311017472,
+      "family": 3284254720
+    },
+    {
+      "t": 41381,
+      "phase": "3d-1",
+      "renderer": 2808270848,
+      "rendererWS": 2878746624,
+      "gpuProcess": 307965952,
+      "family": 3281203200
+    },
+    {
+      "t": 41580,
+      "phase": "3d-1",
+      "renderer": 2808270848,
+      "rendererWS": 2878758912,
+      "gpuProcess": 307974144,
+      "family": 3281211392
+    },
+    {
+      "t": 41782,
+      "phase": "2d-1",
+      "renderer": 2814566400,
+      "rendererWS": 2883813376,
+      "gpuProcess": 324702208,
+      "family": 3307655168
+    },
+    {
+      "t": 41987,
+      "phase": "2d-1",
+      "renderer": 2817224704,
+      "rendererWS": 2886819840,
+      "gpuProcess": 324734976,
+      "family": 3310350336
+    },
+    {
+      "t": 42191,
+      "phase": "2d-1",
+      "renderer": 2817224704,
+      "rendererWS": 2886836224,
+      "gpuProcess": 324734976,
+      "family": 3310350336
+    },
+    {
+      "t": 42399,
+      "phase": "3d-2",
+      "renderer": 2821058560,
+      "rendererWS": 2889195520,
+      "gpuProcess": 322142208,
+      "family": 3311222784
+    },
+    {
+      "t": 42600,
+      "phase": "3d-2",
+      "renderer": 2834722816,
+      "rendererWS": 2904981504,
+      "gpuProcess": 321871872,
+      "family": 3324633088
+    },
+    {
+      "t": 42815,
+      "phase": "3d-2",
+      "renderer": 2836828160,
+      "rendererWS": 2906800128,
+      "gpuProcess": 321921024,
+      "family": 3326787584
+    },
+    {
+      "t": 43027,
+      "phase": "3d-2",
+      "renderer": 2837372928,
+      "rendererWS": 2906923008,
+      "gpuProcess": 321921024,
+      "family": 3327332352
+    },
+    {
+      "t": 43228,
+      "phase": "3d-2",
+      "renderer": 2837372928,
+      "rendererWS": 2906923008,
+      "gpuProcess": 321921024,
+      "family": 3327332352
+    },
+    {
+      "t": 43433,
+      "phase": "3d-2",
+      "renderer": 2837372928,
+      "rendererWS": 2906988544,
+      "gpuProcess": 320937984,
+      "family": 3326349312
+    },
+    {
+      "t": 43633,
+      "phase": "3d-2",
+      "renderer": 2837372928,
+      "rendererWS": 2906988544,
+      "gpuProcess": 320937984,
+      "family": 3326349312
+    },
+    {
+      "t": 43832,
+      "phase": "3d-2",
+      "renderer": 2837360640,
+      "rendererWS": 2906918912,
+      "gpuProcess": 320933888,
+      "family": 3326332928
+    },
+    {
+      "t": 44032,
+      "phase": "3d-2",
+      "renderer": 2837360640,
+      "rendererWS": 2906918912,
+      "gpuProcess": 320933888,
+      "family": 3326337024
+    },
+    {
+      "t": 44230,
+      "phase": "2d-2",
+      "renderer": 2837360640,
+      "rendererWS": 2906923008,
+      "gpuProcess": 320933888,
+      "family": 3326337024
+    },
+    {
+      "t": 44438,
+      "phase": "2d-2",
+      "renderer": 2846572544,
+      "rendererWS": 2916003840,
+      "gpuProcess": 319520768,
+      "family": 3334135808
+    },
+    {
+      "t": 44632,
+      "phase": "2d-2",
+      "renderer": 2846666752,
+      "rendererWS": 2916118528,
+      "gpuProcess": 319520768,
+      "family": 3334230016
+    },
+    {
+      "t": 44829,
+      "phase": "2d-2",
+      "renderer": 2846666752,
+      "rendererWS": 2916122624,
+      "gpuProcess": 318205952,
+      "family": 3332915200
+    },
+    {
+      "t": 45026,
+      "phase": "leave",
+      "renderer": 2848829440,
+      "rendererWS": 2918494208,
+      "gpuProcess": 322473984,
+      "family": 3339595776
+    },
+    {
+      "t": 45232,
+      "phase": "leave",
+      "renderer": 2848980992,
+      "rendererWS": 2918588416,
+      "gpuProcess": 322801664,
+      "family": 3340083200
+    },
+    {
+      "t": 45438,
+      "phase": "return",
+      "renderer": 2848980992,
+      "rendererWS": 2918588416,
+      "gpuProcess": 320704512,
+      "family": 3337986048
+    },
+    {
+      "t": 45634,
+      "phase": "return",
+      "renderer": 2876903424,
+      "rendererWS": 2946859008,
+      "gpuProcess": 359235584,
+      "family": 3404595200
+    },
+    {
+      "t": 45839,
+      "phase": "return",
+      "renderer": 2876915712,
+      "rendererWS": 2946949120,
+      "gpuProcess": 359239680,
+      "family": 3404611584
+    },
+    {
+      "t": 46038,
+      "phase": "return",
+      "renderer": 2876751872,
+      "rendererWS": 2946912256,
+      "gpuProcess": 359239680,
+      "family": 3404525568
+    },
+    {
+      "t": 46248,
+      "phase": "gc",
+      "renderer": 2885517312,
+      "rendererWS": 2956808192,
+      "gpuProcess": 359239680,
+      "family": 3413319680
+    },
+    {
+      "t": 46454,
+      "phase": "gc",
+      "renderer": 2302701568,
+      "rendererWS": 2380611584,
+      "gpuProcess": 359215104,
+      "family": 2814226432
+    },
+    {
+      "t": 46655,
+      "phase": "gc",
+      "renderer": 2273488896,
+      "rendererWS": 2351345664,
+      "gpuProcess": 359219200,
+      "family": 2785017856
+    },
+    {
+      "t": 46861,
+      "phase": "gc",
+      "renderer": 2273488896,
+      "rendererWS": 2351345664,
+      "gpuProcess": 359219200,
+      "family": 2785017856
+    },
+    {
+      "t": 47061,
+      "phase": "gc",
+      "renderer": 2273488896,
+      "rendererWS": 2351345664,
+      "gpuProcess": 359219200,
+      "family": 2784985088
+    },
+    {
+      "t": 47281,
+      "phase": "gc",
+      "renderer": 2282770432,
+      "rendererWS": 2360852480,
+      "gpuProcess": 355864576,
+      "family": 2790912000
+    },
+    {
+      "t": 47476,
+      "phase": "gc",
+      "renderer": 2267000832,
+      "rendererWS": 2344869888,
+      "gpuProcess": 355569664,
+      "family": 2774847488
+    },
+    {
+      "t": 47683,
+      "phase": "gc",
+      "renderer": 2267000832,
+      "rendererWS": 2344869888,
+      "gpuProcess": 355569664,
+      "family": 2774847488
+    },
+    {
+      "t": 47884,
+      "phase": "gc",
+      "renderer": 2267000832,
+      "rendererWS": 2344869888,
+      "gpuProcess": 355569664,
+      "family": 2774847488
+    },
+    {
+      "t": 48090,
+      "phase": "gc",
+      "renderer": 2266746880,
+      "rendererWS": 2344804352,
+      "gpuProcess": 356163584,
+      "family": 2775195648
+    }
+  ],
+  "pageLogs": [
+    {
+      "epoch": 1796734744148.8,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 15493504
+    },
+    {
+      "epoch": 1796734744204.5,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 53173110
+    },
+    {
+      "epoch": 1796734744214.0999,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 53175546
+    },
+    {
+      "epoch": 1796734744229.0999,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 69980272
+    },
+    {
+      "epoch": 1796734744229.0999,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 69980408
+    },
+    {
+      "epoch": 1796734744260.4,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 83786412
+    },
+    {
+      "epoch": 1796734745322.5,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 83275373
+    },
+    {
+      "epoch": 1796734745485.9,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 138071867
+    },
+    {
+      "epoch": 1796734745505.2,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 138074419
+    },
+    {
+      "epoch": 1796734745530.3,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 163845774
+    },
+    {
+      "epoch": 1796734745530.3,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 163846182
+    },
+    {
+      "epoch": 1796734745571,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 184719974
+    },
+    {
+      "epoch": 1796734746046.8,
+      "phase": "response-buffer",
+      "bytes": 50196053,
+      "jsEstimate": 224812123
+    },
+    {
+      "epoch": 1796734746678.2,
+      "phase": "response-buffer",
+      "bytes": 343609866,
+      "jsEstimate": 766690163
+    },
+    {
+      "epoch": 1796734746876.7,
+      "phase": "utf8-start",
+      "bytes": 343609866,
+      "jsEstimate": 766693567
+    },
+    {
+      "epoch": 1796734747146.5999,
+      "phase": "utf8-end",
+      "bytes": 343553550,
+      "jsEstimate": 1105308762
+    },
+    {
+      "epoch": 1796734747146.8,
+      "phase": "json-start",
+      "bytes": 343553550,
+      "jsEstimate": 1105309118
+    },
+    {
+      "epoch": 1796734747760.4,
+      "phase": "json-end",
+      "bytes": 343553550,
+      "jsEstimate": 1169568658
+    },
+    {
+      "epoch": 1796734755625.3,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 1449817756
+    },
+    {
+      "epoch": 1796734755664.5,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 1487529598
+    },
+    {
+      "epoch": 1796734755674.9,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 1487532026
+    },
+    {
+      "epoch": 1796734755690.7,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 1504336776
+    },
+    {
+      "epoch": 1796734755690.8,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 1504336944
+    },
+    {
+      "epoch": 1796734755717.2,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 1494556492
+    },
+    {
+      "epoch": 1796734755965.7,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1533371275
+    },
+    {
+      "epoch": 1796734758424.7,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 728329811
+    },
+    {
+      "epoch": 1796734758439.5,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 728332227
+    },
+    {
+      "epoch": 1796734758469.0999,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 754103522
+    },
+    {
+      "epoch": 1796734758469.2,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 754103666
+    },
+    {
+      "epoch": 1796734758505.7,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 774877518
+    },
+    {
+      "epoch": 1796734759281,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 806351210
+    },
+    {
+      "epoch": 1796734759318.0999,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 844034164
+    },
+    {
+      "epoch": 1796734759327.9,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 844036656
+    },
+    {
+      "epoch": 1796734759343.2,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 860841382
+    },
+    {
+      "epoch": 1796734759343.3,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 860841538
+    },
+    {
+      "epoch": 1796734759367.0999,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 874750702
+    },
+    {
+      "epoch": 1796734759610.5999,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 901486495
+    },
+    {
+      "epoch": 1796734761768,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 1401525069
+    },
+    {
+      "epoch": 1796734761782.7,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 1401527513
+    },
+    {
+      "epoch": 1796734761808.5999,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 1401527653
+    },
+    {
+      "epoch": 1796734761808.7,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 1401527821
+    },
+    {
+      "epoch": 1796734761848.2,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 1403467397
+    },
+    {
+      "epoch": 1796734762642,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 1441351587
+    },
+    {
+      "epoch": 1796734762677.9,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 1479034713
+    },
+    {
+      "epoch": 1796734762688.7,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 1479037477
+    },
+    {
+      "epoch": 1796734762707.9,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 1479037601
+    },
+    {
+      "epoch": 1796734762708,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 1479037769
+    },
+    {
+      "epoch": 1796734762731.0999,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 1492973037
+    },
+    {
+      "epoch": 1796734762981.0999,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1517785421
+    },
+    {
+      "epoch": 1796734765041.5999,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 2008166003
+    },
+    {
+      "epoch": 1796734765056.8,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 2008168431
+    },
+    {
+      "epoch": 1796734765090.5,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 2008168555
+    },
+    {
+      "epoch": 1796734765090.5999,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 2008168723
+    },
+    {
+      "epoch": 1796734765129.5,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 2017239599
+    },
+    {
+      "epoch": 1796734765902.5999,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 2050098505
+    },
+    {
+      "epoch": 1796734765944.0999,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 2087781507
+    },
+    {
+      "epoch": 1796734765953.5,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 2087783935
+    },
+    {
+      "epoch": 1796734765970.0999,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 2087784059
+    },
+    {
+      "epoch": 1796734765970.2,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 2087784215
+    },
+    {
+      "epoch": 1796734765993.7,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 2101724407
+    },
+    {
+      "epoch": 1796734766224.7,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 2128778535
+    },
+    {
+      "epoch": 1796734768813.4,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 882588695
+    },
+    {
+      "epoch": 1796734768828.7,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 882591111
+    },
+    {
+      "epoch": 1796734768853.7,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 908362406
+    },
+    {
+      "epoch": 1796734768853.8,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 908362562
+    },
+    {
+      "epoch": 1796734768896.2,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 922948562
+    },
+    {
+      "epoch": 1796734769888.0999,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 960836916
+    },
+    {
+      "epoch": 1796734769925.4,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 998519890
+    },
+    {
+      "epoch": 1796734769935.0999,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 998522306
+    },
+    {
+      "epoch": 1796734769949.8,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 1015327044
+    },
+    {
+      "epoch": 1796734769949.8,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 1015327200
+    },
+    {
+      "epoch": 1796734769973.2,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 1029235380
+    },
+    {
+      "epoch": 1796734770210.3,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1053545841
+    },
+    {
+      "epoch": 1796734772339.8,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 1545216191
+    },
+    {
+      "epoch": 1796734772354.7,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 1545218619
+    },
+    {
+      "epoch": 1796734772379.5999,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 1545218743
+    },
+    {
+      "epoch": 1796734772379.7,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 1545218911
+    },
+    {
+      "epoch": 1796734772418,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 1554682371
+    },
+    {
+      "epoch": 1796734773362.8,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 1587840021
+    },
+    {
+      "epoch": 1796734773399,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 1625523023
+    },
+    {
+      "epoch": 1796734773408.7,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 1625525451
+    },
+    {
+      "epoch": 1796734773425,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 1625525575
+    },
+    {
+      "epoch": 1796734773425.0999,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 1625525743
+    },
+    {
+      "epoch": 1796734773448.2,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 1639452507
+    },
+    {
+      "epoch": 1796734773681.3,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1666119735
+    },
+    {
+      "epoch": 1796734775698.4,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 2158482253
+    },
+    {
+      "epoch": 1796734775714.8,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 2158484681
+    },
+    {
+      "epoch": 1796734775744.0999,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 2158484805
+    },
+    {
+      "epoch": 1796734775744.2,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 2158484961
+    },
+    {
+      "epoch": 1796734775783.2,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 2168013497
+    },
+    {
+      "epoch": 1796734776730.3,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 2201095887
+    },
+    {
+      "epoch": 1796734776766.4,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 2238778941
+    },
+    {
+      "epoch": 1796734776776.0999,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 2238781373
+    },
+    {
+      "epoch": 1796734776792.9,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 2238781497
+    },
+    {
+      "epoch": 1796734776792.9,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 2238781665
+    },
+    {
+      "epoch": 1796734776816,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 2252739373
+    },
+    {
+      "epoch": 1796734779408.2,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1065974020
+    },
+    {
+      "epoch": 1796734779484.0999,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 1124731346
+    },
+    {
+      "epoch": 1796734779500,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 1124733774
+    },
+    {
+      "epoch": 1796734779524.4,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 1150505809
+    },
+    {
+      "epoch": 1796734779524.5999,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 1150505977
+    },
+    {
+      "epoch": 1796734779562.7,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 1156955989
+    },
+    {
+      "epoch": 1796734780298.0999,
+      "phase": "response-buffer",
+      "bytes": 4017222,
+      "jsEstimate": 1199866933
+    },
+    {
+      "epoch": 1796734780335.2,
+      "phase": "response-buffer",
+      "bytes": 16804606,
+      "jsEstimate": 1237557359
+    },
+    {
+      "epoch": 1796734780345,
+      "phase": "utf8-start",
+      "bytes": 16804606,
+      "jsEstimate": 1237559787
+    },
+    {
+      "epoch": 1796734780360.4,
+      "phase": "utf8-end",
+      "bytes": 16804606,
+      "jsEstimate": 1254364537
+    },
+    {
+      "epoch": 1796734780360.5,
+      "phase": "json-start",
+      "bytes": 16804606,
+      "jsEstimate": 1254364705
+    },
+    {
+      "epoch": 1796734780390,
+      "phase": "json-end",
+      "bytes": 16804606,
+      "jsEstimate": 1254973965
+    },
+    {
+      "epoch": 1796734780654.4,
+      "phase": "response-buffer",
+      "bytes": 6082092,
+      "jsEstimate": 1292615100
+    },
+    {
+      "epoch": 1796734782781.5,
+      "phase": "response-buffer",
+      "bytes": 25771163,
+      "jsEstimate": 1780446778
+    },
+    {
+      "epoch": 1796734782797.0999,
+      "phase": "utf8-start",
+      "bytes": 25771163,
+      "jsEstimate": 1780449206
+    },
+    {
+      "epoch": 1796734782825.2,
+      "phase": "utf8-end",
+      "bytes": 25771163,
+      "jsEstimate": 1780449318
+    },
+    {
+      "epoch": 1796734782825.2,
+      "phase": "json-start",
+      "bytes": 25771163,
+      "jsEstimate": 1780449474
+    },
+    {
+      "epoch": 1796734782866,
+      "phase": "json-end",
+      "bytes": 25771163,
+      "jsEstimate": 1788467894
+    }
+  ],
+  "workerLogs": [],
+  "errors": []
+}

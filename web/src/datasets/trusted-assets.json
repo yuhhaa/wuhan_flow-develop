@@ -1,0 +1,68 @@
+[
+  {
+    "file": "/packages/sample-points.csv",
+    "digest": "74450f14d8012664492632ee3e80d27420271a9bc622691b82b594b6f5af7ab9",
+    "kind": "point-test",
+    "name": "跨日三车逐点测试数据"
+  },
+  {
+    "file": "/packages/sample-A.json",
+    "digest": "15aa92e361be30b04fa71f6caff17369bd66b420ee1d55f2c8e57678dc48c059",
+    "kind": "trajectory",
+    "label": "合成样例 A"
+  },
+  {
+    "file": "/packages/attributes-A.json",
+    "digest": "9d8ed7469d02bdcf2410eb9d001aef0c190f19922eb1f2b8dd3941b2bebc8c7e",
+    "kind": "attributes",
+    "label": "样例 A 车辆属性"
+  },
+  {
+    "file": "/packages/sample-B.json",
+    "digest": "902f161aef8d5367fea415b74b2b58c297798b66378f0e12615c361eb622bd62",
+    "kind": "trajectory",
+    "label": "合成样例 B"
+  },
+  {
+    "file": "/packages/attributes-B.json",
+    "digest": "417d74eb7cd6cbb5ec1a50b083a29e7a0a80e97bdf1e12f502773fbf50ccc0d1",
+    "kind": "attributes",
+    "label": "样例 B 车辆属性"
+  },
+  {
+    "file": "/packages/attributes-B-partial.json",
+    "digest": "e43c520a3f0e18fa2e4b63a9b139fa47a968ba9993739f793650889affc4ee12",
+    "kind": "attributes",
+    "label": "样例 B 部分属性"
+  },
+  {
+    "file": "/packages/attributes-B-conflict.json",
+    "digest": "2c69980aeb60912685b2cae2f537616b1bc8263a17915588390f332523a686ad",
+    "kind": "attributes",
+    "label": "样例 B 冲突测试"
+  },
+  {
+    "file": "/packages/sample-T.json",
+    "digest": "550129f56392437e0c54cd57b5be5eb0ffc067e548ff8d6bc9391d85353cfed7",
+    "kind": "trajectory",
+    "label": "标准轨迹模板"
+  },
+  {
+    "file": "/packages/sample-import.csv",
+    "digest": "dcbccbfae4802de214fd0d4713bdd590c1fc97714f2f919c0ec32478f03bd72d",
+    "kind": "trajectory",
+    "name": "登记合成跨格式样例"
+  },
+  {
+    "file": "/packages/sample-import.json",
+    "digest": "0506282e3c634b6ef803f664702162cf50d412148197f764062da053d7ca6ae5",
+    "kind": "trajectory",
+    "name": "登记合成跨格式样例"
+  },
+  {
+    "file": "/packages/sample-import.geojson",
+    "digest": "98767ee185c34f156dd0339477ce28e80dea063c61ee3dad53d93329290c5b06",
+    "kind": "trajectory",
+    "name": "登记合成跨格式样例"
+  }
+]

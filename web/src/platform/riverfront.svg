@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" fill="none">
+  <title>武汉两江夜色 · 城市插画</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#071428"/><stop offset=".30" stop-color="#123667"/>
+      <stop offset=".52" stop-color="#267397"/><stop offset=".68" stop-color="#f0b49f"/>
+    </linearGradient>
+    <linearGradient id="river" x2=".16" y2="1">
+      <stop stop-color="#20537b"/><stop offset=".46" stop-color="#103050"/><stop offset="1" stop-color="#071930"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#78faff" stop-opacity=".84"/><stop offset="1" stop-color="#229de1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#ffe9b1"/><stop offset=".22" stop-color="#ffba87" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#f17980" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffac7"/><stop offset=".45" stop-color="#ffb358"/><stop offset="1" stop-color="#b63f28"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="0">
+      <stop stop-color="#4485ad"/><stop offset=".3" stop-color="#193869"/><stop offset=".34" stop-color="#0a1d47"/><stop offset="1" stop-color="#136288"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#65dcfe"/><stop offset="1" stop-color="#1f73dc" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="pier" x2="1" y2=".1">
+      <stop stop-color="#f79360"/><stop offset=".09" stop-color="#493952"/><stop offset=".36" stop-color="#172442"/><stop offset=".4" stop-color="#070f21"/>
+    </linearGradient>
+    <pattern id="lit" width="16" height="21" patternUnits="userSpaceOnUse">
+      <path stroke="#5bd7ff" stroke-width="1.6" d="M1 2h2m1 0h4m5 0h2M4 7h2m1 0h4m1 0h3M1 17h5m2 0h3M1 12h7" opacity=".72"/>
+      <path stroke="#ffce9c" stroke-width="1.6" d="M5 2h3M1 7h2M5 17h3M9 12h6"/>
+    </pattern>
+    <pattern id="stars" width="211" height="121" patternUnits="userSpaceOnUse" fill="#d0faff">
+      <circle cx="34" cy="43" r=".85"/><circle cx="79" cy="41" r=".6"/><circle cx="62" cy="56" r=".5"/>
+      <circle cx="115" cy="94" r=".9"/><circle cx="105" cy="68" r=".55"/>
+      <circle cx="189" cy="18" r=".6"/><circle cx="162" cy="80" r=".65"/><circle cx="28" cy="100" r=".5"/>
+    </pattern>
+    <pattern id="ripples" width="106" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 3h30m12 0h27M15 8h53m3 0h28M5 13h42m-6 3h46M70 20h36M0 20h18m-7 3h50m13 0h6M37 26h15" stroke="#061633" stroke-width="2.2"/>
+      <path d="M5 10h19m-9 8h23M74 26h17" stroke="#5db7d9" stroke-opacity=".43"/>
+    </pattern>
+    <g id="block">
+      <path d="M0 0v-38h8v-19h7v-5h14v23h9v-44h21v52h5v-16h16v-11h13v20h8v-29h8v-5h7v6h6V0Z" fill="#0d2e59"/>
+      <path d="M10 -3v-50h17v50M39 -3v-78h17v78M65 -4v-38h14v38m3 0v-47h9v47m12 0v-59h15v59" fill="url(#lit)" opacity=".67"/>
+      <path d="M9 -40v-17h20M38 -33v-50h21M65 -36v-11h15M103 -49v-17h17" stroke="#8be5ff"/>
+    </g>
+    <g id="tower">
+      <path d="M-21 0v-109l9 -6v-6H8v5l12 9V0" fill="url(#glass)"/>
+      <path d="M-18 -2v-106h33V-2" fill="url(#lit)" opacity=".66"/>
+      <path d="M-21 -1v-108l9 -6v-6H8v5l12 9v72M-9 -115v100" stroke="url(#beam)" stroke-width="2"/>
+      <path d="M-15 -108H16M-15 -105H16M-18 -72h32" stroke="#ffbd9d"/>
+    </g>
+    <g id="bank">
+      <use href="#block" x="110"/><use href="#block" x="238"/>
+      <use href="#tower" transform="translate(344) scale(.8 .85)"/>
+      <use href="#tower" transform="translate(382) scale(.8 1.15)"/>
+      <use href="#tower" transform="translate(413) scale(.54 .8)"/>
+      <use href="#block" x="428"/>
+      <use href="#tower" transform="translate(545) scale(.75 1.21)"/>
+      <use href="#tower" transform="translate(584) scale(.9 .85)"/>
+      <use href="#block" x="596"/><use href="#block" x="716"/>
+      <use href="#tower" transform="translate(816) scale(.84 .79)"/>
+      <use href="#block" x="835"/><use href="#block" x="955"/><use href="#block" x="1078"/>
+    </g>
+    <g id="greenland">
+      <path d="M-33 0Q-31 -151 -15 -205L12 -221L20 -213Q24 -166 37 0" fill="url(#glass)" stroke="#6ae8ff"/>
+      <path d="M-26 0Q-24 -132 -14 -193L9 -207L13 -201L26 0" fill="url(#lit)" opacity=".83"/>
+      <path d="M-33 0Q-30 -148 -15 -205L12 -221L-3 -184L-9 0M12 -221L27 -38" stroke="url(#beam)" stroke-width="3"/>
+      <path d="M-18 -188L6 -203M-21 -170L5 -182M-25 -132L3 -145M-26 -105L4 -116M-29 -80L3 -92M-32 -48L3 -58" stroke="#a3ffff" stroke-width="1.8"/>
+      <path d="M8 -219l4 -6 5 3" stroke="#fff"/>
+    </g>
+    <g id="eave">
+      <path d="M-34 0h68v20h-68z" fill="#712533"/>
+      <path d="M-30 0v20m8 -20v20m10 -20v20M0 0v20M12 0v20m10 -20v20m8 -20v20" stroke="url(#gold)" stroke-width="4"/>
+      <path d="M-43 13H43M-43 16H43" stroke="#ffd997" stroke-width="1.8"/>
+      <path d="M-55 -7Q-45 0 -24 -10L0 -17L24 -10Q45 0 55 -7L46 2L0 4L-46 2Z" fill="#51263a"/>
+      <path d="M-56 -10Q-48 4 -22 -10L0 -17L22 -10Q48 4 56 -10M-48 -1Q0 7 48 -1" stroke="url(#gold)" stroke-width="2.4"/>
+      <path d="M-49 -2l-1 7M49 -2l1 7" stroke="#ffb65d" stroke-width="2"/>
+    </g>
+    <g id="lamp"><circle r="9" fill="url(#sun)"/><circle r="1.4" fill="#fff9cf"/></g>
+    <g id="span">
+      <path d="M0 26h25l-3 6v25l3 5h-26l3 -5V32Z" fill="url(#pier)"/>
+      <path d="M-3 59h30v6H-3Z" fill="#071527"/>
+      <path d="M0 5H150V26H0Z" fill="#09182b"/>
+      <path d="M0 25L15 7L30 25L45 7L60 25L75 7L90 25L105 7L120 25L135 7L150 25M0 26H150M0 8H150" stroke="#b95739" stroke-width="2.7"/>
+      <path d="M0 25L15 7L30 25L45 7L60 25L75 7L90 25L105 7L120 25L135 7L150 25M0 26H150M0 8H150" stroke="#ffbd68" stroke-width=".9"/>
+      <path d="M10 0v-14l4 -2M60 0v-14l4 -2M110 0v-14l4 -2" stroke="#618baf" stroke-width="1.3"/>
+      <use href="#lamp" x="14" y="-16"/><use href="#lamp" x="64" y="-16"/><use href="#lamp" x="114" y="-16"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        .lights{animation:cross 11s linear infinite}
+        .return{animation:cross 15s linear infinite reverse}
+        @keyframes cross {to{stroke-dashoffset:-1030}}
+      }
+    </style>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1120V440H0Z"/>
+  <path fill="url(#stars)" opacity=".64" d="M0 0H1120V220H0Z"/>
+  <ellipse cx="661" cy="216" rx="550" ry="204" fill="url(#light)" opacity=".37"/>
+  <ellipse cx="910" cy="202" rx="350" ry="154" fill="url(#sun)" opacity=".51"/>
+  <circle cx="869" cy="114" r="77" fill="url(#sun)" opacity=".46"/>
+  <circle cx="869" cy="114" r="33" fill="#fff3d7"/>
+  <path d="M326 187l196 -16 -88 11 145 -6 -173 14ZM706 138l226 -17 -88 11 165 -6 -196 13ZM791 161l203 -17 -81 11 222 -7 -234 14Z" fill="#ffd9cf" opacity=".27"/>
+  <path d="M223 260L416 201L480 217L577 180L682 215L745 199L794 213L843 186L881 196L963 164L1020 180L1120 153V285H223Z" fill="#264875" opacity=".67"/>
+  <use href="#bank" transform="translate(33 260) scale(1 .94)" opacity=".42"/>
+  <use href="#bank" y="280"/>
+  <use href="#greenland" x="674" y="275"/>
+  <g transform="translate(468 271)">
+    <path d="M0 -204V0M-1 -160L-6 -62L-17 0H17L6 -62L1 -160" stroke="#8edbff" stroke-width="2.1" fill="#134678"/>
+    <path d="M0 -205v42M-4 -151H4V-122H-4Z" stroke="#fda686" stroke-width="2"/>
+    <path d="M-13 -127H13L7 -113H-7Z" fill="#14294d" stroke="#ef9370"/>
+    <path d="M-11 -123H11M-10 -119H10M-8 -102H8" stroke="#ffe49c" stroke-width="2"/>
+    <use href="#lamp" y="-204"/>
+  </g>
+  <use href="#tower" transform="translate(737 279) scale(1.18 1.17)"/>
+  <use href="#tower" transform="translate(629 274) scale(.87 1.16)"/>
+  <use href="#block" transform="translate(514 281) scale(1.68 .76)"/>
+  <path d="M0 264L280 250L345 265L433 232L463 229L512 248L564 257L599 268L755 269L794 250L834 243L877 216L977 184L1120 207V286H0Z" fill="#071c33"/>
+  <path d="M830 263L930 197L1010 175L1120 199V282Z" fill="#0b2742"/>
+  <ellipse cx="964" cy="144" rx="160" ry="138" fill="url(#sun)" opacity=".43"/>
+  <g transform="translate(970 184)">
+    <path fill="#0c1931" d="M-77 24L-51 0H51L86 24Z"/>
+    <path stroke="#ffad5a" stroke-width="3" d="M-65 20L-49 2H49L67 18M-42 0H42"/>
+    <use href="#eave" transform="translate(0 -21) scale(1.23 1.17)"/>
+    <use href="#eave" transform="translate(0 -43) scale(1.1 1.09)"/>
+    <use href="#eave" transform="translate(0 -63) scale(1 .97)"/>
+    <use href="#eave" transform="translate(0 -81) scale(.9)"/>
+    <use href="#eave" transform="translate(0 -97) scale(.85 .87)"/>
+    <path d="M-46 -102Q-28 -99 0 -134Q28 -99 46 -102Q0 -91 -46 -102" fill="#8c3229" stroke="#ffd78c" stroke-width="2.2"/>
+    <path d="M0 -145v17M-5 -135H5M-4 -139H4M-19 -105L0 -132L19 -105" stroke="#ffe5a1" stroke-width="2"/>
+    <use href="#lamp" y="-145"/>
+  </g>
+  <path d="M804 264L852 248L903 243L943 228L1014 208L1070 221L1120 211M312 272H1120" stroke="#ffbbbb" stroke-width="2" stroke-dasharray="6 6 2 4 2 3 2 1"/>
+  <path d="M0 282H1120V440H0Z" fill="url(#river)"/>
+  <use href="#bank" transform="translate(0 283) scale(1 -.76)" opacity=".75"/>
+  <use href="#greenland" transform="translate(674 282) scale(1 -.8)" opacity=".42"/>
+  <ellipse cx="645" cy="323" rx="90" ry="132" fill="url(#light)" opacity=".68"/>
+  <ellipse cx="753" cy="330" rx="47" ry="124" fill="url(#light)" opacity=".43"/>
+  <ellipse cx="964" cy="334" rx="69" ry="126" fill="url(#sun)" opacity=".61"/>
+  <ellipse cx="466" cy="315" rx="44" ry="118" fill="url(#sun)" opacity=".58"/>
+  <path d="M0 282H1120V440H0Z" fill="url(#ripples)" opacity=".65"/>
+  <path d="M126 276L1120 209V223L126 282" fill="#0a162a"/>
+  <g transform="matrix(1 -.067 0 1 0 275)">
+    <use href="#span" transform="translate(230 0) scale(.34 .59)"/>
+    <use href="#span" transform="translate(281 0) scale(.42 .66)"/>
+    <use href="#span" transform="translate(344 0) scale(.51 .75)"/>
+    <use href="#span" transform="translate(420.5 0) scale(.64 .84)"/>
+    <use href="#span" transform="translate(516.5 0) scale(.8 .96)"/>
+    <use href="#span" transform="translate(636.5 0) scale(1 1.1)"/>
+    <use href="#span" transform="translate(786.5 0) scale(1.22 1.26)"/>
+    <use href="#span" transform="translate(969.5 0) scale(1.57 1.48)"/>
+    <path d="M200 0H1120" stroke="#ff785c" stroke-width="4"/>
+    <path d="M200 -2H1120" stroke="#ffcca2" stroke-width="1.4"/>
+    <path d="M200 3H1120" stroke="#00cfff" stroke-width="2.4"/>
+    <path class="lights" d="M200 -2H1120" stroke="#fff9cf" stroke-width="2.3" stroke-dasharray="43 28 10 70 26 29"/>
+    <path class="return" d="M200 3H1120" stroke="#e7ffff" stroke-width="2.5" stroke-dasharray="25 15 12 80 20 54"/>
+  </g>
+  <path d="M360 373l445 7 -449 6M764 400l322 10 -330 3M710 347l221 4 -227 4" fill="#6ae7ff" opacity=".17"/>
+  <g transform="translate(655 367)">
+    <path d="M-12 0h150l-12 9H-7Z" fill="#071528"/>
+    <path d="M0 -3v-17h18v-6h8v6h7v17" fill="#68859a"/>
+    <path d="M0 -16h32M10 -22v-12" stroke="#f9e3b7" stroke-width="2"/>
+    <path d="M34 -2v-10h85v10Z" fill="#bf5a43"/>
+    <path d="M51 -12v10M65 -12v10M79 -12v10M93 -12v10M107 -12v10" stroke="#302445" stroke-width="2"/>
+    <use href="#lamp" x="10" y="-33"/><use href="#lamp" x="119" y="-4"/>
+  </g>
+  <path d="M682 394Q555 323 26 311V440H748Z" fill="#081a30"/>
+  <path d="M0 336Q556 327 670 450" stroke="#07619a" stroke-width="26"/>
+  <path d="M0 334Q564 327 670 450" stroke="#062848" stroke-width="22"/>
+  <path class="lights" d="M0 330Q564 324 679 450" stroke="#55f8ff" stroke-width="3" stroke-dasharray="108 12 63 23"/>
+  <path class="return" d="M0 340Q564 335 658 450" stroke="#ff8a5a" stroke-width="4" stroke-dasharray="64 10 38 40 42 12"/>
+  <path d="M0 345Q560 339 652 450" stroke="#ffca79" stroke-width="1.5"/>
+</svg>

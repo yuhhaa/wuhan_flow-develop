@@ -1,0 +1,13 @@
+{
+  "method_version": "demo-distance-pair-v1",
+  "factor_version": "illustrative-co2-20260926-v1",
+  "unit": "kg CO2 / synthetic vehicle-km",
+  "baseline_id": "demo-same-activity-all-combustion",
+  "scenario_id": "demo-synthetic-energy-mix",
+  "boundary": "仅演示移动活动的尾气 CO₂；不含怠速、电力上游、制造与生命周期",
+  "combustion_kg_per_km": { "light": 0.24, "medium": 0.6, "heavy": 1.0 },
+  "electric_tailpipe_kg_per_km": 0,
+  "assumption": "合成 electric 类别专指假设纯电车辆；与相同活动集合的全燃油假设基准比较。系数为交互演示设定，非官方因子，不用于真实核算。",
+  "unknown_policy": "能源或车型 unknown 的移动片段排除配对计算；披露公里覆盖率，不将 unknown 视为零排放。",
+  "activity": "逐一去重的合成片段，在查询半开时段内裁剪后的地理路径长度；每个 render_id 只计一次，不乘粒子权重。"
+}

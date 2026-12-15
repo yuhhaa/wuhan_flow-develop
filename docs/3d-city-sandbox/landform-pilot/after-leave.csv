@@ -1,0 +1,7 @@
+﻿round,version,interactive_ms,after_leave_renderer_mib,after_leave_gpu_mib,Buffer,Texture,Program
+1,baseline,2328.32,1449.87,287.52,61,14,16
+1,trial,2051.61,1485.24,318.58,51,10,34
+2,baseline,2021.15,1441.66,286.95,61,14,16
+2,trial,2314.89,1477.98,309.56,51,10,34
+3,baseline,2028.79,1453.63,289.17,61,14,16
+3,trial,2064.69,1490.89,312.92,51,10,34

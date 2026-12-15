@@ -1,0 +1,343 @@
+{
+  "browser": "158.0.4370.61",
+  "checks": [
+    "paused camera, time, dataset and region preserved",
+    "buildings, particles, road lighting and area display settings accepted",
+    "offline style reload",
+    "failed asset returns to 2D",
+    "playback continues across toggle",
+    "computed planner route geometry identical through both mode switches"
+  ],
+  "pageErrors": [],
+  "cycles": [
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 89.71272277832031,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 89.85161209106445,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 89.95075988769531,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.02442169189453,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.12920761108398,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.18028259277344,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.17827987670898,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.25231552124023,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.24937438964844,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    },
+    {
+      "canvases": 2,
+      "workers": 2,
+      "pendingRaf": 1,
+      "resources": {
+        "heapMiB": 90.39070892333984,
+        "gl": {
+          "Buffer": 337,
+          "Texture": 101,
+          "Program": 18
+        },
+        "three": null
+      }
+    }
+  ],
+  "before2D": {
+    "time": 0,
+    "playing": false,
+    "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+    "regions": [],
+    "center": [
+      114.292,
+      30.57858
+    ],
+    "zoom": 17.3,
+    "bearing": 0,
+    "canvases": 2,
+    "style": 0
+  },
+  "heapBefore": {
+    "heapMiB": 84.02888870239258,
+    "gl": {
+      "Buffer": 222,
+      "Texture": 125,
+      "Program": 11
+    },
+    "three": null
+  },
+  "after3D": {
+    "time": 0,
+    "playing": false,
+    "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+    "regions": [],
+    "center": [
+      114.29200000000014,
+      30.578579999999988
+    ],
+    "zoom": 17.3,
+    "bearing": 0,
+    "canvases": 2,
+    "style": 1
+  },
+  "street": {
+    "heapMiB": 90.72227096557617,
+    "gl": {
+      "Buffer": 836,
+      "Texture": 346,
+      "Program": 18
+    },
+    "three": {
+      "details": 13,
+      "pending": 0,
+      "failed": [],
+      "urls": [
+        "/geo/city-sandbox/woodland.glb",
+        "/geo/city-sandbox/districts/48003-12844-roof.glb",
+        "/geo/city-sandbox/districts/48003-12844-faces.glb",
+        "/geo/city-sandbox/districts/48002-12844-roof.glb",
+        "/geo/city-sandbox/districts/48002-12844-faces.glb",
+        "/geo/city-sandbox/districts/48003-12845-roof.glb",
+        "/geo/city-sandbox/districts/48003-12845-faces.glb",
+        "/geo/city-sandbox/districts/48002-12845-roof.glb",
+        "/geo/city-sandbox/districts/48002-12845-faces.glb",
+        "/geo/city-sandbox/districts/48004-12845-roof.glb",
+        "/geo/city-sandbox/districts/48002-12843-roof.glb",
+        "/geo/city-sandbox/districts/48003-12846-roof.glb",
+        "/geo/city-sandbox/districts/48002-12846-roof.glb"
+      ],
+      "geometries": 29,
+      "textures": 0,
+      "triangles": 86965,
+      "drawCalls": 22
+    }
+  },
+  "streetFramesPaused": {
+    "samples": 487,
+    "p50": 8.400000002235174,
+    "p95": 10.5
+  },
+  "bridgeResources": {
+    "heapMiB": 212.8750457763672,
+    "gl": {
+      "Buffer": 1151,
+      "Texture": 556,
+      "Program": 17
+    },
+    "three": {
+      "details": 8,
+      "pending": 0,
+      "failed": [],
+      "urls": [
+        "/geo/city-sandbox/woodland.glb",
+        "/geo/city-sandbox/bridge-detail.glb",
+        "/geo/city-sandbox/districts/48001-12831-roof.glb",
+        "/geo/city-sandbox/districts/48001-12831-faces.glb",
+        "/geo/city-sandbox/districts/48002-12831-roof.glb",
+        "/geo/city-sandbox/districts/48002-12831-faces.glb",
+        "/geo/city-sandbox/districts/47997-12835-roof.glb",
+        "/geo/city-sandbox/districts/47997-12835-faces.glb"
+      ],
+      "geometries": 18,
+      "textures": 0,
+      "triangles": 84897,
+      "drawCalls": 13
+    }
+  },
+  "bridgeTrip": {
+    "id": "SYN-DAY-0351",
+    "edge": "osm-455183575-forward",
+    "t": 2136.8944050693854,
+    "end": 2210.256516738619,
+    "xy": [
+      114.28638667528877,
+      30.550114158661664
+    ]
+  },
+  "motionA": {
+    "time": 2136.9944050693853,
+    "xy": [
+      114.28639766132369,
+      30.550108120564634
+    ]
+  },
+  "motionB": {
+    "time": 2140.911405069388,
+    "xy": [
+      114.2868279843117,
+      30.549871608304002
+    ]
+  },
+  "bridgeEnd": {
+    "time": 2140.911405069388,
+    "playing": false,
+    "dataset": "daily-v2.0.2-citywide-independent-demand-2026-10-18-20261018-2000-policy-demo-policy-v1-2026-10-18-7-19-occupancy",
+    "regions": [],
+    "center": [
+      114.28638667528877,
+      30.550114158661664
+    ],
+    "zoom": 17,
+    "bearing": 0,
+    "canvases": 2,
+    "style": 1
+  },
+  "beforeCycles": {
+    "heapMiB": 90.02708053588867,
+    "gl": {
+      "Buffer": 198,
+      "Texture": 46,
+      "Program": 18
+    },
+    "three": null
+  },
+  "tower": {
+    "heapMiB": 97.02010345458984,
+    "gl": {
+      "Buffer": 675,
+      "Texture": 221,
+      "Program": 18
+    },
+    "three": {
+      "details": 12,
+      "pending": 0,
+      "failed": [],
+      "urls": [
+        "/geo/city-sandbox/woodland.glb",
+        "/geo/city-sandbox/bridge-detail.glb",
+        "/geo/city-sandbox/tower-detail.glb",
+        "/geo/city-sandbox/districts/48004-12829-faces.glb",
+        "/geo/city-sandbox/districts/48004-12829-roof.glb",
+        "/geo/city-sandbox/districts/48004-12830-roof.glb",
+        "/geo/city-sandbox/districts/48004-12830-faces.glb",
+        "/geo/city-sandbox/districts/48005-12829-roof.glb",
+        "/geo/city-sandbox/districts/48005-12829-faces.glb",
+        "/geo/city-sandbox/districts/48005-12830-roof.glb",
+        "/geo/city-sandbox/districts/48005-12830-faces.glb",
+        "/geo/city-sandbox/districts/48003-12829-roof.glb"
+      ],
+      "geometries": 58,
+      "textures": 0,
+      "triangles": 121425,
+      "drawCalls": 34
+    }
+  },
+  "frames3D": {
+    "samples": 496,
+    "p50": 8.300000000745058,
+    "p95": 10.100000001490116
+  },
+  "frames2D": {
+    "samples": 502,
+    "p50": 8.399999998509884,
+    "p95": 8.899999998509884
+  }
+}

@@ -1,0 +1,5765 @@
+{
+  "state": {
+    "center": [
+      114.1808,
+      30.47744
+    ],
+    "zoom": 16.08,
+    "pitch": 28,
+    "bearing": 66,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ],
+    "clock": "28800",
+    "owners": [
+      "way/615187815",
+      "way/615187816",
+      "way/615187822"
+    ],
+    "shell": [
+      0,
+      0
+    ],
+    "gl": {
+      "Buffer": 308,
+      "Texture": 61,
+      "Program": 18
+    },
+    "marks": {
+      "request": 14295.19999999553,
+      "downloaded": 14321.5,
+      "parsed": 14337.29999999702,
+      "uploadStart": 14341.19999999553,
+      "drawSubmitted": 14364.5
+    },
+    "requests": [
+      {
+        "start": 14295.69999999553,
+        "response": 14298.60000000149,
+        "transfer": 143051,
+        "encoded": 142751
+      }
+    ],
+    "canvases": 1
+  },
+  "sources": {
+    "basemap": {
+      "type": "vector",
+      "url": "https://tiles.openfreemap.org/planet"
+    },
+    "water": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "green": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "roads": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "buildings": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "regions": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "query-road-glow": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "nature-relief": {
+      "type": "raster",
+      "tiles": [
+        "http://127.0.0.1:55514/geo/landform-r1/relief/{z}/{x}/{y}.png"
+      ],
+      "bounds": [
+        113.69665,
+        29.97287,
+        115.07694,
+        31.36225
+      ],
+      "minzoom": 7,
+      "maxzoom": 12,
+      "tileSize": 256
+    },
+    "nature-vector": {
+      "type": "vector",
+      "tiles": [
+        "http://127.0.0.1:55514/geo/nature/20261210-r1/vector/{z}/{x}/{y}.pbf"
+      ],
+      "minzoom": 7,
+      "maxzoom": 14,
+      "bounds": [
+        113.69665,
+        29.97287,
+        115.07694,
+        31.36225
+      ]
+    },
+    "sandbox-parks": {
+      "type": "geojson",
+      "data": "inline GeoJSON"
+    },
+    "wuhan-lod1-first": {
+      "type": "vector",
+      "url": "http://127.0.0.1:55514/geo/lod1/city-2a/tiles.json"
+    }
+  },
+  "light": {
+    "anchor": "map",
+    "color": "#fff2dc",
+    "intensity": 0.57,
+    "position": [
+      1.5,
+      315,
+      50
+    ]
+  },
+  "layers": [
+    {
+      "index": 0,
+      "id": "ground",
+      "type": "background",
+      "paint": {
+        "background-color": "#162235"
+      },
+      "features": 0
+    },
+    {
+      "index": 1,
+      "id": "base-landuse",
+      "type": "fill",
+      "source": "basemap",
+      "sourceLayer": "landuse",
+      "paint": {
+        "fill-color": "#1c2c3c",
+        "fill-opacity": 0.8
+      },
+      "features": 0
+    },
+    {
+      "index": 2,
+      "id": "base-landcover",
+      "type": "fill",
+      "source": "basemap",
+      "sourceLayer": "landcover",
+      "paint": {
+        "fill-color": "#203d38",
+        "fill-opacity": 0.55
+      },
+      "features": 0
+    },
+    {
+      "index": 3,
+      "id": "nature-relief",
+      "type": "raster",
+      "source": "nature-relief",
+      "paint": {
+        "raster-opacity": 0.82,
+        "raster-fade-duration": 0
+      },
+      "features": 0
+    },
+    {
+      "index": 4,
+      "id": "base-park",
+      "type": "fill",
+      "source": "basemap",
+      "sourceLayer": "park",
+      "paint": {
+        "fill-color": "#25443d",
+        "fill-opacity": 0.65
+      },
+      "features": 0
+    },
+    {
+      "index": 5,
+      "id": "base-water",
+      "type": "fill",
+      "source": "basemap",
+      "sourceLayer": "water",
+      "paint": {
+        "fill-color": "#0b3347"
+      },
+      "features": 0
+    },
+    {
+      "index": 6,
+      "id": "base-waterway",
+      "type": "line",
+      "source": "basemap",
+      "sourceLayer": "waterway",
+      "paint": {
+        "line-color": "#24536a",
+        "line-width": 1.4
+      },
+      "features": 0
+    },
+    {
+      "index": 7,
+      "id": "region-fill",
+      "type": "fill",
+      "source": "regions",
+      "layout": {
+        "visibility": "none"
+      },
+      "filter": [
+        "all",
+        [
+          "==",
+          [
+            "geometry-type"
+          ],
+          "Polygon"
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "get",
+              "code"
+            ],
+            [
+              "literal",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-color": "#7967BF",
+        "fill-opacity": 0.025,
+        "fill-antialias": false
+      },
+      "features": 0
+    },
+    {
+      "index": 8,
+      "id": "selected-fill",
+      "type": "fill",
+      "source": "regions",
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "==",
+          [
+            "geometry-type"
+          ],
+          "Polygon"
+        ],
+        [
+          "in",
+          [
+            "get",
+            "code"
+          ],
+          [
+            "literal",
+            []
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-color": "#7967BF",
+        "fill-opacity": [
+          "-",
+          1,
+          [
+            "^",
+            0.88,
+            [
+              "coalesce",
+              [
+                "get",
+                "display_fill_fraction"
+              ],
+              1
+            ]
+          ]
+        ],
+        "fill-antialias": false
+      },
+      "features": 0
+    },
+    {
+      "index": 9,
+      "id": "nature-green",
+      "type": "fill",
+      "source": "nature-vector",
+      "sourceLayer": "green",
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "k"
+          ],
+          "scrub",
+          "#627252",
+          "grass",
+          "#768361",
+          "#697a59"
+        ],
+        "fill-opacity": 0.72
+      },
+      "features": 0
+    },
+    {
+      "index": 10,
+      "id": "nature-wood",
+      "type": "fill",
+      "source": "nature-vector",
+      "sourceLayer": "wood",
+      "paint": {
+        "fill-color": "#475f4a",
+        "fill-opacity": 0.63
+      },
+      "features": 0
+    },
+    {
+      "index": 11,
+      "id": "nature-park",
+      "type": "line",
+      "source": "nature-vector",
+      "sourceLayer": "park",
+      "paint": {
+        "line-color": "#899379",
+        "line-opacity": 0.8,
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          7,
+          0.35,
+          15,
+          1.5
+        ]
+      },
+      "features": 1
+    },
+    {
+      "index": 12,
+      "id": "nature-water",
+      "type": "fill",
+      "source": "nature-vector",
+      "sourceLayer": "water",
+      "filter": [
+        "!",
+        [
+          "has",
+          "variable"
+        ]
+      ],
+      "paint": {
+        "fill-color": [
+          "match",
+          [
+            "get",
+            "k"
+          ],
+          "river",
+          "#37656b",
+          "reservoir",
+          "#416e71",
+          "lake",
+          "#365e70",
+          "#3b646b"
+        ],
+        "fill-outline-color": "#496d70"
+      },
+      "features": 1
+    },
+    {
+      "index": 13,
+      "id": "nature-basin",
+      "type": "line",
+      "source": "nature-vector",
+      "sourceLayer": "water",
+      "filter": [
+        "has",
+        "variable"
+      ],
+      "paint": {
+        "line-color": "#698284",
+        "line-dasharray": [
+          3,
+          2
+        ],
+        "line-width": 1
+      },
+      "features": 0
+    },
+    {
+      "index": 14,
+      "id": "nature-channel",
+      "type": "line",
+      "source": "nature-vector",
+      "sourceLayer": "channel",
+      "filter": [
+        "!",
+        [
+          "has",
+          "buried"
+        ]
+      ],
+      "paint": {
+        "line-color": "#567c7e",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          7,
+          0.35,
+          15,
+          1.5
+        ]
+      },
+      "features": 0
+    },
+    {
+      "index": 15,
+      "id": "base-buildings",
+      "type": "fill-extrusion",
+      "source": "basemap",
+      "sourceLayer": "building",
+      "min": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all",
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.29,
+                      30.542
+                    ],
+                    [
+                      114.303,
+                      30.542
+                    ],
+                    [
+                      114.303,
+                      30.551
+                    ],
+                    [
+                      114.29,
+                      30.551
+                    ],
+                    [
+                      114.29,
+                      30.542
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.267,
+                      30.552
+                    ],
+                    [
+                      114.28,
+                      30.552
+                    ],
+                    [
+                      114.28,
+                      30.561
+                    ],
+                    [
+                      114.267,
+                      30.561
+                    ],
+                    [
+                      114.267,
+                      30.552
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.282,
+                      30.574
+                    ],
+                    [
+                      114.312,
+                      30.574
+                    ],
+                    [
+                      114.312,
+                      30.598
+                    ],
+                    [
+                      114.282,
+                      30.598
+                    ],
+                    [
+                      114.282,
+                      30.574
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Point",
+                "coordinates": [
+                  114.2970471,
+                  30.54707765
+                ]
+              }
+            ],
+            0
+          ]
+        ],
+        [
+          "all",
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.185,
+                      30.49
+                    ],
+                    [
+                      114.425,
+                      30.49
+                    ],
+                    [
+                      114.425,
+                      30.675
+                    ],
+                    [
+                      114.185,
+                      30.675
+                    ],
+                    [
+                      114.185,
+                      30.49
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.125,
+                      30.435
+                    ],
+                    [
+                      114.205,
+                      30.435
+                    ],
+                    [
+                      114.205,
+                      30.485
+                    ],
+                    [
+                      114.125,
+                      30.485
+                    ],
+                    [
+                      114.125,
+                      30.435
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.515,
+                      30.62
+                    ],
+                    [
+                      114.606,
+                      30.62
+                    ],
+                    [
+                      114.606,
+                      30.705
+                    ],
+                    [
+                      114.515,
+                      30.705
+                    ],
+                    [
+                      114.515,
+                      30.62
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ],
+          [
+            ">",
+            [
+              "distance",
+              {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      114.275,
+                      30.315
+                    ],
+                    [
+                      114.365,
+                      30.315
+                    ],
+                    [
+                      114.365,
+                      30.396
+                    ],
+                    [
+                      114.275,
+                      30.396
+                    ],
+                    [
+                      114.275,
+                      30.315
+                    ]
+                  ]
+                ]
+              }
+            ],
+            0
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#526479",
+        "fill-extrusion-height": [
+          "case",
+          [
+            ">",
+            [
+              "to-number",
+              [
+                "get",
+                "render_height"
+              ],
+              0
+            ],
+            0
+          ],
+          [
+            "min",
+            500,
+            [
+              "to-number",
+              [
+                "get",
+                "render_height"
+              ],
+              0
+            ]
+          ],
+          18
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.48750000000000004
+      },
+      "features": 0
+    },
+    {
+      "index": 16,
+      "id": "base-road-casing",
+      "type": "line",
+      "source": "basemap",
+      "sourceLayer": "transportation",
+      "filter": [
+        "!=",
+        [
+          "get",
+          "class"
+        ],
+        "rail"
+      ],
+      "paint": {
+        "line-color": "#101d2b",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          1.5,
+          14,
+          4,
+          17,
+          12
+        ]
+      },
+      "features": 0
+    },
+    {
+      "index": 17,
+      "id": "base-roads",
+      "type": "line",
+      "source": "basemap",
+      "sourceLayer": "transportation",
+      "filter": [
+        "!=",
+        [
+          "get",
+          "class"
+        ],
+        "rail"
+      ],
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "class"
+          ],
+          [
+            "motorway",
+            "trunk",
+            "primary"
+          ],
+          "#53677a",
+          "#354c60"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          11,
+          0.6,
+          14,
+          2,
+          17,
+          7
+        ]
+      },
+      "features": 0
+    },
+    {
+      "index": 18,
+      "id": "green",
+      "type": "fill",
+      "source": "green",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "fill-color": "#24423f",
+        "fill-opacity": 0.7
+      },
+      "features": 0
+    },
+    {
+      "index": 19,
+      "id": "sandbox-parks",
+      "type": "fill",
+      "source": "sandbox-parks",
+      "paint": {
+        "fill-color": "#63765c",
+        "fill-opacity": 0.32
+      },
+      "features": 0
+    },
+    {
+      "index": 20,
+      "id": "water",
+      "type": "fill",
+      "source": "water",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "fill-color": "#0b3347"
+      },
+      "features": 0
+    },
+    {
+      "index": 21,
+      "id": "water-edge",
+      "type": "line",
+      "source": "water",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "line-color": "#28566a",
+        "line-width": 1
+      },
+      "features": 0
+    },
+    {
+      "index": 22,
+      "id": "road-casing",
+      "type": "line",
+      "source": "roads",
+      "paint": {
+        "line-color": "#394443",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          12,
+          2,
+          16,
+          13,
+          18,
+          24
+        ]
+      },
+      "features": 21
+    },
+    {
+      "index": 23,
+      "id": "roads",
+      "type": "line",
+      "source": "roads",
+      "paint": {
+        "line-color": [
+          "match",
+          [
+            "get",
+            "highway"
+          ],
+          [
+            "trunk",
+            "primary",
+            "motorway"
+          ],
+          "#797871",
+          [
+            "secondary",
+            "tertiary"
+          ],
+          "#666c68",
+          "#535c59"
+        ],
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          12,
+          1,
+          16,
+          [
+            "match",
+            [
+              "get",
+              "highway"
+            ],
+            [
+              "primary",
+              "secondary",
+              "trunk"
+            ],
+            9,
+            5
+          ],
+          18,
+          16
+        ]
+      },
+      "features": 21
+    },
+    {
+      "index": 24,
+      "id": "sandbox-review-fill",
+      "type": "fill",
+      "source": "buildings",
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "has",
+        "spatial_review"
+      ],
+      "paint": {
+        "fill-color": "#ecc68e",
+        "fill-opacity": 0.12
+      },
+      "features": 0
+    },
+    {
+      "index": 25,
+      "id": "sandbox-review-outline",
+      "type": "line",
+      "source": "buildings",
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "has",
+        "spatial_review"
+      ],
+      "paint": {
+        "line-color": "#ecc68e",
+        "line-dasharray": [
+          3,
+          2
+        ],
+        "line-width": 2
+      },
+      "features": 0
+    },
+    {
+      "index": 26,
+      "id": "wuhan-lod1-first-far",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "buildings",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": [
+          "match",
+          [
+            "get",
+            "kind"
+          ],
+          "industrial",
+          "#99a8a5",
+          "office",
+          "#a5b3b5",
+          "commercial",
+          "#b7a99a",
+          "residential",
+          "#beaf9b",
+          "public",
+          "#c8b89e",
+          [
+            "coalesce",
+            [
+              "get",
+              "color"
+            ],
+            "#aaa59d"
+          ]
+        ],
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": [
+          "coalesce",
+          [
+            "get",
+            "base"
+          ],
+          0
+        ],
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 27,
+      "id": "wuhan-lod1-first-far-849da3",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_849da3",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#94a9aa",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 28,
+      "id": "wuhan-lod1-first-far-879999",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_879999",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#8e9e9e",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 29,
+      "id": "wuhan-lod1-first-far-94a5aa",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_94a5aa",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#acb8b9",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 30,
+      "id": "wuhan-lod1-first-far-9ba6a5",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_9ba6a5",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a2aaa6",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 31,
+      "id": "wuhan-lod1-first-far-9ca7a1",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_9ca7a1",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a4afa9",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 32,
+      "id": "wuhan-lod1-first-far-a5aaa2",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_a5aaa2",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b2a69a",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 33,
+      "id": "wuhan-lod1-first-far-aba597",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_aba597",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a99f94",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 34,
+      "id": "wuhan-lod1-first-far-aca79a",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_aca79a",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#ada99f",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 35,
+      "id": "wuhan-lod1-first-far-b39c86",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b39c86",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#bcae9a",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 36,
+      "id": "wuhan-lod1-first-far-b5aa9b",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b5aa9b",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b6ad9e",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 37,
+      "id": "wuhan-lod1-first-far-b6af99",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b6af99",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b9ac9b",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 38,
+      "id": "wuhan-lod1-first-far-bfaa8f",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_bfaa8f",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#bfaa92",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 39,
+      "id": "wuhan-lod1-first-far-c1ae96",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_c1ae96",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#caba9f",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 40,
+      "id": "wuhan-lod1-first-far-c3b89e",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_c3b89e",
+      "min": 7,
+      "max": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#cbbda6",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 41,
+      "id": "wuhan-lod1-first-near",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "buildings",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": [
+          "match",
+          [
+            "get",
+            "kind"
+          ],
+          "industrial",
+          "#99a8a5",
+          "office",
+          "#a5b3b5",
+          "commercial",
+          "#b7a99a",
+          "residential",
+          "#beaf9b",
+          "public",
+          "#c8b89e",
+          [
+            "coalesce",
+            [
+              "get",
+              "color"
+            ],
+            "#aaa59d"
+          ]
+        ],
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": [
+          "coalesce",
+          [
+            "get",
+            "base"
+          ],
+          0
+        ],
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 42,
+      "id": "wuhan-lod1-first-near-849da3",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_849da3",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#94a9aa",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 43,
+      "id": "wuhan-lod1-first-near-879999",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_879999",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/615187815",
+                "way/615187816",
+                "way/615187822"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#8e9e9e",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 10
+    },
+    {
+      "index": 44,
+      "id": "wuhan-lod1-first-near-94a5aa",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_94a5aa",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#acb8b9",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 45,
+      "id": "wuhan-lod1-first-near-9ba6a5",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_9ba6a5",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a2aaa6",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 11
+    },
+    {
+      "index": 46,
+      "id": "wuhan-lod1-first-near-9ca7a1",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_9ca7a1",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/615187815",
+                "way/615187816",
+                "way/615187822"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a4afa9",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 8
+    },
+    {
+      "index": 47,
+      "id": "wuhan-lod1-first-near-a5aaa2",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_a5aaa2",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b2a69a",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 48,
+      "id": "wuhan-lod1-first-near-aba597",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_aba597",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a99f94",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 18
+    },
+    {
+      "index": 49,
+      "id": "wuhan-lod1-first-near-aca79a",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_aca79a",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#ada99f",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 10
+    },
+    {
+      "index": 50,
+      "id": "wuhan-lod1-first-near-b39c86",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b39c86",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#bcae9a",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 9
+    },
+    {
+      "index": 51,
+      "id": "wuhan-lod1-first-near-b5aa9b",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b5aa9b",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b6ad9e",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 12
+    },
+    {
+      "index": 52,
+      "id": "wuhan-lod1-first-near-b6af99",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_b6af99",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#b9ac9b",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 53,
+      "id": "wuhan-lod1-first-near-bfaa8f",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_bfaa8f",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#bfaa92",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 54,
+      "id": "wuhan-lod1-first-near-c1ae96",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_c1ae96",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#caba9f",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 9
+    },
+    {
+      "index": 55,
+      "id": "wuhan-lod1-first-near-c3b89e",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_c3b89e",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#cbbda6",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 56,
+      "id": "factory-shell-9ca7a1",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_9ca7a1",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ],
+        [
+          "in",
+          [
+            "get",
+            "uid"
+          ],
+          [
+            "literal",
+            [
+              "way/615187815",
+              "way/615187816",
+              "way/615187822"
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#a4afa9",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0,
+        "fill-extrusion-opacity-transition": {
+          "duration": 0,
+          "delay": 0
+        },
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 5
+    },
+    {
+      "index": 57,
+      "id": "factory-shell-879999",
+      "type": "fill-extrusion",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "wall_879999",
+      "min": 13,
+      "max": 24,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "!",
+          [
+            "has",
+            "review"
+          ]
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ],
+        [
+          "in",
+          [
+            "get",
+            "uid"
+          ],
+          [
+            "literal",
+            [
+              "way/615187815",
+              "way/615187816",
+              "way/615187822"
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": "#8e9e9e",
+        "fill-extrusion-height": [
+          "get",
+          "h"
+        ],
+        "fill-extrusion-base": 0,
+        "fill-extrusion-opacity": 0,
+        "fill-extrusion-opacity-transition": {
+          "duration": 0,
+          "delay": 0
+        },
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 1
+    },
+    {
+      "index": 58,
+      "id": "wuhan-lod1-first-review",
+      "type": "line",
+      "source": "wuhan-lod1-first",
+      "sourceLayer": "buildings",
+      "min": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "all"
+        ],
+        [
+          "has",
+          "review"
+        ],
+        [
+          "any",
+          [
+            "!=",
+            [
+              "get",
+              "owner"
+            ],
+            "legacy"
+          ],
+          [
+            "in",
+            [
+              "get",
+              "uid"
+            ],
+            [
+              "literal",
+              [
+                "way/675341995",
+                "way/675341996",
+                "way/675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#baaa84",
+        "line-width": 0.9,
+        "line-dasharray": [
+          2,
+          2
+        ],
+        "line-opacity": 0.65
+      },
+      "features": 0
+    },
+    {
+      "index": 59,
+      "id": "road-center",
+      "type": "line",
+      "source": "roads",
+      "min": 15,
+      "paint": {
+        "line-color": "#aca99a",
+        "line-opacity": 0.32,
+        "line-width": 0.6
+      },
+      "features": 21
+    },
+    {
+      "index": 60,
+      "id": "query-road-context",
+      "type": "line",
+      "source": "query-road-glow",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "none"
+      },
+      "paint": {
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          11.5,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          12.5,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.24,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          13,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.36,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.11000000000000001,
+                0
+              ],
+              0
+            ]
+          ],
+          14,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.33,
+                0
+              ],
+              0
+            ]
+          ],
+          14.5,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.44000000000000006,
+                0
+              ],
+              0
+            ]
+          ],
+          15,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          15.5,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          16,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          19,
+          [
+            "*",
+            0.16,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ]
+        ],
+        "line-color": "#23aeaa",
+        "line-width": [
+          "interpolate",
+          [
+            "exponential",
+            1.4
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          0.22499999999999998,
+          13,
+          0.475,
+          15,
+          0.8999999999999999,
+          16,
+          1.25,
+          18,
+          2.5,
+          19,
+          3.75
+        ]
+      },
+      "features": 0
+    },
+    {
+      "index": 61,
+      "id": "query-road-halo",
+      "type": "line",
+      "source": "query-road-glow",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "none"
+      },
+      "paint": {
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          11.5,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          12.5,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.24,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          13,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.36,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.11000000000000001,
+                0
+              ],
+              0
+            ]
+          ],
+          14,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.33,
+                0
+              ],
+              0
+            ]
+          ],
+          14.5,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.44000000000000006,
+                0
+              ],
+              0
+            ]
+          ],
+          15,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          15.5,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          16,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          19,
+          [
+            "*",
+            0.4,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ]
+        ],
+        "line-opacity-transition": {
+          "duration": 0
+        },
+        "line-color": "#23aeaa",
+        "line-color-transition": {
+          "duration": 0
+        },
+        "line-width": [
+          "interpolate",
+          [
+            "exponential",
+            1.4
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          2.52,
+          13,
+          5.32,
+          15,
+          10.08,
+          16,
+          14,
+          18,
+          28,
+          19,
+          42
+        ],
+        "line-blur": 4
+      },
+      "features": 0
+    },
+    {
+      "index": 62,
+      "id": "query-road-band",
+      "type": "line",
+      "source": "query-road-glow",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "none"
+      },
+      "paint": {
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          11.5,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          12.5,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.24,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          13,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.36,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.11000000000000001,
+                0
+              ],
+              0
+            ]
+          ],
+          14,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.33,
+                0
+              ],
+              0
+            ]
+          ],
+          14.5,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.44000000000000006,
+                0
+              ],
+              0
+            ]
+          ],
+          15,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          15.5,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          16,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          19,
+          [
+            "*",
+            0.65,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ]
+        ],
+        "line-opacity-transition": {
+          "duration": 0
+        },
+        "line-color": "#23aeaa",
+        "line-color-transition": {
+          "duration": 0
+        },
+        "line-width": [
+          "interpolate",
+          [
+            "exponential",
+            1.4
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          1.08,
+          13,
+          2.2800000000000002,
+          15,
+          4.32,
+          16,
+          6,
+          18,
+          12,
+          19,
+          18
+        ],
+        "line-blur": 1
+      },
+      "features": 0
+    },
+    {
+      "index": 63,
+      "id": "query-road-core",
+      "type": "line",
+      "source": "query-road-glow",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "none"
+      },
+      "paint": {
+        "line-opacity": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          11.5,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          12.5,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.24,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0,
+                0
+              ],
+              0
+            ]
+          ],
+          13,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              0.6,
+              "secondary",
+              0.36,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.11000000000000001,
+                0
+              ],
+              0
+            ]
+          ],
+          14,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.33,
+                0
+              ],
+              0
+            ]
+          ],
+          14.5,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.44000000000000006,
+                0
+              ],
+              0
+            ]
+          ],
+          15,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          15.5,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          16,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ],
+          19,
+          [
+            "*",
+            0.95,
+            [
+              "match",
+              [
+                "get",
+                "roadClass"
+              ],
+              [
+                "motorway",
+                "trunk",
+                "primary"
+              ],
+              1,
+              "secondary",
+              0.6,
+              [
+                "motorway_link",
+                "trunk_link",
+                "primary_link",
+                "secondary_link"
+              ],
+              [
+                "case",
+                [
+                  "==",
+                  [
+                    "get",
+                    "connector"
+                  ],
+                  true
+                ],
+                0.55,
+                0
+              ],
+              0
+            ]
+          ]
+        ],
+        "line-opacity-transition": {
+          "duration": 0
+        },
+        "line-color": "#78e7dd",
+        "line-color-transition": {
+          "duration": 0
+        },
+        "line-width": [
+          "interpolate",
+          [
+            "exponential",
+            1.4
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          0.46799999999999997,
+          13,
+          0.9880000000000001,
+          15,
+          1.8719999999999999,
+          16,
+          2.6,
+          18,
+          5.2,
+          19,
+          7.800000000000001
+        ],
+        "line-blur": 0
+      },
+      "features": 0
+    },
+    {
+      "index": 64,
+      "id": "buildings",
+      "type": "fill-extrusion",
+      "source": "buildings",
+      "min": 13,
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "!",
+          [
+            "has",
+            "spatial_review"
+          ]
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "to-string",
+              [
+                "get",
+                "osm_id"
+              ]
+            ],
+            [
+              "literal",
+              [
+                "675341995",
+                "675341996",
+                "675341997"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-extrusion-color": [
+          "match",
+          [
+            "get",
+            "category"
+          ],
+          "residential",
+          "#beaf9b",
+          "commercial",
+          "#b7a99a",
+          "industrial",
+          "#99a8a5",
+          "public",
+          "#c8b89e",
+          "office",
+          "#a5b3b5",
+          [
+            "coalesce",
+            [
+              "get",
+              "color"
+            ],
+            "#aaa59d"
+          ]
+        ],
+        "fill-extrusion-height": [
+          "case",
+          [
+            "has",
+            "visual_eave"
+          ],
+          [
+            "to-number",
+            [
+              "get",
+              "visual_eave"
+            ]
+          ],
+          [
+            "case",
+            [
+              "all",
+              [
+                "==",
+                [
+                  "get",
+                  "height_source"
+                ],
+                "OSM height"
+              ],
+              [
+                ">",
+                [
+                  "to-number",
+                  [
+                    "get",
+                    "height"
+                  ],
+                  0
+                ],
+                0
+              ]
+            ],
+            [
+              "min",
+              500,
+              [
+                "max",
+                1,
+                [
+                  "to-number",
+                  [
+                    "get",
+                    "height"
+                  ],
+                  18
+                ]
+              ]
+            ],
+            [
+              "min",
+              200,
+              [
+                "max",
+                12,
+                [
+                  "to-number",
+                  [
+                    "get",
+                    "height"
+                  ],
+                  18
+                ]
+              ]
+            ]
+          ]
+        ],
+        "fill-extrusion-base": [
+          "min",
+          [
+            "case",
+            [
+              "has",
+              "visual_eave"
+            ],
+            [
+              "to-number",
+              [
+                "get",
+                "visual_eave"
+              ]
+            ],
+            [
+              "case",
+              [
+                "all",
+                [
+                  "==",
+                  [
+                    "get",
+                    "height_source"
+                  ],
+                  "OSM height"
+                ],
+                [
+                  ">",
+                  [
+                    "to-number",
+                    [
+                      "get",
+                      "height"
+                    ],
+                    0
+                  ],
+                  0
+                ]
+              ],
+              [
+                "min",
+                500,
+                [
+                  "max",
+                  1,
+                  [
+                    "to-number",
+                    [
+                      "get",
+                      "height"
+                    ],
+                    18
+                  ]
+                ]
+              ],
+              [
+                "min",
+                200,
+                [
+                  "max",
+                  12,
+                  [
+                    "to-number",
+                    [
+                      "get",
+                      "height"
+                    ],
+                    18
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "max",
+            0,
+            [
+              "to-number",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "visual_base"
+                ],
+                [
+                  "get",
+                  "base"
+                ],
+                0
+              ],
+              0
+            ]
+          ]
+        ],
+        "fill-extrusion-opacity": 0.65,
+        "fill-extrusion-vertical-gradient": true
+      },
+      "features": 0
+    },
+    {
+      "index": 65,
+      "id": "region-boundary",
+      "type": "line",
+      "source": "regions",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "none"
+      },
+      "filter": [
+        "all",
+        [
+          "in",
+          [
+            "geometry-type"
+          ],
+          [
+            "literal",
+            [
+              "Polygon",
+              "LineString"
+            ]
+          ]
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "get",
+              "code"
+            ],
+            [
+              "literal",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#9B8BBE",
+        "line-width": 1.1,
+        "line-opacity": 0.4
+      },
+      "features": 0
+    },
+    {
+      "index": 66,
+      "id": "region-points",
+      "type": "circle",
+      "source": "regions",
+      "layout": {
+        "visibility": "none"
+      },
+      "filter": [
+        "all",
+        [
+          "==",
+          [
+            "geometry-type"
+          ],
+          "Point"
+        ],
+        [
+          "!",
+          [
+            "in",
+            [
+              "get",
+              "code"
+            ],
+            [
+              "literal",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paint": {
+        "circle-radius": 4,
+        "circle-color": "#9B8BBE",
+        "circle-opacity": 0.5
+      },
+      "features": 0
+    },
+    {
+      "index": 67,
+      "id": "selected-line-casing",
+      "type": "line",
+      "source": "regions",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "in",
+          [
+            "geometry-type"
+          ],
+          [
+            "literal",
+            [
+              "Polygon",
+              "LineString"
+            ]
+          ]
+        ],
+        [
+          "in",
+          [
+            "get",
+            "code"
+          ],
+          [
+            "literal",
+            []
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#101426",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          4.6,
+          14,
+          5,
+          18,
+          5.5
+        ],
+        "line-opacity": 0.96
+      },
+      "features": 0
+    },
+    {
+      "index": 68,
+      "id": "selected-line",
+      "type": "line",
+      "source": "regions",
+      "layout": {
+        "line-cap": "round",
+        "line-join": "round",
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "in",
+          [
+            "geometry-type"
+          ],
+          [
+            "literal",
+            [
+              "Polygon",
+              "LineString"
+            ]
+          ]
+        ],
+        [
+          "in",
+          [
+            "get",
+            "code"
+          ],
+          [
+            "literal",
+            []
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#C8B1FF",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          10,
+          2.2,
+          14,
+          2.7,
+          18,
+          3.2
+        ],
+        "line-opacity": 0.96
+      },
+      "features": 0
+    },
+    {
+      "index": 69,
+      "id": "selected-point",
+      "type": "circle",
+      "source": "regions",
+      "layout": {
+        "visibility": "visible"
+      },
+      "filter": [
+        "all",
+        [
+          "==",
+          [
+            "geometry-type"
+          ],
+          "Point"
+        ],
+        [
+          "in",
+          [
+            "get",
+            "code"
+          ],
+          [
+            "literal",
+            []
+          ]
+        ]
+      ],
+      "paint": {
+        "circle-radius": 6,
+        "circle-color": "#7967BF",
+        "circle-stroke-color": "#C8B1FF",
+        "circle-stroke-width": 2
+      },
+      "features": 0
+    }
+  ],
+  "tiles": {
+    "basemap": [],
+    "water": [],
+    "green": [],
+    "roads": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26939,
+          "key": "t75e0jgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26939,
+          "key": "t75e0igg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26939,
+          "key": "t75e0hgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26938,
+          "key": "t73zg3gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26938,
+          "key": "t73zg2gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26938,
+          "key": "t73zg1gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26937,
+          "key": "t72kvngg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26937,
+          "key": "t72kvmgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26937,
+          "key": "t72kvlgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53552,
+          "y": 26937,
+          "key": "t72kvkgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26936,
+          "key": "t716b6gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26936,
+          "key": "t716b5gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26935,
+          "key": "t6zrqqgg"
+        }
+      }
+    ],
+    "buildings": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26939,
+          "key": "t75e0jgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26939,
+          "key": "t75e0igg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26939,
+          "key": "t75e0hgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26938,
+          "key": "t73zg3gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26938,
+          "key": "t73zg2gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26938,
+          "key": "t73zg1gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26937,
+          "key": "t72kvngg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26937,
+          "key": "t72kvmgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26937,
+          "key": "t72kvlgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53552,
+          "y": 26937,
+          "key": "t72kvkgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26936,
+          "key": "t716b6gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26936,
+          "key": "t716b5gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26935,
+          "key": "t6zrqqgg"
+        }
+      }
+    ],
+    "regions": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26939,
+          "key": "t75e0jgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26939,
+          "key": "t75e0igg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26939,
+          "key": "t75e0hgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26938,
+          "key": "t73zg3gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26938,
+          "key": "t73zg2gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26938,
+          "key": "t73zg1gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26937,
+          "key": "t72kvngg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26937,
+          "key": "t72kvmgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26937,
+          "key": "t72kvlgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53552,
+          "y": 26937,
+          "key": "t72kvkgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26936,
+          "key": "t716b6gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26936,
+          "key": "t716b5gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26935,
+          "key": "t6zrqqgg"
+        }
+      }
+    ],
+    "query-road-glow": [],
+    "nature-relief": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 12,
+          "x": 3347,
+          "y": 1683,
+          "key": "43tozcc"
+        }
+      }
+    ],
+    "nature-vector": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26777,
+          "y": 13469,
+          "key": "7asa6xff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26776,
+          "y": 13469,
+          "key": "7asa6wff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26777,
+          "y": 13468,
+          "key": "7arkwpff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26776,
+          "y": 13468,
+          "key": "7arkwoff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26777,
+          "y": 13467,
+          "key": "7aqvmhff"
+        }
+      }
+    ],
+    "sandbox-parks": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26939,
+          "key": "t75e0jgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26939,
+          "key": "t75e0igg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26939,
+          "key": "t75e0hgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26938,
+          "key": "t73zg3gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26938,
+          "key": "t73zg2gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26938,
+          "key": "t73zg1gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53555,
+          "y": 26937,
+          "key": "t72kvngg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26937,
+          "key": "t72kvmgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26937,
+          "key": "t72kvlgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53552,
+          "y": 26937,
+          "key": "t72kvkgg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26936,
+          "key": "t716b6gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53553,
+          "y": 26936,
+          "key": "t716b5gg"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 16,
+          "x": 53554,
+          "y": 26935,
+          "key": "t6zrqqgg"
+        }
+      }
+    ],
+    "wuhan-lod1-first": [
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26777,
+          "y": 13469,
+          "key": "7asa6xff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26776,
+          "y": 13469,
+          "key": "7asa6wff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26777,
+          "y": 13468,
+          "key": "7arkwpff"
+        }
+      },
+      {
+        "state": "loaded",
+        "id": {
+          "z": 15,
+          "x": 26776,
+          "y": 13468,
+          "key": "7arkwoff"
+        }
+      }
+    ]
+  },
+  "requests": [
+    {
+      "url": "http://127.0.0.1:55514/geo/regions.geojson",
+      "size": 414188
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/citywide-road-glow.geojson",
+      "size": 1539844
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/labels.geojson",
+      "size": 5618
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/landform-r1/relief/12/3348/1682.png",
+      "size": 28490
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/nature/20261210-r1/trees/14/13392/6730.json",
+      "size": 2
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/nature/20261210-r1/trees/14/13393/6730.json",
+      "size": 2
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/woodland.glb",
+      "size": 944204
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/bridge-detail.glb",
+      "size": 148428
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47996-12834-roof.glb",
+      "size": 14740
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47996-12834-faces.glb",
+      "size": 41856
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47996-12833-roof.glb",
+      "size": 23464
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47996-12833-faces.glb",
+      "size": 78476
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47995-12834-roof.glb",
+      "size": 33216
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47995-12834-faces.glb",
+      "size": 46052
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47997-12834-roof.glb",
+      "size": 38228
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47997-12834-faces.glb",
+      "size": 87104
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47995-12833-roof.glb",
+      "size": 9412
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/districts/47997-12835-roof.glb",
+      "size": 10240
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/tower.glb",
+      "size": 24380
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/customs.glb",
+      "size": 59908
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/city-sandbox/bridge.glb",
+      "size": 57044
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/lod1/city-2a/tiles.json",
+      "size": 2168
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/nature/20261210-r1/trees/14/13388/6734.json",
+      "size": 2
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/landform-r1/detail/outer.glb",
+      "size": 34148
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/landform-r1/relief/12/3347/1683.png",
+      "size": 21351
+    },
+    {
+      "url": "http://127.0.0.1:55514/geo/industrial-d1/factories.glb",
+      "size": 142751
+    }
+  ]
+}

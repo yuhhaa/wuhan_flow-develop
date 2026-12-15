@@ -1,0 +1,1282 @@
+[
+  {
+    "path": "web/public/geo/city-sandbox/blocks.geojson",
+    "before": "2c5c8e90066cfe9c4c160ae3f900cd5267443e52a8c12632d8331bd7ca472b93",
+    "after": "831ff24b5de5c80c971726b6d289af639562678b257f022ed54ef544ed4b200c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/bridge-detail.glb",
+    "before": null,
+    "after": "a6d3481631e1e4e03b0f31c257f19af0bda918fb9115106087b65f4468a9cde9"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/bridge.glb",
+    "before": "19b7fefb235f4240b7241639a28aef97b14119ec25eb8ed5828d21a82f2b2fbc",
+    "after": "19b7fefb235f4240b7241639a28aef97b14119ec25eb8ed5828d21a82f2b2fbc"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/customs-detail.glb",
+    "before": null,
+    "after": "beb8a5a76f5e62ea35baa992a3ed6bb9156452a56af307773b3f1f600e1dced0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/customs.glb",
+    "before": "6ed4b1166f3900bf665c9fad5b468d94ceee185a96ed4061417c69fb7d05384d",
+    "after": "6ed4b1166f3900bf665c9fad5b468d94ceee185a96ed4061417c69fb7d05384d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12831-faces.glb",
+    "before": null,
+    "after": "dca89545813015ce6049adc90fa068d0188a7e18dfa009c62e0a63543a71f85c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12831-roof.glb",
+    "before": null,
+    "after": "7e1099c03ba32407647f4c4e142cf3e9f15903a546441c494beed89bd9b39887"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12832-faces.glb",
+    "before": null,
+    "after": "4baa67f27b26edab3ae63660a3c7ecce402b4ca5383e964621b9d7d5394cd9fd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12832-roof.glb",
+    "before": null,
+    "after": "48dbcb0936bd6759b45a603dd4eecc0070e2286fc3c16f770deceea0c52b1622"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12834-faces.glb",
+    "before": null,
+    "after": "4f62fbc1bc7af953bc0fafd590ccee290209c03b6c99e52c42bac4d1ec34ac83"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47992-12834-roof.glb",
+    "before": null,
+    "after": "452b466c296069ab8a5527382c5eee0beb5a2c6031fa42c88d264a26559fa57d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12831-faces.glb",
+    "before": null,
+    "after": "f44a84ca02b2447c356381862b991495c21f0b4a10629887c68d200b953e147b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12831-roof.glb",
+    "before": null,
+    "after": "6cd5663630ed0e210ff3b1678d65f3392b700b0939235d35b330e70c1aa3a1e6"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12832-faces.glb",
+    "before": null,
+    "after": "7ba8c627e48bba74ee620f35870ee75dd8e8485071a508222446c2334ef4ac4c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12832-roof.glb",
+    "before": null,
+    "after": "f63bdeea4ff29ebf0f1381d700ab0ef46a396f8b85b0675844bd12f552845ea8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12834-faces.glb",
+    "before": null,
+    "after": "96a1dc9aa53685c5013ec08d06b5f56817168c92dbd4bd49af553a8ea5529db3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12834-roof.glb",
+    "before": null,
+    "after": "78ad69b6306011f716ed5bcfec567d86d290610617843a90d8fd0df04e21903b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12835-faces.glb",
+    "before": null,
+    "after": "5c755064ef8b2a726e9dcb9f30a2c2cfddd80aac643f0fe8f360ea308c29777c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47993-12835-roof.glb",
+    "before": null,
+    "after": "59ce0a339d54def5600ee51b3fd141d7082920ba38956fe3bfd99a31123c5af3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12831-faces.glb",
+    "before": null,
+    "after": "210c4c8a8b39a7f292caea67fd095ebf0af4b3c6f3d3dd2e6930be702e603ab3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12831-roof.glb",
+    "before": null,
+    "after": "0093123c420ca22d0b046e60adb5fa68ac5f1e33a0acef3ed4dacded058f0a99"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12832-faces.glb",
+    "before": null,
+    "after": "2a0adef0920b929c221cf0e49dbe08394003844c51bb1b47e0b7596c59d0440d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12832-roof.glb",
+    "before": null,
+    "after": "ae44ac3aa63580f623aff83947544df85e72b9affbba239245d67149603206dd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12833-faces.glb",
+    "before": null,
+    "after": "ecf6f5f304c8bb9dcb2b07c5ac20a3cfbc655b6375d384f00e57a1b6cadd4159"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12833-roof.glb",
+    "before": null,
+    "after": "893ff9277d335e25abd3fb19bcd744957d61d572de3790d423e8dfe57d4ab0a4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12834-faces.glb",
+    "before": null,
+    "after": "f6fad8b5d31fbf290f347c34af4528d9c991c25eae023f5f842ff2c799f1987c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12834-roof.glb",
+    "before": null,
+    "after": "8bd130076ca57c9668c43788a881c67300e131abca080b3ea472d3ae4c9f1f7d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12835-faces.glb",
+    "before": null,
+    "after": "1b76599c7c71e914550f11d85290b0752d9ac3fa2e24c7df1e9c6499d7d18b27"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47994-12835-roof.glb",
+    "before": null,
+    "after": "3ea5248088befbe7d9e1920464c1fdf78df2ac78573fd681342cebbaacf901ac"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12831-faces.glb",
+    "before": null,
+    "after": "1b6f3afd109c91b3b4dfa308aef9bbcab441425f6bde8d22e28f6e6fede2237e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12831-roof.glb",
+    "before": null,
+    "after": "c1d0f2ca2aa4c56a921cca0e8f86d1ff235ab221126a55e95217618cb12e5bf0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12832-faces.glb",
+    "before": null,
+    "after": "e9180e59383e55bec704d6b84d1ba8a9754c0690a4ea1b7f1c6157f31a1dab1f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12832-roof.glb",
+    "before": null,
+    "after": "f1a4267adb4ef41d77eba81da08b1966f2fc4cb8e13e0cbefef5001dc3ffb008"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12833-faces.glb",
+    "before": null,
+    "after": "2e91ae797683eacebe703e6164a30e95131ab95c45bd9bf0faa48b8d37e1de3a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12833-roof.glb",
+    "before": null,
+    "after": "9b6e6dfa8803d1237cb11dadd053e7225d20ae60303706fd126e52e51fa38692"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12834-faces.glb",
+    "before": null,
+    "after": "30dee88c5767f222d140af06bec0b9e6471bd9b07061ca442604d77ee8d9acba"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47995-12834-roof.glb",
+    "before": null,
+    "after": "869e341bf915b8f8967593a5fab669956ec4406bd923fac099101c006b046d0f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47996-12833-faces.glb",
+    "before": null,
+    "after": "3b908f59f0bb4bba5c139cf2bdd3c4af272b7d8fe068b7fdaa9b69cfeb14cdb8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47996-12833-roof.glb",
+    "before": null,
+    "after": "50b79b6bd9d69d7ffed043a0ac82ca64549d484b5388c4246cf57855b808820a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47996-12834-faces.glb",
+    "before": null,
+    "after": "525725880f025fc21c1a14a2eca4e6782f6e2326736ddccd70fbb5127a0d4913"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47996-12834-roof.glb",
+    "before": null,
+    "after": "3e2fe32cd371b34ee28f6b6278d085417a07fb05fdb9ad4ffe375ccc75f6f317"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47997-12834-faces.glb",
+    "before": null,
+    "after": "592ab85cce52b85c79fdfc5d1c27cc93e81de88f84cdbf2e328ed7cfed536175"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47997-12834-roof.glb",
+    "before": null,
+    "after": "0297c3b46d2275d9781f550c5c6215a80386ba7d8fbf8b83873613306fd55e3e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47997-12835-faces.glb",
+    "before": null,
+    "after": "c00620ea6c96542174fa9914bd727b7b374e493f1eed9154a6478c7c6b580d68"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47997-12835-roof.glb",
+    "before": null,
+    "after": "2f2d5963e0740f32acc1772eb5ba6374adc25eabf4f887a59b568122e4dbe85d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12842-faces.glb",
+    "before": null,
+    "after": "025fe678ac553b4e9ecc528439acdf26185d6a4205297b957850f0c10b89b6f3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12842-roof.glb",
+    "before": null,
+    "after": "3ef00727c862450f647c4451e09422f03cc9a9b4a828d869a0abbdfa970c7bea"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12843-faces.glb",
+    "before": null,
+    "after": "bc96985f22b2d8243e381c64f36a7391547b9ab9ff1edd4ff261fc4c7636fc73"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12843-roof.glb",
+    "before": null,
+    "after": "da5adf6184dd0c83283f12faf2f3a21a8131c38e114ce99b9a11226bade544a9"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12846-faces.glb",
+    "before": null,
+    "after": "2b647ea20b9dbde37d1732c0263f4696aeb2da8d2960999739f7a491712be4bd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12846-roof.glb",
+    "before": null,
+    "after": "d16d154abe3927bac8bb90004e3e4cc7ca2ddd53158c1b663b8dcd731ab0a461"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12847-faces.glb",
+    "before": null,
+    "after": "89cf7a8aede584bd363b4bb60a0fe862b87e257e93c2294b9ec8d7dca7f46ba9"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12847-roof.glb",
+    "before": null,
+    "after": "f723d6f4a56f7e250c483c6270a775dc8c1e8fce55742c242e1f96d7842e054a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12848-faces.glb",
+    "before": null,
+    "after": "cb9abd1a9a2b426b3369d4d696ee90342af00d395e65db9f4d2db7a15985922c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12848-roof.glb",
+    "before": null,
+    "after": "5a5759b65200b6a4680cef5c451551784e841ea5137a0585bb84fceb0da37d83"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12849-faces.glb",
+    "before": null,
+    "after": "60ceef19b0b75db646b8c60ada51d0a6db6918826d3b3985ff7ed1da1ae86047"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47998-12849-roof.glb",
+    "before": null,
+    "after": "b719097ef146d1856006d4c7ed6824032c40b0c2b59f924de0056536d9c1a339"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12842-faces.glb",
+    "before": null,
+    "after": "67e2f7d472aff03b0fff9474bc337b732439fa43607acbcc866b7016949e5696"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12842-roof.glb",
+    "before": null,
+    "after": "74fc97aeb31eda968c9520ca56af4793289625e6b6633832deb62a20290b1bd1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12843-faces.glb",
+    "before": null,
+    "after": "ce5f098bda3d9b57fc564b775e2d45fbc89e0ce7e9f4dbb517193ed3d01cc260"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12843-roof.glb",
+    "before": null,
+    "after": "b92a5a57636af19ab1bf2a6af592c816ce1926a76bb042624f9b9991975aae80"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12844-faces.glb",
+    "before": null,
+    "after": "6d1c69ded01e2ce0a3b1a51014bcb2787e404b80a121d213c12c64190087931c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12844-roof.glb",
+    "before": null,
+    "after": "21f79fcd2c168d79b1a84c8a84433f3d8472a8c1da710c82288deba9be0f8697"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12845-faces.glb",
+    "before": null,
+    "after": "eef29aee53ee8d5b53ab6eee39afb3b5b3cd5400dbfc70eeaae0c4cbfe443b2c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12845-roof.glb",
+    "before": null,
+    "after": "515a4f138f74eef970e7cbda639e2807f71c738b750871397d4c6c11e302d448"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12846-faces.glb",
+    "before": null,
+    "after": "b5e4c675e42f9bbf67d706ee014299d829894432f58ce8d142ccda9c0f669570"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12846-roof.glb",
+    "before": null,
+    "after": "1e9e76d3f3bec60187634fad9e49530b1073722caaac701996bd61800139ec4d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12847-faces.glb",
+    "before": null,
+    "after": "00f7e731f2fae795487262317b7eedade7f24b3862df95ac09bdadc4c65e5c04"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12847-roof.glb",
+    "before": null,
+    "after": "8b009310d8b9b9c3e117dcb2a83628d9ff7670b7e73302e2678904820a0c89f5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12848-faces.glb",
+    "before": null,
+    "after": "eab6c79b5f2a849f5b8b1e1a73a4454d8d157c365ede64de0e2bc316fb167780"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12848-roof.glb",
+    "before": null,
+    "after": "3f6cafe8c2fc8b7436d564af4072f7c7af195f32a65bc48f6355a29d86b32aaf"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12850-faces.glb",
+    "before": null,
+    "after": "188b35cec00bc96139f759a8c3bee62e254d1265f0fce02493ca830a39dc4764"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/47999-12850-roof.glb",
+    "before": null,
+    "after": "34c05a3445c95bf64a13ecca75e98330392a220a70405be6367fc7eda33d0fcf"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12843-faces.glb",
+    "before": null,
+    "after": "ca288b5735149da456bfe65e68a93bf200333a566cb894124a7521cb1e50f665"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12843-roof.glb",
+    "before": null,
+    "after": "efc17a581b8f981e2fca9deb3252c378da4cf1343025f383a365f64f14492d1b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12844-faces.glb",
+    "before": null,
+    "after": "8db9a52c72310b38e4d3e601408e9fd27753286806b6180ccc4f8e472aabde8c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12844-roof.glb",
+    "before": null,
+    "after": "df7a54ddc1e9351f9cf43b8bacbc4071f4175a5c47b976f6af77f33469f72a2e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12845-faces.glb",
+    "before": null,
+    "after": "258a86772e92f129f8f0484a6524211b4d425415a5cfcec58d1b87fb13ab2262"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12845-roof.glb",
+    "before": null,
+    "after": "4926416d60030f852b7e7f2ae91d2cfac9120d37438291437ba94262b4ba2bed"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12846-faces.glb",
+    "before": null,
+    "after": "768524ae41f53100e4447ef790bdc6ef4e0649921290d129c81d7932619a8ad5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12846-roof.glb",
+    "before": null,
+    "after": "4c57dea0721f26e7680b7ef1f541087301538c26628128495f2e15ae7c756a85"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12847-faces.glb",
+    "before": null,
+    "after": "3f43d51aba5711f129a4ae41ace187f32a7128d69fdc7258741aba587370ee35"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12847-roof.glb",
+    "before": null,
+    "after": "f48d96afed22e991ee9c989d891dfa20cd0944a76f5bea621e64c9629c3978a0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12848-faces.glb",
+    "before": null,
+    "after": "d213c899612308881cac458de64f463b39d36c9d7902169ab96f4572c2f3d886"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12848-roof.glb",
+    "before": null,
+    "after": "d37797e97bfb10efda0c15845e533a2436dd860e61dbe4c461d1480c816477a2"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12849-faces.glb",
+    "before": null,
+    "after": "049eb8fc8c024b3963266e1a92a72b829b340cd7660a70f7d7e7fa5f5ccd3850"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12849-roof.glb",
+    "before": null,
+    "after": "6cada257fdff3df7aa4fd87af0f13533523a94ef1a50fa0702f9ca7235c76ef1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12850-faces.glb",
+    "before": null,
+    "after": "fd5f831aaa4f503a5fa8f153346d7b0014ac7f680eac8f4c595523507df71773"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48000-12850-roof.glb",
+    "before": null,
+    "after": "02964f0c552dea7a51fa76bd9e03d42d086954bf758221fedbf1005b6d8e5cf8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12829-faces.glb",
+    "before": null,
+    "after": "61e96992e30b25ba183307ec7f6a91887aae3f17216c86d125a523a3c7d2706e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12829-roof.glb",
+    "before": null,
+    "after": "5eac98dbce88aa1751500609f6ba61c55ed6f2e192446d8aea3000e2a99a173c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12831-faces.glb",
+    "before": null,
+    "after": "9b9b63dae0348e1ccaeba10b0a509e5e695aab1524c3d329224066f0ac766a4b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12831-roof.glb",
+    "before": null,
+    "after": "cdc5543db38bdcae3ac5a82c85e40b01d71a2c9f2402d5a8ce6dd1a3ec4f2aa3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12841-faces.glb",
+    "before": null,
+    "after": "35f620e1931122824e621b826bc887fee8139599d23f0a44feafbb2677627d5f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12841-roof.glb",
+    "before": null,
+    "after": "f3f0e3240b4d3fac56d9cf1329ed813c6d3db8bfc156e6b39b57a1d2e99ee3aa"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12842-faces.glb",
+    "before": null,
+    "after": "07169ac786dee3097df6bc56a369333da39ef3025589aa642ec4bd9d0385aa27"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12842-roof.glb",
+    "before": null,
+    "after": "a6c5af5eabef9b9c6a9dc3da307b795652f846d4bb54e0da6721ccdd3ca9a920"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12843-faces.glb",
+    "before": null,
+    "after": "8a534d19eb3e850114cbc373935a4e071a4ff9cca24e55d91e2ffe917c64d24f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12843-roof.glb",
+    "before": null,
+    "after": "e4bedb3f8abcd804f0c38b100b529ce8af91fe22c178289725ccc9b67c7a0e52"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12844-faces.glb",
+    "before": null,
+    "after": "c90afb4568596a5e702d13c1370b2dac58f0adbaa59268332fd5affb4d244f30"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12844-roof.glb",
+    "before": null,
+    "after": "fc6995963d23c4fec561d8b209e85c3d7c93ffd012ad991b8233c6c7c2c95e24"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12845-faces.glb",
+    "before": null,
+    "after": "7aafe699a3557fb8b4f3f85ed2d1c785305da95948f35657d477913b9c2d7cd2"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12845-roof.glb",
+    "before": null,
+    "after": "70f927865e64ea5ad80c36f35bb434a89c4493d74b52aaaa62af2dd560f4816e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12846-faces.glb",
+    "before": null,
+    "after": "e22c18575a43396630a941b893b9ba6555e2916d6c508c333144c340e6e7aa75"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12846-roof.glb",
+    "before": null,
+    "after": "ed731cb1556fbbcc356a0d430221e5d7b74b562bd4948554b034837f2302d32f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12847-faces.glb",
+    "before": null,
+    "after": "62cca193b351cd2ef3742824d1f4605556f9be7cded388e2046c6cff61459cc4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12847-roof.glb",
+    "before": null,
+    "after": "6b50c67b2b2b2010aec61204d13450a1583ca93eb2be472d655e3ac1a06d77c0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12848-faces.glb",
+    "before": null,
+    "after": "19022a2fa55e5356d1d6609b14bffabc40f7c5f933b17f63a6fa04aa35af5afd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12848-roof.glb",
+    "before": null,
+    "after": "e7135384ad1493d39a0b031fb2ad73bdd3eb5b361facd2914328bd71b0fa351a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12849-faces.glb",
+    "before": null,
+    "after": "155124d54d39b6b802ee3c15b7fb2c71d6f22dd2b2ecf61c2d97cf8cf2ed9b24"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48001-12849-roof.glb",
+    "before": null,
+    "after": "33f261b6f5d2a3b9cbcaa74d6c7dfec4cac2931cae433d1561c6d157f7973161"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12827-faces.glb",
+    "before": null,
+    "after": "2a29fa08e7ebbfe0b419e2782f19808e6767e7119d713ac0c83230d28eec680e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12827-roof.glb",
+    "before": null,
+    "after": "34ad5caf3d214602eb0b959a02a8c8f6e1a69e16a5dc81eb76ef0d736f4108d4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12829-faces.glb",
+    "before": null,
+    "after": "f048cf10dc7dd9f13635561eb6e9319a48a6dd720bb85bfe4036bc401a10860b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12829-roof.glb",
+    "before": null,
+    "after": "a1fd2a9b5b8e6c943ea3e72e62b857055b07a65e058dc1938cf557a2285cf535"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12830-faces.glb",
+    "before": null,
+    "after": "a5d3e2222126b9dd2be80bd9372b5856fa2bf349d06c4022849028c17c4318a4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12830-roof.glb",
+    "before": null,
+    "after": "7524d8cb1418f293c8c9b623df67ed431d36a392d578e50dbf84b9fa81b83e15"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12831-faces.glb",
+    "before": null,
+    "after": "e903e26ec821ab8ff9319040843831b09cc0d785cd485355c338af9ce896a759"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12831-roof.glb",
+    "before": null,
+    "after": "1603f9fc971cef28ac5968357ac7c43a10035b92df683de95070af0761ae996f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12842-faces.glb",
+    "before": null,
+    "after": "e07f5c73b25a20e0544ab719125713a8a20be7d0dd8998e381bb7c5b3cd1a6be"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12842-roof.glb",
+    "before": null,
+    "after": "538898daabe68078b6c30396a98193fee6b63ef1b1753fc4081ea65aefb22ab6"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12843-faces.glb",
+    "before": null,
+    "after": "34c3f1b9828e10d3f0cc6f429bd422d97e285e64decb46d624e8c256a0ff4b3c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12843-roof.glb",
+    "before": null,
+    "after": "58600b9ce23f423632cb0911c5b376eb0a6912bde8b714d1cc1a4d7a82e06cfe"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12844-faces.glb",
+    "before": null,
+    "after": "63f316578c115449f49ee096c0ae083587d85878c277a94dadb5a7db3aae38e8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12844-roof.glb",
+    "before": null,
+    "after": "e2664f0821a670bf41a75cc4a34b06f4d0db8ad8a362846bb83e7d20c8aebe8a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12845-faces.glb",
+    "before": null,
+    "after": "7438094a3753594ff74851ecb6c50174dd38349ac8a5bb525c890a6df0b0920d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12845-roof.glb",
+    "before": null,
+    "after": "feb78674cfa5566814844509eab761f945a2131d5381f137574b217095cdd9fa"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12846-faces.glb",
+    "before": null,
+    "after": "82eebdb62f883b01febf1006eae972b278f381891525bf81ef3e84361670d8d4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12846-roof.glb",
+    "before": null,
+    "after": "a29432d98cd586c795d2ab6a79c3a0fe0630dad9c93ba8995730d87d743284e6"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12847-faces.glb",
+    "before": null,
+    "after": "081ec140c96835d96bb82e63e3122c057ba280e1ef5861e82119199bfb62bb86"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12847-roof.glb",
+    "before": null,
+    "after": "8934791c25556f9ba6030c385bfe1283cca666ac6ea624dea5e52f3c06a0334c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12848-faces.glb",
+    "before": null,
+    "after": "032d4549bb78e43b71387c320b2491cf5315dd7a67ef3aeabe9485390c43cf98"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12848-roof.glb",
+    "before": null,
+    "after": "92b7170dfbf45eeda26f2ca28959df3a9be8da824b0ee288b310b58ba3c04c75"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12849-faces.glb",
+    "before": null,
+    "after": "dbc377b96c90608aed908cef663202aa457189d90bddf5bddfa9b22a89414988"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12849-roof.glb",
+    "before": null,
+    "after": "04f581f40303863c63806e5b967c612d5f0887c0d2d63e7d97bf2769a7e3d6f3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12850-faces.glb",
+    "before": null,
+    "after": "699c915b776e6a9095f98c7aab8e0b67b143d67c4139c7b95ce35303bb0ecc0a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48002-12850-roof.glb",
+    "before": null,
+    "after": "bd5221dd343fb6f6340a42155b8532bafa3c4acb5dd2018290522dd3faadd1a8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12827-faces.glb",
+    "before": null,
+    "after": "67eac2037121edb833081dc0bc1bdd8e670b88d49f87d4473471860851b21f08"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12827-roof.glb",
+    "before": null,
+    "after": "20aee41367f40b3b7c3744babafa1e4e534d692459366a46fc29d08a7c0beedd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12828-faces.glb",
+    "before": null,
+    "after": "f9ede1a187729aa3b6b81a30d3f5ac328768e91c7e3bae5465e7b1fe34e255ae"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12828-roof.glb",
+    "before": null,
+    "after": "9aa4975b971f9db17daaf4aa75205131e453d6edb7fbab15e036b1661cc096c8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12829-faces.glb",
+    "before": null,
+    "after": "5d5584dfc6c2dc8727746a3cf6c24205e01053b34bf00c102e5d6b0a701e6067"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12829-roof.glb",
+    "before": null,
+    "after": "40f8853083bf70b3d951b814caaff9c646b4220b856eacacf8852a77e148e9cb"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12830-faces.glb",
+    "before": null,
+    "after": "4133e2d4d6bd81f5c70a8ed12ba8b808370bf9c39b578950822b407228ed1631"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12830-roof.glb",
+    "before": null,
+    "after": "2c0cccf91dde7ffecc0c327eef517d099e705d569ced06529c4b8f749e83a897"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12831-faces.glb",
+    "before": null,
+    "after": "ade16f7417fac468e7e30468c826f817fd8761fc8be2937de1afa20ef92bba32"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12831-roof.glb",
+    "before": null,
+    "after": "c2d390499ef4422bbd898efd2473d9eeed3554a2d161e10fc282ed373808ca97"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12843-faces.glb",
+    "before": null,
+    "after": "4f870a9956a2a73a6f176a14942525568f6ce5f6b400f2eafec6401bb54d6eb1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12843-roof.glb",
+    "before": null,
+    "after": "07c807248bd4adec4c7b44b4296d243960df918f5e2dd9af3f5e1a9369a1ef49"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12844-faces.glb",
+    "before": null,
+    "after": "6b5fef774914a14f8e00fd14b40c7a341f054a1dbab74e231fd69652afa49885"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12844-roof.glb",
+    "before": null,
+    "after": "ca1adf24ad410ed93e6eb33354b73009ee802ec7b1985d57b595d75800690902"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12845-faces.glb",
+    "before": null,
+    "after": "81142a234f670ae4e3a7ddf17be5ec0c985f8495702904e0b46a3e315b4b2e78"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12845-roof.glb",
+    "before": null,
+    "after": "dd47d62495710c17765c46f27dbba7beaa70dfc03cb4be3f3180cca63b52c221"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12846-faces.glb",
+    "before": null,
+    "after": "92fc484bf5a8956d829c9ae528df41bd36d48b2a8063746f368db68d955fc30f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12846-roof.glb",
+    "before": null,
+    "after": "66f19dcaee1cb7559ab8d966dae93b033540fd675113e473a46cb5a6c8d59a1c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12847-faces.glb",
+    "before": null,
+    "after": "f5e5dddd07a41a2789c59bd6d59042c4712ac4b2e42971f5d68c1f89a555cc83"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12847-roof.glb",
+    "before": null,
+    "after": "572265da39d4fbd8f8df2577a5ca7095723f29f19f2b8636738c590cc41d1dc3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12848-faces.glb",
+    "before": null,
+    "after": "3d196ea19b4afee69e026481b339658f499b1385ebfb9b0f0337ed404a689bab"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12848-roof.glb",
+    "before": null,
+    "after": "82ecb7420157cff981c88123e809d30c2293c11b0f180dc7ff6172d67a15914b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12849-faces.glb",
+    "before": null,
+    "after": "19a386dc68477d8e45f0cb38f5e402171d96c9125a985dd4d4ac7ecd7ee02ec6"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12849-roof.glb",
+    "before": null,
+    "after": "c398ad4a17ca994c28f6eef6e531820cf2333c752d1c0236cfdb6e7e2e9f3752"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12850-faces.glb",
+    "before": null,
+    "after": "17bc9b7f8a4b1b1e26da0470f5ae6daf0908f4530684edae3274c017830da885"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48003-12850-roof.glb",
+    "before": null,
+    "after": "27d260ff21e6abd0b126f418ba382132b15c70f59f2441632e713cdf073767d3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12827-faces.glb",
+    "before": null,
+    "after": "b9f626858586a0557734d18dc92f9cb4524a2871e6318b01207ab62600f1a7f8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12827-roof.glb",
+    "before": null,
+    "after": "fe548336b13a212849c431669425ae33e56c89ef7664987fd4c7183121456fa4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12828-faces.glb",
+    "before": null,
+    "after": "60a3bcb177ec960ece7c1f354a74c2704e554db3af05e32e8591afbe46eae276"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12828-roof.glb",
+    "before": null,
+    "after": "c5d14e307f8d482ede1ad3921458d0e1bb5f306fe74517cee4cd1758064b7049"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12829-faces.glb",
+    "before": null,
+    "after": "f1af0719748870b0d1777741e14b52118fd5b773a86ee0c4ab909de1addebcb2"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12829-roof.glb",
+    "before": null,
+    "after": "285393e5fde6d4e8b1b539b54eff94f54931c4ee781f1f96357b27dd9a73e923"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12830-faces.glb",
+    "before": null,
+    "after": "5e2caead49c75d4ec0ee3bbf1d1ce82fbff85ff6926889600fe6796b953e71c4"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12830-roof.glb",
+    "before": null,
+    "after": "f03b039789b75e31df5dff2557fb61c34dec964cfa80f0526c39b5cce7c5fbf0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12845-faces.glb",
+    "before": null,
+    "after": "9d77165d971766c0be33bce394da4139828f7a5288bdcfb75f324b99f66ddf43"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12845-roof.glb",
+    "before": null,
+    "after": "c37102d0aa04d1e7e1edc47036250d98d9169a2da91328b1c0c9ff8650bdb748"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12846-faces.glb",
+    "before": null,
+    "after": "89bfe2beba51ee8934793e3b8e5517749ee291d97e3466d0151059e180fe422f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12846-roof.glb",
+    "before": null,
+    "after": "3f7098cd61c485e128108bd8f1611bdf702637c22e6be786b8431a41e1b6b57f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12847-faces.glb",
+    "before": null,
+    "after": "e5bda3025c3a52a058f54eefbdae806b7527a76040d5863d0a7374d6436a8fce"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12847-roof.glb",
+    "before": null,
+    "after": "77436f92db460064efea24b2c781e34507b4557f082277853fb05c14e8c7ac0c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12848-faces.glb",
+    "before": null,
+    "after": "07926c34561b1056e9d5b875e6633e952d86989dbb9e9d64890ad5a803141ddb"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12848-roof.glb",
+    "before": null,
+    "after": "533224d93fe7a46aee727432a80c6aa6735aeededbe7c1c7fd7e2657bd85de59"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12849-faces.glb",
+    "before": null,
+    "after": "06856aaf333f371d67cb048958e769c82c08474f59bdccec382e8f4f5fb1ea35"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12849-roof.glb",
+    "before": null,
+    "after": "915372c4fcfedffedcb20f64de1a12d6a7e013ffad55eaf864fbdedd11b1513a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12850-faces.glb",
+    "before": null,
+    "after": "179969d8d8f302df1b0f1af38fd8512689e0818a46e251f5602a8354693b68bc"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48004-12850-roof.glb",
+    "before": null,
+    "after": "6b066f446045b36548bd6a89ffcfb5fd6b8d3d8c2e823f9606089b421c9f32a3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12827-faces.glb",
+    "before": null,
+    "after": "3ac410086c641bb1f82e71534b135d6c0b395965179094b2170d320f283bff1a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12827-roof.glb",
+    "before": null,
+    "after": "10364329e58502667253dc98c1921a674cbea34d667cdcab0bbb3597f09b6f9b"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12828-faces.glb",
+    "before": null,
+    "after": "8c38c4c6ab573d6c9b625eee5bb433b503f85e7a16440d46eec3d82064e61247"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12828-roof.glb",
+    "before": null,
+    "after": "ab907e36301e3e41d7d3ad33a3d62955ae0f7fdf0442400b798b3f1c656681ca"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12829-faces.glb",
+    "before": null,
+    "after": "ba3a134e1ca1f2cf5108ad3f63c11e0271d5dc00e9d84cf56fcb98d5406d8757"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12829-roof.glb",
+    "before": null,
+    "after": "f0b5fddb8bb9aef2708686d28c28ed855e6691958fedb63757dc9c51a0b3e732"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12830-faces.glb",
+    "before": null,
+    "after": "b3bf74ec08585e7ffd702aeec1db8e0650f42698aa092c8475cd00825b8593ff"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12830-roof.glb",
+    "before": null,
+    "after": "9c654056efd47384db4d49418bd683110858073c1e4a72d88785af777d10401f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12831-faces.glb",
+    "before": null,
+    "after": "2307928187031c06e99cfc2eabd5e19c1b7e4d996c689343454c6f0b75944273"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12831-roof.glb",
+    "before": null,
+    "after": "fc8ff0f828856dc96be1eeafb091bd4fc3b185ff24a2f1bdb1ae10d023e536fd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12847-faces.glb",
+    "before": null,
+    "after": "d591333dfbc4435e96eccb2f1696c937410dcbf7130bb8c91c878451516bd424"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12847-roof.glb",
+    "before": null,
+    "after": "b5dd6762292ab2a9fbc09c04c15334f3a2244bbb4fc5244583c38bfb1c4a9a52"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12848-faces.glb",
+    "before": null,
+    "after": "adcc955d2ba8581dc6cc5a37fb7ec8f0e9a47544d3ebcbf55a41d54672d198e0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12848-roof.glb",
+    "before": null,
+    "after": "0333119dc6717ea2075be886c50b3fce63f9b50ecd7744324f7776671ffc6ecd"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12849-faces.glb",
+    "before": null,
+    "after": "7b4d9d12393695182ccfec29a337e6e0d1b50749f2676ef2985e4242b6f19a7f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12849-roof.glb",
+    "before": null,
+    "after": "8a789ef56b75b1b9dede2e8317a3f09c80d8275816641487fb5dd7fa69a325d0"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12850-faces.glb",
+    "before": null,
+    "after": "04d6749da2c699338ed30e8328b46c64e1774077a43dfe1de8c1e3a0f3c8fbb5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12850-roof.glb",
+    "before": null,
+    "after": "cc14d7964fa130b5b75606f89d02901f146c317d6b27a5885ef34651ff19776e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12851-faces.glb",
+    "before": null,
+    "after": "3bb2e2ae4fb9a61687074478e86f8505039e5f83127e903a95ea25f839bab4da"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48005-12851-roof.glb",
+    "before": null,
+    "after": "29b472a8e74d1c5f0a4a00d9a3a20b08ee371d7742c111edc9e64b5023d214b1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12827-faces.glb",
+    "before": null,
+    "after": "896f11f1702e251b5f3bc5bc1061bd416e8461623b43bacf72bf1575c6a7d8b7"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12827-roof.glb",
+    "before": null,
+    "after": "b971d34f8af0cb31595d4845776bf00cc40427c5e9cb29e24940d8673f063458"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12828-faces.glb",
+    "before": null,
+    "after": "b1c3a1e1e748450650f8eb04b7f4f07c1fb48bfb5289262f49215123b2c36991"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12828-roof.glb",
+    "before": null,
+    "after": "1201219c73ca8e468213d8050a3765aa5ce9bef3541cda4f90d0f2b916eb3f2c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12829-faces.glb",
+    "before": null,
+    "after": "9fe0f4ce10d505e728ca9c876955c122c5e605b769f3b976afa322aaf8aa0824"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12829-roof.glb",
+    "before": null,
+    "after": "09d77903a16cfe7a43435802a8ea661230c4a15fd5368a7b4e8d2fa199d9a1f5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12849-faces.glb",
+    "before": null,
+    "after": "b98baf0f40c6f9bba08ddaa99e046ca0e4292094e254c59e229ab525a63ea444"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12849-roof.glb",
+    "before": null,
+    "after": "d6c98e5ad3c41d8ff45fa12ab082d65fb4e90b9f9a3b05cecb7d49e3b16f0186"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12850-faces.glb",
+    "before": null,
+    "after": "dcd8804675b856a14de92818503abc4b0ef2a3e07ca9120ca5f67550118935c5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12850-roof.glb",
+    "before": null,
+    "after": "7a7a84d380ca44985590b2dca097dd74ac0773d2ef703f52658b9391301b5b4c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12851-faces.glb",
+    "before": null,
+    "after": "f4dd87e5df0fe0cb961309d672b5c318711cab695f0dfbc1dbda8a2a99c7fa19"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48006-12851-roof.glb",
+    "before": null,
+    "after": "8a144a23ea63c16c255dabb39a33ce329c83d66c222fcf260fd865559674e414"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48007-12827-faces.glb",
+    "before": null,
+    "after": "ed966ee4fcf499d23301c0ce14374d0178320eb1161dcd7c6de2dfb2287c5516"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48007-12827-roof.glb",
+    "before": null,
+    "after": "5145cd2a801181722c0eb6eb7a9118abc4f42467dd26e4810ba996694067639d"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48007-12829-faces.glb",
+    "before": null,
+    "after": "b90136cd14be4242bf2d939db2664259d9e15af4356cbefa5045378e0ad98f71"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48007-12829-roof.glb",
+    "before": null,
+    "after": "44ffd0195e81e339326d6637b785a2ee905d7bbd045029fe68a08865294ed865"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12841-faces.glb",
+    "before": null,
+    "after": "2edab666cb438f19a8ff191ee58d060469c08f618faa476d11b02f5f10960c62"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12841-roof.glb",
+    "before": null,
+    "after": "b015ad698f2cd5c77e304831815cd76c1aec0200759fb2491760ec170191fa43"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12842-faces.glb",
+    "before": null,
+    "after": "c500989a59401d62d0ad6c49ce499dabe9e283587325d50daeca3a3bdfe66ef5"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12842-roof.glb",
+    "before": null,
+    "after": "1dc00bbb01c941b21441edd9ed1cc23d516768eab3f6b150a579dea3153de0f1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12843-faces.glb",
+    "before": null,
+    "after": "91dd47fcc609e403ec48e2173b979af04838b12fab2b9b8a620fa346c2dcce85"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48009-12843-roof.glb",
+    "before": null,
+    "after": "745c906ce3d1a0b8025b8f162a4348892f2d51c05592b22b4ef66bb56285a357"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12841-faces.glb",
+    "before": null,
+    "after": "fa19fb440c1ce0f8b77c47103bb966f5d47d74f6b186d6bf1bbbf77bedb63441"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12841-roof.glb",
+    "before": null,
+    "after": "e15e80f9ce240d984cbc6ca0ff5c5011bcd2b4f3b1efb0f246a93831e6c464b8"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12842-faces.glb",
+    "before": null,
+    "after": "d01895fc96c47127a6d37cd1b6c95730c1b999c652887d7dd7210adf9efe857f"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12842-roof.glb",
+    "before": null,
+    "after": "a8c30618b1e17c4976bef5735a1afa83d9e96557fabe2c84dda8e7ec6c963141"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12843-faces.glb",
+    "before": null,
+    "after": "e231dd7e9238ae48cf89d81caffa2949ab100c5872ba1d4271ed03c2a838f2fa"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48010-12843-roof.glb",
+    "before": null,
+    "after": "e3f3c6eed31babed795035df556a849d90e911b39fd3ff3f3eb0f73116c403b3"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48011-12842-faces.glb",
+    "before": null,
+    "after": "0a6471c6f73078a9e5e1f9c74f57e46941963910872bb57d59fab8a50969cca1"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/districts/48011-12842-roof.glb",
+    "before": null,
+    "after": "304be7d1d9891c9adca3e41cd8f954b11cf690196299ce1aa9b79fbc160c795e"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/parks.geojson",
+    "before": null,
+    "after": "ebad406ba08311bc7de1560a18bd2007636f2f93221b69f42fc0d0171ba16b5c"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/tower-detail.glb",
+    "before": null,
+    "after": "b949972070de8244eaa27fb24d8d2cfeb2af376435d19089debc74f2d23b4dcb"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/tower.glb",
+    "before": "71f31f948a9b08eaf53b95c83f84255218da3fd3040e17b6511c146b0d60605a",
+    "after": "71f31f948a9b08eaf53b95c83f84255218da3fd3040e17b6511c146b0d60605a"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/woodland.glb",
+    "before": null,
+    "after": "f5daf4c5f28b3b4b83ae0282c6b0f1fd19ea438b9f1259cec682c550352569cc"
+  },
+  {
+    "path": "web/scripts/city-sandbox/architecture.mjs",
+    "before": null,
+    "after": "4f715505d633ad3de5d4a5d6c76b3f07d072a3c89d0d988cd80fc791c0787636"
+  },
+  {
+    "path": "web/scripts/city-sandbox/bank-footprints.json",
+    "before": null,
+    "after": "ca2da51ba6f64d3f008bec5044e2b4b3d6391de275ed554779c8f82174167340"
+  },
+  {
+    "path": "web/scripts/city-sandbox/blocks.mjs",
+    "before": null,
+    "after": "b6a38b19312f380a2577e7f5878f6fb55d5ff10279cfb2f213b9368ded47a7a6"
+  },
+  {
+    "path": "web/scripts/city-sandbox/building-relations.json",
+    "before": null,
+    "after": "c0e0474dab7b874a0d41ace8f8cdedbac13b61d899b9a420195a6567a7df944f"
+  },
+  {
+    "path": "web/scripts/city-sandbox/corridor-environment.json",
+    "before": null,
+    "after": "0a3dac372f4491856ef737fcab7f2e619f4b59d07707eecdb1f2abc45408dff9"
+  },
+  {
+    "path": "web/scripts/city-sandbox/generate.mjs",
+    "before": "f8daa69b8df7267d1f3287cda4d1f8ad8fffefd52e72651553d40d4873085ff4",
+    "after": "f4c3cd7119a052263bab3d1319f27f594dd43bfc246a712d53d5d6f9ecad7132"
+  },
+  {
+    "path": "web/scripts/city-sandbox/landscape.mjs",
+    "before": null,
+    "after": "24dc94de7c7d42b97a1141dac7150bc618947b9e01b2a6a986ef08742fc4804b"
+  },
+  {
+    "path": "web/scripts/sandbox-benchmark.mjs",
+    "before": "3b8d30dd291f36a2dd55d003f0f6893e85d0d5d57f1c9084b9a05a2a1277ee95",
+    "after": "7499a7d9495a10055d0948ba75f8da8484f2465dd4a1ecc813dab64131360221"
+  },
+  {
+    "path": "web/scripts/sandbox-browser.mjs",
+    "before": "5278f4776cbf4affa63d718ebf88c97d01f7f2107a1b851572bf48904d38a294",
+    "after": "644336716b21a3708b96d833b55faaff4d6d0319158a6adc0cf5bb914b404905"
+  },
+  {
+    "path": "web/src/map/Buildings.ts",
+    "before": "d2c985a0cc4e6e23d4ab67d93654fc5c011c49d01122e7218c4db9c86e1f388c",
+    "after": "1e9481684facb028cca9d73a38a4ae3acba31363a8ec6eb1d1572670ff170a74"
+  },
+  {
+    "path": "web/src/map/map-controls.css",
+    "before": "ef72901edef71177da7392b2aa5e9e57f4dece0eee6dc6e82f112b1d40a23cda",
+    "after": "fdf4ebf6ab624dc8e439b5ee0d9d0eafe2da5cf92bd4365d9c4422cd3ccb8e26"
+  },
+  {
+    "path": "web/src/map/sandbox/cityLayer.ts",
+    "before": "dee75affd889e9126ebf90a459cc8ab2c5f0004b42cc1e6b00af3dad020153e9",
+    "after": "f4d8ebf2421b5e11cf08bc393e7e70589111d15d081ace7caf17d1358627f9fd"
+  },
+  {
+    "path": "web/src/map/sandbox/detailAssets.ts",
+    "before": null,
+    "after": "e3eb81bfc0e04d315ba61c3dea0c4b487f9db9ab39c652b1c55a59e90d8a4a66"
+  },
+  {
+    "path": "web/src/map/sandbox/districts.json",
+    "before": null,
+    "after": "8c952f863c2e3ae42cb130b446cb69abb62a323b52870940846e653fe42d88c5"
+  },
+  {
+    "path": "web/src/map/sandbox/landmarks.json",
+    "before": "07e037f7d93d99dca1acf4d94452f265f484ddacb2573868ae1e0e7454323d32",
+    "after": "d2c5bf05e9f3a058179d568ddd8d8ade6c508c73593c5603eaf6fae414ded9a9"
+  },
+  {
+    "path": "web/src/map/sandbox/useCitySandbox.ts",
+    "before": "6e691e0e64cad73e1b0e417cf9c900b6aca35a8e015eb174ffb99ba5fa81f4b9",
+    "after": "44d1705b3df7b25c30c646bd9e09761cbb589f0c1d9c328a7035134cac3492bf"
+  },
+  {
+    "path": "web/src/map/TrafficMap.tsx",
+    "before": "77a03e7397b8c9634c4a6c5f3b4e30d6e085c4553181d38552cf6ed1e4ca154e",
+    "after": "188fa704f43556ae766b24ca69d5f8a3e47756652475142b221fa12e56a89406"
+  },
+  {
+    "path": "web/tests/city-sandbox.test.ts",
+    "before": "9edccec041e170573a7ead4a4e212c80256634a87656018f061fa49583488e94",
+    "after": "85e2eebae395a0a4e91c5092dc3e2826b5b2567255cdbca9c43b320573d15ef2"
+  },
+  {
+    "path": "web/tests/city-visual.test.js",
+    "before": null,
+    "after": "9647a0bc44080c42e1a16d327e88fd11dd0bfc5897206dc6722f7a3a8e2a080d"
+  }
+]

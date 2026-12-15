@@ -1,0 +1,8 @@
+.nature-controls{width:max-content;max-width:100%;color:#d2dfdd;background:rgba(18,32,42,.94);border:1px solid #40555d;border-radius:5px;padding:5px 9px;font-size:12px;pointer-events:auto}
+.nature-controls summary,.nature-controls label{cursor:pointer}
+.nature-controls label,.nature-controls a,.nature-controls span{display:block;margin-top:4px}
+.nature-controls input{margin-right:6px;vertical-align:middle;accent-color:#7fb3a4}
+.map-heading:has(.nature-controls[open]){z-index:4}
+.nature-controls[open]{max-height:min(50vh,350px);overflow:auto;width:220px}
+.nature-controls input[type=checkbox]{height:14px;width:14px;min-height:0}
+.nature-controls select{max-width:100%;display:block;margin:5px 0}

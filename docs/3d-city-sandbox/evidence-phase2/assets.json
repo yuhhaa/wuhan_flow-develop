@@ -1,0 +1,73 @@
+{
+  "models": {
+    "bridge-detail.glb": {
+      "bytes": 148428,
+      "materials": 6,
+      "instancedCopies": 1644,
+      "triangles": 20624
+    },
+    "bridge.glb": {
+      "bytes": 57044,
+      "materials": 2,
+      "instancedCopies": 0,
+      "triangles": 768
+    },
+    "customs-detail.glb": {
+      "bytes": 93332,
+      "materials": 6,
+      "instancedCopies": 684,
+      "triangles": 9016
+    },
+    "customs.glb": {
+      "bytes": 59908,
+      "materials": 2,
+      "instancedCopies": 0,
+      "triangles": 808
+    },
+    "tower-detail.glb": {
+      "bytes": 163024,
+      "materials": 8,
+      "instancedCopies": 1837,
+      "triangles": 27844
+    },
+    "tower.glb": {
+      "bytes": 24380,
+      "materials": 3,
+      "instancedCopies": 0,
+      "triangles": 304
+    },
+    "woodland.glb": {
+      "bytes": 944204,
+      "materials": 3,
+      "instancedCopies": 2574,
+      "triangles": 64341
+    }
+  },
+  "features": 850,
+  "courtyardFeatures": 4,
+  "districts": 114,
+  "tileBytes": 7901184,
+  "tileFiles": 228,
+  "parks": 10,
+  "visual_source": {
+    "分类示意高度": 739,
+    "OSM levels × 3 m": 87,
+    "OSM levels × 3.4 m": 5,
+    "OSM height": 11,
+    "OSM levels × 3.6 m": 8
+  },
+  "category": {
+    "unknown": 732,
+    "public": 48,
+    "residential": 29,
+    "office": 12,
+    "commercial": 27,
+    "industrial": 2
+  },
+  "roof": {
+    "flat": 503,
+    "hip": 197,
+    "gable": 148,
+    "shed": 2
+  }
+}

@@ -1,0 +1,62 @@
+html[data-material="frosted"] {
+  --native-blur: blur(30px) saturate(85%);
+  --native-glass: rgba(250,251,252,.82);
+  --native-glass-clear: rgba(248,250,252,.68);
+  --frost-shadow: 0 5px 20px rgb(32 45 60 / 7%);
+}
+html[data-material="frosted"] [data-native-theme="dark"] {
+  --native-glass: rgba(35,38,43,.86);
+  --native-glass-clear: rgba(42,45,50,.74);
+}
+html[data-material="frosted"] .wf-field-options[popover] {
+  margin: 0;
+  box-sizing: border-box;
+}
+html[data-material="frosted"] .wf-field-options :is([data-glass-list],[role="menuitem"]) {
+  width:100%;
+  box-sizing:border-box;
+  margin-inline:0;
+  padding-inline:12px;
+}
+
+/* Only paint a static panel when the motion renderer is unavailable. */
+html[data-material="frosted"] [data-glass-popup][data-glass-off] {
+  background:var(--native-glass);
+  backdrop-filter:var(--native-blur);
+  box-shadow:var(--frost-shadow);
+  border:0;
+}
+#root header.topbar nav[data-route-lens] {
+  position:relative; isolation:isolate; user-select:none; touch-action:pan-y;
+}
+#root header.topbar nav[data-route-lens] a[data-route-option] {
+  display:inline-flex; align-items:center; justify-content:center; gap:5px;
+  position:relative; isolation:isolate; white-space:nowrap; padding-inline:9px;
+  background:transparent !important; transition:color .16s;
+}
+#root nav[data-route-lens] [data-glass-highlight] {
+  position:absolute; inset:0; border-radius:999px; z-index:-1;
+  background:var(--native-well); pointer-events:none;
+}
+#root nav[data-route-lens][data-glass-moving] [data-glass-highlight] { opacity:0 }
+@media(max-width:1350px){
+  #root header.topbar nav[data-route-lens] a[data-route-option] { padding-inline:5px;gap:3px }
+}
+#root header.topbar.wf-unified nav[data-route-lens] { overflow:visible }
+@media(max-width:760px) {
+  #root header.topbar.wf-unified nav[data-route-lens] {gap:0; padding-inline:3px}
+  #root header.topbar.wf-unified nav[data-route-lens] a[data-route-option] {
+    flex:1 1 0; min-width:0; padding-inline:0;
+  }
+}
+#root header.topbar nav[data-route-lens] > canvas {
+  visibility:hidden;
+  left:0; top:0;
+  width:100px !important; height:40px !important;
+  z-index:-1 !important;
+  background:var(--native-well);
+  border-radius:999px;
+  box-shadow:0 3px 9px rgb(40 44 50 / 9%);
+  transform-origin:center;
+  will-change:transform;
+}

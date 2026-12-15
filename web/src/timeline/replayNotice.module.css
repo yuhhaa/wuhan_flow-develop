@@ -1,0 +1,29 @@
+.notice {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+  padding: 6px 10px;
+  gap: 12px;
+  border-radius: 6px;
+  border: 1px solid #ba945f;
+  background: #102234;
+  color: #ffdeb0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.notice button {
+  flex-shrink: 0;
+  padding: 7px 12px;
+}
+.held {
+  color: #ffdeb0;
+  font-weight: 500;
+}
+@media (max-width: 1000px) {
+  .rangeWhileHeld { display: none; }
+}

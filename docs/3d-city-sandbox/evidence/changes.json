@@ -1,0 +1,87 @@
+[
+  {
+    "path": "web/package.json",
+    "previous": "567636FBA9198D82C30D39CE6825F39998C93CCD79B25CDB0437671C1DAC1D40",
+    "current": "C1BB95BFACD2AE7E0E1321745AA6D01B39D577C0D9C313F4AA7FCBE2A562B5C9"
+  },
+  {
+    "path": "web/package-lock.json",
+    "previous": "69DB96CA2E2C4516C3B3C08F5724C70FA946BD1E316B28E9C9B2DEDF31279A24",
+    "current": "237BD49046CAB8F930D31FBB0E7DE7039EB0CA0413D111C400EBCB287557C533"
+  },
+  {
+    "path": "web/src/map/MapControls.tsx",
+    "previous": "9572F7574EDB8B11CD119B8626E26DA5E23372B3B291B1F84A4649C870F18E9B",
+    "current": "083D61E9B00FF4BBCB591671A9DEBEC8775EFFFFB1A1DA4A74537604BC2A8622"
+  },
+  {
+    "path": "web/src/map/TrafficMap.tsx",
+    "previous": "551FF258257EBF942285DF611C4EFEDA0514809C2A4C06D31A4B9E3887F57BBF",
+    "current": "77A03E7397B8C9634C4A6C5F3B4E30D6E085C4553181D38552CF6ED1E4CA154E"
+  },
+  {
+    "path": "web/src/map/map-controls.css",
+    "previous": "9B542FDF646BBA27C4FE864FD2EE5C57B5DD43BA10BE109B39B2B8BBACCD9CFB",
+    "current": "EF72901EDEF71177DA7392B2AA5E9E57F4DECE0EEE6DC6E82F112B1D40A23CDA"
+  },
+  {
+    "path": "web/scripts/sandbox-benchmark.mjs",
+    "previous": null,
+    "current": "3B8D30DD291F36A2DD55D003F0F6893E85D0D5D57F1C9084B9A05A2A1277EE95"
+  },
+  {
+    "path": "web/scripts/sandbox-browser.mjs",
+    "previous": null,
+    "current": "5278F4776CBF4AFFA63D718EBF88C97D01F7F2107A1B851572BF48904D38A294"
+  },
+  {
+    "path": "web/tests/city-sandbox.test.ts",
+    "previous": null,
+    "current": "9EDCCEC041E170573A7EAD4A4E212C80256634A87656018F061FA49583488E94"
+  },
+  {
+    "path": "web/src/map/sandbox/cityLayer.ts",
+    "previous": null,
+    "current": "DEE75AFFD889E9126EBF90A459CC8AB2C5F0004B42CC1E6B00AF3DAD020153E9"
+  },
+  {
+    "path": "web/src/map/sandbox/landmarks.json",
+    "previous": null,
+    "current": "07E037F7D93D99DCA1ACF4D94452F265F484DDACB2573868AE1E0E7454323D32"
+  },
+  {
+    "path": "web/src/map/sandbox/useCitySandbox.ts",
+    "previous": null,
+    "current": "6E691E0E64CAD73E1B0E417CF9C900B6ACA35A8E015EB174FFB99BA5FA81F4B9"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/blocks.geojson",
+    "previous": null,
+    "current": "2C5C8E90066CFE9C4C160AE3F900CD5267443E52A8C12632D8331BD7CA472B93"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/bridge.glb",
+    "previous": null,
+    "current": "19B7FEFB235F4240B7241639A28AEF97B14119EC25EB8ED5828D21A82F2B2FBC"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/customs.glb",
+    "previous": null,
+    "current": "6ED4B1166F3900BF665C9FAD5B468D94CEEE185A96ED4061417C69FB7D05384D"
+  },
+  {
+    "path": "web/public/geo/city-sandbox/tower.glb",
+    "previous": null,
+    "current": "71F31F948A9B08EAF53B95C83F84255218DA3FD3040E17B6511C146B0D60605A"
+  },
+  {
+    "path": "web/scripts/city-sandbox/generate.mjs",
+    "previous": null,
+    "current": "F8DAA69B8DF7267D1F3287CDA4D1F8AD8FFFEFD52E72651553D40D4873085FF4"
+  },
+  {
+    "path": "web/scripts/city-sandbox/yellow-crane.json",
+    "previous": null,
+    "current": "5AA502BF191A5E869711280842ADA5927A8F8D7374A377ACAAAB2D8EEA8F77AD"
+  }
+]
