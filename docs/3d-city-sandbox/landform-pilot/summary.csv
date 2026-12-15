@@ -1,0 +1,13 @@
+﻿site,version,statistic,interactive_ms,frame_p50_ms,frame_p95_ms,renderer_mib,gpu_mib
+hankou,baseline,median,2028.79,10.7,24.1,2255.44,251.97
+hankou,baseline,p95,2328.32,11,25.3,2285.64,252.1
+hankou,trial,median,2064.69,10.5,13.5,2286.88,252.31
+hankou,trial,p95,2314.89,10.6,13.5,2289.62,254.45
+moshan,baseline,median,2028.79,9.4,12.7,1332.26,242.08
+moshan,baseline,p95,2328.32,9.9,20.4,1333.84,242.94
+moshan,trial,median,2064.69,12.1,16.6,1363.68,288.69
+moshan,trial,p95,2314.89,12.4,26.6,1364.76,293.09
+outer,baseline,median,2028.79,9,21.1,1452.15,246.38
+outer,baseline,p95,2328.32,9.2,22.1,1456.37,246.42
+outer,trial,median,2064.69,8.5,21.3,1484.12,271.25
+outer,trial,p95,2314.89,8.8,26.4,1488.55,274.18

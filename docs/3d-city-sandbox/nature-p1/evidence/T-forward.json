@@ -1,0 +1,247 @@
+{
+  "variant": "T",
+  "gallery": false,
+  "version": "158.0.4370.61",
+  "errors": [],
+  "http": [],
+  "scenes": [
+    {
+      "key": "overview",
+      "center": [
+        114.31,
+        30.53
+      ],
+      "z": 10.4,
+      "zoom": 10.4,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "buildings": 34421,
+      "gl": {
+        "Buffer": 1394,
+        "Texture": 346,
+        "Program": 14
+      },
+      "sourceTiles": {},
+      "frames": {
+        "count": 630,
+        "p50": 8.300000000279397,
+        "p95": 9.100000000093132
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 2392150016,
+        "gpu": 356544512,
+        "main": {
+          "usedSize": 160265972,
+          "totalSize": 209432576,
+          "embedderHeapUsedSize": 8256304,
+          "backingStorageSize": 49124779
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 222410884,
+            "totalSize": 287969280,
+            "embedderHeapUsedSize": 2624120,
+            "backingStorageSize": 13946139
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 833228680,
+            "totalSize": 898641920,
+            "embedderHeapUsedSize": 649520,
+            "backingStorageSize": 343573863
+          }
+        ]
+      }
+    },
+    {
+      "key": "jiangan",
+      "label": "汉口江岸 · 两江交汇",
+      "center": [
+        114.3,
+        30.58
+      ],
+      "z": 13.3,
+      "features": 3950,
+      "bounds": [
+        114.16,
+        30.479999999999997,
+        114.44,
+        30.68
+      ],
+      "district": [
+        "江岸区"
+      ],
+      "zoom": 13.3,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "buildings": 4453,
+      "gl": {
+        "Buffer": 1192,
+        "Texture": 424,
+        "Program": 16
+      },
+      "sourceTiles": {},
+      "frames": {
+        "count": 649,
+        "p50": 8.399999999906868,
+        "p95": 10
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1279967232,
+        "gpu": 318681088,
+        "main": {
+          "usedSize": 161136712,
+          "totalSize": 223207424,
+          "embedderHeapUsedSize": 9991976,
+          "backingStorageSize": 48543942
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 133142388,
+            "totalSize": 137961472,
+            "embedderHeapUsedSize": 444016,
+            "backingStorageSize": 5452224
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967120,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 495480,
+            "backingStorageSize": 20129
+          }
+        ]
+      }
+    },
+    {
+      "key": "huangpi",
+      "label": "黄陂 · 木兰山",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "z": 13.1,
+      "features": 1417,
+      "bounds": [
+        114.25187509999999,
+        30.9978099,
+        114.5318751,
+        31.197809900000003
+      ],
+      "district": [
+        "黄陂区"
+      ],
+      "zoom": 13.1,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 498,
+        "Texture": 398,
+        "Program": 14
+      },
+      "sourceTiles": {},
+      "frames": {
+        "count": 661,
+        "p50": 8.300000000279397,
+        "p95": 8.899999999906868
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1267593216,
+        "gpu": 312246272,
+        "main": {
+          "usedSize": 121252868,
+          "totalSize": 241557504,
+          "embedderHeapUsedSize": 7207472,
+          "backingStorageSize": 31977013
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 133585004,
+            "totalSize": 138485760,
+            "embedderHeapUsedSize": 757992,
+            "backingStorageSize": 5452246
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967120,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 495480,
+            "backingStorageSize": 20129
+          }
+        ]
+      }
+    },
+    {
+      "key": "bridge",
+      "center": [
+        114.285,
+        30.5518
+      ],
+      "z": 16.5,
+      "zoom": 16.5,
+      "relief": false,
+      "terrain": null,
+      "elevation": null,
+      "counts": {},
+      "crowns": 0,
+      "buildings": 35,
+      "gl": {
+        "Buffer": 926,
+        "Texture": 528,
+        "Program": 16
+      },
+      "sourceTiles": {},
+      "frames": {
+        "count": 661,
+        "p50": 8.300000000279397,
+        "p95": 9
+      },
+      "playbackMoved": true,
+      "memory": {
+        "renderer": 1423532032,
+        "gpu": 316223488,
+        "main": {
+          "usedSize": 319396620,
+          "totalSize": 374484992,
+          "embedderHeapUsedSize": 9398232,
+          "backingStorageSize": 41872726
+        },
+        "worker": [
+          {
+            "name": "maplibre-gl-worker-Bn3N37MR.js",
+            "usedSize": 136301696,
+            "totalSize": 141893632,
+            "embedderHeapUsedSize": 900064,
+            "backingStorageSize": 5880455
+          },
+          {
+            "name": "activity.worker-C38Rjafd.js",
+            "usedSize": 430967120,
+            "totalSize": 623620096,
+            "embedderHeapUsedSize": 619976,
+            "backingStorageSize": 20129
+          }
+        ]
+      }
+    }
+  ],
+  "intentionalFailure": false,
+  "flatBytes": 0,
+  "firstEnvironmentBody": 0,
+  "complete": true
+}

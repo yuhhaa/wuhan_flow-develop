@@ -1,0 +1,26 @@
+{
+  "browser": "158.0.4370.61",
+  "externalOK": 15,
+  "externalFailed": 4,
+  "complete": true,
+  "before": {
+    "online": 15,
+    "unfilteredSourceFragments": 20,
+    "local": 0
+  },
+  "inside": {
+    "online": 0,
+    "unfilteredSourceFragments": 20,
+    "local": 148
+  },
+  "outside": {
+    "online": 12,
+    "unfilteredSourceFragments": 19,
+    "local": 0
+  },
+  "restored": {
+    "online": 1,
+    "unfilteredSourceFragments": 51,
+    "local": 0
+  }
+}

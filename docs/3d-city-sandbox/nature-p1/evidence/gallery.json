@@ -1,0 +1,765 @@
+{
+  "variant": "N",
+  "gallery": true,
+  "version": "158.0.4370.61",
+  "errors": [],
+  "http": [
+    [
+      503,
+      "20261210-r1/dem/12/3349/1675.png"
+    ],
+    [
+      503,
+      "20261210-r1/dem/11/1674/837.png"
+    ],
+    [
+      503,
+      "20261210-r1/dem/10/837/418.png"
+    ]
+  ],
+  "scenes": [
+    {
+      "key": "city",
+      "center": [
+        114.38679300000001,
+        30.669999999999973
+      ],
+      "z": 8.38,
+      "zoom": 8.38,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 1342,
+        "nature-wood": 1942,
+        "nature-water": 19316,
+        "nature-channel": 1172,
+        "nature-basin": 17,
+        "nature-park": 877
+      },
+      "crowns": 0,
+      "buildings": 36444,
+      "gl": {
+        "Buffer": 1600,
+        "Texture": 310,
+        "Program": 17
+      },
+      "sourceTiles": {
+        "nature-relief": 12,
+        "nature-vector": 4
+      }
+    },
+    {
+      "key": "jiangan",
+      "label": "汉口江岸 · 两江交汇",
+      "center": [
+        114.29999999999995,
+        30.580000000000027
+      ],
+      "z": 13.3,
+      "features": 3950,
+      "bounds": [
+        114.16,
+        30.479999999999997,
+        114.44,
+        30.68
+      ],
+      "district": [
+        "江岸区"
+      ],
+      "zoom": 13.3,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 205,
+        "nature-wood": 193,
+        "nature-water": 64,
+        "nature-channel": 24,
+        "nature-basin": 0,
+        "nature-park": 146
+      },
+      "crowns": 0,
+      "buildings": 4453,
+      "gl": {
+        "Buffer": 1539,
+        "Texture": 395,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 6,
+        "nature-vector": 13
+      }
+    },
+    {
+      "key": "jianghan",
+      "label": "江汉 · 汉口中心",
+      "center": [
+        114.26999999999998,
+        30.61500000000001
+      ],
+      "z": 13.1,
+      "features": 3303,
+      "bounds": [
+        114.13,
+        30.514999999999997,
+        114.41,
+        30.715
+      ],
+      "district": [
+        "江汉区"
+      ],
+      "zoom": 13.1,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 76,
+        "nature-wood": 107,
+        "nature-water": 90,
+        "nature-channel": 49,
+        "nature-basin": 0,
+        "nature-park": 122
+      },
+      "crowns": 0,
+      "buildings": 3146,
+      "gl": {
+        "Buffer": 1589,
+        "Texture": 441,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 7,
+        "nature-vector": 16
+      }
+    },
+    {
+      "key": "qiaokou",
+      "label": "硚口 · 汉江北岸",
+      "center": [
+        114.20499999999993,
+        30.590000000000003
+      ],
+      "z": 13.2,
+      "features": 2355,
+      "bounds": [
+        114.065,
+        30.49,
+        114.345,
+        30.69
+      ],
+      "district": [
+        "硚口区"
+      ],
+      "zoom": 13.2,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 34,
+        "nature-wood": 22,
+        "nature-water": 63,
+        "nature-channel": 9,
+        "nature-basin": 0,
+        "nature-park": 117
+      },
+      "crowns": 0,
+      "buildings": 1618,
+      "gl": {
+        "Buffer": 1681,
+        "Texture": 486,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 6,
+        "nature-vector": 14
+      }
+    },
+    {
+      "key": "hanyang",
+      "label": "汉阳 · 龟山桥头",
+      "center": [
+        114.27800000000002,
+        30.556999999999974
+      ],
+      "z": 14.2,
+      "features": 3917,
+      "bounds": [
+        114.138,
+        30.456999999999997,
+        114.418,
+        30.657
+      ],
+      "district": [
+        "汉阳区"
+      ],
+      "zoom": 14.2,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 80,
+        "nature-wood": 64,
+        "nature-water": 18,
+        "nature-channel": 2,
+        "nature-basin": 0,
+        "nature-park": 43
+      },
+      "crowns": 0,
+      "buildings": 1575,
+      "gl": {
+        "Buffer": 2534,
+        "Texture": 688,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 2,
+        "nature-vector": 15
+      }
+    },
+    {
+      "key": "wuchang",
+      "label": "武昌 · 蛇山与沙湖",
+      "center": [
+        114.31600000000003,
+        30.554000000000002
+      ],
+      "z": 13.1,
+      "features": 4096,
+      "bounds": [
+        114.176,
+        30.453999999999997,
+        114.456,
+        30.654
+      ],
+      "district": [
+        "武昌区"
+      ],
+      "zoom": 13.1,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 695,
+        "nature-wood": 544,
+        "nature-water": 137,
+        "nature-channel": 33,
+        "nature-basin": 1,
+        "nature-park": 202
+      },
+      "crowns": 0,
+      "buildings": 8058,
+      "gl": {
+        "Buffer": 2426,
+        "Texture": 666,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 8,
+        "nature-vector": 15
+      }
+    },
+    {
+      "key": "eastlake",
+      "label": "东湖 · 湖心与磨山",
+      "center": [
+        114.41399999999999,
+        30.552000000000007
+      ],
+      "z": 12.5,
+      "features": 4379,
+      "bounds": [
+        114.274,
+        30.451999999999998,
+        114.554,
+        30.652
+      ],
+      "district": [
+        "武昌区"
+      ],
+      "zoom": 12.5,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 668,
+        "nature-wood": 641,
+        "nature-water": 900,
+        "nature-channel": 72,
+        "nature-basin": 4,
+        "nature-park": 204
+      },
+      "crowns": 0,
+      "buildings": 10525,
+      "gl": {
+        "Buffer": 2167,
+        "Texture": 667,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 11,
+        "nature-vector": 11
+      }
+    },
+    {
+      "key": "tangxun",
+      "label": "汤逊湖 · 北岸",
+      "center": [
+        114.37699999999995,
+        30.411
+      ],
+      "z": 12.7,
+      "features": 1809,
+      "bounds": [
+        114.237,
+        30.311,
+        114.517,
+        30.511000000000003
+      ],
+      "district": [
+        "江夏区"
+      ],
+      "zoom": 12.7,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 277,
+        "nature-wood": 181,
+        "nature-water": 316,
+        "nature-channel": 27,
+        "nature-basin": 1,
+        "nature-park": 98
+      },
+      "crowns": 0,
+      "buildings": 6336,
+      "gl": {
+        "Buffer": 1835,
+        "Texture": 615,
+        "Program": 17
+      },
+      "sourceTiles": {
+        "nature-relief": 7,
+        "nature-vector": 7
+      }
+    },
+    {
+      "key": "guanggu",
+      "label": "洪山 · 光谷与南湖",
+      "center": [
+        114.39100000000008,
+        30.487999999999985
+      ],
+      "z": 13,
+      "features": 3726,
+      "bounds": [
+        114.251,
+        30.387999999999998,
+        114.531,
+        30.588
+      ],
+      "district": [
+        "洪山区"
+      ],
+      "zoom": 13,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 745,
+        "nature-wood": 602,
+        "nature-water": 283,
+        "nature-channel": 13,
+        "nature-basin": 3,
+        "nature-park": 188
+      },
+      "crowns": 0,
+      "buildings": 12379,
+      "gl": {
+        "Buffer": 2578,
+        "Texture": 699,
+        "Program": 17
+      },
+      "sourceTiles": {
+        "nature-relief": 7,
+        "nature-vector": 17
+      }
+    },
+    {
+      "key": "qingshan",
+      "label": "青山 · 江岸",
+      "center": [
+        114.40999999999997,
+        30.635000000000005
+      ],
+      "z": 13,
+      "features": 3130,
+      "bounds": [
+        114.27,
+        30.535,
+        114.55,
+        30.735000000000003
+      ],
+      "district": [
+        "青山区"
+      ],
+      "zoom": 13,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 20,
+        "nature-wood": 65,
+        "nature-water": 106,
+        "nature-channel": 62,
+        "nature-basin": 2,
+        "nature-park": 47
+      },
+      "crowns": 0,
+      "buildings": 1989,
+      "gl": {
+        "Buffer": 2151,
+        "Texture": 686,
+        "Program": 17
+      },
+      "sourceTiles": {
+        "nature-relief": 8,
+        "nature-vector": 18
+      }
+    },
+    {
+      "key": "dunkou",
+      "label": "沌口 · 经开区",
+      "center": [
+        114.16599999999994,
+        30.478000000000023
+      ],
+      "z": 13,
+      "features": 1586,
+      "bounds": [
+        114.026,
+        30.378,
+        114.306,
+        30.578000000000003
+      ],
+      "district": [
+        "汉南区"
+      ],
+      "zoom": 13,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 17,
+        "nature-wood": 20,
+        "nature-water": 42,
+        "nature-channel": 106,
+        "nature-basin": 4,
+        "nature-park": 39
+      },
+      "crowns": 0,
+      "buildings": 4268,
+      "gl": {
+        "Buffer": 2133,
+        "Texture": 630,
+        "Program": 19
+      },
+      "sourceTiles": {
+        "nature-relief": 8,
+        "nature-vector": 16
+      }
+    },
+    {
+      "key": "hannan",
+      "label": "汉南 · 纱帽",
+      "center": [
+        114.08100000000002,
+        30.311999999999998
+      ],
+      "z": 12.8,
+      "features": 337,
+      "bounds": [
+        113.941,
+        30.212,
+        114.221,
+        30.412000000000003
+      ],
+      "district": [
+        "汉南区"
+      ],
+      "zoom": 12.8,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 8,
+        "nature-wood": 39,
+        "nature-water": 65,
+        "nature-channel": 15,
+        "nature-basin": 0,
+        "nature-park": 16
+      },
+      "crowns": 0,
+      "buildings": 1817,
+      "gl": {
+        "Buffer": 1521,
+        "Texture": 532,
+        "Program": 17
+      },
+      "sourceTiles": {
+        "nature-relief": 8,
+        "nature-vector": 8
+      }
+    },
+    {
+      "key": "huangpi",
+      "label": "黄陂 · 木兰山",
+      "center": [
+        114.3918751000001,
+        31.097809899999973
+      ],
+      "z": 13.1,
+      "features": 1417,
+      "bounds": [
+        114.25187509999999,
+        30.9978099,
+        114.5318751,
+        31.197809900000003
+      ],
+      "district": [
+        "黄陂区"
+      ],
+      "zoom": 13.1,
+      "relief": true,
+      "terrain": "nature-dem",
+      "elevation": 519.531491001336,
+      "counts": {
+        "nature-green": 2,
+        "nature-wood": 48,
+        "nature-water": 508,
+        "nature-channel": 29,
+        "nature-basin": 0,
+        "nature-park": 0
+      },
+      "crowns": 0,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 1332,
+        "Texture": 532,
+        "Program": 28
+      },
+      "sourceTiles": {
+        "nature-relief": 6,
+        "nature-vector": 12,
+        "nature-dem": 9
+      }
+    },
+    {
+      "key": "xinzhou",
+      "label": "新洲 · 阳逻江岸",
+      "center": [
+        114.56700000000001,
+        30.65100000000001
+      ],
+      "z": 12.8,
+      "features": 2268,
+      "bounds": [
+        114.42699999999999,
+        30.551,
+        114.707,
+        30.751
+      ],
+      "district": [
+        "新洲区"
+      ],
+      "zoom": 12.8,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 19,
+        "nature-wood": 13,
+        "nature-water": 570,
+        "nature-channel": 15,
+        "nature-basin": 0,
+        "nature-park": 11
+      },
+      "crowns": 0,
+      "buildings": 1802,
+      "gl": {
+        "Buffer": 1295,
+        "Texture": 420,
+        "Program": 28
+      },
+      "sourceTiles": {
+        "nature-relief": 6,
+        "nature-vector": 6
+      }
+    },
+    {
+      "key": "jiangxia",
+      "label": "江夏 · 纸坊",
+      "center": [
+        114.31899999999996,
+        30.35499999999999
+      ],
+      "z": 12.8,
+      "features": 1186,
+      "bounds": [
+        114.179,
+        30.255,
+        114.459,
+        30.455000000000002
+      ],
+      "district": [
+        "江夏区"
+      ],
+      "zoom": 12.8,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 33,
+        "nature-wood": 113,
+        "nature-water": 192,
+        "nature-channel": 19,
+        "nature-basin": 1,
+        "nature-park": 32
+      },
+      "crowns": 0,
+      "buildings": 137,
+      "gl": {
+        "Buffer": 1304,
+        "Texture": 408,
+        "Program": 28
+      },
+      "sourceTiles": {
+        "nature-relief": 9,
+        "nature-vector": 9
+      }
+    },
+    {
+      "key": "caidian",
+      "label": "蔡甸 · 汉江",
+      "center": [
+        114.02999999999997,
+        30.578000000000017
+      ],
+      "z": 12.8,
+      "features": 1401,
+      "bounds": [
+        113.89,
+        30.477999999999998,
+        114.17,
+        30.678
+      ],
+      "district": [
+        "蔡甸区"
+      ],
+      "zoom": 12.8,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 27,
+        "nature-wood": 34,
+        "nature-water": 117,
+        "nature-channel": 119,
+        "nature-basin": 3,
+        "nature-park": 37
+      },
+      "crowns": 0,
+      "buildings": 16,
+      "gl": {
+        "Buffer": 1197,
+        "Texture": 390,
+        "Program": 28
+      },
+      "sourceTiles": {
+        "nature-relief": 6,
+        "nature-vector": 6
+      }
+    },
+    {
+      "key": "dongxihu",
+      "label": "东西湖 · 金银湖",
+      "center": [
+        114.197,
+        30.665999999999983
+      ],
+      "z": 12.8,
+      "features": 1328,
+      "bounds": [
+        114.057,
+        30.566,
+        114.337,
+        30.766000000000002
+      ],
+      "district": [
+        "东西湖区"
+      ],
+      "zoom": 12.8,
+      "relief": true,
+      "terrain": null,
+      "elevation": null,
+      "counts": {
+        "nature-green": 14,
+        "nature-wood": 29,
+        "nature-water": 144,
+        "nature-channel": 26,
+        "nature-basin": 0,
+        "nature-park": 75
+      },
+      "crowns": 0,
+      "buildings": 378,
+      "gl": {
+        "Buffer": 1298,
+        "Texture": 434,
+        "Program": 28
+      },
+      "sourceTiles": {
+        "nature-relief": 7,
+        "nature-vector": 7
+      }
+    },
+    {
+      "key": "forest",
+      "center": [
+        114.3918751,
+        31.0978099
+      ],
+      "z": 16.2,
+      "zoom": 16.2,
+      "relief": true,
+      "terrain": "nature-dem",
+      "elevation": 519.5314910014998,
+      "counts": {
+        "nature-green": 0,
+        "nature-wood": 1,
+        "nature-water": 0,
+        "nature-channel": 0,
+        "nature-basin": 0,
+        "nature-park": 0
+      },
+      "crowns": 2248,
+      "buildings": 0,
+      "gl": {
+        "Buffer": 1079,
+        "Texture": 473,
+        "Program": 29
+      },
+      "sourceTiles": {
+        "nature-relief": 1,
+        "nature-vector": 6,
+        "nature-dem": 3
+      }
+    }
+  ],
+  "intentionalFailure": true,
+  "flatBytes": 0,
+  "firstEnvironmentBody": 262106,
+  "flatReleased": true,
+  "fallback": true,
+  "retry": true,
+  "complete": true
+}

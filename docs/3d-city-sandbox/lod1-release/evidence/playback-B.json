@@ -1,0 +1,591 @@
+{
+  "variant": "B",
+  "release": "20261201-r2",
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "views": [],
+  "stages": {
+    "initial2d": {
+      "os": {
+        "gpu": 282243072,
+        "adapters": 1,
+        "shared": 38502400,
+        "dedicated": 127893504,
+        "renderer": 2286931968
+      },
+      "main": {
+        "usedSize": 104307156,
+        "totalSize": 165122048,
+        "embedderHeapUsedSize": 7977752,
+        "backingStorageSize": 52715043
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 833632848,
+          "totalSize": 894529536,
+          "embedderHeapUsedSize": 649064,
+          "backingStorageSize": 343573863
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 144497108,
+          "totalSize": 225992704,
+          "embedderHeapUsedSize": 523096,
+          "backingStorageSize": 12150671
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 184,
+          "Texture": 121,
+          "Program": 10
+        }
+      }
+    },
+    "minute-1": {
+      "os": {
+        "gpu": 295792640,
+        "adapters": 1,
+        "shared": 64507904,
+        "dedicated": 160731136,
+        "renderer": 1229811712
+      },
+      "main": {
+        "usedSize": 201820784,
+        "totalSize": 257286144,
+        "embedderHeapUsedSize": 8539472,
+        "backingStorageSize": 25961874
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 495480,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 223600,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "2743"
+    },
+    "minute-2": {
+      "os": {
+        "gpu": 295763968,
+        "adapters": 1,
+        "shared": 64507904,
+        "dedicated": 160731136,
+        "renderer": 1175494656
+      },
+      "main": {
+        "usedSize": 131899336,
+        "totalSize": 204333056,
+        "embedderHeapUsedSize": 4673736,
+        "backingStorageSize": 25967051
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 495480,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 223600,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "3343"
+    },
+    "minute-3": {
+      "os": {
+        "gpu": 295780352,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1486438400
+      },
+      "main": {
+        "usedSize": 436174924,
+        "totalSize": 489992192,
+        "embedderHeapUsedSize": 16873488,
+        "backingStorageSize": 25973419
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 319672,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "3942"
+    },
+    "minute-4": {
+      "os": {
+        "gpu": 295673856,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1338212352
+      },
+      "main": {
+        "usedSize": 209163184,
+        "totalSize": 315756544,
+        "embedderHeapUsedSize": 7059568,
+        "backingStorageSize": 25954159
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 319672,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "4542"
+    },
+    "minute-5": {
+      "os": {
+        "gpu": 295751680,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1466478592
+      },
+      "main": {
+        "usedSize": 355617692,
+        "totalSize": 464539648,
+        "embedderHeapUsedSize": 13804400,
+        "backingStorageSize": 25963021
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 319672,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "5144"
+    },
+    "minute-6": {
+      "os": {
+        "gpu": 295837696,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1519882240
+      },
+      "main": {
+        "usedSize": 195699732,
+        "totalSize": 440672256,
+        "embedderHeapUsedSize": 6105088,
+        "backingStorageSize": 25963563
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 319672,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "5742"
+    },
+    "minute-7": {
+      "os": {
+        "gpu": 295575552,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1570619392
+      },
+      "main": {
+        "usedSize": 172519000,
+        "totalSize": 459546624,
+        "embedderHeapUsedSize": 5648112,
+        "backingStorageSize": 25952637
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 323520,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "6343"
+    },
+    "minute-8": {
+      "os": {
+        "gpu": 295493632,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1381019648
+      },
+      "main": {
+        "usedSize": 316920920,
+        "totalSize": 382156800,
+        "embedderHeapUsedSize": 11816672,
+        "backingStorageSize": 25959599
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 328136,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "6942"
+    },
+    "minute-9": {
+      "os": {
+        "gpu": 295485440,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1672097792
+      },
+      "main": {
+        "usedSize": 584667548,
+        "totalSize": 642269184,
+        "embedderHeapUsedSize": 22202768,
+        "backingStorageSize": 25971157
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 333752,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "7543"
+    },
+    "minute-10": {
+      "os": {
+        "gpu": 295538688,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 160731136,
+        "renderer": 1665052672
+      },
+      "main": {
+        "usedSize": 571983736,
+        "totalSize": 626212864,
+        "embedderHeapUsedSize": 22865384,
+        "backingStorageSize": 25981413
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 116463136,
+          "totalSize": 119488512,
+          "embedderHeapUsedSize": 333752,
+          "backingStorageSize": 6454422
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 222,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "clock": "8144"
+    },
+    "return2d": {
+      "os": {
+        "gpu": 306343936,
+        "adapters": 1,
+        "shared": 55279616,
+        "dedicated": 172003328,
+        "renderer": 1685110784
+      },
+      "main": {
+        "usedSize": 559248672,
+        "totalSize": 633815040,
+        "embedderHeapUsedSize": 23506464,
+        "backingStorageSize": 26074887
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 430968160,
+          "totalSize": 623882240,
+          "embedderHeapUsedSize": 619976,
+          "backingStorageSize": 20129
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 120953856,
+          "totalSize": 124731392,
+          "embedderHeapUsedSize": 519656,
+          "backingStorageSize": 6745986
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 214,
+          "Texture": 158,
+          "Program": 12
+        },
+        "three": {
+          "geometries": 0,
+          "textures": 0
+        }
+      }
+    }
+  },
+  "errors": [],
+  "failed": [],
+  "firstViewportReadyFromClickActionMs": 481.1071000000011,
+  "firstQueryableFrameMs": 571.2999999970198,
+  "firstVisiblePixelsMs": 626.7999999970198,
+  "tilesAtStart": [
+    {
+      "url": "/geo/lod1/20261201-r2/12/3347/1682.pbf",
+      "bytes": 126894
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3348/1681.pbf",
+      "bytes": 165845
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3348/1682.pbf",
+      "bytes": 377219
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3349/1682.pbf",
+      "bytes": 311301
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3347/1681.pbf",
+      "bytes": 40345
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3348/1683.pbf",
+      "bytes": 145126
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3348/1680.pbf",
+      "bytes": 1306
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3350/1682.pbf",
+      "bytes": 18
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3347/1680.pbf",
+      "bytes": 18
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3349/1681.pbf",
+      "bytes": 159784
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3350/1681.pbf",
+      "bytes": 18
+    },
+    {
+      "url": "/geo/lod1/20261201-r2/12/3349/1683.pbf",
+      "bytes": 330597
+    }
+  ],
+  "playback": {
+    "durationMs": 601093.9613,
+    "frames": 71598,
+    "p50": 8.300000011920929,
+    "p95": 9.299999997019768,
+    "over50": 6,
+    "stats": [
+      "2,000",
+      "375,865",
+      "18,154",
+      "25.6"
+    ]
+  },
+  "complete": true
+}

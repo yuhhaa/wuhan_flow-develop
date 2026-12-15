@@ -1,0 +1,21 @@
+{
+  "source_sha256": "a9369fee3001300c7c2eeddde99d5ff52a8db29c93ba7bd2543927dffa22ffb3",
+  "patch": [
+    114.392,
+    30.54,
+    114.432,
+    30.567
+  ],
+  "reference_m": 19.5,
+  "lake_sample_count": 3278,
+  "masked_building_samples": 14,
+  "masked_footprints": 236,
+  "nodata_in_source_window": 0,
+  "max_relative_m": 89.54991912841797,
+  "shore_mask_max_m": 0.0,
+  "exaggeration": 1,
+  "dem_tiles": 5,
+  "relief_tiles": 37,
+  "terrain_resolution_arcsec": 3,
+  "display_tile_px": 128
+}

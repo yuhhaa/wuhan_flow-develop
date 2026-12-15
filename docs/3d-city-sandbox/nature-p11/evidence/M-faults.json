@@ -1,0 +1,764 @@
+{
+  "variant": "M",
+  "gallery": false,
+  "version": "158.0.4370.61",
+  "errors": [],
+  "http": [
+    [
+      503,
+      "20261210-r1/vector/12/3348/1682.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3348/1681.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3347/1682.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3349/1682.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3348/1683.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3347/1681.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3349/1681.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/vector/12/3349/1683.pbf"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3348/1682.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3348/1681.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3347/1682.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3349/1682.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3348/1683.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3347/1681.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3349/1681.png"
+    ],
+    [
+      503,
+      "20261210-r1/relief/12/3349/1683.png"
+    ]
+  ],
+  "scenes": [],
+  "intentionalFailure": false,
+  "flatBytes": 0,
+  "firstEnvironmentBody": 262106,
+  "entryResources": [
+    {
+      "path": "/trial-config.js",
+      "encoded": 62498,
+      "transfer": 62798
+    },
+    {
+      "path": "/assets/index-BUhvPZ4S.js",
+      "encoded": 339549,
+      "transfer": 339849
+    },
+    {
+      "path": "/assets/maplibre-DCyyX-h2.js",
+      "encoded": 1038333,
+      "transfer": 1038633
+    },
+    {
+      "path": "/assets/maplibre-JR8eJ17e.css",
+      "encoded": 83017,
+      "transfer": 83317
+    },
+    {
+      "path": "/assets/index-CowsZS0_.css",
+      "encoded": 51444,
+      "transfer": 51744
+    },
+    {
+      "path": "/assets/Workspace-C6N1TZGE.js",
+      "encoded": 980009,
+      "transfer": 980309
+    },
+    {
+      "path": "/assets/style-u7_yBY5a.js",
+      "encoded": 7865,
+      "transfer": 8165
+    },
+    {
+      "path": "/assets/maplibreWorker-l7iZwShV.js",
+      "encoded": 98,
+      "transfer": 398
+    },
+    {
+      "path": "/assets/WorkspaceRoute-Dn0SfKW2.js",
+      "encoded": 3681,
+      "transfer": 3981
+    },
+    {
+      "path": "/assets/ui-CvEkdLvX.js",
+      "encoded": 2184,
+      "transfer": 2484
+    },
+    {
+      "path": "/assets/chevron-down-CwPx8omx.js",
+      "encoded": 129,
+      "transfer": 429
+    },
+    {
+      "path": "/assets/summary-BpMDe7gs.js",
+      "encoded": 915,
+      "transfer": 1215
+    },
+    {
+      "path": "/assets/Workspace-DdL5ISLt.css",
+      "encoded": 6015,
+      "transfer": 6315
+    },
+    {
+      "path": "/geo/regions.geojson",
+      "encoded": 414188,
+      "transfer": 414488
+    },
+    {
+      "path": "/favicon.svg",
+      "encoded": 229,
+      "transfer": 529
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/manifest.json",
+      "encoded": 15784,
+      "transfer": 16084
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+      "encoded": 4017222,
+      "transfer": 4017522
+    },
+    {
+      "path": "/geo/citywide-road-glow.geojson",
+      "encoded": 1539844,
+      "transfer": 1540144
+    },
+    {
+      "path": "/geo/labels.geojson",
+      "encoded": 5618,
+      "transfer": 5918
+    },
+    {
+      "path": "/favicon.svg",
+      "encoded": 229,
+      "transfer": 529
+    },
+    {
+      "path": "/assets/maplibre-gl-worker-Bn3N37MR.js",
+      "encoded": 506787,
+      "transfer": 507087
+    },
+    {
+      "path": "/assets/activity.worker-C38Rjafd.js",
+      "encoded": 20490,
+      "transfer": 20790
+    },
+    {
+      "path": "/assets/Chart-BERt27b9.js",
+      "encoded": 558,
+      "transfer": 858
+    },
+    {
+      "path": "/assets/charts-Bx52NxXk.js",
+      "encoded": 536547,
+      "transfer": 536847
+    },
+    {
+      "path": "/assets/cityLayer-CC53-3sl.js",
+      "encoded": 607015,
+      "transfer": 607315
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1682.png",
+      "encoded": 22908,
+      "transfer": 23208
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1681.png",
+      "encoded": 20759,
+      "transfer": 21059
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1682.png",
+      "encoded": 24656,
+      "transfer": 24956
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1682.png",
+      "encoded": 21377,
+      "transfer": 21677
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1683.png",
+      "encoded": 19486,
+      "transfer": 19786
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1681.png",
+      "encoded": 22164,
+      "transfer": 22464
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1681.png",
+      "encoded": 18995,
+      "transfer": 19295
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1683.png",
+      "encoded": 24435,
+      "transfer": 24735
+    },
+    {
+      "path": "/geo/city-sandbox/woodland.glb",
+      "encoded": 944204,
+      "transfer": 944504
+    },
+    {
+      "path": "/geo/city-sandbox/tower.glb",
+      "encoded": 24380,
+      "transfer": 24680
+    },
+    {
+      "path": "/geo/city-sandbox/customs.glb",
+      "encoded": 59908,
+      "transfer": 60208
+    },
+    {
+      "path": "/geo/city-sandbox/bridge.glb",
+      "encoded": 57044,
+      "transfer": 57344
+    },
+    {
+      "path": "/geo/lod1/city-2a/tiles.json",
+      "encoded": 2168,
+      "transfer": 2468
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1680.png",
+      "encoded": 20305,
+      "transfer": 20605
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3350/1682.png",
+      "encoded": 24138,
+      "transfer": 24438
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1680.png",
+      "encoded": 21829,
+      "transfer": 22129
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3350/1681.png",
+      "encoded": 21054,
+      "transfer": 21354
+    }
+  ],
+  "wire": [
+    {
+      "path": "/workspace",
+      "body": 675,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/trial-config.js",
+      "body": 62498,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/maplibre-JR8eJ17e.css",
+      "body": 83017,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/index-BUhvPZ4S.js",
+      "body": 339549,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/maplibre-DCyyX-h2.js",
+      "body": 1038333,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/index-CowsZS0_.css",
+      "body": 51444,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/Workspace-C6N1TZGE.js",
+      "body": 980009,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/style-u7_yBY5a.js",
+      "body": 7865,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/WorkspaceRoute-Dn0SfKW2.js",
+      "body": 3681,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/maplibreWorker-l7iZwShV.js",
+      "body": 98,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/ui-CvEkdLvX.js",
+      "body": 2184,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/chevron-down-CwPx8omx.js",
+      "body": 129,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/summary-BpMDe7gs.js",
+      "body": 915,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/Workspace-DdL5ISLt.css",
+      "body": 6015,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/regions.geojson",
+      "body": 414188,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/favicon.svg",
+      "body": 229,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/manifest.json",
+      "body": 15784,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/independent-windows-v1/policy-00.json.gz",
+      "body": 4017222,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/citywide-road-glow.geojson",
+      "body": 1539844,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/maplibre-gl-worker-Bn3N37MR.js",
+      "body": 506787,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/labels.geojson",
+      "body": 5618,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/activity.worker-C38Rjafd.js",
+      "body": 20490,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/favicon.svg",
+      "body": 229,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/demo/daily-v2.0.2-citywide-independent-demand-2000/policy-index.json.gz",
+      "body": 50196053,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/water.geojson",
+      "body": 19317,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/green.geojson",
+      "body": 12040,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/citywide-roads.geojson",
+      "body": 10685210,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/buildings.geojson",
+      "body": 209684,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/regions.geojson",
+      "body": 414188,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/Chart-BERt27b9.js",
+      "body": 558,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/charts-Bx52NxXk.js",
+      "body": 536547,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/assets/cityLayer-CC53-3sl.js",
+      "body": 607015,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1682.png",
+      "body": 22908,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1681.png",
+      "body": 20759,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1682.png",
+      "body": 24656,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1682.png",
+      "body": 21377,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1683.png",
+      "body": 19486,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1681.png",
+      "body": 22164,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1681.png",
+      "body": 18995,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3349/1683.png",
+      "body": 24435,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3348/1682.pbf",
+      "body": 30569,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3348/1681.pbf",
+      "body": 13298,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3347/1682.pbf",
+      "body": 24683,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3349/1682.pbf",
+      "body": 60404,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3348/1683.pbf",
+      "body": 20370,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3347/1681.pbf",
+      "body": 14839,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3349/1681.pbf",
+      "body": 15142,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3349/1683.pbf",
+      "body": 29954,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/woodland.glb",
+      "body": 944204,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/tower.glb",
+      "body": 24380,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/customs.glb",
+      "body": 59908,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/bridge.glb",
+      "body": 57044,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/tiles.json",
+      "body": 2168,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/parks.geojson",
+      "body": 12122,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/city-sandbox/blocks.geojson",
+      "body": 569661,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3348/1680.png",
+      "body": 20305,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3350/1682.png",
+      "body": 24138,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3347/1680.png",
+      "body": 21829,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/relief/12/3350/1681.png",
+      "body": 21054,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3348/1680.pbf",
+      "body": 5377,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3350/1682.pbf",
+      "body": 12529,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3347/1680.pbf",
+      "body": 4610,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/nature/20261210-r1/vector/12/3350/1681.pbf",
+      "body": 13387,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3348/1682.pbf",
+      "body": 346115,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3348/1681.pbf",
+      "body": 148928,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3347/1682.pbf",
+      "body": 127555,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3349/1682.pbf",
+      "body": 284942,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3348/1683.pbf",
+      "body": 199714,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3347/1681.pbf",
+      "body": 39805,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3349/1681.pbf",
+      "body": 146855,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3349/1683.pbf",
+      "body": 583030,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3348/1680.pbf",
+      "body": 2358,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3350/1682.pbf",
+      "body": 7528,
+      "done": true,
+      "status": 200
+    },
+    {
+      "path": "/geo/lod1/city-2a/12/3350/1681.pbf",
+      "body": 17372,
+      "done": true,
+      "status": 200
+    }
+  ],
+  "entryCamera": {
+    "center": [
+      114.29999999999995,
+      30.56699999999998
+    ],
+    "zoom": 12.5,
+    "pitch": 45
+  },
+  "faultChecks": [
+    {
+      "group": "vector",
+      "fallback": {
+        "water": "visible",
+        "roads": true,
+        "vector": false,
+        "relief": true
+      }
+    },
+    {
+      "group": "relief",
+      "fallback": {
+        "water": "none",
+        "roads": true,
+        "vector": true,
+        "relief": false
+      }
+    }
+  ],
+  "styleReload": true,
+  "complete": true
+}

@@ -1,0 +1,9 @@
+图层,来源或路径,版本,坐标与精度,许可,工作台用途
+区界与水绿,https://download.geofabrik.de/asia/china/hubei-261201.osm.pbf,2026-12-01 湖北快照,WGS84；源比例尺随对象变化,© OpenStreetMap contributors / ODbL 1.0,13区裁切和统一网格统计
+水面河渠与植被,tmp/nature-p1-r1/geo/nature/20261210-r1/vector,20261210-r1,Web Mercator MVT z7–14；水位未知,OSM / ODbL 1.0,常年水面与池盆分层；林地草灌与公园分层
+建筑主体,tmp/lod1-batch2-assets/geo/lod1/city-2a,2A T,Web Mercator MVT；OSM高度或楼层或示意值,OSM / ODbL 1.0,37283 个主体；保留原 UID 和高度来源
+道路,tmp/lod1-release-r2/geo/citywide-roads.geojson,M2 引用的静态资源,WGS84 道路中心线；桥下净空未知,OSM / ODbL 1.0,绘制道路以及二维交叉检查
+高程源,https://copernicus-dem-90m.s3.amazonaws.com/readme.html,GLO-90 五幅已核验 COG,EPSG:4326 PixelIsPoint 三角秒；EGM2008 米,WorldDEM-90 Licence F 见 NOTICE.txt,全市覆盖统计；磨山相对地形及试点晕渲
+磨山派生地形,tmp/landform-assets/dem,landform-r1,128px Terrarium z10–13；相对显示基准；原始约90m,WorldDEM-90 Licence F 及 OSM / ODbL 1.0,已知建筑采样点剔除；东湖面内参考及水岸过渡
+程序化树冠,tmp/nature-p1-r1/geo/nature/20261210-r1/trees,20261210-r1,既有种子及 WGS84 示意位置,OSM 派生 / ODbL 1.0,仅在已有林地区实例化；无单木测量
+近景批次,tmp/landform-assets/detail,landform-r1,已有建筑高度米制；锚点与轮廓使用同一 Mercator 空间,项目生成；OSM 派生 / ODbL 1.0,两个 GLB；顶面和立面细节为示意

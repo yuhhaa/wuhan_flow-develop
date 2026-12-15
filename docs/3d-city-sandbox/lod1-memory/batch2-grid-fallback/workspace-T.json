@@ -1,0 +1,163 @@
+{
+  "variant": "T",
+  "residentMeasurement": false,
+  "release": "city-2a",
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "views": [],
+  "stages": {
+    "initial2d": {
+      "os": {
+        "gpu": 300945408,
+        "adapters": 1,
+        "shared": 38502400,
+        "dedicated": 161447936,
+        "renderer": 2203713536
+      },
+      "main": {
+        "usedSize": 97702232,
+        "totalSize": 154464256,
+        "embedderHeapUsedSize": 3585832,
+        "backingStorageSize": 24114071
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 833462260,
+          "totalSize": 895000576,
+          "embedderHeapUsedSize": 649256,
+          "backingStorageSize": 343573863
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 154138264,
+          "totalSize": 214908928,
+          "embedderHeapUsedSize": 597552,
+          "backingStorageSize": 6830103,
+          "buildingCache": {
+            "loaded": 0,
+            "pending": 0,
+            "parsing": 0,
+            "overzoom": 0,
+            "levels": {},
+            "observableBackingBytes": 0,
+            "observedBuffers": 0
+          }
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 184,
+          "Texture": 121,
+          "Program": 10
+        }
+      },
+      "tiles": null
+    },
+    "recovered": {
+      "os": {
+        "gpu": 355323904,
+        "adapters": 1,
+        "shared": 59736064,
+        "dedicated": 205627392,
+        "renderer": 2311217152
+      },
+      "main": {
+        "usedSize": 107640380,
+        "totalSize": 164098048,
+        "embedderHeapUsedSize": 6320792,
+        "backingStorageSize": 56736143
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 833462260,
+          "totalSize": 895000576,
+          "embedderHeapUsedSize": 649256,
+          "backingStorageSize": 343573863
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 179443380,
+          "totalSize": 247140352,
+          "embedderHeapUsedSize": 1898024,
+          "backingStorageSize": 8260358,
+          "buildingCache": {
+            "loaded": 11,
+            "pending": 0,
+            "parsing": 0,
+            "overzoom": 0,
+            "levels": {
+              "12": 11
+            },
+            "observableBackingBytes": 1904202,
+            "observedBuffers": 11
+          }
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 773,
+          "Texture": 220,
+          "Program": 16
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "tiles": {
+        "cacheLimit": 0,
+        "active": {
+          "count": 11,
+          "zooms": {
+            "12": 11
+          },
+          "rawBytes": 1904202,
+          "buckets": 127,
+          "sameIndexBuffer": 11,
+          "extrusionMeshBytes": 16428040,
+          "extrusionPaintBytes": 3417004,
+          "vertices": 853921,
+          "indices": 1382652,
+          "fragments": 26675,
+          "channels": {
+            "fill-extrusion-color": 880,
+            "fill-extrusion-height": 3415684,
+            "fill-extrusion-base": 440
+          }
+        },
+        "retired": {
+          "count": 0,
+          "zooms": {},
+          "rawBytes": 0,
+          "buckets": 0,
+          "sameIndexBuffer": 0,
+          "extrusionMeshBytes": 0,
+          "extrusionPaintBytes": 0,
+          "vertices": 0,
+          "indices": 0,
+          "fragments": 0,
+          "channels": {}
+        }
+      }
+    }
+  },
+  "errors": [],
+  "failed": [
+    [
+      503,
+      "http://127.0.0.1:50363/geo/lod1/city-2a/tiles.json"
+    ]
+  ],
+  "fallback": {
+    "local": "none",
+    "original": true,
+    "landmarks": true,
+    "layerCount": 61
+  },
+  "complete": true
+}

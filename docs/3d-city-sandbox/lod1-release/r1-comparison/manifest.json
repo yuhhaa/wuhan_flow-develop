@@ -1,0 +1,132 @@
+{
+  "release": "20261201-r1",
+  "sha256": "c15034ed3b36894c7809770c6276cc0bfc135523e87b51ef546f22ef4a9f2c7d",
+  "source": "hubei-261201.osm.pbf",
+  "sourceSha256": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "sourceTimestamp": "2026-12-01T20:58:13Z",
+  "license": "ODbL-1.0",
+  "windows": {
+    "主城两江两岸": [
+      114.185,
+      30.49,
+      114.425,
+      30.675
+    ],
+    "沌口": [
+      114.125,
+      30.435,
+      114.205,
+      30.485
+    ],
+    "阳逻": [
+      114.515,
+      30.62,
+      114.606,
+      30.705
+    ],
+    "纸坊": [
+      114.275,
+      30.315,
+      114.365,
+      30.396
+    ]
+  },
+  "objects": 24951,
+  "decoded": 24951,
+  "heights": {
+    "illustrative": 18068,
+    "levels": 4166,
+    "height": 2717
+  },
+  "colors": 14,
+  "districts": {
+    "洪山区": {
+      "extrudable": 8218,
+      "review": 242
+    },
+    "武昌区": {
+      "extrudable": 5342,
+      "review": 191
+    },
+    "江岸区": {
+      "extrudable": 2190,
+      "review": 34
+    },
+    "汉阳区": {
+      "extrudable": 1670,
+      "review": 33
+    },
+    "新洲区": {
+      "extrudable": 1795,
+      "review": 64
+    },
+    "硚口区": {
+      "extrudable": 201,
+      "review": 36
+    },
+    "江汉区": {
+      "extrudable": 824,
+      "review": 35
+    },
+    "东西湖区": {
+      "extrudable": 276,
+      "review": 28
+    },
+    "汉南区": {
+      "extrudable": 1968,
+      "review": 19
+    },
+    "江夏区": {
+      "extrudable": 111,
+      "review": 8
+    },
+    "青山区": {
+      "extrudable": 1283,
+      "review": 5
+    },
+    "蔡甸区": {
+      "extrudable": 377
+    },
+    "黄陂区": {
+      "extrudable": 1
+    }
+  },
+  "levels": {
+    "9": {
+      "tiles": 1,
+      "empty": 0,
+      "bytes": 1822887
+    },
+    "10": {
+      "tiles": 4,
+      "empty": 0,
+      "bytes": 1855841
+    },
+    "11": {
+      "tiles": 9,
+      "empty": 2,
+      "bytes": 1868126
+    },
+    "12": {
+      "tiles": 36,
+      "empty": 17,
+      "bytes": 1977278
+    },
+    "13": {
+      "tiles": 132,
+      "empty": 83,
+      "bytes": 2039082
+    },
+    "14": {
+      "tiles": 506,
+      "empty": 345,
+      "bytes": 2174302
+    },
+    "15": {
+      "tiles": 1935,
+      "empty": 1443,
+      "bytes": 2438863
+    }
+  },
+  "maxBytes": 1822887
+}

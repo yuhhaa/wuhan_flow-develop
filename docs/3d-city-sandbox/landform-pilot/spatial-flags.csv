@@ -1,0 +1,232 @@
+﻿site,issue,id,other,amount,unit,structure_tags
+hankou,building-building,way/927232893,way/927232894,944.85,m2,
+hankou,building-building,way/927232896,way/927232897,1097.13,m2,
+hankou,road-building,way/927232892,13049,12.68,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-water,way/723151275,relation/14072935,303.6,m2,
+hankou,building-building,way/927232903,way/927232904,1275.8,m2,
+hankou,road-building,way/1388754354,13123,43.67,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/927232872,way/927232873,564.91,m2,
+hankou,building-building,way/927232872,way/927232874,1986.07,m2,
+hankou,building-building,way/927232872,way/927232875,533.26,m2,
+hankou,building-building,way/927232889,way/927232891,1400.36,m2,
+hankou,building-building,way/927232889,way/927232890,1450.25,m2,
+hankou,building-building,way/927232865,way/927232866,1509.24,m2,
+hankou,building-building,way/927232866,way/927232868,1497.21,m2,
+hankou,building-building,way/927232866,way/927232867,1490.05,m2,
+hankou,building-building,way/927232866,way/927232869,796.5,m2,
+hankou,building-building,way/1100564308,way/1100564311,1.03,m2,
+hankou,road-building,way/953425520,13282,7.96,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/953425520,13196,5.51,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/953425520,12954,79.81,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/953425520,13187,79.81,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/927232881,way/927232882,1095.2,m2,
+hankou,building-building,way/927232883,way/927232884,1173.84,m2,
+hankou,building-building,way/927232886,way/927232887,11702.24,m2,
+hankou,road-building,relation/13567167,13655,31.52,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'building_passage'}"
+hankou,road-building,relation/13567167,15019,36.64,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'building_passage'}"
+hankou,building-building,way/1042609622,way/953425519,48.14,m2,
+hankou,road-building,way/1042609622,14368,17.17,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1042609621,way/953425519,44.72,m2,
+hankou,road-building,way/1042609621,14368,14.72,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/1570196022,15059,163.6,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/1570196022,14834,160.79,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/772915927,14849,6.19,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/772915910,14877,19.59,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/772915842,14843,9.63,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1067456985,way/1067456987,2243.92,m2,
+hankou,building-building,way/1067456985,way/1067456986,2229.17,m2,
+hankou,road-building,way/614353287,14222,5.27,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/614353287,14257,94.07,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/614353287,6202,94.06,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/814025988,14962,23.77,m,"{'bridge': 'no', 'layer': '1', 'tunnel': 'no'}"
+hankou,road-building,way/770782902,15239,15.26,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+hankou,building-building,way/1520281221,way/1520281241,84.71,m2,
+hankou,building-building,way/1520281221,way/1520281242,57.68,m2,
+hankou,building-building,way/1520281221,way/1520281228,38.12,m2,
+hankou,road-building,way/1043681340,4649,19.94,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1043681341,4669,21.32,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1043681346,4669,17.12,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1043681349,4649,9.24,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1043681343,4669,8.44,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/761611104,4826,18.42,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'building_passage'}"
+hankou,road-building,way/1313911146,14670,58.69,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,relation/20802715,4649,52.4,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,relation/20802715,4669,57.8,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766717,4649,18.9,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766718,4649,11.99,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766718,4669,22.91,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766720,4649,77.63,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766720,4669,77.63,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766715,4649,10.24,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1094766715,4669,10.24,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,relation/10977837,4649,32.82,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,relation/10977837,4669,20.51,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/789936174,4669,17.61,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+hankou,road-building,way/1224667869,6287,26.24,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/635209799,15006,7.1,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'building_passage'}"
+hankou,road-building,way/1315252651,6438,56.43,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/1315252651,6437,55.87,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1583032913,way/570409247,63.1,m2,
+hankou,road-building,way/570410786,6314,71.74,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/570410786,6420,83.05,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1444826290,way/766001071,1225.46,m2,
+hankou,building-building,way/1444826291,way/766001071,1291.67,m2,
+hankou,road-building,way/570408205,5974,82.94,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/1006406250,6762,85.96,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1067456972,way/1067456973,1142.16,m2,
+hankou,building-building,way/130395419,way/629147119,2201.43,m2,
+hankou,road-building,way/629167972,14693,28.98,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,road-building,way/628998462,14689,15.17,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/378863200,way/378863220,6759.54,m2,
+hankou,building-building,way/1010179112,way/1010179113,2149.35,m2,
+hankou,building-building,way/1010179112,way/1010179114,2271.72,m2,
+hankou,building-building,relation/21656353,way/1323543585,8.88,m2,
+hankou,road-building,relation/21656353,15136,16.95,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+hankou,building-building,way/1214237052,way/775268638,605.95,m2,
+hankou,building-building,way/1214237052,way/775268639,628.31,m2,
+hankou,building-building,way/1214237052,way/775268637,314.94,m2,
+hankou,building-building,way/1214237052,way/775268636,289.81,m2,
+hankou,building-building,way/1219253835,way/775316534,651.95,m2,
+hankou,building-building,way/1219253835,way/775316533,2414.96,m2,
+hankou,building-building,way/1498775338,way/1498775363,633.16,m2,
+hankou,road-building,way/1498775364,15875,4.21,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+hankou,building-building,way/1498775341,way/1498775362,633.22,m2,
+hankou,building-building,way/1219253839,way/775268601,8468.37,m2,
+moshan,road-building,way/202148328,7001,28.21,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/202148328,7187,163.96,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/202148328,7186,163.95,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/202148328,8106,56.52,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/202148328,7479,30.1,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1495277630,way/202148328,106.9,m2,
+moshan,building-building,way/1495277627,way/202148328,189.94,m2,
+moshan,building-building,way/1493527968,way/1493527970,167.61,m2,
+moshan,building-building,way/1493527969,way/1493527970,169.85,m2,
+moshan,road-building,way/1177858026,6986,38.45,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1177858026,7183,38.53,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1270636663,7639,19.96,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+moshan,road-building,way/1270636663,7636,9.05,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+moshan,road-building,way/1491690136,7280,5.52,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1491690136,7279,5.52,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/112939373,7127,20.32,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/103636525,way/103636529,19.2,m2,
+moshan,building-building,way/103636528,way/1493493814,11.51,m2,
+moshan,building-building,way/103636530,way/1493493814,38.29,m2,
+moshan,road-building,way/103636299,8789,25.3,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1270346700,1995,14.67,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+moshan,building-building,way/536332296,way/536337093,88.19,m2,
+moshan,building-building,way/104947090,way/1492937168,109.07,m2,
+moshan,building-building,way/104947092,way/1492937168,125.45,m2,
+moshan,building-building,way/104947079,way/1492937168,195.55,m2,
+moshan,building-building,relation/20379451,way/1493263280,15.27,m2,
+moshan,building-building,way/1493318324,way/1493318333,482.6,m2,
+moshan,building-building,way/1493318324,way/1493318334,484.23,m2,
+moshan,building-building,way/1493318325,way/536359758,885.55,m2,
+moshan,building-building,way/1493318325,way/536359757,886.17,m2,
+moshan,building-building,way/1443347843,way/1443353420,8.83,m2,
+moshan,building-building,way/1443347843,way/1443347863,63.38,m2,
+moshan,building-water,way/1485852911,relation/20174744,414.54,m2,
+moshan,building-water,way/1485852911,relation/11685590,414.54,m2,
+moshan,building-building,way/1337114129,way/1369415053,1604.64,m2,
+moshan,road-building,way/1479081152,9252,10.41,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1479081152,8858,2.71,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1444076090,way/1444076093,836.65,m2,
+moshan,building-building,way/1444076093,way/1444076094,359.49,m2,
+moshan,building-building,way/1444076093,way/1444076128,10.37,m2,
+moshan,building-building,way/1444076093,way/1444076129,10.68,m2,
+moshan,building-building,way/1444076093,way/1444076095,359.66,m2,
+moshan,building-building,way/1444076091,way/1444076093,810.19,m2,
+moshan,building-building,way/1444076092,way/1444076093,789.97,m2,
+moshan,building-water,way/1485862577,relation/20174744,213.86,m2,
+moshan,building-water,way/1485862577,relation/11685590,213.86,m2,
+moshan,building-water,way/1485154220,relation/20174744,283.87,m2,
+moshan,building-water,way/1485154220,relation/11685590,283.87,m2,
+moshan,building-water,way/1485862576,relation/20174744,191.75,m2,
+moshan,building-water,way/1485862576,relation/11685590,191.75,m2,
+moshan,road-building,way/1479081147,8908,58.2,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+moshan,road-building,way/1479081147,8911,58.82,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'yes'}"
+moshan,road-building,way/1488473279,8983,11.8,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1488473279,8985,8.46,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/126869652,8413,8.24,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1053020189,way/1053020221,365.1,m2,
+moshan,road-building,way/1486775250,8949,22.03,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1486775250,8950,3.52,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1053020169,way/1053020221,620.82,m2,
+moshan,building-building,way/1053020168,way/1053020221,623.1,m2,
+moshan,road-building,way/1413604275,9625,26.08,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1413604275,9748,2.94,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1413604275,9366,475.02,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1413604275,9407,424.69,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-water,way/1030022058,way/103813874,94.81,m2,
+moshan,road-building,way/104126949,20940,16.16,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1015415257,21559,10.93,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+moshan,road-building,way/359983163,7222,54.86,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/359983163,7332,6.45,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'no'}"
+moshan,building-building,way/282652892,way/282652893,837.63,m2,
+moshan,building-building,way/1462095270,way/283729607,110.31,m2,
+moshan,building-building,way/1463177779,way/1463177780,4.03,m2,
+moshan,building-water,way/1463177779,way/478223969,159.55,m2,
+moshan,building-water,way/1463177780,way/478223969,21757.55,m2,
+moshan,building-building,way/1462095269,way/283729607,96.45,m2,
+moshan,building-building,way/1462095266,way/687894763,340.71,m2,
+moshan,building-building,way/1462095266,way/772916016,633.34,m2,
+moshan,building-building,way/1462095266,way/687894764,812.36,m2,
+moshan,building-building,way/1462095266,way/687894765,564.11,m2,
+moshan,road-building,way/1462095266,7244,2.61,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1462095266,7250,5.09,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1462095266,7243,3.04,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1462095266,7241,135.17,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1462095267,way/283792153,222.55,m2,
+moshan,building-water,way/1510711434,way/478224629,35.57,m2,
+moshan,road-building,way/1510172630,8620,120.13,m,"{'bridge': 'no', 'layer': '1', 'tunnel': 'no'}"
+moshan,road-building,way/1510172630,9288,32.17,m,"{'bridge': 'no', 'layer': '-1', 'tunnel': 'building_passage'}"
+moshan,building-water,way/1515387131,way/122745009,23.13,m2,
+moshan,road-building,way/103815859,21417,3.75,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1231916872,21170,28.38,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1231916865,21170,14.12,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-water,way/1051081715,relation/20174744,140.69,m2,
+moshan,building-water,way/1051081715,relation/1687984,140.69,m2,
+moshan,building-water,way/1514052315,way/1050464698,95.24,m2,
+moshan,building-building,way/1511164934,way/1511164935,77.28,m2,
+moshan,building-building,way/1511164934,way/1511164973,248.65,m2,
+moshan,road-building,way/953408417,5499,27.9,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1486740641,way/1486740642,241.53,m2,
+moshan,building-building,way/1486740641,way/1486740643,189.43,m2,
+moshan,building-building,way/1486740641,way/1486740644,190.32,m2,
+moshan,road-building,way/953408418,8917,12.21,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,building-building,way/1488714423,way/1488714424,97.64,m2,
+moshan,building-building,way/1488714416,way/1488714424,156.34,m2,
+moshan,building-building,way/1488714415,way/1488714424,137.14,m2,
+moshan,building-building,way/1488714414,way/1488714424,106.38,m2,
+moshan,building-building,way/1489976348,way/1489976356,334.38,m2,
+moshan,road-building,way/1489976348,9094,31.7,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+moshan,road-building,way/1489976356,9094,76.21,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+outer,building-building,way/614631795,way/614631798,2.72,m2,
+outer,building-building,way/618765683,way/618767870,2167.99,m2,
+outer,building-building,way/618706553,way/618739792,241.3,m2,
+outer,building-building,way/618706552,way/618739790,241.12,m2,
+outer,building-building,way/618706551,way/618739791,241.07,m2,
+outer,building-building,way/616050689,way/616050690,2305.79,m2,
+outer,building-building,way/615192518,way/615192519,31.62,m2,
+outer,building-building,way/615190726,way/615190728,46.38,m2,
+outer,building-building,way/615190725,way/615190727,26.74,m2,
+outer,building-building,way/404543709,way/821956384,3957.62,m2,
+outer,building-building,way/1216374553,way/615144270,361.27,m2,
+outer,building-building,way/1216374553,way/615144269,737.21,m2,
+outer,building-building,way/1216374553,way/615144268,292.85,m2,
+outer,building-building,way/1216374553,way/615144267,671.82,m2,
+outer,road-building,way/688038800,124,36.74,m,"{'bridge': 'no', 'layer': '0', 'tunnel': 'no'}"
+outer,building-water,way/616456786,relation/444033,42.28,m2,
+outer,building-water,way/616456785,relation/444033,41.43,m2,
+outer,building-water,way/616456784,relation/444033,31.3,m2,
+outer,building-water,way/616456783,relation/444033,41.73,m2,
+outer,building-water,way/616456781,relation/444033,19.91,m2,
+outer,building-water,way/616456780,relation/444033,8.63,m2,
+outer,building-water,way/616456779,relation/444033,1.26,m2,
+outer,building-water,way/616456778,relation/444033,5.3,m2,
+outer,building-water,way/616456787,relation/444033,19.8,m2,
+outer,building-building,way/617124458,way/618372813,365.52,m2,
+outer,building-building,way/617124458,way/618372812,429.25,m2,
+outer,building-building,way/617124458,way/618372811,439.67,m2,
+outer,building-building,way/617124458,way/618372810,203.16,m2,
+outer,building-building,way/613337830,way/613337835,367.34,m2,
+outer,building-building,way/614341749,way/614341750,985.02,m2,

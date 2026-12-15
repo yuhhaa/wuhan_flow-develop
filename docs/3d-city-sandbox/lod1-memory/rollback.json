@@ -1,0 +1,25 @@
+{
+  "verified_p1_backup_files": 270,
+  "additional_shared_static_files_compared_to_public": 133,
+  "frozen_p1_index": "d8cae90bb427651f33c792b05730d49d2cffc2e2fbb078fa0e8bc587c90effa6",
+  "frozen_r2_index": "e463fc168ffe9c055b458a18d2c8204f94c9c3e770f5b1c49b47e7a777c51547",
+  "isolated_index": {
+    "lod1-memory-production": "f5700215dc88d03ffd2121918b8d4427427204233e49a95c708712217cb4952b",
+    "lod1-memory-coalesce": "728400376a2ef59f399bcff93e26da86e342630f292ba47a262636cb2c1813fd",
+    "lod1-memory-sparse": "cbac02e9443afe74b777e70353a6e6e19a8aacd9c046bc3b35f8c496c78734e0"
+  },
+  "assets_verified": {
+    "geo/lod1/20261201-r2": {
+      "files": 2626,
+      "sha256_path_and_file_hash": "10e728e3cc30bd95d0b6ad078b1098dee5d3c9abbcb53212ae150d166f475f32"
+    },
+    "geo/lod1-detail/20261201-r1": {
+      "files": 2,
+      "sha256_path_and_file_hash": "307efa0a37026fc02b5096b7a5c86fd9587edf84bd95203f9692144c5d505661"
+    },
+    "geo/city-sandbox": {
+      "files": 237,
+      "sha256_path_and_file_hash": "77a67f3736c799cae94de2c4d4835fa93174d766e9471204b9de3641ba4e278a"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "name": "core",
+      "visible": 8041
+    },
+    {
+      "name": "dunkou",
+      "visible": 1641
+    },
+    {
+      "name": "yangluo",
+      "visible": 1809
+    },
+    {
+      "name": "zhifang",
+      "visible": 135
+    }
+  ],
+  "requests": 104,
+  "errors": [],
+  "mapErrors": [],
+  "duplicateBasemapMasked": true,
+  "restoredAfterRemoval": true,
+  "individualTile503Fallback": true,
+  "failedSourceFallback": true,
+  "browser": "158.0.4370.61"
+}

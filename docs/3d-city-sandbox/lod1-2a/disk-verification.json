@@ -1,0 +1,32 @@
+{
+  "frozen": {
+    "web/dist": "d8cae90bb427651f33c792b05730d49d2cffc2e2fbb078fa0e8bc587c90effa6",
+    "tmp/lod1-release-r2": "e463fc168ffe9c055b458a18d2c8204f94c9c3e770f5b1c49b47e7a777c51547",
+    "tmp/lod1-memory-sparse": "cbac02e9443afe74b777e70353a6e6e19a8aacd9c046bc3b35f8c496c78734e0"
+  },
+  "assets": {
+    "delta-2a": {
+      "tiles": 449,
+      "bytes": 6935643,
+      "tileSha256": "806a3641d807d2bd97f4127e79ac306ae280e69d1ea2ed5d15aff51410b7401b"
+    },
+    "city-2a": {
+      "tiles": 1097,
+      "bytes": 24729271,
+      "tileSha256": "d4303a657f8d93e0b33a938749b225e536b1e4184c5e23cd7943d5ab3b09d799"
+    }
+  },
+  "sources": {
+    "height": 4629,
+    "illustrative": 7335,
+    "levels": 368
+  },
+  "review": {
+    "ground_road,base_unverified": 16,
+    "base_unverified": 44,
+    "overlap": 63,
+    "ground_road": 8,
+    "water": 7,
+    "overlap,base_unverified": 6
+  }
+}

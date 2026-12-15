@@ -1,0 +1,64 @@
+{
+  "variant": "N",
+  "residentMeasurement": true,
+  "release": "materials",
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "views": [],
+  "stages": {
+    "initial2d": {
+      "os": {
+        "gpu": 287690752,
+        "adapters": 1,
+        "shared": 38502400,
+        "dedicated": 176914432,
+        "renderer": 2304557056
+      },
+      "main": {
+        "usedSize": 113537084,
+        "totalSize": 163229696,
+        "embedderHeapUsedSize": 8056816,
+        "backingStorageSize": 52782719
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 146117828,
+          "totalSize": 246566912,
+          "embedderHeapUsedSize": 504560,
+          "backingStorageSize": 7207504,
+          "buildingCache": {
+            "loaded": 0,
+            "pending": 0,
+            "parsing": 0,
+            "overzoom": 0,
+            "levels": {},
+            "observableBackingBytes": 0,
+            "observedBuffers": 0
+          }
+        },
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 832129196,
+          "totalSize": 894713856,
+          "embedderHeapUsedSize": 645344,
+          "backingStorageSize": 343573863
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 184,
+          "Texture": 121,
+          "Program": 10
+        }
+      },
+      "tiles": null
+    }
+  },
+  "errors": [],
+  "failed": [],
+  "failure": "page.waitForFunction: Timeout 45000ms exceeded."
+}

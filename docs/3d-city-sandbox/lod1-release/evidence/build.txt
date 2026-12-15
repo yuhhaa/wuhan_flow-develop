@@ -1,0 +1,58 @@
+
+> wuhan-flow@0.1.0 build
+> tsc --noEmit && vite build --outDir ../tmp/lod1-release-r2
+
+vite v7.3.6 building client environment for production...
+transforming...
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 4170 modules transformed.
+
+(!) outDir D:\school\前端2\tmp\lod1-release-r2 is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+../tmp/lod1-release-r2/index.html                                 0.64 kB │ gzip:   0.42 kB
+../tmp/lod1-release-r2/assets/odPreview.worker-CQ0b0btd.js       15.25 kB
+../tmp/lod1-release-r2/assets/activity.worker-C38Rjafd.js        20.49 kB
+../tmp/lod1-release-r2/assets/planner.worker-Bur3d8c9.js         39.81 kB
+../tmp/lod1-release-r2/assets/schedule.worker-R0op_l4N.js        50.21 kB
+../tmp/lod1-release-r2/assets/maplibre-gl-worker-Bn3N37MR.js    506.79 kB
+../tmp/lod1-release-r2/assets/Workspace-aFL_N1gg.css              5.33 kB │ gzip:   1.69 kB
+../tmp/lod1-release-r2/assets/lab-CdUcpaVW.css                    8.11 kB │ gzip:   2.42 kB
+../tmp/lod1-release-r2/assets/index-CowsZS0_.css                 51.44 kB │ gzip:  12.09 kB
+../tmp/lod1-release-r2/assets/maplibre-JR8eJ17e.css              83.02 kB │ gzip:  10.52 kB
+../tmp/lod1-release-r2/assets/maplibreWorker-l7iZwShV.js          0.10 kB │ gzip:   0.11 kB
+../tmp/lod1-release-r2/assets/chevron-down-BR9xp_9u.js            0.13 kB │ gzip:   0.14 kB
+../tmp/lod1-release-r2/assets/download-Bpp9zNFU.js                0.26 kB │ gzip:   0.22 kB
+../tmp/lod1-release-r2/assets/Chart-Z_3_xSE7.js                   0.56 kB │ gzip:   0.38 kB
+../tmp/lod1-release-r2/assets/summary-BpMDe7gs.js                 0.92 kB │ gzip:   0.57 kB
+../tmp/lod1-release-r2/assets/expression-Bl_GL2tO.js              1.19 kB │ gzip:   0.51 kB
+../tmp/lod1-release-r2/assets/ui-CDwcq1_8.js                      2.18 kB │ gzip:   1.04 kB
+../tmp/lod1-release-r2/assets/Results-BjnVLmXm.js                 3.10 kB │ gzip:   1.24 kB
+../tmp/lod1-release-r2/assets/WorkspaceRoute-B1PS5LVD.js          3.68 kB │ gzip:   1.96 kB
+../tmp/lod1-release-r2/assets/style-DTs4ZsvV.js                   7.87 kB │ gzip:   2.90 kB
+../tmp/lod1-release-r2/assets/Compare-kdC2eeem.js                10.06 kB │ gzip:   4.54 kB
+../tmp/lod1-release-r2/assets/index-QtbSbsQa.js                  16.94 kB │ gzip:   5.09 kB
+../tmp/lod1-release-r2/assets/index-C_GZ8V6H.js                  19.22 kB │ gzip:   6.76 kB
+../tmp/lod1-release-r2/assets/assessment-Ji9_UCpS.js             23.67 kB │ gzip:   9.87 kB
+../tmp/lod1-release-r2/assets/PlannerPage-BUMiEPrD.js            28.38 kB │ gzip:  11.30 kB
+../tmp/lod1-release-r2/assets/Scenarios-ds_XLH3P.js              33.61 kB │ gzip:  12.53 kB
+../tmp/lod1-release-r2/assets/Datasets-D_Fcpj-o.js               48.15 kB │ gzip:  17.30 kB
+../tmp/lod1-release-r2/assets/index-DizP9g8z.js                 339.55 kB │ gzip: 115.00 kB
+../tmp/lod1-release-r2/assets/charts-Bx52NxXk.js                536.55 kB │ gzip: 183.76 kB
+../tmp/lod1-release-r2/assets/cityLayer-BTuOdMPu.js             600.48 kB │ gzip: 153.59 kB
+../tmp/lod1-release-r2/assets/Workspace-B6Y57lI-.js             965.53 kB │ gzip: 278.64 kB
+../tmp/lod1-release-r2/assets/maplibre-DCyyX-h2.js            1,038.33 kB │ gzip: 282.15 kB
+✓ built in 23.98s

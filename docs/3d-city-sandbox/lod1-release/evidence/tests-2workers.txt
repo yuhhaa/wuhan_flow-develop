@@ -1,0 +1,16 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run --maxWorkers=2
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+
+ Test Files  50 passed (50)
+      Tests  252 passed (252)
+   Start at  12:14:19
+   Duration  27.70s (tests 83%, import 13%, transform 4%, worker 1%)
+
+    Isolate  50 workers spawned · ~138ms startup each (spawn + environment, per file)
+             at least ~3.30s faster with isolate: false — reuses workers across files instead of one per file
+

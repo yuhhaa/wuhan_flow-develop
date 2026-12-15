@@ -1,0 +1,17 @@
+geo/lod1/20261201-r2/9/418/210.pbf
+HTTP/1.1 200 OK
+Content-Type: application/vnd.mapbox-vector-tile
+Content-Length: 1870388
+Cache-Control: public, max-age=31536000, immutable
+geo/lod1/20261201-r2/tiles.json
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 402
+Cache-Control: public, max-age=31536000, immutable
+geo/lod1/20261201-r2/15/0/0.pbf
+HTTP/1.1 404 Not Found
+Cache-Control: no-store
+workspace
+HTTP/1.1 200 OK
+Content-Type: text/html
+Cache-Control: no-cache

@@ -1,0 +1,15 @@
+{
+  "snapshot": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "ledgers": {
+    "batch2-ids.csv": "9803b641446066c6570d401d9a56915baf83f97849467c1087dfc41b4ebb552b",
+    "districts.csv": "6d56aba9021cf4d0ee933855895bfc8cdb1d87a8977862c02ee996332856fe8a",
+    "waves.csv": "6f51e8eb40f7c26e42277a8da50c9eaecf39357e18c7ccef814d0f49e7a34d9b"
+  },
+  "snapshot_ids": 57207,
+  "first_ids": 24953,
+  "new_source_ids": 32254,
+  "new_canonical_ids": 32253,
+  "crossing_boundaries": 137,
+  "verified_2a": 12332,
+  "mismatches": 0
+}

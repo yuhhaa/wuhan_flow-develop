@@ -1,0 +1,75 @@
+
+> wuhan-flow@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.1 D:/school/前端2/web
+
+ ❯ tests/prebuilt-codec.test.ts (1 test | 1 failed) 5975ms
+   × preserves full-day business totals and continuous stable vehicles across playback windows 5972ms
+ ❯ tests/od-routing.test.ts (11 tests | 1 failed) 6938ms
+   ❯ candidate OD directed route and controlled aggregate boundary (11)
+     × creates two reproducible public synthetic validation dates on loaded Wuhan topology 6887ms
+ ❯ tests/competition-planner.test.ts (6 tests | 1 failed) 14156ms
+   × 面内终点按到达时刻准入，允许在区外场站延迟发车 5968ms
+stdout | tests/regional-fleet.test.ts > regional fleets retain verified node connectivity, unique identity, original paths and independent phases
+{"vehicles":208,"segments":21376,"excluded":[],"generationMs":3590.461300000001}
+
+ ❯ tests/regional-fleet.test.ts (2 tests | 1 failed) 26356ms
+   × regional fleets retain verified node connectivity, unique identity, original paths and independent phases 7722ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 4 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/competition-planner.test.ts > 面内终点按到达时刻准入，允许在区外场站延迟发车
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/competition-planner.test.ts:163:1
+    161|   });
+    162| });
+    163| it("面内终点按到达时刻准入，允许在区外场站延迟发车", () => {
+       | ^
+    164|   const blocked = solve({
+    165|     ...defaults,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯
+
+ FAIL  tests/od-routing.test.ts > candidate OD directed route and controlled aggregate boundary > creates two reproducible public synthetic validation dates on loaded Wuhan topology
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/od-routing.test.ts:106:3
+    104|     expect(() => aggregateRoutedOd([...trips, router.route(candidate()…
+    105|   });
+    106|   it("creates two reproducible public synthetic validation dates on lo…
+       |   ^
+    107|     const realNetwork: RoutingNetwork = JSON.parse(readFileSync("publi…
+    108|     const realRoads: Roads = JSON.parse(readFileSync("public/geo/cityw…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯
+
+ FAIL  tests/prebuilt-codec.test.ts > preserves full-day business totals and continuous stable vehicles across playback windows
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/prebuilt-codec.test.ts:10:1
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯
+
+ FAIL  tests/regional-fleet.test.ts > regional fleets retain verified node connectivity, unique identity, original paths and independent phases
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/regional-fleet.test.ts:40:1
+     38|   restrictions: [base, ...areas.map(a => a.network)].flatMap(n => n.re…
+     39| };
+     40| it("regional fleets retain verified node connectivity, unique identity…
+       | ^
+     41|   const schedule = regionalSchedule(base, roads, areas);
+     42|   // Current checked-in sources support 48 core + 120 regional + 40 br…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯
+
+
+ Test Files  4 failed | 46 passed (50)
+      Tests  4 failed | 248 passed (252)
+   Start at  12:02:57
+   Duration  45.00s (tests 70%, transform 19%, import 11%)
+

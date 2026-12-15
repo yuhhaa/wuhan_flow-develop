@@ -1,0 +1,8 @@
+产品,来源及版本,坐标与单位,处理与范围,许可与复核入口
+全市水绿MVT,Geofabrik 湖北 OSM 2026-12-01T20:58:13Z,源 WGS84 / Web Mercator XYZ,按13区并集裁切后保留原始主体ID和版本再分层切瓦,© OpenStreetMap contributors / ODbL 1.0 / https://www.openstreetmap.org/copyright
+水面与水路线,https://download.geofabrik.de/asia/china/hubei/hubei-261201.osm.pbf,WGS84 / 无水位,常水面填充及可变水面边界/河沟渠中心线/负层级和地下水路在地表排除,ODbL 1.0 / ../terrain-water-audit/source-ledger.csv
+林地低植被及公园,同一湖北 OSM 快照,WGS84,林地与低植被分色/公园与花园仅显示管理边界,ODbL 1.0 / ../terrain-water-audit/vegetation-plan.md
+全市地形晕渲,Copernicus GLO-90 五幅 COG / S3 对象2022-05-09 / 取数2026-12-09,EPSG:4326 PixelIsPoint / EGM2008 米 / 原始3角秒,原格点拼接计算坡度和光照后按世界像素中心采样/市界外及无效格透明,Copernicus WorldDEM-90 Licence F / 见 ../terrain-water-audit/notice.txt 和 dem-files.json
+木兰山三维地形,同上五幅中覆盖木兰山的已核验区域,EGM2008 米 / Terrarium RGB / 放大系数1,复用审查版27张高程瓦片/已核验黄陂局部范围,同一 Copernicus 许可和完整署名随版本分发
+示意树冠位置,同一 OSM 快照的林地/建筑/道路/铁路/水域,EPSG:32650 米制退让后回到 WGS84,稳定种子在林地内取点/排除既有汉阳走廊/近景轻量实例/树高颜色为示意,位置集合为 OSM 派生 / ODbL 1.0 / 网格由项目实时生成
+既有建筑道路地标与业务叠加,首批联合2A候选T及P1地标和路网,原项目Mercator及相对地面标高,保持原有几何和许可清单 / 未重新发布基础建筑包,见 ../lod1-2a/README.md 与 ../lod1-release/README.md

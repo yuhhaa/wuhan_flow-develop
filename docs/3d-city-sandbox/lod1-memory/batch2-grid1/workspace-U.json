@@ -1,0 +1,78 @@
+{
+  "variant": "U",
+  "residentMeasurement": true,
+  "release": "materials",
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "views": [],
+  "stages": {
+    "initial2d": {
+      "os": {
+        "gpu": 289128448,
+        "adapters": 1,
+        "shared": 38502400,
+        "dedicated": 176652288,
+        "renderer": 2283237376
+      },
+      "main": {
+        "usedSize": 106948976,
+        "totalSize": 164859904,
+        "embedderHeapUsedSize": 8075192,
+        "backingStorageSize": 52769244
+      },
+      "workers": [
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 158363368,
+          "totalSize": 230391808,
+          "embedderHeapUsedSize": 445936,
+          "backingStorageSize": 12432127,
+          "buildingCache": {
+            "loaded": 0,
+            "pending": 0,
+            "parsing": 0,
+            "overzoom": 0,
+            "levels": {},
+            "observableBackingBytes": 0,
+            "observedBuffers": 0
+          }
+        },
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 844932896,
+          "totalSize": 897904640,
+          "embedderHeapUsedSize": 649208,
+          "backingStorageSize": 343573863
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 184,
+          "Texture": 121,
+          "Program": 10
+        }
+      },
+      "tiles": null
+    }
+  },
+  "errors": [
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')",
+    "Cannot read properties of undefined (reading 'type')"
+  ],
+  "failed": [],
+  "failure": "page.waitForFunction: Timeout 45000ms exceeded."
+}

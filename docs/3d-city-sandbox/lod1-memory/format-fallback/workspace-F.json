@@ -1,0 +1,131 @@
+{
+  "variant": "F",
+  "residentMeasurement": false,
+  "release": "20261201-r2",
+  "browser": "158.0.4370.61",
+  "viewport": [
+    1440,
+    900
+  ],
+  "views": [],
+  "stages": {
+    "initial2d": {
+      "os": {
+        "gpu": 283631616,
+        "adapters": 1,
+        "shared": 38502400,
+        "dedicated": 171147264,
+        "renderer": 2230046720
+      },
+      "main": {
+        "usedSize": 79547752,
+        "totalSize": 160493568,
+        "embedderHeapUsedSize": 3904304,
+        "backingStorageSize": 17482154
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 832578732,
+          "totalSize": 894865408,
+          "embedderHeapUsedSize": 649664,
+          "backingStorageSize": 343573863
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 154627352,
+          "totalSize": 229732352,
+          "embedderHeapUsedSize": 499792,
+          "backingStorageSize": 11544719
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 184,
+          "Texture": 121,
+          "Program": 10
+        }
+      },
+      "tiles": null
+    },
+    "recovered": {
+      "os": {
+        "gpu": 358731776,
+        "adapters": 1,
+        "shared": 66605056,
+        "dedicated": 214802432,
+        "renderer": 2318114816
+      },
+      "main": {
+        "usedSize": 105090564,
+        "totalSize": 166195200,
+        "embedderHeapUsedSize": 5783536,
+        "backingStorageSize": 54131357
+      },
+      "workers": [
+        {
+          "target": "activity.worker-C38Rjafd.js",
+          "usedSize": 832578732,
+          "totalSize": 894865408,
+          "embedderHeapUsedSize": 649664,
+          "backingStorageSize": 343573863
+        },
+        {
+          "target": "maplibre-gl-worker-Bn3N37MR.js",
+          "usedSize": 176049768,
+          "totalSize": 234496000,
+          "embedderHeapUsedSize": 1459960,
+          "backingStorageSize": 24305486
+        }
+      ],
+      "resources": {
+        "gl": {
+          "Buffer": 313,
+          "Texture": 216,
+          "Program": 15
+        },
+        "three": {
+          "geometries": 10,
+          "textures": 0
+        }
+      },
+      "tiles": {
+        "cacheLimit": 0,
+        "active": {
+          "count": 9,
+          "zooms": {
+            "12": 9
+          },
+          "rawBytes": 1658417,
+          "buckets": 9,
+          "sameIndexBuffer": 9,
+          "extrusionMeshBytes": 13589190,
+          "extrusionPaintBytes": 11293008
+        },
+        "retired": {
+          "count": 0,
+          "zooms": {},
+          "rawBytes": 0,
+          "buckets": 0,
+          "sameIndexBuffer": 0,
+          "extrusionMeshBytes": 0,
+          "extrusionPaintBytes": 0
+        }
+      }
+    }
+  },
+  "errors": [],
+  "failed": [
+    [
+      503,
+      "http://127.0.0.1:51774/geo/lod1/20261201-r2/tiles.json"
+    ]
+  ],
+  "fallback": {
+    "local": "none",
+    "original": true,
+    "landmarks": true,
+    "layerCount": 33
+  },
+  "complete": true
+}

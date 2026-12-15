@@ -1,0 +1,50 @@
+{
+  "release": "delta-2a",
+  "source": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "license": "ODbL-1.0",
+  "levels": {
+    "9": {
+      "tiles": 3,
+      "bytes": 908766,
+      "fragments": 12414
+    },
+    "10": {
+      "tiles": 6,
+      "bytes": 936969,
+      "fragments": 12709
+    },
+    "11": {
+      "tiles": 14,
+      "bytes": 962573,
+      "fragments": 12972
+    },
+    "12": {
+      "tiles": 28,
+      "bytes": 962482,
+      "fragments": 12867
+    },
+    "13": {
+      "tiles": 53,
+      "bytes": 993220,
+      "fragments": 13025
+    },
+    "14": {
+      "tiles": 108,
+      "bytes": 1041818,
+      "fragments": 13297
+    },
+    "15": {
+      "tiles": 237,
+      "bytes": 1129815,
+      "fragments": 13729
+    }
+  },
+  "decodedAt15": 12332,
+  "addedAt15": 12332,
+  "addedReview": 144,
+  "verifiedFragments": 91013,
+  "inputPoints": 586027,
+  "removedPoints": 11205,
+  "materials": [],
+  "sha256": "806a3641d807d2bd97f4127e79ac306ae280e69d1ea2ed5d15aff51410b7401b"
+}

@@ -1,0 +1,49 @@
+{
+  "release": "attributes",
+  "source": "af20476662a63add65717b8dd39faf2c8c721eb8e77ac80410130ef34de531b8",
+  "license": "ODbL-1.0",
+  "levels": {
+    "9": {
+      "tiles": 1,
+      "bytes": 1753287,
+      "fragments": 24951
+    },
+    "10": {
+      "tiles": 4,
+      "bytes": 1782180,
+      "fragments": 25358
+    },
+    "11": {
+      "tiles": 7,
+      "bytes": 1791157,
+      "fragments": 25414
+    },
+    "12": {
+      "tiles": 19,
+      "bytes": 1851195,
+      "fragments": 25985
+    },
+    "13": {
+      "tiles": 49,
+      "bytes": 1910543,
+      "fragments": 26187
+    },
+    "14": {
+      "tiles": 161,
+      "bytes": 2036758,
+      "fragments": 26829
+    },
+    "15": {
+      "tiles": 492,
+      "bytes": 2268764,
+      "fragments": 27818
+    }
+  },
+  "decodedAt15": 24951,
+  "addedAt15": 0,
+  "addedReview": 0,
+  "verifiedFragments": 182542,
+  "inputPoints": 1413505,
+  "removedPoints": 0,
+  "sha256": "0ba04248e3264c894df755cd51cc0199a8907bf16f96e3ef40cf9de7dcee7ec8"
+}

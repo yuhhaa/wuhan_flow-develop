@@ -1,0 +1,10 @@
+{
+  "tiles": 2623,
+  "empty": 1890,
+  "bytes": 14320221,
+  "unique": 24951,
+  "sha256": "ee66e0bf17d3fa8260b8df73cbe6d0804d26d58ae027c03eb7ce683e627b991a",
+  "interiorRingObjectsInInput": 115,
+  "objectsWithClosedInteriorRingInTile": 115,
+  "inputMultiPolygonWithMultipleOuters": 4
+}

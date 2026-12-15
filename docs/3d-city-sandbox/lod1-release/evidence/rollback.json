@@ -1,0 +1,14 @@
+{
+  "frozenIndex": "d8cae90bb427651f33c792b05730d49d2cffc2e2fbb078fa0e8bc587c90effa6",
+  "backupFilesVerified": 270,
+  "originalPublicBuildingsMatch": true,
+  "finalIndex": "e463fc168ffe9c055b458a18d2c8204f94c9c3e770f5b1c49b47e7a777c51547",
+  "publishedFilesVerified": 2626,
+  "unchangedTilesByZoom": {
+    "12": 36,
+    "13": 132,
+    "14": 506,
+    "15": 1935
+  },
+  "currentSourceRebuildIdenticalEntryAndChunks": 32
+}
